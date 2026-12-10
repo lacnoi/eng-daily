@@ -64,19 +64,39 @@ export async function buildListeningSet(mode: ListenMode = 'mix', n = LISTEN_PER
   const level: Level = s.level ?? 'A1'
   const fallback = shuffle(words.filter((w) => !w.custom && w.level === level))
 
+  // Every candidate sentence, recent words first. Sentence ids are wordId#index, so
+  // sentences in word packs added later are picked up automatically.
   const seen = new Set<string>()
-  const sentences: { id: string; en: string; th: string; level: Level }[] = []
+  const candidates: { id: string; wordId: string; en: string; th: string; order: number }[] = []
   for (const w of [...shuffle(recent), ...fallback]) {
     w.ex.forEach((ex, k) => {
       if (ex.th && !seen.has(ex.en)) {
         seen.add(ex.en)
-        sentences.push({ id: `${w.id}#${k}`, en: ex.en, th: ex.th, level: w.level })
+        candidates.push({ id: `${w.id}#${k}`, wordId: w.id, en: ex.en, th: ex.th, order: candidates.length })
       }
     })
-    if (sentences.length >= n * 2) break
   }
-  // One example per word keeps the set varied; pick every other sentence first.
-  const picked = [...sentences.filter((_, i) => i % 2 === 0), ...sentences.filter((_, i) => i % 2 === 1)].slice(0, n)
+
+  // Sentences heard the fewest times come first (never-heard ones before anything
+  // repeated); within that, recent words keep their priority.
+  const heard = new Map<string, number>()
+  const past = await db.attempts.where('mode').anyOf(LISTEN_MODES).toArray()
+  for (const a of past) heard.set(a.itemId, (heard.get(a.itemId) ?? 0) + 1)
+  candidates.sort((a, b) => (heard.get(a.id) ?? 0) - (heard.get(b.id) ?? 0) || a.order - b.order)
+
+  // One sentence per word where possible, so a set covers more words.
+  const picked: typeof candidates = []
+  const usedWords = new Set<string>()
+  for (const c of candidates) {
+    if (picked.length >= n) break
+    if (usedWords.has(c.wordId)) continue
+    usedWords.add(c.wordId)
+    picked.push(c)
+  }
+  for (const c of candidates) {
+    if (picked.length >= n) break
+    if (!picked.includes(c)) picked.push(c)
+  }
 
   // Wrong choices: meanings of other sentences at the same level.
   const levelEx = words.filter((w) => w.level === level).flatMap((w) => w.ex)
