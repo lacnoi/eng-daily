@@ -1,0 +1,4962 @@
+{
+ "b1-travel-139": [
+  {
+   "en": "Is business class really worth the extra money?",
+   "th": "ชั้นธุรกิจคุ้มกับเงินที่จ่ายเพิ่มจริงหรือเปล่า"
+  },
+  {
+   "en": "My boss always flies business class on long trips.",
+   "th": "เจ้านายของฉันบินชั้นธุรกิจทุกครั้งที่เดินทางไกล"
+  }
+ ],
+ "b1-travel-140": [
+  {
+   "en": "Which time zone is your office in?",
+   "th": "ออฟฟิศของคุณอยู่ในเขตเวลาไหน"
+  },
+  {
+   "en": "It's hard to call my family in a different time zone.",
+   "th": "การโทรหาครอบครัวที่อยู่ต่างเขตเวลาเป็นเรื่องยาก"
+  }
+ ],
+ "b1-travel-141": [
+  {
+   "en": "The meeting starts at ten, local time.",
+   "th": "การประชุมเริ่มสิบโมง ตามเวลาท้องถิ่น"
+  },
+  {
+   "en": "My phone didn't change to local time automatically.",
+   "th": "โทรศัพท์ของฉันไม่เปลี่ยนเป็นเวลาท้องถิ่นให้อัตโนมัติ"
+  }
+ ],
+ "b1-travel-142": [
+  {
+   "en": "My car broke down and I was stranded on the highway.",
+   "th": "รถฉันเสียและฉันติดค้างอยู่บนทางหลวง"
+  },
+  {
+   "en": "Will we be stranded here if the ferry doesn't come?",
+   "th": "ถ้าเรือข้ามฟากไม่มา พวกเราจะติดค้างอยู่ที่นี่ไหม"
+  }
+ ],
+ "b1-travel-143": [
+  {
+   "en": "Can I rebook my train ticket for tomorrow morning?",
+   "th": "ฉันขอจองตั๋วรถไฟใหม่เป็นพรุ่งนี้เช้าได้ไหม"
+  },
+  {
+   "en": "We didn't need to rebook because the flight left on time.",
+   "th": "เราไม่ต้องจองใหม่ เพราะเที่ยวบินออกตรงเวลา"
+  }
+ ],
+ "b1-travel-144": [
+  {
+   "en": "Are you coming on the hike this Saturday?",
+   "th": "เสาร์นี้คุณจะไปเดินป่าด้วยกันไหม"
+  },
+  {
+   "en": "After the hike, my legs hurt for two days.",
+   "th": "หลังจากเดินเขา ขาฉันปวดอยู่สองวัน"
+  }
+ ],
+ "b1-travel-145": [
+  {
+   "en": "This trail goes all the way to the waterfall.",
+   "th": "เส้นทางเดินป่านี้ไปถึงน้ำตกเลย"
+  },
+  {
+   "en": "The trail was closed after the heavy rain.",
+   "th": "เส้นทางเดินป่าถูกปิดหลังฝนตกหนัก"
+  }
+ ],
+ "b1-travel-146": [
+  {
+   "en": "Can I borrow your sleeping bag for the camping trip?",
+   "th": "ฉันขอยืมถุงนอนของคุณไปตั้งแคมป์ได้ไหม"
+  },
+  {
+   "en": "My sleeping bag got wet, so I couldn't sleep.",
+   "th": "ถุงนอนของฉันเปียก ฉันเลยนอนไม่หลับ"
+  }
+ ],
+ "b1-travel-147": [
+  {
+   "en": "The kids love the outdoor pool at our hotel.",
+   "th": "เด็กๆ ชอบสระว่ายน้ำกลางแจ้งที่โรงแรมของเรามาก"
+  },
+  {
+   "en": "The outdoor concert was canceled because of the rain.",
+   "th": "คอนเสิร์ตกลางแจ้งถูกยกเลิกเพราะฝนตก"
+  }
+ ],
+ "b1-travel-148": [
+  {
+   "en": "Did you take any photos of the wildlife?",
+   "th": "คุณถ่ายรูปสัตว์ป่าไว้บ้างไหม"
+  },
+  {
+   "en": "The new road is a danger to local wildlife.",
+   "th": "ถนนสายใหม่เป็นอันตรายต่อสัตว์ป่าในท้องถิ่น"
+  }
+ ],
+ "b1-travel-149": [
+  {
+   "en": "Have you ever tried scuba diving?",
+   "th": "คุณเคยลองดำน้ำลึกไหม"
+  },
+  {
+   "en": "Scuba diving is too expensive for me this year.",
+   "th": "ปีนี้การดำน้ำลึกแพงเกินไปสำหรับฉัน"
+  }
+ ],
+ "b1-travel-150": [
+  {
+   "en": "The kids wandered off while I was paying.",
+   "th": "เด็กๆ เดินเตร็ดเตร่ไปที่อื่นตอนที่ฉันกำลังจ่ายเงิน"
+  },
+  {
+   "en": "We spent the afternoon wandering around the market.",
+   "th": "เราใช้เวลาช่วงบ่ายเดินเตร็ดเตร่ไปรอบตลาด"
+  }
+ ],
+ "b1-travel-151": [
+  {
+   "en": "Do you want to go for a stroll in the park?",
+   "th": "คุณอยากไปเดินเล่นในสวนไหม"
+  },
+  {
+   "en": "My grandmother takes a stroll every evening after dinner.",
+   "th": "คุณยายของฉันเดินเล่นทุกเย็นหลังอาหารเย็น"
+  }
+ ],
+ "b1-travel-152": [
+  {
+   "en": "We didn't have time to see the sights this time.",
+   "th": "ครั้งนี้เราไม่มีเวลาไปชมสถานที่น่าชมเลย"
+  },
+  {
+   "en": "My cousin will show us the sights tomorrow.",
+   "th": "พรุ่งนี้ลูกพี่ลูกน้องของฉันจะพาเราไปชมสถานที่น่าชม"
+  }
+ ],
+ "b1-travel-153": [
+  {
+   "en": "Is there an overnight flight to Seoul?",
+   "th": "มีเที่ยวบินข้ามคืนไปโซลไหม"
+  },
+  {
+   "en": "I felt tired after the overnight trip.",
+   "th": "ฉันรู้สึกเหนื่อยหลังการเดินทางข้ามคืน"
+  }
+ ],
+ "b1-travel-154": [
+  {
+   "en": "My brother and I shared a bunk bed as kids.",
+   "th": "ตอนเด็กๆ ฉันกับพี่ชายนอนเตียงสองชั้นด้วยกัน"
+  },
+  {
+   "en": "Do you want the top or bottom bunk bed?",
+   "th": "คุณอยากนอนเตียงสองชั้นข้างบนหรือข้างล่าง"
+  }
+ ],
+ "b1-travel-155": [
+  {
+   "en": "Is there a shared bathroom on every floor?",
+   "th": "ทุกชั้นมีห้องน้ำรวมไหม"
+  },
+  {
+   "en": "We waited in line for the shared bathroom every morning.",
+   "th": "ทุกเช้าเราต้องต่อคิวใช้ห้องน้ำรวม"
+  }
+ ],
+ "b1-travel-156": [
+  {
+   "en": "We don't need the heating until November.",
+   "th": "เราไม่ต้องใช้เครื่องทำความร้อนจนกว่าจะถึงเดือนพฤศจิกายน"
+  },
+  {
+   "en": "The office heating broke, so we wore our coats inside.",
+   "th": "เครื่องทำความร้อนในออฟฟิศเสีย เราเลยใส่เสื้อโค้ทในอาคาร"
+  }
+ ],
+ "b1-travel-157": [
+  {
+   "en": "They refused him entry because his passport was expired.",
+   "th": "เขาถูกปฏิเสธการเข้าประเทศเพราะหนังสือเดินทางหมดอายุ"
+  },
+  {
+   "en": "Does the ticket include entry to the garden?",
+   "th": "ตั๋วนี้รวมการเข้าสวนด้วยไหม"
+  }
+ ],
+ "b1-travel-158": [
+  {
+   "en": "I didn't get an entry stamp at the border.",
+   "th": "ฉันไม่ได้ตราประทับขาเข้าที่ด่านชายแดน"
+  },
+  {
+   "en": "Make sure the stamp shows the correct date.",
+   "th": "ตรวจดูให้แน่ใจว่าตราประทับแสดงวันที่ถูกต้อง"
+  }
+ ],
+ "b1-travel-159": [
+  {
+   "en": "The restaurant was packed, so we ate somewhere else.",
+   "th": "ร้านอาหารแน่นขนัด เราเลยไปกินที่อื่น"
+  },
+  {
+   "en": "Will the mall be packed on Saturday?",
+   "th": "วันเสาร์ห้างจะแน่นขนัดไหม"
+  }
+ ],
+ "b1-travel-160": [
+  {
+   "en": "How much is admission for students?",
+   "th": "ค่าเข้าชมสำหรับนักเรียนเท่าไหร่"
+  },
+  {
+   "en": "Admission includes a free guided tour.",
+   "th": "ค่าเข้าชมรวมทัวร์นำชมฟรีด้วย"
+  }
+ ],
+ "b1-travel-161": [
+  {
+   "en": "There's no entrance fee for the night market.",
+   "th": "ตลาดกลางคืนไม่มีค่าเข้า"
+  },
+  {
+   "en": "Did they raise the entrance fee again this year?",
+   "th": "ปีนี้พวกเขาขึ้นค่าเข้าอีกแล้วเหรอ"
+  }
+ ],
+ "b1-travel-162": [
+  {
+   "en": "My first day at work was really memorable.",
+   "th": "วันแรกที่ทำงานของฉันน่าจดจำมาก"
+  },
+  {
+   "en": "Let's make your birthday party memorable.",
+   "th": "มาทำให้งานวันเกิดของคุณน่าจดจำกันเถอะ"
+  }
+ ],
+ "b1-travel-163": [
+  {
+   "en": "Our wedding day was unforgettable.",
+   "th": "วันแต่งงานของเราเป็นวันที่ไม่มีวันลืม"
+  },
+  {
+   "en": "The concert last night was unforgettable.",
+   "th": "คอนเสิร์ตเมื่อคืนเป็นสิ่งที่ไม่มีวันลืม"
+  }
+ ],
+ "b1-travel-164": [
+  {
+   "en": "The movie was disappointing after all the good reviews.",
+   "th": "หนังเรื่องนี้น่าผิดหวังทั้งที่มีรีวิวดีมากมาย"
+  },
+  {
+   "en": "It's disappointing that the shop closed so early.",
+   "th": "น่าผิดหวังที่ร้านปิดเร็วขนาดนั้น"
+  }
+ ],
+ "b1-travel-165": [
+  {
+   "en": "Let's find a place that isn't so touristy.",
+   "th": "ไปหาที่ที่ไม่เต็มไปด้วยนักท่องเที่ยวขนาดนี้กันเถอะ"
+  },
+  {
+   "en": "The restaurants near the beach are touristy and expensive.",
+   "th": "ร้านอาหารแถวชายหาดเต็มไปด้วยนักท่องเที่ยวและแพง"
+  }
+ ],
+ "b1-travel-166": [
+  {
+   "en": "Is this an authentic leather bag?",
+   "th": "กระเป๋าใบนี้เป็นหนังแท้หรือเปล่า"
+  },
+  {
+   "en": "My mom makes the most authentic green curry.",
+   "th": "แม่ของฉันทำแกงเขียวหวานแบบดั้งเดิมแท้ที่สุด"
+  }
+ ],
+ "b1-travel-167": [
+  {
+   "en": "The shop sells exotic plants from South America.",
+   "th": "ร้านนี้ขายต้นไม้แปลกใหม่จากอเมริกาใต้"
+  },
+  {
+   "en": "The food wasn't as exotic as I expected.",
+   "th": "อาหารไม่ได้แปลกใหม่อย่างที่ฉันคาดไว้"
+  }
+ ],
+ "b1-travel-168": [
+  {
+   "en": "I love tropical fruit like mango and papaya.",
+   "th": "ฉันชอบผลไม้เขตร้อนอย่างมะม่วงและมะละกอ"
+  },
+  {
+   "en": "The tropical heat made me tired all day.",
+   "th": "อากาศร้อนแบบเขตร้อนทำให้ฉันเหนื่อยทั้งวัน"
+  }
+ ],
+ "b1-travel-169": [
+  {
+   "en": "Can you get used to a cold climate?",
+   "th": "คุณจะปรับตัวกับสภาพภูมิอากาศหนาวได้ไหม"
+  },
+  {
+   "en": "The dry climate is good for my skin problem.",
+   "th": "สภาพภูมิอากาศแห้งดีต่อปัญหาผิวของฉัน"
+  }
+ ],
+ "b1-travel-170": [
+  {
+   "en": "Which carriage is the dining car?",
+   "th": "ตู้รถไฟไหนเป็นตู้เสบียง"
+  },
+  {
+   "en": "I left my bag in the last carriage.",
+   "th": "ฉันลืมกระเป๋าไว้ในตู้รถไฟตู้สุดท้าย"
+  }
+ ],
+ "b1-travel-171": [
+  {
+   "en": "Our compartment was clean and very quiet.",
+   "th": "ห้องโดยสารของเราสะอาดและเงียบมาก"
+  },
+  {
+   "en": "Is this compartment only for women?",
+   "th": "ห้องโดยสารนี้สำหรับผู้หญิงเท่านั้นหรือเปล่า"
+  }
+ ],
+ "b1-travel-172": [
+  {
+   "en": "Have you booked a bed on the sleeper train yet?",
+   "th": "คุณจองเตียงบนรถไฟตู้นอนแล้วหรือยัง"
+  },
+  {
+   "en": "I didn't sleep well on the sleeper train.",
+   "th": "ฉันนอนหลับไม่ค่อยสบายบนรถไฟตู้นอน"
+  }
+ ],
+ "b1-travel-173": [
+  {
+   "en": "The aircraft was full, so they moved us to another flight.",
+   "th": "เครื่องบินเต็ม พวกเขาเลยย้ายเราไปเที่ยวบินอื่น"
+  },
+  {
+   "en": "This aircraft can carry about three hundred passengers.",
+   "th": "เครื่องบินลำนี้บรรทุกผู้โดยสารได้ประมาณสามร้อยคน"
+  }
+ ],
+ "b1-travel-174": [
+  {
+   "en": "The airfare was cheaper than the train ticket.",
+   "th": "ค่าตั๋วเครื่องบินถูกกว่าตั๋วรถไฟ"
+  },
+  {
+   "en": "Does the company pay your airfare for work trips?",
+   "th": "บริษัทจ่ายค่าตั๋วเครื่องบินให้คุณเวลาไปทำงานไหม"
+  }
+ ],
+ "b1-travel-175": [
+  {
+   "en": "The in-flight Wi-Fi didn't work at all.",
+   "th": "ไวไฟบนเครื่องบินใช้ไม่ได้เลย"
+  },
+  {
+   "en": "You can buy snacks from the in-flight menu.",
+   "th": "คุณซื้อขนมได้จากเมนูบนเครื่องบิน"
+  }
+ ],
+ "b1-travel-176": [
+  {
+   "en": "Don't put your bag in front of the emergency exit.",
+   "th": "อย่าวางกระเป๋าไว้หน้าทางออกฉุกเฉิน"
+  },
+  {
+   "en": "Where is the emergency exit in this building?",
+   "th": "ทางออกฉุกเฉินของอาคารนี้อยู่ที่ไหน"
+  }
+ ],
+ "b1-travel-177": [
+  {
+   "en": "Can you help me put on this life jacket?",
+   "th": "ช่วยฉันใส่เสื้อชูชีพตัวนี้หน่อยได้ไหม"
+  },
+  {
+   "en": "The kids didn't want to wear their life jackets.",
+   "th": "เด็กๆ ไม่อยากใส่เสื้อชูชีพ"
+  }
+ ],
+ "b1-travel-178": [
+  {
+   "en": "Traffic on the freeway is terrible at five o'clock.",
+   "th": "การจราจรบนทางด่วนแย่มากตอนห้าโมงเย็น"
+  },
+  {
+   "en": "Take the freeway, then exit at Main Street.",
+   "th": "ขึ้นทางด่วน แล้วลงที่ถนนเมน"
+  }
+ ],
+ "b1-travel-179": [
+  {
+   "en": "Let's stop at the next rest stop for coffee.",
+   "th": "แวะจุดพักรถข้างหน้าเพื่อกินกาแฟกันเถอะ"
+  },
+  {
+   "en": "The bathrooms at the rest stop were very clean.",
+   "th": "ห้องน้ำที่จุดพักรถสะอาดมาก"
+  }
+ ],
+ "b1-travel-180": [
+  {
+   "en": "We're planning a road trip for the long weekend.",
+   "th": "เรากำลังวางแผนเที่ยวโดยขับรถในช่วงวันหยุดยาว"
+  },
+  {
+   "en": "Did you enjoy your road trip with your dad?",
+   "th": "คุณสนุกกับโรดทริปกับคุณพ่อไหม"
+  }
+ ],
+ "b1-travel-181": [
+  {
+   "en": "The price of fuel went up again this month.",
+   "th": "ราคาน้ำมันขึ้นอีกแล้วเดือนนี้"
+  },
+  {
+   "en": "This car doesn't use much fuel.",
+   "th": "รถคันนี้ไม่ค่อยกินน้ำมัน"
+  }
+ ],
+ "b1-travel-182": [
+  {
+   "en": "Is there a taxi stand near the hospital?",
+   "th": "มีจุดจอดรถแท็กซี่ใกล้โรงพยาบาลไหม"
+  },
+  {
+   "en": "Let's walk to the taxi stand by the mall.",
+   "th": "เดินไปที่จุดจอดรถแท็กซี่ข้างห้างกันเถอะ"
+  }
+ ],
+ "b1-travel-184": [
+  {
+   "en": "Can you navigate? I don't know these roads.",
+   "th": "คุณช่วยนำทางได้ไหม ฉันไม่รู้จักถนนแถวนี้"
+  },
+  {
+   "en": "It's hard to navigate the city without a map.",
+   "th": "การหาทางในเมืองโดยไม่มีแผนที่เป็นเรื่องยาก"
+  }
+ ],
+ "b1-travel-185": [
+  {
+   "en": "My sister works in tourism in Phuket.",
+   "th": "พี่สาวของฉันทำงานด้านการท่องเที่ยวที่ภูเก็ต"
+  },
+  {
+   "en": "Tourism dropped a lot during the rainy season.",
+   "th": "การท่องเที่ยวลดลงมากในช่วงฤดูฝน"
+  }
+ ],
+ "b1-travel-186": [
+  {
+   "en": "The town gets busy when the vacationers arrive.",
+   "th": "เมืองจะคึกคักเมื่อคนมาพักร้อนมาถึง"
+  },
+  {
+   "en": "Most vacationers leave before the rainy season.",
+   "th": "นักท่องเที่ยวส่วนใหญ่กลับก่อนฤดูฝน"
+  }
+ ],
+ "b1-travel-187": [
+  {
+   "en": "Our tour group had people from ten countries.",
+   "th": "กรุ๊ปทัวร์ของเรามีคนจากสิบประเทศ"
+  },
+  {
+   "en": "Don't lose your tour group in the crowd.",
+   "th": "อย่าพลัดหลงจากกรุ๊ปทัวร์ในฝูงชน"
+  }
+ ],
+ "b1-travel-188": [
+  {
+   "en": "I called the tour operator to ask about refunds.",
+   "th": "ฉันโทรหาบริษัทนำเที่ยวเพื่อถามเรื่องการคืนเงิน"
+  },
+  {
+   "en": "My uncle runs a small tour operator in Krabi.",
+   "th": "ลุงของฉันเปิดบริษัทนำเที่ยวเล็กๆ ที่กระบี่"
+  }
+ ],
+ "b1-travel-189": [
+  {
+   "en": "What's the first thing on your bucket list?",
+   "th": "สิ่งแรกในรายการสิ่งที่อยากทำก่อนตายของคุณคืออะไร"
+  },
+  {
+   "en": "Running a marathon isn't on my bucket list.",
+   "th": "การวิ่งมาราธอนไม่ได้อยู่ในรายการสิ่งที่อยากทำก่อนตายของฉัน"
+  }
+ ],
+ "b1-travel-190": [
+  {
+   "en": "Where are you going for your honeymoon?",
+   "th": "คุณจะไปฮันนีมูนที่ไหน"
+  },
+  {
+   "en": "We're saving money for our honeymoon next year.",
+   "th": "เรากำลังเก็บเงินไว้ไปฮันนีมูนปีหน้า"
+  }
+ ],
+ "b1-travel-191": [
+  {
+   "en": "Is it safe for women to travel solo here?",
+   "th": "ผู้หญิงเที่ยวคนเดียวที่นี่ปลอดภัยไหม"
+  },
+  {
+   "en": "My first solo trip was a little scary.",
+   "th": "ทริปคนเดียวครั้งแรกของฉันน่ากลัวนิดหน่อย"
+  }
+ ],
+ "b1-travel-192": [
+  {
+   "en": "My dog is my best companion on long walks.",
+   "th": "หมาของฉันเป็นเพื่อนร่วมทางที่ดีที่สุดเวลาเดินไกลๆ"
+  },
+  {
+   "en": "I met my travel companion at a hostel in Laos.",
+   "th": "ฉันเจอเพื่อนร่วมทางที่โฮสเทลในลาว"
+  }
+ ],
+ "b1-travel-193": [
+  {
+   "en": "Is breakfast included at the homestay?",
+   "th": "ที่โฮมสเตย์รวมอาหารเช้าไหม"
+  },
+  {
+   "en": "The homestay owner taught us how to cook rice soup.",
+   "th": "เจ้าของโฮมสเตย์สอนพวกเราทำข้าวต้ม"
+  }
+ ],
+ "b1-travel-194": [
+  {
+   "en": "The inn was full, so we drove to the next town.",
+   "th": "โรงแรมเล็กเต็ม เราเลยขับรถไปเมืองถัดไป"
+  },
+  {
+   "en": "Is there an inn near the train station?",
+   "th": "มีที่พักแรมใกล้สถานีรถไฟไหม"
+  }
+ ],
+ "b1-travel-195": [
+  {
+   "en": "The lodge doesn't have Wi-Fi or TV.",
+   "th": "บ้านพักในป่าไม่มีไวไฟหรือทีวี"
+  },
+  {
+   "en": "We'll stay at a lodge near the river next summer.",
+   "th": "ฤดูร้อนหน้าเราจะพักที่บ้านพักใกล้แม่น้ำ"
+  }
+ ],
+ "b1-travel-196": [
+  {
+   "en": "My grandparents live in a cottage in the countryside.",
+   "th": "ปู่ย่าของฉันอาศัยอยู่ในบ้านหลังเล็กในชนบท"
+  },
+  {
+   "en": "Is the cottage close to the beach?",
+   "th": "กระท่อมอยู่ใกล้ชายหาดไหม"
+  }
+ ],
+ "b1-travel-197": [
+  {
+   "en": "How much does it cost to rent the villa?",
+   "th": "ค่าเช่าวิลล่าเท่าไหร่"
+  },
+  {
+   "en": "My boss bought a villa on the island.",
+   "th": "เจ้านายของฉันซื้อวิลล่าบนเกาะ"
+  }
+ ],
+ "b1-travel-198": [
+  {
+   "en": "Is the parking complimentary for hotel guests?",
+   "th": "ที่จอดรถฟรีสำหรับแขกของโรงแรมไหม"
+  },
+  {
+   "en": "The restaurant gave us a complimentary dessert.",
+   "th": "ร้านอาหารให้ของหวานเราฟรี"
+  }
+ ],
+ "b1-travel-199": [
+  {
+   "en": "The whole airport is non-smoking.",
+   "th": "สนามบินทั้งหมดเป็นเขตปลอดบุหรี่"
+  },
+  {
+   "en": "Do you have a non-smoking table near the window?",
+   "th": "คุณมีโต๊ะปลอดบุหรี่ใกล้หน้าต่างไหม"
+  }
+ ],
+ "b1-travel-200": [
+  {
+   "en": "The village isn't accessible by car in the rainy season.",
+   "th": "หมู่บ้านนี้ไปโดยรถยนต์ไม่ได้ในฤดูฝน"
+  },
+  {
+   "en": "The new station is easily accessible from my office.",
+   "th": "สถานีใหม่เดินทางไปจากออฟฟิศของฉันได้สะดวก"
+  }
+ ],
+ "b1-travel-201": [
+  {
+   "en": "We need a more spacious apartment for the baby.",
+   "th": "เราต้องการอพาร์ตเมนต์ที่กว้างขวางกว่านี้สำหรับลูก"
+  },
+  {
+   "en": "The new office is bright and spacious.",
+   "th": "ออฟฟิศใหม่สว่างและกว้างขวาง"
+  }
+ ],
+ "b1-travel-202": [
+  {
+   "en": "Five of us lived in a cramped apartment.",
+   "th": "พวกเราห้าคนอยู่ในอพาร์ตเมนต์ที่คับแคบ"
+  },
+  {
+   "en": "The back seat is too cramped for tall people.",
+   "th": "เบาะหลังคับแคบเกินไปสำหรับคนตัวสูง"
+  }
+ ],
+ "b1-travel-203": [
+  {
+   "en": "Your shoes are filthy. Take them off outside.",
+   "th": "รองเท้าของคุณสกปรกมาก ถอดไว้ข้างนอกนะ"
+  },
+  {
+   "en": "The kitchen at my old job was filthy.",
+   "th": "ห้องครัวที่ที่ทำงานเก่าของฉันสกปรกมาก"
+  }
+ ],
+ "b1-travel-204": [
+  {
+   "en": "Shouting at the staff is unacceptable.",
+   "th": "การตะโกนใส่พนักงานเป็นเรื่องที่ยอมรับไม่ได้"
+  },
+  {
+   "en": "Is it unacceptable to arrive ten minutes late?",
+   "th": "การมาสายสิบนาทีเป็นเรื่องที่ยอมรับไม่ได้หรือเปล่า"
+  }
+ ],
+ "b1-travel-205": [
+  {
+   "en": "I owe you an apology for yesterday.",
+   "th": "ฉันต้องขอโทษคุณเรื่องเมื่อวาน"
+  },
+  {
+   "en": "He didn't accept my apology.",
+   "th": "เขาไม่ยอมรับคำขอโทษของฉัน"
+  }
+ ],
+ "b1-travel-206": [
+  {
+   "en": "I'm frustrated because my computer keeps crashing.",
+   "th": "ฉันหงุดหงิดเพราะคอมพิวเตอร์ค้างอยู่เรื่อยๆ"
+  },
+  {
+   "en": "Don't get frustrated. Learning a language takes time.",
+   "th": "อย่าหงุดหงิดเลย การเรียนภาษาต้องใช้เวลา"
+  }
+ ],
+ "b1-travel-207": [
+  {
+   "en": "The guesthouse gives free maps to travelers.",
+   "th": "เกสต์เฮาส์แจกแผนที่ฟรีให้นักเดินทาง"
+  },
+  {
+   "en": "Are you a business traveler or on vacation?",
+   "th": "คุณเป็นนักเดินทางเพื่อธุรกิจหรือมาเที่ยวพักผ่อน"
+  }
+ ],
+ "b1-travel-208": [
+  {
+   "en": "I lost my debit card at the supermarket.",
+   "th": "ฉันทำบัตรเดบิตหายที่ซูเปอร์มาร์เก็ต"
+  },
+  {
+   "en": "Can I pay by debit card here?",
+   "th": "ที่นี่จ่ายด้วยบัตรเดบิตได้ไหม"
+  }
+ ],
+ "b1-travel-209": [
+  {
+   "en": "My phone can make contactless payments.",
+   "th": "โทรศัพท์ของฉันจ่ายเงินแบบไร้สัมผัสได้"
+  },
+  {
+   "en": "The small café didn't accept contactless cards.",
+   "th": "คาเฟ่เล็กๆ นั้นไม่รับบัตรแบบไร้สัมผัส"
+  }
+ ],
+ "b1-travel-210": [
+  {
+   "en": "My parents gave me some spending money for the trip.",
+   "th": "พ่อแม่ให้เงินใช้จ่ายฉันมาบ้างสำหรับทริปนี้"
+  },
+  {
+   "en": "I've already spent all my spending money.",
+   "th": "ฉันใช้เงินใช้จ่ายหมดแล้ว"
+  }
+ ],
+ "b1-travel-211": [
+  {
+   "en": "Is the all-inclusive package worth the price?",
+   "th": "แพ็กเกจรวมทุกอย่างคุ้มกับราคาไหม"
+  },
+  {
+   "en": "We stayed at an all-inclusive resort for our anniversary.",
+   "th": "เราพักที่รีสอร์ตแบบรวมทุกอย่างในวันครบรอบ"
+  }
+ ],
+ "b1-travel-212": [
+  {
+   "en": "The supermarket has a special offer on rice this week.",
+   "th": "สัปดาห์นี้ซูเปอร์มาร์เก็ตมีข้อเสนอพิเศษสำหรับข้าวสาร"
+  },
+  {
+   "en": "When does the special offer end?",
+   "th": "ข้อเสนอพิเศษหมดเมื่อไหร่"
+  }
+ ],
+ "b1-travel-213": [
+  {
+   "en": "The gym is quieter during off-peak hours.",
+   "th": "ฟิตเนสเงียบกว่าในช่วงนอกเวลาเร่งด่วน"
+  },
+  {
+   "en": "Off-peak electricity is cheaper at night.",
+   "th": "ค่าไฟนอกช่วงเวลาเร่งด่วนตอนกลางคืนถูกกว่า"
+  }
+ ],
+ "b1-travel-214": [
+  {
+   "en": "I didn't read the terms and conditions carefully.",
+   "th": "ฉันไม่ได้อ่านข้อกำหนดและเงื่อนไขอย่างละเอียด"
+  },
+  {
+   "en": "Where can I find the terms and conditions?",
+   "th": "ฉันจะหาข้อกำหนดและเงื่อนไขได้ที่ไหน"
+  }
+ ],
+ "b1-travel-215": [
+  {
+   "en": "Is there any malaria in the north of the country?",
+   "th": "ทางเหนือของประเทศมีมาลาเรียไหม"
+  },
+  {
+   "en": "My friend caught malaria while working abroad.",
+   "th": "เพื่อนของฉันติดมาลาเรียตอนไปทำงานต่างประเทศ"
+  }
+ ],
+ "b1-travel-216": [
+  {
+   "en": "The doctor gave me medicine for the infection.",
+   "th": "หมอให้ยาฉันมารักษาการติดเชื้อ"
+  },
+  {
+   "en": "Does this cut have an infection?",
+   "th": "แผลนี้มีการติดเชื้อหรือเปล่า"
+  }
+ ],
+ "b1-travel-217": [
+  {
+   "en": "The baby has a rash on her face.",
+   "th": "ลูกมีผื่นขึ้นที่หน้า"
+  },
+  {
+   "en": "This rash is really itchy. Should I see a doctor?",
+   "th": "ผื่นนี้คันมาก ฉันควรไปหาหมอไหม"
+  }
+ ],
+ "b1-travel-218": [
+  {
+   "en": "The dog bite needed three stitches.",
+   "th": "รอยหมากัดต้องเย็บสามเข็ม"
+  },
+  {
+   "en": "Is that a spider bite on your arm?",
+   "th": "นั่นเป็นรอยแมงมุมกัดที่แขนคุณหรือเปล่า"
+  }
+ ],
+ "b1-travel-219": [
+  {
+   "en": "Does this cream sting when you put it on?",
+   "th": "ครีมนี้แสบไหมเวลาทา"
+  },
+  {
+   "en": "Smoke from the fire made my eyes sting.",
+   "th": "ควันจากไฟทำให้ตาฉันแสบ"
+  }
+ ],
+ "b1-travel-220": [
+  {
+   "en": "My grandfather got heatstroke working in the field.",
+   "th": "คุณตาของฉันเป็นโรคลมแดดตอนทำงานในไร่"
+  },
+  {
+   "en": "What are the signs of heatstroke?",
+   "th": "อาการของโรคลมแดดมีอะไรบ้าง"
+  }
+ ],
+ "b1-travel-221": [
+  {
+   "en": "Don't take painkillers on an empty stomach.",
+   "th": "อย่ากินยาแก้ปวดตอนท้องว่าง"
+  },
+  {
+   "en": "Do you have any painkillers? My back hurts.",
+   "th": "คุณมียาแก้ปวดไหม ฉันปวดหลัง"
+  }
+ ],
+ "b1-travel-222": [
+  {
+   "en": "We bought bottled water because the tap water tasted bad.",
+   "th": "เราซื้อน้ำขวดเพราะน้ำประปารสชาติไม่ดี"
+  },
+  {
+   "en": "I water my plants with tap water.",
+   "th": "ฉันรดน้ำต้นไม้ด้วยน้ำประปา"
+  }
+ ],
+ "b1-travel-223": [
+  {
+   "en": "My cousin worked as a lifeguard last summer.",
+   "th": "ลูกพี่ลูกน้องของฉันทำงานเป็นเจ้าหน้าที่ช่วยชีวิตเมื่อฤดูร้อนที่แล้ว"
+  },
+  {
+   "en": "The lifeguard pulled a boy out of the water.",
+   "th": "เจ้าหน้าที่ช่วยชีวิตดึงเด็กผู้ชายขึ้นมาจากน้ำ"
+  }
+ ],
+ "b1-travel-224": [
+  {
+   "en": "The current pulled our boat away from the beach.",
+   "th": "กระแสน้ำพัดเรือของเราออกห่างจากชายหาด"
+  },
+  {
+   "en": "Is the current strong in this river?",
+   "th": "กระแสน้ำในแม่น้ำนี้แรงไหม"
+  }
+ ],
+ "b1-travel-225": [
+  {
+   "en": "The tide is coming in, so let's move our towels.",
+   "th": "น้ำกำลังขึ้น ย้ายผ้าเช็ดตัวของเรากันเถอะ"
+  },
+  {
+   "en": "What time is high tide today?",
+   "th": "วันนี้น้ำขึ้นสูงสุดกี่โมง"
+  }
+ ],
+ "b1-travel-226": [
+  {
+   "en": "Can you swim back to the shore?",
+   "th": "คุณว่ายกลับเข้าฝั่งได้ไหม"
+  },
+  {
+   "en": "There are many seafood restaurants on the shore.",
+   "th": "มีร้านอาหารทะเลมากมายริมชายฝั่ง"
+  }
+ ],
+ "b1-travel-227": [
+  {
+   "en": "The coral reef here is dying because the water is warm.",
+   "th": "แนวปะการังที่นี่กำลังตายเพราะน้ำอุ่นขึ้น"
+  },
+  {
+   "en": "We'll go snorkeling at the coral reef tomorrow.",
+   "th": "พรุ่งนี้เราจะไปดำน้ำตื้นที่แนวปะการัง"
+  }
+ ],
+ "b1-travel-228": [
+  {
+   "en": "The stairs to my apartment are really steep.",
+   "th": "บันไดขึ้นอพาร์ตเมนต์ของฉันชันมาก"
+  },
+  {
+   "en": "Is the hill too steep to ride a bike up?",
+   "th": "เนินนี้ชันเกินไปที่จะปั่นจักรยานขึ้นไหม"
+  }
+ ],
+ "b1-travel-229": [
+  {
+   "en": "We hiked to the bottom of the canyon.",
+   "th": "เราเดินลงไปถึงก้นหุบเขาลึก"
+  },
+  {
+   "en": "Is it dangerous to camp in the canyon?",
+   "th": "การตั้งแคมป์ในแคนยอนอันตรายไหม"
+  }
+ ],
+ "b1-travel-230": [
+  {
+   "en": "Children learn a lot from their surroundings.",
+   "th": "เด็กๆ เรียนรู้มากมายจากสภาพแวดล้อมรอบตัว"
+  },
+  {
+   "en": "I like working in quiet surroundings.",
+   "th": "ฉันชอบทำงานในบริเวณที่เงียบสงบ"
+  }
+ ],
+ "b1-travel-231": [
+  {
+   "en": "Rent is much cheaper on the outskirts of town.",
+   "th": "ค่าเช่าที่ชานเมืองถูกกว่ามาก"
+  },
+  {
+   "en": "My parents moved to the outskirts after they retired.",
+   "th": "พ่อแม่ของฉันย้ายไปอยู่ชานเมืองหลังเกษียณ"
+  }
+ ],
+ "b1-travel-232": [
+  {
+   "en": "Which district do you live in?",
+   "th": "คุณอาศัยอยู่ในเขตไหน"
+  },
+  {
+   "en": "The business district is empty on weekends.",
+   "th": "ย่านธุรกิจเงียบเหงาในวันหยุดสุดสัปดาห์"
+  }
+ ],
+ "b1-travel-233": [
+  {
+   "en": "My house is at the end of this alley.",
+   "th": "บ้านของฉันอยู่ท้ายซอยนี้"
+  },
+  {
+   "en": "Cars can't drive down the alley because it's too narrow.",
+   "th": "รถยนต์ขับเข้าซอยไม่ได้เพราะแคบเกินไป"
+  }
+ ],
+ "b1-travel-234": [
+  {
+   "en": "My office is on the fortieth floor of a skyscraper.",
+   "th": "ออฟฟิศของฉันอยู่ชั้นสี่สิบของตึกระฟ้า"
+  },
+  {
+   "en": "They're building another skyscraper next to the river.",
+   "th": "พวกเขากำลังสร้างตึกระฟ้าอีกแห่งข้างแม่น้ำ"
+  }
+ ],
+ "b1-travel-235": [
+  {
+   "en": "The kids played in the fountain on a hot day.",
+   "th": "เด็กๆ เล่นน้ำในน้ำพุในวันที่อากาศร้อน"
+  },
+  {
+   "en": "The fountain doesn't work in the winter.",
+   "th": "น้ำพุไม่ทำงานในฤดูหนาว"
+  }
+ ],
+ "b1-travel-236": [
+  {
+   "en": "Can we visit the lighthouse this afternoon?",
+   "th": "บ่ายนี้เราไปเที่ยวประภาคารได้ไหม"
+  },
+  {
+   "en": "The light from the lighthouse helps ships at night.",
+   "th": "แสงจากประภาคารช่วยเรือในเวลากลางคืน"
+  }
+ ],
+ "b1-travel-237": [
+  {
+   "en": "We should protect our cultural heritage.",
+   "th": "เราควรปกป้องมรดกทางวัฒนธรรมของเรา"
+  },
+  {
+   "en": "Traditional music is an important part of our heritage.",
+   "th": "ดนตรีพื้นบ้านเป็นส่วนสำคัญของมรดกทางวัฒนธรรมของเรา"
+  }
+ ],
+ "b1-travel-238": [
+  {
+   "en": "Is the art exhibition open on Mondays?",
+   "th": "นิทรรศการศิลปะเปิดวันจันทร์ไหม"
+  },
+  {
+   "en": "My friend's paintings are in an exhibition downtown.",
+   "th": "ภาพวาดของเพื่อนฉันจัดแสดงในนิทรรศการในตัวเมือง"
+  }
+ ],
+ "b1-travel-239": [
+  {
+   "en": "My aunt sells handicrafts at the weekend market.",
+   "th": "ป้าของฉันขายงานหัตถกรรมที่ตลาดนัดสุดสัปดาห์"
+  },
+  {
+   "en": "Are these handicrafts made by hand in the village?",
+   "th": "งานหัตถกรรมพวกนี้ทำด้วยมือในหมู่บ้านหรือเปล่า"
+  }
+ ],
+ "b1-travel-240": [
+  {
+   "en": "Is it bad etiquette to use your phone at dinner?",
+   "th": "การใช้โทรศัพท์ระหว่างมื้อเย็นผิดมารยาทไหม"
+  },
+  {
+   "en": "Our new manager taught us some business etiquette.",
+   "th": "ผู้จัดการคนใหม่สอนมารยาททางธุรกิจให้พวกเรา"
+  }
+ ],
+ "b1-travel-241": [
+  {
+   "en": "My grandmother is very religious and prays every day.",
+   "th": "คุณยายของฉันเคร่งศาสนามากและสวดมนต์ทุกวัน"
+  },
+  {
+   "en": "We don't play loud music on religious days.",
+   "th": "เราไม่เปิดเพลงเสียงดังในวันสำคัญทางศาสนา"
+  }
+ ],
+ "b1-travel-242": [
+  {
+   "en": "My brother became a monk for three months.",
+   "th": "พี่ชายของฉันบวชเป็นพระสงฆ์สามเดือน"
+  },
+  {
+   "en": "We gave food to the monks this morning.",
+   "th": "เช้านี้เราใส่บาตรพระสงฆ์"
+  }
+ ],
+ "b1-travel-243": [
+  {
+   "en": "What costume are you wearing to the party?",
+   "th": "คุณจะใส่ชุดอะไรไปงานปาร์ตี้"
+  },
+  {
+   "en": "The school play needs twenty costumes.",
+   "th": "ละครของโรงเรียนต้องใช้เครื่องแต่งกายยี่สิบชุด"
+  }
+ ],
+ "b1-travel-244": [
+  {
+   "en": "Have you ever been to a carnival?",
+   "th": "คุณเคยไปงานคาร์นิวัลไหม"
+  },
+  {
+   "en": "The kids rode on rides at the carnival.",
+   "th": "เด็กๆ เล่นเครื่องเล่นที่งานคาร์นิวัล"
+  }
+ ],
+ "b1-travel-245": [
+  {
+   "en": "We hung lanterns in the garden for the party.",
+   "th": "เราแขวนโคมไฟในสวนสำหรับงานปาร์ตี้"
+  },
+  {
+   "en": "Where can I buy a paper lantern?",
+   "th": "ฉันจะซื้อโคมกระดาษได้ที่ไหน"
+  }
+ ],
+ "b1-travel-246": [
+  {
+   "en": "I'm too old for nightlife now.",
+   "th": "ตอนนี้ฉันแก่เกินไปสำหรับชีวิตกลางคืนแล้ว"
+  },
+  {
+   "en": "The nightlife in this area starts after ten.",
+   "th": "ชีวิตกลางคืนแถวนี้เริ่มหลังสี่ทุ่ม"
+  }
+ ],
+ "b1-travel-247": [
+  {
+   "en": "We drove along a picturesque road by the sea.",
+   "th": "เราขับรถไปตามถนนริมทะเลที่สวยงามราวภาพวาด"
+  },
+  {
+   "en": "Is the town as picturesque as the photos?",
+   "th": "เมืองนั้นสวยงามราวภาพวาดเหมือนในรูปไหม"
+  }
+ ],
+ "b1-travel-248": [
+  {
+   "en": "Your new neighbor seems charming.",
+   "th": "เพื่อนบ้านคนใหม่ของคุณดูมีเสน่ห์"
+  },
+  {
+   "en": "We had lunch in a charming little garden.",
+   "th": "เรากินมื้อกลางวันในสวนเล็กๆ ที่มีเสน่ห์"
+  }
+ ],
+ "b1-travel-249": [
+  {
+   "en": "Your English is really impressive.",
+   "th": "ภาษาอังกฤษของคุณน่าประทับใจมาก"
+  },
+  {
+   "en": "The presentation wasn't very impressive.",
+   "th": "การนำเสนอไม่ค่อยน่าประทับใจ"
+  }
+ ],
+ "b1-travel-250": [
+  {
+   "en": "Our school classrooms are overcrowded.",
+   "th": "ห้องเรียนในโรงเรียนของเราแออัดเกินไป"
+  },
+  {
+   "en": "The hospital was overcrowded during the flu season.",
+   "th": "โรงพยาบาลแออัดเกินไปในช่วงไข้หวัดระบาด"
+  }
+ ],
+ "b1-travel-251": [
+  {
+   "en": "The office is deserted on Sunday mornings.",
+   "th": "ออฟฟิศไม่มีผู้คนเลยในเช้าวันอาทิตย์"
+  },
+  {
+   "en": "We found a deserted house in the forest.",
+   "th": "เราเจอบ้านร้างในป่า"
+  }
+ ],
+ "b1-travel-252": [
+  {
+   "en": "Old people living alone can feel isolated.",
+   "th": "ผู้สูงอายุที่อยู่คนเดียวอาจรู้สึกโดดเดี่ยว"
+  },
+  {
+   "en": "The farm is in an isolated part of the valley.",
+   "th": "ฟาร์มอยู่ในส่วนที่ห่างไกลของหุบเขา"
+  }
+ ],
+ "b1-travel-253": [
+  {
+   "en": "Is the lake too polluted for fishing?",
+   "th": "ทะเลสาบมีมลพิษเกินกว่าจะตกปลาได้ไหม"
+  },
+  {
+   "en": "The city is less polluted on holidays.",
+   "th": "เมืองมีมลพิษน้อยลงในวันหยุด"
+  }
+ ],
+ "b1-travel-254": [
+  {
+   "en": "Stay inside during the heat wave if you can.",
+   "th": "ถ้าทำได้ ให้อยู่ในอาคารระหว่างคลื่นความร้อน"
+  },
+  {
+   "en": "The heat wave will end next week.",
+   "th": "คลื่นความร้อนจะหมดไปในสัปดาห์หน้า"
+  }
+ ],
+ "b1-travel-255": [
+  {
+   "en": "The monsoon came early this year.",
+   "th": "ปีนี้มรสุมมาเร็ว"
+  },
+  {
+   "en": "Our street floods every year in the monsoon.",
+   "th": "ถนนบ้านเราน้ำท่วมทุกปีในช่วงมรสุม"
+  }
+ ],
+ "b1-travel-256": [
+  {
+   "en": "What time should we set out tomorrow?",
+   "th": "พรุ่งนี้เราควรออกเดินทางกี่โมง"
+  },
+  {
+   "en": "We set out early to avoid the traffic.",
+   "th": "เราออกเดินทางแต่เช้าเพื่อเลี่ยงรถติด"
+  }
+ ],
+ "b1-travel-257": [
+  {
+   "en": "It's too late to turn back now.",
+   "th": "ตอนนี้สายเกินไปที่จะย้อนกลับแล้ว"
+  },
+  {
+   "en": "I forgot my wallet, so I turned back home.",
+   "th": "ฉันลืมกระเป๋าสตางค์ เลยย้อนกลับบ้าน"
+  }
+ ],
+ "b1-travel-258": [
+  {
+   "en": "Did you come across my keys anywhere?",
+   "th": "คุณบังเอิญเจอกุญแจของฉันที่ไหนบ้างไหม"
+  },
+  {
+   "en": "I came across some old photos while cleaning.",
+   "th": "ฉันบังเอิญเจอรูปเก่าๆ ตอนทำความสะอาด"
+  }
+ ],
+ "b1-travel-259": [
+  {
+   "en": "If you don't study, you'll end up failing the test.",
+   "th": "ถ้าคุณไม่อ่านหนังสือ คุณจะลงเอยด้วยการสอบตก"
+  },
+  {
+   "en": "We ended up ordering pizza for dinner.",
+   "th": "สุดท้ายเราลงเอยด้วยการสั่งพิซซ่ามากินเป็นมื้อเย็น"
+  }
+ ],
+ "b1-travel-260": [
+  {
+   "en": "What time will we touch down in Bangkok?",
+   "th": "เราจะลงจอดที่กรุงเทพฯ กี่โมง"
+  },
+  {
+   "en": "Call me as soon as you touch down.",
+   "th": "โทรหาฉันทันทีที่เครื่องลงจอด"
+  }
+ ],
+ "b1-travel-261": [
+  {
+   "en": "Can you show me around the office?",
+   "th": "คุณช่วยพาฉันชมออฟฟิศหน่อยได้ไหม"
+  },
+  {
+   "en": "I'll show you around the city this weekend.",
+   "th": "สุดสัปดาห์นี้ฉันจะพาคุณเที่ยวรอบเมือง"
+  }
+ ],
+ "b1-travel-262": [
+  {
+   "en": "How do you put up with your noisy neighbors?",
+   "th": "คุณทนกับเพื่อนบ้านที่เสียงดังได้ยังไง"
+  },
+  {
+   "en": "I won't put up with rude customers anymore.",
+   "th": "ฉันจะไม่ทนกับลูกค้าที่หยาบคายอีกต่อไป"
+  }
+ ],
+ "b1-travel-263": [
+  {
+   "en": "My uncle's farm is in the middle of nowhere.",
+   "th": "ฟาร์มของลุงฉันอยู่ในที่ห่างไกลผู้คน"
+  },
+  {
+   "en": "Our car broke down in the middle of nowhere.",
+   "th": "รถของเราเสียกลางป่ากลางดง"
+  }
+ ],
+ "b1-travel-264": [
+  {
+   "en": "Was the trip worth all the money?",
+   "th": "ทริปนี้คุ้มค่ากับเงินทั้งหมดไหม"
+  },
+  {
+   "en": "This phone isn't worth fixing. Buy a new one.",
+   "th": "โทรศัพท์เครื่องนี้ไม่คุ้มค่าซ่อม ซื้อเครื่องใหม่เถอะ"
+  }
+ ],
+ "b1-travel-265": [
+  {
+   "en": "Is Friday afternoon convenient for you?",
+   "th": "บ่ายวันศุกร์สะดวกสำหรับคุณไหม"
+  },
+  {
+   "en": "Online shopping is convenient, but I still like real shops.",
+   "th": "การซื้อของออนไลน์สะดวก แต่ฉันยังชอบร้านจริงๆ อยู่"
+  }
+ ],
+ "b1-travel-266": [
+  {
+   "en": "My grandmother makes frequent visits to the doctor.",
+   "th": "คุณยายของฉันไปหาหมอบ่อย"
+  },
+  {
+   "en": "Frequent breaks help me focus at work.",
+   "th": "การพักบ่อยๆ ช่วยให้ฉันมีสมาธิในการทำงาน"
+  }
+ ],
+ "b1-travel-267": [
+  {
+   "en": "Can you put me on standby for the evening flight?",
+   "th": "ช่วยใส่ชื่อฉันในรายชื่อรอที่นั่งว่างของเที่ยวบินตอนเย็นได้ไหม"
+  },
+  {
+   "en": "I waited on standby for three hours but didn't get a seat.",
+   "th": "ฉันรอที่นั่งว่างสามชั่วโมงแต่ก็ไม่ได้ที่นั่ง"
+  }
+ ],
+ "b1-travel-268": [
+  {
+   "en": "Do I need a parking permit for this street?",
+   "th": "ฉันต้องมีใบอนุญาตจอดรถบนถนนนี้ไหม"
+  },
+  {
+   "en": "His fishing permit expired last month.",
+   "th": "ใบอนุญาตตกปลาของเขาหมดอายุเมื่อเดือนที่แล้ว"
+  }
+ ],
+ "b1-travel-269": [
+  {
+   "en": "Are dogs prohibited on this beach?",
+   "th": "ห้ามพาสุนัขมาที่ชายหาดนี้หรือเปล่า"
+  },
+  {
+   "en": "Taking photos is prohibited inside the temple.",
+   "th": "ห้ามถ่ายรูปภายในวัด"
+  }
+ ],
+ "b1-travel-270": [
+  {
+   "en": "Is there an age restriction for this ride?",
+   "th": "เครื่องเล่นนี้มีข้อจำกัดเรื่องอายุไหม"
+  },
+  {
+   "en": "The new restriction means we can't park here at night.",
+   "th": "ข้อจำกัดใหม่ทำให้เราจอดรถที่นี่ตอนกลางคืนไม่ได้"
+  }
+ ],
+ "b1-work-001": [
+  {
+   "en": "I called the bank regarding my credit card bill.",
+   "th": "ฉันโทรหาธนาคารเกี่ยวกับใบแจ้งหนี้บัตรเครดิต"
+  },
+  {
+   "en": "Nobody told me anything regarding the schedule change.",
+   "th": "ไม่มีใครบอกอะไรฉันเกี่ยวกับการเปลี่ยนตารางเลย"
+  }
+ ],
+ "b1-work-002": [
+  {
+   "en": "I made an inquiry about the apartment for rent.",
+   "th": "ฉันสอบถามเกี่ยวกับอพาร์ตเมนต์ที่ให้เช่า"
+  },
+  {
+   "en": "Who should I send this inquiry to?",
+   "th": "ฉันควรส่งคำถามนี้ไปให้ใคร"
+  }
+ ],
+ "b1-work-003": [
+  {
+   "en": "The recipient didn't sign for the package.",
+   "th": "ผู้รับไม่ได้เซ็นรับพัสดุ"
+  },
+  {
+   "en": "Will the recipient know who sent the gift?",
+   "th": "ผู้รับจะรู้ไหมว่าใครส่งของขวัญมา"
+  }
+ ],
+ "b1-work-004": [
+  {
+   "en": "The subject line was empty, so I almost deleted it.",
+   "th": "หัวเรื่องอีเมลว่างเปล่า ฉันเลยเกือบลบทิ้ง"
+  },
+  {
+   "en": "Don't write the whole message in the subject line.",
+   "th": "อย่าเขียนข้อความทั้งหมดไว้ในหัวเรื่องอีเมล"
+  }
+ ],
+ "b1-work-005": [
+  {
+   "en": "Did you get a response from the landlord?",
+   "th": "คุณได้รับคำตอบจากเจ้าของบ้านหรือยัง"
+  },
+  {
+   "en": "Her response to my question was very helpful.",
+   "th": "คำตอบของเธอต่อคำถามของฉันมีประโยชน์มาก"
+  }
+ ],
+ "b1-work-006": [
+  {
+   "en": "He didn't respond to my text last night.",
+   "th": "เมื่อคืนเขาไม่ได้ตอบข้อความของฉัน"
+  },
+  {
+   "en": "How will the team respond to the bad news?",
+   "th": "ทีมจะตอบสนองต่อข่าวร้ายนี้อย่างไร"
+  }
+ ],
+ "b1-work-007": [
+  {
+   "en": "The hotel agreed to my request for a quiet room.",
+   "th": "โรงแรมตกลงตามคำขอของฉันเรื่องห้องที่เงียบ"
+  },
+  {
+   "en": "Is it OK to send a request for more time?",
+   "th": "ส่งคำขอเพื่อขอเวลาเพิ่มได้ไหม"
+  }
+ ],
+ "b1-work-008": [
+  {
+   "en": "Call your mother as soon as possible.",
+   "th": "โทรหาแม่ของคุณให้เร็วที่สุดเท่าที่จะทำได้"
+  },
+  {
+   "en": "I'll pay you back as soon as possible.",
+   "th": "ฉันจะคืนเงินคุณให้เร็วที่สุดเท่าที่จะทำได้"
+  }
+ ],
+ "b1-work-009": [
+  {
+   "en": "I'd like to clarify one thing before we start.",
+   "th": "ฉันอยากชี้แจงเรื่องหนึ่งก่อนเราจะเริ่ม"
+  },
+  {
+   "en": "The teacher didn't clarify the homework, so we were confused.",
+   "th": "ครูไม่ได้อธิบายการบ้านให้ชัดเจน พวกเราเลยงง"
+  }
+ ],
+ "b1-work-010": [
+  {
+   "en": "Should I write \"kind regards\" or \"best wishes\"?",
+   "th": "ฉันควรเขียน \"ด้วยความนับถือ\" หรือ \"ด้วยความปรารถนาดี\""
+  },
+  {
+   "en": "I signed the email \"Kind regards, Nok.\"",
+   "th": "ฉันลงท้ายอีเมลว่า \"ด้วยความนับถือ นก\""
+  }
+ ],
+ "b1-work-011": [
+  {
+   "en": "I sincerely hope you feel better soon.",
+   "th": "ฉันหวังอย่างจริงใจว่าคุณจะหายป่วยเร็วๆ"
+  },
+  {
+   "en": "Did you end your cover letter with \"Sincerely\"?",
+   "th": "คุณลงท้ายจดหมายสมัครงานด้วย \"ด้วยความนับถือ\" หรือเปล่า"
+  }
+ ],
+ "b1-work-012": [
+  {
+   "en": "We got in touch with an old friend from school.",
+   "th": "เราติดต่อกับเพื่อนเก่าสมัยเรียน"
+  },
+  {
+   "en": "How can I get in touch with the landlord?",
+   "th": "ฉันจะติดต่อเจ้าของบ้านได้อย่างไร"
+  }
+ ],
+ "b1-work-013": [
+  {
+   "en": "Oops, I hit reply all by accident.",
+   "th": "แย่แล้ว ฉันกดตอบกลับทุกคนโดยไม่ได้ตั้งใจ"
+  },
+  {
+   "en": "Should I reply all or just answer my boss?",
+   "th": "ฉันควรตอบกลับทุกคน หรือตอบแค่เจ้านาย"
+  }
+ ],
+ "b1-work-014": [
+  {
+   "en": "The hotel asked for my contact details when I booked.",
+   "th": "โรงแรมขอข้อมูลติดต่อของฉันตอนจอง"
+  },
+  {
+   "en": "Can you send me the plumber's contact details?",
+   "th": "ช่วยส่งข้อมูลติดต่อของช่างประปาให้ฉันหน่อยได้ไหม"
+  }
+ ],
+ "b1-work-015": [
+  {
+   "en": "She's out of office today, so please call tomorrow.",
+   "th": "วันนี้เธอไม่อยู่ที่ทำงาน กรุณาโทรมาพรุ่งนี้"
+  },
+  {
+   "en": "I got an out of office reply from the manager.",
+   "th": "ฉันได้รับข้อความตอบกลับอัตโนมัติว่าผู้จัดการไม่อยู่ที่ทำงาน"
+  }
+ ],
+ "b1-work-016": [
+  {
+   "en": "My son wants to participate in the school concert.",
+   "th": "ลูกชายของฉันอยากมีส่วนร่วมในคอนเสิร์ตของโรงเรียน"
+  },
+  {
+   "en": "Did you participate in the charity run last year?",
+   "th": "ปีที่แล้วคุณเข้าร่วมงานวิ่งการกุศลไหม"
+  }
+ ],
+ "b1-work-017": [
+  {
+   "en": "Let's brainstorm names for the new puppy.",
+   "th": "มาระดมความคิดตั้งชื่อลูกหมาตัวใหม่กันเถอะ"
+  },
+  {
+   "en": "The students brainstormed topics for their class project.",
+   "th": "นักเรียนระดมความคิดหาหัวข้อโครงงานของชั้นเรียน"
+  }
+ ],
+ "b1-work-018": [
+  {
+   "en": "What do you propose we do about the noise?",
+   "th": "คุณเสนอให้เราทำอย่างไรกับเรื่องเสียงดัง"
+  },
+  {
+   "en": "She proposed a picnic for Sunday afternoon.",
+   "th": "เธอเสนอให้ไปปิกนิกบ่ายวันอาทิตย์"
+  }
+ ],
+ "b1-work-019": [
+  {
+   "en": "My sister and I had a disagreement about the trip.",
+   "th": "ฉันกับพี่สาวมีความเห็นไม่ตรงกันเรื่องทริป"
+  },
+  {
+   "en": "Is there any disagreement about the new plan?",
+   "th": "มีใครเห็นไม่ตรงกันเรื่องแผนใหม่ไหม"
+  }
+ ],
+ "b1-work-020": [
+  {
+   "en": "We couldn't reach an agreement about the price.",
+   "th": "เราตกลงกันเรื่องราคาไม่ได้"
+  },
+  {
+   "en": "Will the family reach an agreement about selling the house?",
+   "th": "ครอบครัวจะตกลงกันได้ไหมเรื่องขายบ้าน"
+  }
+ ],
+ "b1-work-021": [
+  {
+   "en": "Did you vote in the election last Sunday?",
+   "th": "คุณไปลงคะแนนเสียงเลือกตั้งเมื่อวันอาทิตย์ที่แล้วไหม"
+  },
+  {
+   "en": "The class voted to go to the zoo.",
+   "th": "นักเรียนในห้องโหวตให้ไปสวนสัตว์"
+  }
+ ],
+ "b1-work-022": [
+  {
+   "en": "The majority of my friends live in the city.",
+   "th": "เพื่อนส่วนใหญ่ของฉันอาศัยอยู่ในเมือง"
+  },
+  {
+   "en": "Does the majority agree with this idea?",
+   "th": "เสียงส่วนใหญ่เห็นด้วยกับความคิดนี้ไหม"
+  }
+ ],
+ "b1-work-023": [
+  {
+   "en": "My objective this year is to save more money.",
+   "th": "เป้าหมายของฉันปีนี้คือการเก็บเงินให้มากขึ้น"
+  },
+  {
+   "en": "What's the objective of this training course?",
+   "th": "วัตถุประสงค์ของคอร์สอบรมนี้คืออะไร"
+  }
+ ],
+ "b1-work-024": [
+  {
+   "en": "We're all waiting for the outcome of the election.",
+   "th": "เราทุกคนกำลังรอผลลัพธ์ของการเลือกตั้ง"
+  },
+  {
+   "en": "The doctor said the outcome of the surgery was good.",
+   "th": "หมอบอกว่าผลลัพธ์ของการผ่าตัดออกมาดี"
+  }
+ ],
+ "b1-work-025": [
+  {
+   "en": "What conclusion did you reach after reading the report?",
+   "th": "คุณได้ข้อสรุปอะไรหลังอ่านรายงาน"
+  },
+  {
+   "en": "Don't jump to conclusions before you hear the whole story.",
+   "th": "อย่าเพิ่งด่วนสรุปก่อนได้ฟังเรื่องทั้งหมด"
+  }
+ ],
+ "b1-work-026": [
+  {
+   "en": "Could you summarize the movie in two sentences?",
+   "th": "คุณช่วยสรุปหนังเรื่องนี้ในสองประโยคได้ไหม"
+  },
+  {
+   "en": "I'll summarize the article for the team tomorrow.",
+   "th": "พรุ่งนี้ฉันจะสรุปบทความให้ทีม"
+  }
+ ],
+ "b1-work-027": [
+  {
+   "en": "The phone kept interrupting our dinner.",
+   "th": "โทรศัพท์ขัดจังหวะมื้อเย็นของเราอยู่ตลอด"
+  },
+  {
+   "en": "I'm sorry I interrupted you. Please go on.",
+   "th": "ขอโทษที่ขัดจังหวะ เชิญพูดต่อได้เลย"
+  }
+ ],
+ "b1-work-028": [
+  {
+   "en": "Can you go over my essay before I send it?",
+   "th": "คุณช่วยตรวจดูเรียงความของฉันอีกครั้งก่อนส่งได้ไหม"
+  },
+  {
+   "en": "The teacher went over the answers with the class.",
+   "th": "ครูทบทวนคำตอบกับนักเรียนทั้งห้อง"
+  }
+ ],
+ "b1-work-029": [
+  {
+   "en": "There are ten items on my shopping list.",
+   "th": "มีสิบรายการในรายการซื้อของของฉัน"
+  },
+  {
+   "en": "Which item should we talk about first?",
+   "th": "เราควรคุยหัวข้อไหนก่อน"
+  }
+ ],
+ "b1-work-030": [
+  {
+   "en": "I forgot to print the handouts for the class.",
+   "th": "ฉันลืมพิมพ์เอกสารแจกสำหรับชั้นเรียน"
+  },
+  {
+   "en": "Is there a handout with the main points?",
+   "th": "มีเอกสารแจกที่สรุปประเด็นหลักไหม"
+  }
+ ],
+ "b1-work-031": [
+  {
+   "en": "The TV debate between the two leaders was boring.",
+   "th": "การอภิปรายทางทีวีระหว่างผู้นำสองคนน่าเบื่อ"
+  },
+  {
+   "en": "We had a friendly debate about the best food in town.",
+   "th": "เราถกเถียงกันอย่างเป็นมิตรเรื่องอาหารที่อร่อยที่สุดในเมือง"
+  }
+ ],
+ "b1-work-032": [
+  {
+   "en": "They called off the wedding a week before.",
+   "th": "พวกเขายกเลิกงานแต่งงานก่อนหนึ่งสัปดาห์"
+  },
+  {
+   "en": "Will they call off the game if it rains?",
+   "th": "ถ้าฝนตก พวกเขาจะยกเลิกการแข่งขันไหม"
+  }
+ ],
+ "b1-work-033": [
+  {
+   "en": "We've talked about prices enough. Let's move on.",
+   "th": "เราคุยเรื่องราคามาพอแล้ว ไปต่อกันเถอะ"
+  },
+  {
+   "en": "Can we move on to the next question?",
+   "th": "เราไปต่อที่คำถามถัดไปได้ไหม"
+  }
+ ],
+ "b1-work-034": [
+  {
+   "en": "Teenagers often go through a difficult phase.",
+   "th": "วัยรุ่นมักผ่านช่วงที่ยากลำบาก"
+  },
+  {
+   "en": "The next phase of the road work starts in May.",
+   "th": "งานถนนระยะถัดไปเริ่มในเดือนพฤษภาคม"
+  }
+ ],
+ "b1-work-035": [
+  {
+   "en": "Is the train running on schedule today?",
+   "th": "วันนี้รถไฟวิ่งตามกำหนดไหม"
+  },
+  {
+   "en": "The building work isn't on schedule because of the rain.",
+   "th": "งานก่อสร้างไม่เป็นไปตามกำหนดเพราะฝนตก"
+  }
+ ],
+ "b1-work-036": [
+  {
+   "en": "The plane landed twenty minutes ahead of schedule.",
+   "th": "เครื่องบินลงจอดเร็วกว่ากำหนดยี่สิบนาที"
+  },
+  {
+   "en": "Are we really ahead of schedule, or just lucky?",
+   "th": "เราเร็วกว่ากำหนดจริงๆ หรือแค่โชคดี"
+  }
+ ],
+ "b1-work-037": [
+  {
+   "en": "Could I get an extension on my visa?",
+   "th": "ฉันขอขยายเวลาวีซ่าได้ไหม"
+  },
+  {
+   "en": "What's your extension number at the office?",
+   "th": "เบอร์ต่อภายในของคุณที่ออฟฟิศคือเบอร์อะไร"
+  }
+ ],
+ "b1-work-038": [
+  {
+   "en": "I prioritize my family over my job.",
+   "th": "ฉันให้ความสำคัญกับครอบครัวมากกว่างาน"
+  },
+  {
+   "en": "Which bills should we prioritize this month?",
+   "th": "เดือนนี้เราควรจ่ายบิลไหนก่อน"
+  }
+ ],
+ "b1-work-039": [
+  {
+   "en": "When will they launch the new website?",
+   "th": "พวกเขาจะเปิดตัวเว็บไซต์ใหม่เมื่อไหร่"
+  },
+  {
+   "en": "My friend launched her own clothing shop online.",
+   "th": "เพื่อนของฉันเปิดตัวร้านเสื้อผ้าออนไลน์ของตัวเอง"
+  }
+ ],
+ "b1-work-040": [
+  {
+   "en": "Can we change the timeline for the wedding plans?",
+   "th": "เราเปลี่ยนกรอบเวลาของแผนงานแต่งได้ไหม"
+  },
+  {
+   "en": "I made a timeline of my trip on my phone.",
+   "th": "ฉันทำไทม์ไลน์ทริปของฉันไว้ในโทรศัพท์"
+  }
+ ],
+ "b1-work-041": [
+  {
+   "en": "The library has lots of free resources for students.",
+   "th": "ห้องสมุดมีทรัพยากรฟรีมากมายสำหรับนักเรียน"
+  },
+  {
+   "en": "Small schools often don't have many resources.",
+   "th": "โรงเรียนเล็กๆ มักมีทรัพยากรไม่มาก"
+  }
+ ],
+ "b1-work-042": [
+  {
+   "en": "She achieved her dream of becoming a doctor.",
+   "th": "เธอทำความฝันที่จะเป็นหมอได้สำเร็จ"
+  },
+  {
+   "en": "You won't achieve anything if you don't try.",
+   "th": "คุณจะไม่ประสบความสำเร็จอะไรเลยถ้าไม่ลองทำ"
+  }
+ ],
+ "b1-work-043": [
+  {
+   "en": "Learning to swim at fifty was a real achievement.",
+   "th": "การหัดว่ายน้ำตอนอายุห้าสิบถือเป็นความสำเร็จจริงๆ"
+  },
+  {
+   "en": "What is your biggest achievement so far?",
+   "th": "ความสำเร็จที่ยิ่งใหญ่ที่สุดของคุณจนถึงตอนนี้คืออะไร"
+  }
+ ],
+ "b1-work-044": [
+  {
+   "en": "The teacher assigned us homework for the holiday.",
+   "th": "ครูมอบหมายการบ้านให้เราทำช่วงวันหยุด"
+  },
+  {
+   "en": "Who will you assign to this customer?",
+   "th": "คุณจะมอบหมายใครให้ดูแลลูกค้ารายนี้"
+  }
+ ],
+ "b1-work-045": [
+  {
+   "en": "I can't go out tonight. My workload is crazy.",
+   "th": "คืนนี้ฉันออกไปไม่ได้ ภาระงานของฉันเยอะมาก"
+  },
+  {
+   "en": "Did your workload get lighter after the holidays?",
+   "th": "ปริมาณงานของคุณเบาลงหลังวันหยุดไหม"
+  }
+ ],
+ "b1-work-046": [
+  {
+   "en": "It takes a lot of effort to learn a new language.",
+   "th": "การเรียนภาษาใหม่ต้องใช้ความพยายามมาก"
+  },
+  {
+   "en": "He didn't make any effort to help me.",
+   "th": "เขาไม่ได้พยายามช่วยฉันเลย"
+  }
+ ],
+ "b1-work-047": [
+  {
+   "en": "I'm sure you'll succeed if you keep practicing.",
+   "th": "ฉันมั่นใจว่าคุณจะประสบความสำเร็จถ้าฝึกต่อไปเรื่อยๆ"
+  },
+  {
+   "en": "Did your brother succeed in finding a new apartment?",
+   "th": "พี่ชายของคุณหาอพาร์ตเมนต์ใหม่ได้สำเร็จไหม"
+  }
+ ],
+ "b1-work-048": [
+  {
+   "en": "Don't be afraid of failure. Just try again.",
+   "th": "อย่ากลัวความล้มเหลว แค่ลองใหม่อีกครั้ง"
+  },
+  {
+   "en": "The party was a complete failure because nobody came.",
+   "th": "งานปาร์ตี้ล้มเหลวโดยสิ้นเชิงเพราะไม่มีใครมาเลย"
+  }
+ ],
+ "b1-work-049": [
+  {
+   "en": "Raising twins is a big challenge.",
+   "th": "การเลี้ยงลูกแฝดเป็นความท้าทายครั้งใหญ่"
+  },
+  {
+   "en": "Are you ready for a new challenge?",
+   "th": "คุณพร้อมสำหรับความท้าทายใหม่หรือยัง"
+  }
+ ],
+ "b1-work-050": [
+  {
+   "en": "Learning to drive was more challenging than I thought.",
+   "th": "การหัดขับรถท้าทายกว่าที่ฉันคิดไว้"
+  },
+  {
+   "en": "The final exam wasn't very challenging.",
+   "th": "การสอบปลายภาคไม่ค่อยท้าทายเท่าไหร่"
+  }
+ ],
+ "b1-work-051": [
+  {
+   "en": "Don't miss this opportunity to study abroad.",
+   "th": "อย่าพลาดโอกาสไปเรียนต่างประเทศครั้งนี้"
+  },
+  {
+   "en": "Will there be an opportunity to ask questions?",
+   "th": "จะมีโอกาสได้ถามคำถามไหม"
+  }
+ ],
+ "b1-work-052": [
+  {
+   "en": "Your handwriting shows a lot of improvement.",
+   "th": "ลายมือของคุณพัฒนาขึ้นมาก"
+  },
+  {
+   "en": "The new road is a big improvement for the village.",
+   "th": "ถนนใหม่เป็นการปรับปรุงครั้งใหญ่สำหรับหมู่บ้าน"
+  }
+ ],
+ "b1-work-053": [
+  {
+   "en": "Is this medicine effective for back pain?",
+   "th": "ยานี้ได้ผลกับอาการปวดหลังไหม"
+  },
+  {
+   "en": "Shouting at children isn't an effective way to teach them.",
+   "th": "การตะโกนใส่เด็กไม่ใช่วิธีสอนที่ได้ผล"
+  }
+ ],
+ "b1-work-054": [
+  {
+   "en": "I had a productive day and finished all my chores.",
+   "th": "วันนี้ฉันทำงานได้มาก และทำงานบ้านเสร็จหมดแล้ว"
+  },
+  {
+   "en": "Long meetings don't make anyone more productive.",
+   "th": "การประชุมนานๆ ไม่ได้ทำให้ใครทำงานได้มีประสิทธิภาพมากขึ้น"
+  }
+ ],
+ "b1-work-055": [
+  {
+   "en": "The food in the canteen isn't up to standard.",
+   "th": "อาหารในโรงอาหารไม่ได้มาตรฐาน"
+  },
+  {
+   "en": "Living standards have improved a lot in my hometown.",
+   "th": "มาตรฐานการครองชีพในบ้านเกิดของฉันดีขึ้นมาก"
+  }
+ ],
+ "b1-work-056": [
+  {
+   "en": "Getting a visa is a long process.",
+   "th": "การขอวีซ่าเป็นกระบวนการที่ยาวนาน"
+  },
+  {
+   "en": "Can you explain the process to the new staff?",
+   "th": "คุณช่วยอธิบายกระบวนการให้พนักงานใหม่ได้ไหม"
+  }
+ ],
+ "b1-work-057": [
+  {
+   "en": "The hospital has a strict procedure for visitors.",
+   "th": "โรงพยาบาลมีขั้นตอนที่เข้มงวดสำหรับผู้มาเยี่ยม"
+  },
+  {
+   "en": "I didn't know the procedure for returning a product.",
+   "th": "ฉันไม่รู้ขั้นตอนการคืนสินค้า"
+  }
+ ],
+ "b1-work-058": [
+  {
+   "en": "What's the best method for learning new words?",
+   "th": "วิธีการที่ดีที่สุดในการจำคำศัพท์ใหม่คืออะไร"
+  },
+  {
+   "en": "My grandma uses an old method to make sticky rice.",
+   "th": "คุณยายของฉันใช้วิธีการแบบดั้งเดิมในการทำข้าวเหนียว"
+  }
+ ],
+ "b1-work-059": [
+  {
+   "en": "What's your strategy for winning the game?",
+   "th": "กลยุทธ์ของคุณในการชนะเกมนี้คืออะไร"
+  },
+  {
+   "en": "Saving a little every month is a good strategy.",
+   "th": "การเก็บเงินทีละนิดทุกเดือนเป็นกลยุทธ์ที่ดี"
+  }
+ ],
+ "b1-work-060": [
+  {
+   "en": "I went to the city for the purpose of finding work.",
+   "th": "ฉันไปในเมืองด้วยจุดประสงค์เพื่อหางาน"
+  },
+  {
+   "en": "What's the purpose of your visit to Thailand?",
+   "th": "จุดประสงค์ของการมาเที่ยวประเทศไทยของคุณคืออะไร"
+  }
+ ],
+ "b1-work-061": [
+  {
+   "en": "My dad is working on the old car in the garage.",
+   "th": "พ่อของฉันกำลังซ่อมรถเก่าอยู่ในโรงรถ"
+  },
+  {
+   "en": "I want to work on my English pronunciation this year.",
+   "th": "ปีนี้ฉันอยากพัฒนาการออกเสียงภาษาอังกฤษของฉัน"
+  }
+ ],
+ "b1-work-062": [
+  {
+   "en": "Did they carry out the safety check yesterday?",
+   "th": "เมื่อวานพวกเขาดำเนินการตรวจความปลอดภัยแล้วหรือยัง"
+  },
+  {
+   "en": "The doctors carried out more tests on my heart.",
+   "th": "หมอตรวจหัวใจฉันเพิ่มเติม"
+  }
+ ],
+ "b1-work-063": [
+  {
+   "en": "My diet is on track, and I've lost three kilos.",
+   "th": "การคุมอาหารของฉันเป็นไปตามแผน และฉันลดได้สามกิโลแล้ว"
+  },
+  {
+   "en": "We're not on track to save enough for the trip.",
+   "th": "การเก็บเงินไปเที่ยวของเราไม่เป็นไปตามแผน"
+  }
+ ],
+ "b1-work-064": [
+  {
+   "en": "I'll catch up on my homework this weekend.",
+   "th": "สุดสัปดาห์นี้ฉันจะตามทำการบ้านที่ค้างไว้"
+  },
+  {
+   "en": "After the trip, I had to catch up on my work.",
+   "th": "หลังทริป ฉันต้องตามทำงานที่ค้างไว้"
+  }
+ ],
+ "b1-work-065": [
+  {
+   "en": "Buying a house involves a lot of paperwork.",
+   "th": "การซื้อบ้านมีงานเอกสารเยอะมาก"
+  },
+  {
+   "en": "I hate doing paperwork on Friday afternoons.",
+   "th": "ฉันเกลียดการทำงานเอกสารในบ่ายวันศุกร์"
+  }
+ ],
+ "b1-work-066": [
+  {
+   "en": "Our school is taking on two new teachers.",
+   "th": "โรงเรียนของเรากำลังรับครูใหม่เพิ่มสองคน"
+  },
+  {
+   "en": "Don't take on too much, or you'll get sick.",
+   "th": "อย่ารับงานมากเกินไป ไม่อย่างนั้นคุณจะป่วย"
+  }
+ ],
+ "b1-work-067": [
+  {
+   "en": "The figures in this bill don't look right.",
+   "th": "ตัวเลขในบิลนี้ดูไม่ถูกต้อง"
+  },
+  {
+   "en": "I wrote the figures in my notebook.",
+   "th": "ฉันจดตัวเลขไว้ในสมุดโน้ต"
+  }
+ ],
+ "b1-work-068": [
+  {
+   "en": "A high percentage of students passed the test.",
+   "th": "นักเรียนสอบผ่านเป็นเปอร์เซ็นต์ที่สูง"
+  },
+  {
+   "en": "The shop takes a percentage of every sale.",
+   "th": "ร้านหักเปอร์เซ็นต์จากการขายทุกครั้ง"
+  }
+ ],
+ "b1-work-069": [
+  {
+   "en": "My grades are above average this year.",
+   "th": "ปีนี้เกรดของฉันสูงกว่าค่าเฉลี่ย"
+  },
+  {
+   "en": "What's the average for this class?",
+   "th": "ค่าเฉลี่ยของห้องนี้เท่าไหร่"
+  }
+ ],
+ "b1-work-070": [
+  {
+   "en": "The river rose quickly after the storm.",
+   "th": "ระดับน้ำในแม่น้ำสูงขึ้นอย่างรวดเร็วหลังพายุ"
+  },
+  {
+   "en": "Will rent rise again next year?",
+   "th": "ปีหน้าค่าเช่าจะขึ้นอีกไหม"
+  }
+ ],
+ "b1-work-071": [
+  {
+   "en": "His health has declined since last winter.",
+   "th": "สุขภาพของเขาแย่ลงตั้งแต่ฤดูหนาวที่แล้ว"
+  },
+  {
+   "en": "The number of students declined this year.",
+   "th": "จำนวนนักเรียนลดลงในปีนี้"
+  }
+ ],
+ "b1-work-072": [
+  {
+   "en": "Children need good food for healthy growth.",
+   "th": "เด็กๆ ต้องการอาหารที่ดีเพื่อการเติบโตที่แข็งแรง"
+  },
+  {
+   "en": "The town's growth has made traffic worse.",
+   "th": "การเติบโตของเมืองทำให้การจราจรแย่ลง"
+  }
+ ],
+ "b1-work-073": [
+  {
+   "en": "The loss of his job was hard for the family.",
+   "th": "การตกงานของเขาเป็นเรื่องยากสำหรับครอบครัว"
+  },
+  {
+   "en": "Did the shop make a loss last year?",
+   "th": "ปีที่แล้วร้านขาดทุนไหม"
+  }
+ ],
+ "b1-work-074": [
+  {
+   "en": "The graph on page five isn't clear.",
+   "th": "กราฟในหน้าห้าไม่ชัดเจน"
+  },
+  {
+   "en": "My son drew a graph for his science homework.",
+   "th": "ลูกชายของฉันวาดกราฟสำหรับการบ้านวิทยาศาสตร์"
+  }
+ ],
+ "b1-work-075": [
+  {
+   "en": "Do you trust these statistics?",
+   "th": "คุณเชื่อสถิติพวกนี้ไหม"
+  },
+  {
+   "en": "Road accident statistics are worse during holidays.",
+   "th": "สถิติอุบัติเหตุบนท้องถนนแย่ลงในช่วงวันหยุด"
+  }
+ ],
+ "b1-work-076": [
+  {
+   "en": "Don't compare yourself to other people.",
+   "th": "อย่าเปรียบเทียบตัวเองกับคนอื่น"
+  },
+  {
+   "en": "I compared the two phones and bought the cheaper one.",
+   "th": "ฉันเปรียบเทียบโทรศัพท์สองเครื่องแล้วซื้อเครื่องที่ถูกกว่า"
+  }
+ ],
+ "b1-work-077": [
+  {
+   "en": "There's no comparison between homemade and frozen pizza.",
+   "th": "พิซซ่าทำเองกับพิซซ่าแช่แข็งเทียบกันไม่ได้เลย"
+  },
+  {
+   "en": "The comparison of prices helped us choose a hotel.",
+   "th": "การเปรียบเทียบราคาช่วยให้เราเลือกโรงแรมได้"
+  }
+ ],
+ "b1-work-079": [
+  {
+   "en": "The blood test analysis will take two days.",
+   "th": "การวิเคราะห์ผลตรวจเลือดจะใช้เวลาสองวัน"
+  },
+  {
+   "en": "Did you read his analysis of the game?",
+   "th": "คุณอ่านการวิเคราะห์เกมของเขาหรือยัง"
+  }
+ ],
+ "b1-work-080": [
+  {
+   "en": "Would you like to fill out a short survey?",
+   "th": "คุณอยากกรอกแบบสำรวจสั้นๆ ไหม"
+  },
+  {
+   "en": "The survey didn't ask about prices.",
+   "th": "แบบสำรวจไม่ได้ถามเรื่องราคา"
+  }
+ ],
+ "b1-work-081": [
+  {
+   "en": "Short videos are a big trend among teenagers.",
+   "th": "วิดีโอสั้นเป็นกระแสใหญ่ในหมู่วัยรุ่น"
+  },
+  {
+   "en": "Is this hairstyle a new trend?",
+   "th": "ทรงผมนี้เป็นกระแสใหม่หรือเปล่า"
+  }
+ ],
+ "b1-work-082": [
+  {
+   "en": "The temperature dropped sharply last night.",
+   "th": "อุณหภูมิลดลงอย่างรวดเร็วเมื่อคืน"
+  },
+  {
+   "en": "House prices have risen sharply in our area.",
+   "th": "ราคาบ้านในย่านของเราขึ้นอย่างมาก"
+  }
+ ],
+ "b1-work-083": [
+  {
+   "en": "I'm slightly worried about the exam.",
+   "th": "ฉันกังวลเรื่องการสอบเล็กน้อย"
+  },
+  {
+   "en": "This shirt is slightly too big for me.",
+   "th": "เสื้อตัวนี้ใหญ่เกินไปสำหรับฉันเล็กน้อย"
+  }
+ ],
+ "b1-work-084": [
+  {
+   "en": "My English is gradually getting better.",
+   "th": "ภาษาอังกฤษของฉันค่อยๆ ดีขึ้น"
+  },
+  {
+   "en": "The pain gradually went away after a week.",
+   "th": "อาการปวดค่อยๆ หายไปหลังผ่านไปหนึ่งสัปดาห์"
+  }
+ ],
+ "b1-work-085": [
+  {
+   "en": "The drive takes approximately two hours.",
+   "th": "การขับรถใช้เวลาประมาณสองชั่วโมง"
+  },
+  {
+   "en": "Approximately how many people are coming to the party?",
+   "th": "จะมีคนมางานปาร์ตี้ประมาณกี่คน"
+  }
+ ],
+ "b1-work-086": [
+  {
+   "en": "I calculated how much we spend on food each month.",
+   "th": "ฉันคำนวณว่าเราใช้เงินซื้ออาหารเดือนละเท่าไหร่"
+  },
+  {
+   "en": "Can this app calculate the tip?",
+   "th": "แอปนี้คำนวณค่าทิปได้ไหม"
+  }
+ ],
+ "b1-work-087": [
+  {
+   "en": "Don't use a large amount of salt in the soup.",
+   "th": "อย่าใส่เกลือในซุปปริมาณมาก"
+  },
+  {
+   "en": "What amount should I transfer for the rent?",
+   "th": "ฉันควรโอนค่าเช่าจำนวนเท่าไหร่"
+  }
+ ],
+ "b1-work-088": [
+  {
+   "en": "My bonus depends on this quarter's results.",
+   "th": "โบนัสของฉันขึ้นอยู่กับผลงานไตรมาสนี้"
+  },
+  {
+   "en": "Did the shop do well last quarter?",
+   "th": "ไตรมาสที่แล้วร้านทำยอดได้ดีไหม"
+  }
+ ],
+ "b1-work-089": [
+  {
+   "en": "We're going to my annual health check next week.",
+   "th": "สัปดาห์หน้าเราจะไปตรวจสุขภาพประจำปีของฉัน"
+  },
+  {
+   "en": "The village has an annual festival in April.",
+   "th": "หมู่บ้านมีงานเทศกาลประจำปีในเดือนเมษายน"
+  }
+ ],
+ "b1-work-090": [
+  {
+   "en": "Is this weather app accurate?",
+   "th": "แอปพยากรณ์อากาศนี้แม่นยำไหม"
+  },
+  {
+   "en": "His description of the thief was very accurate.",
+   "th": "คำบรรยายลักษณะขโมยของเขาถูกต้องมาก"
+  }
+ ],
+ "b1-work-091": [
+  {
+   "en": "Can you give me detailed directions to your house?",
+   "th": "คุณช่วยบอกทางไปบ้านคุณแบบละเอียดได้ไหม"
+  },
+  {
+   "en": "The recipe wasn't detailed enough for a beginner.",
+   "th": "สูตรอาหารไม่ละเอียดพอสำหรับมือใหม่"
+  }
+ ],
+ "b1-work-092": [
+  {
+   "en": "He broke the school record for the 100 meters.",
+   "th": "เขาทำลายสถิติวิ่งร้อยเมตรของโรงเรียน"
+  },
+  {
+   "en": "The doctor checked my medical records.",
+   "th": "หมอตรวจดูบันทึกประวัติการรักษาของฉัน"
+  }
+ ],
+ "b1-work-093": [
+  {
+   "en": "The hotel is under new management.",
+   "th": "โรงแรมนี้อยู่ภายใต้การบริหารชุดใหม่"
+  },
+  {
+   "en": "Did management agree to the pay rise?",
+   "th": "ฝ่ายบริหารตกลงเรื่องขึ้นเงินเดือนไหม"
+  }
+ ],
+ "b1-work-094": [
+  {
+   "en": "The team needs stronger leadership.",
+   "th": "ทีมต้องการภาวะผู้นำที่เข้มแข็งกว่านี้"
+  },
+  {
+   "en": "Being class captain taught me about leadership.",
+   "th": "การเป็นหัวหน้าห้องสอนฉันเรื่องภาวะผู้นำ"
+  }
+ ],
+ "b1-work-095": [
+  {
+   "en": "The kids cooperated and cleaned their room together.",
+   "th": "เด็กๆ ร่วมมือกันทำความสะอาดห้อง"
+  },
+  {
+   "en": "If we don't cooperate, we'll never finish.",
+   "th": "ถ้าเราไม่ร่วมมือกัน เราจะไม่มีวันทำเสร็จ"
+  }
+ ],
+ "b1-work-096": [
+  {
+   "en": "My parents always encouraged me to read.",
+   "th": "พ่อแม่สนับสนุนให้ฉันอ่านหนังสือเสมอ"
+  },
+  {
+   "en": "Should we encourage kids to play outside more?",
+   "th": "เราควรสนับสนุนให้เด็กๆ เล่นกลางแจ้งมากขึ้นไหม"
+  }
+ ],
+ "b1-work-097": [
+  {
+   "en": "What motivates you to exercise every day?",
+   "th": "อะไรทำให้คุณมีแรงจูงใจออกกำลังกายทุกวัน"
+  },
+  {
+   "en": "Money doesn't motivate everyone in the same way.",
+   "th": "เงินไม่ได้จูงใจทุกคนในแบบเดียวกัน"
+  }
+ ],
+ "b1-work-098": [
+  {
+   "en": "I feel more motivated after a good night's sleep.",
+   "th": "ฉันรู้สึกกระตือรือร้นขึ้นหลังนอนหลับเต็มอิ่ม"
+  },
+  {
+   "en": "Were the students motivated to learn?",
+   "th": "นักเรียนมีแรงจูงใจที่จะเรียนไหม"
+  }
+ ],
+ "b1-work-099": [
+  {
+   "en": "I'm responsible for feeding the cat this week.",
+   "th": "สัปดาห์นี้ฉันรับผิดชอบให้อาหารแมว"
+  },
+  {
+   "en": "The driver wasn't responsible for the accident.",
+   "th": "คนขับไม่ได้เป็นผู้รับผิดชอบต่ออุบัติเหตุ"
+  }
+ ],
+ "b1-work-100": [
+  {
+   "en": "You need to take responsibility for your own choices.",
+   "th": "คุณต้องรับผิดชอบต่อการตัดสินใจของตัวเอง"
+  },
+  {
+   "en": "Nobody wanted to take responsibility for the broken window.",
+   "th": "ไม่มีใครอยากรับผิดชอบต่อหน้าต่างที่แตก"
+  }
+ ],
+ "b1-work-101": [
+  {
+   "en": "She plays the role of a teacher in the movie.",
+   "th": "เธอรับบทเป็นครูในภาพยนตร์"
+  },
+  {
+   "en": "Parents have an important role in a child's education.",
+   "th": "พ่อแม่มีบทบาทสำคัญในการศึกษาของลูก"
+  }
+ ],
+ "b1-work-102": [
+  {
+   "en": "It's my duty to take care of my parents.",
+   "th": "การดูแลพ่อแม่เป็นหน้าที่ของฉัน"
+  },
+  {
+   "en": "The nurse is on duty until midnight.",
+   "th": "พยาบาลเข้าเวรจนถึงเที่ยงคืน"
+  }
+ ],
+ "b1-work-103": [
+  {
+   "en": "I need some guidance on choosing a university.",
+   "th": "ฉันต้องการคำแนะนำเรื่องการเลือกมหาวิทยาลัย"
+  },
+  {
+   "en": "The kids built the robot with guidance from their teacher.",
+   "th": "เด็กๆ สร้างหุ่นยนต์โดยมีครูคอยชี้แนะ"
+  }
+ ],
+ "b1-work-104": [
+  {
+   "en": "The doctor advised me to rest for a week.",
+   "th": "หมอแนะนำให้ฉันพักผ่อนหนึ่งสัปดาห์"
+  },
+  {
+   "en": "What would you advise me to do?",
+   "th": "คุณจะแนะนำให้ฉันทำอย่างไร"
+  }
+ ],
+ "b1-work-105": [
+  {
+   "en": "She volunteers for an organization that helps street dogs.",
+   "th": "เธอเป็นอาสาสมัครให้องค์กรที่ช่วยเหลือหมาจรจัด"
+  },
+  {
+   "en": "My desk needs better organization.",
+   "th": "โต๊ะทำงานของฉันต้องจัดระเบียบให้ดีกว่านี้"
+  }
+ ],
+ "b1-work-106": [
+  {
+   "en": "The school has a partnership with a hospital nearby.",
+   "th": "โรงเรียนมีความร่วมมือกับโรงพยาบาลใกล้ๆ"
+  },
+  {
+   "en": "Their business partnership ended after five years.",
+   "th": "การเป็นหุ้นส่วนทางธุรกิจของพวกเขาจบลงหลังห้าปี"
+  }
+ ],
+ "b1-work-107": [
+  {
+   "en": "Which firm did you hire to design your house?",
+   "th": "คุณจ้างบริษัทไหนออกแบบบ้านของคุณ"
+  },
+  {
+   "en": "My uncle started his own accounting firm.",
+   "th": "ลุงของฉันเปิดบริษัทบัญชีของตัวเอง"
+  }
+ ],
+ "b1-work-108": [
+  {
+   "en": "Do you want to run a business one day?",
+   "th": "สักวันคุณอยากทำธุรกิจของตัวเองไหม"
+  },
+  {
+   "en": "She ran a business from her kitchen for years.",
+   "th": "เธอทำธุรกิจจากในครัวของเธอมาหลายปี"
+  }
+ ],
+ "b1-work-109": [
+  {
+   "en": "I can't delegate this job. I have to do it myself.",
+   "th": "ฉันมอบหมายงานนี้ให้คนอื่นไม่ได้ ต้องทำเอง"
+  },
+  {
+   "en": "Should I delegate the cooking to my kids?",
+   "th": "ฉันควรมอบหมายงานทำอาหารให้ลูกๆ ไหม"
+  }
+ ],
+ "b1-work-110": [
+  {
+   "en": "I got a great deal on this sofa.",
+   "th": "ฉันได้ดีลดีมากสำหรับโซฟาตัวนี้"
+  },
+  {
+   "en": "OK, it's a deal. I'll wash, you dry.",
+   "th": "โอเค ตกลงตามนี้ ฉันล้าง คุณเช็ด"
+  }
+ ],
+ "b1-work-111": [
+  {
+   "en": "The new hotel will employ many local people.",
+   "th": "โรงแรมใหม่จะจ้างคนในท้องถิ่นจำนวนมาก"
+  },
+  {
+   "en": "We can't employ anyone new this year.",
+   "th": "ปีนี้เราจ้างคนใหม่ไม่ได้"
+  }
+ ],
+ "b1-work-112": [
+  {
+   "en": "Are you looking for full-time employment?",
+   "th": "คุณกำลังหางานเต็มเวลาอยู่หรือเปล่า"
+  },
+  {
+   "en": "Employment in the city went up last year.",
+   "th": "การจ้างงานในเมืองเพิ่มขึ้นเมื่อปีที่แล้ว"
+  }
+ ],
+ "b1-work-113": [
+  {
+   "en": "My brother is unemployed and looking for work.",
+   "th": "พี่ชายของฉันว่างงานและกำลังหางานอยู่"
+  },
+  {
+   "en": "How long have you been unemployed?",
+   "th": "คุณว่างงานมานานแค่ไหนแล้ว"
+  }
+ ],
+ "b1-work-114": [
+  {
+   "en": "Will the company lay off more workers this year?",
+   "th": "ปีนี้บริษัทจะเลิกจ้างคนงานเพิ่มอีกไหม"
+  },
+  {
+   "en": "My father was laid off after twenty years.",
+   "th": "พ่อของฉันถูกเลิกจ้างหลังทำงานมายี่สิบปี"
+  }
+ ],
+ "b1-work-115": [
+  {
+   "en": "What will you do after retirement?",
+   "th": "หลังเกษียณคุณจะทำอะไร"
+  },
+  {
+   "en": "My mom started painting after her retirement.",
+   "th": "แม่ของฉันเริ่มวาดภาพหลังเกษียณ"
+  }
+ ],
+ "b1-work-116": [
+  {
+   "en": "Nursing is a very tiring profession.",
+   "th": "พยาบาลเป็นอาชีพที่เหนื่อยมาก"
+  },
+  {
+   "en": "My whole family works in the same profession.",
+   "th": "ครอบครัวของฉันทั้งหมดทำงานอาชีพเดียวกัน"
+  }
+ ],
+ "b1-work-117": [
+  {
+   "en": "Did you enjoy the cooking workshop on Saturday?",
+   "th": "คุณสนุกกับเวิร์กช็อปทำอาหารเมื่อวันเสาร์ไหม"
+  },
+  {
+   "en": "The library runs a free writing workshop for kids.",
+   "th": "ห้องสมุดจัดเวิร์กช็อปการเขียนฟรีสำหรับเด็ก"
+  }
+ ],
+ "b1-work-118": [
+  {
+   "en": "Walking every day has many health benefits.",
+   "th": "การเดินทุกวันมีประโยชน์ต่อสุขภาพมากมาย"
+  },
+  {
+   "en": "Does your new job have better benefits?",
+   "th": "งานใหม่ของคุณมีสวัสดิการดีกว่าไหม"
+  }
+ ],
+ "b1-work-119": [
+  {
+   "en": "Will my pension be enough to live on?",
+   "th": "เงินบำนาญของฉันจะพอใช้ชีวิตไหม"
+  },
+  {
+   "en": "My grandmother gets her pension every month.",
+   "th": "คุณยายของฉันได้รับเงินบำนาญทุกเดือน"
+  }
+ ],
+ "b1-work-120": [
+  {
+   "en": "Is this hair color permanent?",
+   "th": "สีผมนี้ติดถาวรไหม"
+  },
+  {
+   "en": "We're looking for a permanent place to live.",
+   "th": "เรากำลังหาที่อยู่ถาวร"
+  }
+ ],
+ "b1-work-121": [
+  {
+   "en": "I'm staying in a temporary apartment until July.",
+   "th": "ฉันพักในอพาร์ตเมนต์ชั่วคราวจนถึงเดือนกรกฎาคม"
+  },
+  {
+   "en": "Don't worry, the pain is only temporary.",
+   "th": "ไม่ต้องกังวล อาการปวดเป็นแค่ชั่วคราว"
+  }
+ ],
+ "b1-work-122": [
+  {
+   "en": "Is the plan flexible, or do we have to follow it exactly?",
+   "th": "แผนนี้ยืดหยุ่นได้ไหม หรือเราต้องทำตามเป๊ะๆ"
+  },
+  {
+   "en": "Yoga makes your body more flexible.",
+   "th": "โยคะทำให้ร่างกายของคุณยืดหยุ่นมากขึ้น"
+  }
+ ],
+ "b1-work-123": [
+  {
+   "en": "He spends half his wage on rent.",
+   "th": "เขาใช้ค่าจ้างครึ่งหนึ่งไปกับค่าเช่า"
+  },
+  {
+   "en": "Farm workers often earn very low wages.",
+   "th": "คนงานในฟาร์มมักได้ค่าแรงต่ำมาก"
+  }
+ ],
+ "b1-work-124": [
+  {
+   "en": "Her performance in the interview was excellent.",
+   "th": "ผลงานของเธอในการสัมภาษณ์ยอดเยี่ยมมาก"
+  },
+  {
+   "en": "His performance at work dropped after the baby was born.",
+   "th": "ผลงานของเขาที่ทำงานตกลงหลังลูกเกิด"
+  }
+ ],
+ "b1-work-125": [
+  {
+   "en": "How do teachers evaluate students' speaking skills?",
+   "th": "ครูประเมินทักษะการพูดของนักเรียนอย่างไร"
+  },
+  {
+   "en": "The doctor will evaluate your health before the surgery.",
+   "th": "หมอจะประเมินสุขภาพของคุณก่อนการผ่าตัด"
+  }
+ ],
+ "b1-work-126": [
+  {
+   "en": "What was your father's occupation?",
+   "th": "คุณพ่อของคุณประกอบอาชีพอะไร"
+  },
+  {
+   "en": "Farming is a common occupation in my village.",
+   "th": "การทำนาเป็นอาชีพที่พบบ่อยในหมู่บ้านของฉัน"
+  }
+ ],
+ "b1-work-127": [
+  {
+   "en": "Is teaching well-paid in your country?",
+   "th": "ในประเทศของคุณ อาชีพครูได้ค่าตอบแทนดีไหม"
+  },
+  {
+   "en": "He left a well-paid job to open a café.",
+   "th": "เขาลาออกจากงานที่ได้ค่าตอบแทนดีมาเปิดคาเฟ่"
+  }
+ ],
+ "b1-work-128": [
+  {
+   "en": "I've been waiting for customer service for an hour.",
+   "th": "ฉันรอฝ่ายบริการลูกค้ามาชั่วโมงหนึ่งแล้ว"
+  },
+  {
+   "en": "The customer service at that shop was terrible.",
+   "th": "การบริการลูกค้าที่ร้านนั้นแย่มาก"
+  }
+ ],
+ "b1-work-129": [
+  {
+   "en": "I get a lot of satisfaction from helping people.",
+   "th": "ฉันได้รับความพึงพอใจมากจากการช่วยเหลือผู้อื่น"
+  },
+  {
+   "en": "Job satisfaction is more important to me than money.",
+   "th": "ความพึงพอใจในงานสำคัญกับฉันมากกว่าเงิน"
+  }
+ ],
+ "b1-work-130": [
+  {
+   "en": "The farm supplies milk to the whole town.",
+   "th": "ฟาร์มนี้จัดส่งนมให้ทั้งเมือง"
+  },
+  {
+   "en": "Who supplies the paper for the office printer?",
+   "th": "ใครจัดหากระดาษให้เครื่องพิมพ์ในออฟฟิศ"
+  }
+ ],
+ "b1-work-131": [
+  {
+   "en": "Has the shipment from Japan arrived yet?",
+   "th": "สินค้าที่ส่งมาจากญี่ปุ่นมาถึงหรือยัง"
+  },
+  {
+   "en": "The shipment was delayed because of the storm.",
+   "th": "การขนส่งล่าช้าเพราะพายุ"
+  }
+ ],
+ "b1-work-132": [
+  {
+   "en": "Is there a guarantee on this washing machine?",
+   "th": "เครื่องซักผ้าเครื่องนี้มีการรับประกันไหม"
+  },
+  {
+   "en": "I can't give you a guarantee that I'll be there.",
+   "th": "ฉันรับประกันไม่ได้ว่าจะไปถึงที่นั่น"
+  }
+ ],
+ "b1-work-133": [
+  {
+   "en": "How long is the warranty on this phone?",
+   "th": "โทรศัพท์เครื่องนี้มีการรับประกันสินค้านานเท่าไหร่"
+  },
+  {
+   "en": "My TV broke a week after the warranty ended.",
+   "th": "ทีวีของฉันเสียหนึ่งสัปดาห์หลังการรับประกันหมด"
+  }
+ ],
+ "b1-work-134": [
+  {
+   "en": "Demand for umbrellas goes up in the rainy season.",
+   "th": "ความต้องการร่มเพิ่มขึ้นในฤดูฝน"
+  },
+  {
+   "en": "Is there much demand for English teachers here?",
+   "th": "ที่นี่มีความต้องการครูสอนภาษาอังกฤษมากไหม"
+  }
+ ],
+ "b1-work-135": [
+  {
+   "en": "We advertised our old car online and sold it quickly.",
+   "th": "เราประกาศขายรถเก่าทางออนไลน์และขายได้เร็ว"
+  },
+  {
+   "en": "Where should I advertise my cooking classes?",
+   "th": "ฉันควรโฆษณาคลาสสอนทำอาหารของฉันที่ไหน"
+  }
+ ],
+ "b1-work-136": [
+  {
+   "en": "There's too much advertising on TV these days.",
+   "th": "ทุกวันนี้มีการโฆษณาทางทีวีมากเกินไป"
+  },
+  {
+   "en": "Does advertising really change what people buy?",
+   "th": "การโฆษณาเปลี่ยนสิ่งที่คนซื้อได้จริงไหม"
+  }
+ ],
+ "b1-work-137": [
+  {
+   "en": "The school started a campaign to stop bullying.",
+   "th": "โรงเรียนเริ่มแคมเปญหยุดการกลั่นแกล้ง"
+  },
+  {
+   "en": "Did the campaign help the restaurant get more customers?",
+   "th": "แคมเปญช่วยให้ร้านอาหารได้ลูกค้าเพิ่มไหม"
+  }
+ ],
+ "b1-work-138": [
+  {
+   "en": "Our competitor opened a shop across the street.",
+   "th": "คู่แข่งของเราเปิดร้านฝั่งตรงข้ามถนน"
+  },
+  {
+   "en": "She was my strongest competitor in the race.",
+   "th": "เธอเป็นคู่แข่งที่แข็งที่สุดของฉันในการแข่งวิ่ง"
+  }
+ ],
+ "b1-work-139": [
+  {
+   "en": "Twenty runners will compete in the final.",
+   "th": "นักวิ่งยี่สิบคนจะแข่งขันในรอบชิงชนะเลิศ"
+  },
+  {
+   "en": "My brothers always compete for our mom's attention.",
+   "th": "พี่น้องผู้ชายของฉันแข่งกันเรียกร้องความสนใจจากแม่เสมอ"
+  }
+ ],
+ "b1-work-140": [
+  {
+   "en": "Consumers want cheaper and healthier food.",
+   "th": "ผู้บริโภคต้องการอาหารที่ถูกกว่าและดีต่อสุขภาพมากกว่า"
+  },
+  {
+   "en": "As a consumer, I always read the labels.",
+   "th": "ในฐานะผู้บริโภค ฉันอ่านฉลากเสมอ"
+  }
+ ],
+ "b1-work-141": [
+  {
+   "en": "I designed a logo for my sister's bakery.",
+   "th": "ฉันออกแบบโลโก้ให้ร้านเบเกอรี่ของพี่สาว"
+  },
+  {
+   "en": "Do you like the new school logo?",
+   "th": "คุณชอบโลโก้ใหม่ของโรงเรียนไหม"
+  }
+ ],
+ "b1-work-142": [
+  {
+   "en": "This is a commercial area with many offices and shops.",
+   "th": "นี่เป็นย่านการค้าที่มีออฟฟิศและร้านค้ามากมาย"
+  },
+  {
+   "en": "Is the song popular for commercial reasons?",
+   "th": "เพลงนี้ดังเพราะเหตุผลทางการค้าหรือเปล่า"
+  }
+ ],
+ "b1-work-143": [
+  {
+   "en": "The truck was carrying goods to the market.",
+   "th": "รถบรรทุกกำลังขนสินค้าไปตลาด"
+  },
+  {
+   "en": "Prices of goods went up after the new tax.",
+   "th": "ราคาสินค้าขึ้นหลังมีภาษีใหม่"
+  }
+ ],
+ "b1-work-144": [
+  {
+   "en": "Does Thailand import a lot of apples?",
+   "th": "ประเทศไทยนำเข้าแอปเปิลเยอะไหม"
+  },
+  {
+   "en": "My cousin imports cheap clothes and sells them online.",
+   "th": "ลูกพี่ลูกน้องของฉันนำเข้าเสื้อผ้าราคาถูกมาขายออนไลน์"
+  }
+ ],
+ "b1-work-145": [
+  {
+   "en": "Our farm exports durian to China.",
+   "th": "ฟาร์มของเราส่งออกทุเรียนไปจีน"
+  },
+  {
+   "en": "Which country exports the most coffee?",
+   "th": "ประเทศไหนส่งออกกาแฟมากที่สุด"
+  }
+ ],
+ "b1-work-146": [
+  {
+   "en": "Where is this car manufactured?",
+   "th": "รถคันนี้ผลิตที่ไหน"
+  },
+  {
+   "en": "The company stopped manufacturing toys last year.",
+   "th": "บริษัทหยุดผลิตของเล่นเมื่อปีที่แล้ว"
+  }
+ ],
+ "b1-work-147": [
+  {
+   "en": "How much rice does your farm produce each year?",
+   "th": "ฟาร์มของคุณผลิตข้าวได้ปีละเท่าไหร่"
+  },
+  {
+   "en": "Our old factory didn't produce enough to make a profit.",
+   "th": "โรงงานเก่าของเราผลิตได้ไม่พอที่จะทำกำไร"
+  }
+ ],
+ "b1-work-148": [
+  {
+   "en": "I don't know how to handle my teenage son.",
+   "th": "ฉันไม่รู้จะรับมือกับลูกชายวัยรุ่นอย่างไร"
+  },
+  {
+   "en": "The new waiter handled the busy night very well.",
+   "th": "พนักงานเสิร์ฟคนใหม่รับมือกับคืนที่วุ่นวายได้ดีมาก"
+  }
+ ],
+ "b1-work-149": [
+  {
+   "en": "She coped with her illness very bravely.",
+   "th": "เธอรับมือกับความเจ็บป่วยอย่างกล้าหาญมาก"
+  },
+  {
+   "en": "I can't cope with this heat anymore.",
+   "th": "ฉันรับมือกับความร้อนนี้ไม่ไหวแล้ว"
+  }
+ ],
+ "b1-work-150": [
+  {
+   "en": "Sorry, the accident was my fault.",
+   "th": "ขอโทษ อุบัติเหตุเป็นความผิดของฉันเอง"
+  },
+  {
+   "en": "Is there a fault in the car's brakes?",
+   "th": "เบรกรถมีข้อบกพร่องหรือเปล่า"
+  }
+ ],
+ "b1-work-151": [
+  {
+   "en": "It was just a misunderstanding. I'm not angry.",
+   "th": "มันเป็นแค่ความเข้าใจผิด ฉันไม่ได้โกรธ"
+  },
+  {
+   "en": "A small misunderstanding caused a big argument at home.",
+   "th": "ความเข้าใจผิดเล็กๆ ทำให้เกิดการทะเลาะครั้งใหญ่ที่บ้าน"
+  }
+ ],
+ "b1-work-152": [
+  {
+   "en": "There's often conflict between teenagers and their parents.",
+   "th": "มักมีความขัดแย้งระหว่างวัยรุ่นกับพ่อแม่"
+  },
+  {
+   "en": "I try to avoid conflict with my neighbors.",
+   "th": "ฉันพยายามหลีกเลี่ยงความขัดแย้งกับเพื่อนบ้าน"
+  }
+ ],
+ "b1-work-153": [
+  {
+   "en": "Can we reach a compromise on where to eat?",
+   "th": "เราพบกันครึ่งทางเรื่องที่จะไปกินข้าวได้ไหม"
+  },
+  {
+   "en": "Marriage is all about compromise.",
+   "th": "การแต่งงานคือเรื่องของการประนีประนอม"
+  }
+ ],
+ "b1-work-154": [
+  {
+   "en": "Wash your hands to prevent colds.",
+   "th": "ล้างมือเพื่อป้องกันหวัด"
+  },
+  {
+   "en": "The fence didn't prevent the dog from escaping.",
+   "th": "รั้วไม่ได้ป้องกันไม่ให้หมาหนีออกไป"
+  }
+ ],
+ "b1-work-155": [
+  {
+   "en": "Does coffee affect your sleep?",
+   "th": "กาแฟส่งผลต่อการนอนของคุณไหม"
+  },
+  {
+   "en": "The flood affected thousands of families.",
+   "th": "น้ำท่วมส่งผลกระทบต่อครอบครัวนับพัน"
+  }
+ ],
+ "b1-work-156": [
+  {
+   "en": "Too much sugar can cause health problems.",
+   "th": "น้ำตาลมากเกินไปอาจทำให้เกิดปัญหาสุขภาพ"
+  },
+  {
+   "en": "What caused the fire last night?",
+   "th": "อะไรทำให้เกิดไฟไหม้เมื่อคืน"
+  }
+ ],
+ "b1-work-157": [
+  {
+   "en": "Students feel a lot of pressure before exams.",
+   "th": "นักเรียนรู้สึกกดดันมากก่อนสอบ"
+  },
+  {
+   "en": "My parents never put pressure on me to marry.",
+   "th": "พ่อแม่ไม่เคยกดดันให้ฉันแต่งงาน"
+  }
+ ],
+ "b1-work-158": [
+  {
+   "en": "What went wrong with your car?",
+   "th": "รถของคุณเกิดปัญหาอะไร"
+  },
+  {
+   "en": "I hope nothing goes wrong at the wedding.",
+   "th": "ฉันหวังว่าจะไม่มีอะไรผิดพลาดในงานแต่ง"
+  }
+ ],
+ "b1-work-159": [
+  {
+   "en": "There's a water shortage in the village every summer.",
+   "th": "หมู่บ้านขาดแคลนน้ำทุกหน้าร้อน"
+  },
+  {
+   "en": "Is there a shortage of rice this year?",
+   "th": "ปีนี้มีการขาดแคลนข้าวไหม"
+  }
+ ],
+ "b1-work-160": [
+  {
+   "en": "I'm tired because of a lack of sleep.",
+   "th": "ฉันเหนื่อยเพราะนอนไม่พอ"
+  },
+  {
+   "en": "The lack of rain is a big problem for farmers.",
+   "th": "การขาดฝนเป็นปัญหาใหญ่สำหรับชาวนา"
+  }
+ ],
+ "b1-work-161": [
+  {
+   "en": "Did you make a backup of your photos?",
+   "th": "คุณสำรองข้อมูลรูปภาพไว้หรือยัง"
+  },
+  {
+   "en": "I lost everything because I didn't have a backup.",
+   "th": "ฉันเสียข้อมูลทั้งหมดเพราะไม่ได้สำรองข้อมูลไว้"
+  }
+ ],
+ "b1-work-162": [
+  {
+   "en": "The hospital database was down this morning.",
+   "th": "ฐานข้อมูลของโรงพยาบาลล่มเมื่อเช้านี้"
+  },
+  {
+   "en": "Can you search the database for her phone number?",
+   "th": "คุณช่วยค้นหาเบอร์โทรของเธอในฐานข้อมูลได้ไหม"
+  }
+ ],
+ "b1-work-163": [
+  {
+   "en": "We rented camping equipment for the weekend.",
+   "th": "เราเช่าอุปกรณ์ตั้งแคมป์สำหรับสุดสัปดาห์"
+  },
+  {
+   "en": "The gym has a lot of new equipment.",
+   "th": "ฟิตเนสมีอุปกรณ์ใหม่เยอะมาก"
+  }
+ ],
+ "b1-work-164": [
+  {
+   "en": "Communication between my parents and me is better now.",
+   "th": "การสื่อสารระหว่างฉันกับพ่อแม่ดีขึ้นแล้วตอนนี้"
+  },
+  {
+   "en": "The storm cut all communication with the island.",
+   "th": "พายุตัดการสื่อสารทั้งหมดกับเกาะ"
+  }
+ ],
+ "b1-work-165": [
+  {
+   "en": "How do you communicate with your grandparents abroad?",
+   "th": "คุณสื่อสารกับปู่ย่าที่อยู่ต่างประเทศอย่างไร"
+  },
+  {
+   "en": "Babies communicate with their parents by crying.",
+   "th": "ทารกสื่อสารกับพ่อแม่ด้วยการร้องไห้"
+  }
+ ],
+ "b1-work-166": [
+  {
+   "en": "My aunt wants to expand her restaurant next year.",
+   "th": "ป้าของฉันอยากขยายร้านอาหารปีหน้า"
+  },
+  {
+   "en": "The shop expanded and now sells furniture too.",
+   "th": "ร้านขยายกิจการ และตอนนี้ขายเฟอร์นิเจอร์ด้วย"
+  }
+ ],
+ "b1-work-167": [
+  {
+   "en": "My parents invested their savings in a small house.",
+   "th": "พ่อแม่ของฉันลงทุนเงินเก็บในบ้านหลังเล็ก"
+  },
+  {
+   "en": "Should I invest in gold or land?",
+   "th": "ฉันควรลงทุนในทองคำหรือที่ดิน"
+  }
+ ],
+ "b1-work-168": [
+  {
+   "en": "Buying a good bed is a smart investment.",
+   "th": "การซื้อเตียงดีๆ เป็นการลงทุนที่ฉลาด"
+  },
+  {
+   "en": "Was the house a good investment?",
+   "th": "บ้านหลังนั้นเป็นการลงทุนที่ดีไหม"
+  }
+ ],
+ "b1-work-169": [
+  {
+   "en": "Does this recipe require an oven?",
+   "th": "สูตรอาหารนี้ต้องใช้เตาอบไหม"
+  },
+  {
+   "en": "The school requires students to wear uniforms.",
+   "th": "โรงเรียนกำหนดให้นักเรียนสวมเครื่องแบบ"
+  }
+ ],
+ "b1-work-170": [
+  {
+   "en": "My husband is away on a business trip this week.",
+   "th": "สัปดาห์นี้สามีของฉันไปทำงานต่างจังหวัด"
+  },
+  {
+   "en": "Did you have time to sightsee on your business trip?",
+   "th": "ตอนเดินทางไปทำงาน คุณมีเวลาไปเที่ยวชมไหม"
+  }
+ ],
+ "b1-work-171": [
+  {
+   "en": "The doctor told me to reduce salt in my food.",
+   "th": "หมอบอกให้ฉันลดเกลือในอาหาร"
+  },
+  {
+   "en": "How can I reduce my electricity bill?",
+   "th": "ฉันจะลดค่าไฟได้อย่างไร"
+  }
+ ],
+ "b1-work-172": [
+  {
+   "en": "We made an arrangement to meet at the station.",
+   "th": "เราตกลงกันว่าจะเจอกันที่สถานี"
+  },
+  {
+   "en": "Who's doing the flower arrangements for the wedding?",
+   "th": "ใครเป็นคนจัดดอกไม้สำหรับงานแต่ง"
+  }
+ ],
+ "b1-work-173": [
+  {
+   "en": "Check with your doctor before you take this medicine.",
+   "th": "สอบถามหมอก่อนกินยานี้"
+  },
+  {
+   "en": "I'll check with my wife and let you know.",
+   "th": "ฉันจะเช็กกับภรรยาแล้วจะบอกคุณ"
+  }
+ ],
+ "b1-work-174": [
+  {
+   "en": "Do you need any further help with your bags?",
+   "th": "คุณต้องการความช่วยเหลือเพิ่มเติมเรื่องกระเป๋าไหม"
+  },
+  {
+   "en": "We'll wait for further news from the hospital.",
+   "th": "เราจะรอข่าวเพิ่มเติมจากโรงพยาบาล"
+  }
+ ],
+ "b1-work-175": [
+  {
+   "en": "Do I need to wear formal clothes to the dinner?",
+   "th": "ฉันต้องใส่ชุดเป็นทางการไปงานเลี้ยงไหม"
+  },
+  {
+   "en": "The wedding was very formal, so I wore a suit.",
+   "th": "งานแต่งเป็นทางการมาก ฉันจึงใส่สูท"
+  }
+ ],
+ "b1-work-176": [
+  {
+   "en": "The party is informal, so wear whatever you like.",
+   "th": "งานปาร์ตี้เป็นแบบกันเอง ใส่อะไรก็ได้ที่คุณชอบ"
+  },
+  {
+   "en": "Is \"hey\" too informal for an email to a teacher?",
+   "th": "คำว่า \"เฮ้\" ไม่เป็นทางการเกินไปสำหรับอีเมลถึงครูไหม"
+  }
+ ],
+ "b1-work-177": [
+  {
+   "en": "How many participants signed up for the race?",
+   "th": "มีผู้เข้าร่วมสมัครแข่งวิ่งกี่คน"
+  },
+  {
+   "en": "The cooking class has only eight participants.",
+   "th": "คลาสทำอาหารมีผู้เข้าร่วมแค่แปดคน"
+  }
+ ],
+ "b1-work-178": [
+  {
+   "en": "The class had a discussion about climate change.",
+   "th": "ชั้นเรียนอภิปรายเรื่องการเปลี่ยนแปลงสภาพภูมิอากาศ"
+  },
+  {
+   "en": "I don't want any discussion about money at dinner.",
+   "th": "ฉันไม่อยากให้มีการพูดคุยเรื่องเงินระหว่างมื้อเย็น"
+  }
+ ],
+ "b1-work-179": [
+  {
+   "en": "Can you persuade your dad to lend us the car?",
+   "th": "คุณช่วยโน้มน้าวพ่อให้ยืมรถเราได้ไหม"
+  },
+  {
+   "en": "My friends persuaded me to join the gym.",
+   "th": "เพื่อนๆ ชักชวนให้ฉันสมัครฟิตเนส"
+  }
+ ],
+ "b1-work-180": [
+  {
+   "en": "How can I convince my mom that I'm fine?",
+   "th": "ฉันจะทำให้แม่เชื่อว่าฉันสบายดีได้อย่างไร"
+  },
+  {
+   "en": "He didn't convince anyone with his story.",
+   "th": "เรื่องที่เขาเล่าไม่ทำให้ใครเชื่อเลย"
+  }
+ ],
+ "b1-work-181": [
+  {
+   "en": "Do you have any recommendations for a good dentist?",
+   "th": "คุณมีคำแนะนำเรื่องหมอฟันดีๆ ไหม"
+  },
+  {
+   "en": "We chose this hotel on our friend's recommendation.",
+   "th": "เราเลือกโรงแรมนี้ตามคำแนะนำของเพื่อน"
+  }
+ ],
+ "b1-work-182": [
+  {
+   "en": "Kids need their parents' approval to go on the trip.",
+   "th": "เด็กๆ ต้องได้รับการอนุมัติจากพ่อแม่จึงจะไปทัศนศึกษาได้"
+  },
+  {
+   "en": "Did the bank give approval for your loan?",
+   "th": "ธนาคารอนุมัติเงินกู้ของคุณหรือยัง"
+  }
+ ],
+ "b1-work-183": [
+  {
+   "en": "The bank rejected my credit card application.",
+   "th": "ธนาคารปฏิเสธใบสมัครบัตรเครดิตของฉัน"
+  },
+  {
+   "en": "Why did the school reject his application?",
+   "th": "ทำไมโรงเรียนถึงปฏิเสธใบสมัครของเขา"
+  }
+ ],
+ "b1-work-184": [
+  {
+   "en": "Have you ever considered moving abroad?",
+   "th": "คุณเคยพิจารณาย้ายไปอยู่ต่างประเทศไหม"
+  },
+  {
+   "en": "I'll consider your offer and call you tomorrow.",
+   "th": "ฉันจะพิจารณาข้อเสนอของคุณแล้วจะโทรหาพรุ่งนี้"
+  }
+ ],
+ "b1-work-185": [
+  {
+   "en": "Is there a vegetarian option on the menu?",
+   "th": "ในเมนูมีทางเลือกแบบมังสวิรัติไหม"
+  },
+  {
+   "en": "I had no option but to walk home.",
+   "th": "ฉันไม่มีทางเลือกนอกจากเดินกลับบ้าน"
+  }
+ ],
+ "b1-work-186": [
+  {
+   "en": "Rice is a healthy alternative to bread.",
+   "th": "ข้าวเป็นทางเลือกอื่นที่ดีต่อสุขภาพแทนขนมปัง"
+  },
+  {
+   "en": "The bridge is closed. Is there an alternative route?",
+   "th": "สะพานปิด มีเส้นทางอื่นไหม"
+  }
+ ],
+ "b1-work-187": [
+  {
+   "en": "Living near the school is a big advantage.",
+   "th": "การอยู่ใกล้โรงเรียนเป็นข้อดีที่ใหญ่มาก"
+  },
+  {
+   "en": "Tall players have an advantage in basketball.",
+   "th": "ผู้เล่นตัวสูงมีข้อได้เปรียบในกีฬาบาสเกตบอล"
+  }
+ ],
+ "b1-work-188": [
+  {
+   "en": "What's the disadvantage of living in the city?",
+   "th": "ข้อเสียของการอยู่ในเมืองคืออะไร"
+  },
+  {
+   "en": "Not having a car is a disadvantage here.",
+   "th": "การไม่มีรถเป็นข้อเสียเปรียบที่นี่"
+  }
+ ],
+ "b1-work-189": [
+  {
+   "en": "My aim is to run ten kilometers by June.",
+   "th": "เป้าหมายของฉันคือวิ่งสิบกิโลเมตรให้ได้ภายในเดือนมิถุนายน"
+  },
+  {
+   "en": "What's the aim of this game?",
+   "th": "จุดมุ่งหมายของเกมนี้คืออะไร"
+  }
+ ],
+ "b1-work-190": [
+  {
+   "en": "I can't focus on my book with this noise.",
+   "th": "ฉันจดจ่อกับหนังสือไม่ได้เพราะเสียงดังนี้"
+  },
+  {
+   "en": "Focus on the road when you're driving.",
+   "th": "มุ่งความสนใจไปที่ถนนเวลาขับรถ"
+  }
+ ],
+ "b1-work-191": [
+  {
+   "en": "The doctor explained my test results in detail.",
+   "th": "หมออธิบายผลตรวจของฉันอย่างละเอียด"
+  },
+  {
+   "en": "I don't remember the dream in detail.",
+   "th": "ฉันจำความฝันไม่ได้อย่างละเอียด"
+  }
+ ],
+ "b1-work-192": [
+  {
+   "en": "The guide gave us an overview of the city's history.",
+   "th": "ไกด์เล่าภาพรวมประวัติศาสตร์ของเมืองให้เราฟัง"
+  },
+  {
+   "en": "Can you give me a quick overview of the story?",
+   "th": "คุณช่วยเล่าภาพรวมของเรื่องสั้นๆ ให้ฉันฟังได้ไหม"
+  }
+ ],
+ "b1-work-193": [
+  {
+   "en": "The teacher outlined the rules on the first day.",
+   "th": "ครูอธิบายกฎคร่าวๆ ในวันแรก"
+  },
+  {
+   "en": "I'll outline my idea, and you can ask questions later.",
+   "th": "ฉันจะอธิบายความคิดของฉันคร่าวๆ แล้วคุณค่อยถามคำถามทีหลัง"
+  }
+ ],
+ "b1-work-194": [
+  {
+   "en": "Water is essential for all living things.",
+   "th": "น้ำจำเป็นมากสำหรับสิ่งมีชีวิตทุกชนิด"
+  },
+  {
+   "en": "Is a car essential if I live in the suburbs?",
+   "th": "ถ้าฉันอยู่ชานเมือง รถจำเป็นไหม"
+  }
+ ],
+ "b1-work-195": [
+  {
+   "en": "Our wedding plans are on hold for now.",
+   "th": "แผนแต่งงานของเราระงับไว้ก่อนในตอนนี้"
+  },
+  {
+   "en": "The bank put me on hold again.",
+   "th": "ธนาคารให้ฉันรอสายอีกแล้ว"
+  }
+ ],
+ "b1-work-196": [
+  {
+   "en": "This car has a lot of safety features.",
+   "th": "รถคันนี้มีคุณสมบัติด้านความปลอดภัยมากมาย"
+  },
+  {
+   "en": "Does this camera have a night feature?",
+   "th": "กล้องตัวนี้มีฟีเจอร์ถ่ายกลางคืนไหม"
+  }
+ ],
+ "b1-work-197": [
+  {
+   "en": "Nobody can predict the future.",
+   "th": "ไม่มีใครทำนายอนาคตได้"
+  },
+  {
+   "en": "Did the weather report predict rain for today?",
+   "th": "รายงานอากาศคาดการณ์ว่าวันนี้ฝนจะตกไหม"
+  }
+ ],
+ "b1-work-198": [
+  {
+   "en": "Her new job is a significant step in her career.",
+   "th": "งานใหม่ของเธอเป็นก้าวสำคัญในอาชีพการงาน"
+  },
+  {
+   "en": "The new road made a significant difference to our village.",
+   "th": "ถนนใหม่สร้างความแตกต่างอย่างมากให้หมู่บ้านของเรา"
+  }
+ ],
+ "b1-work-199": [
+  {
+   "en": "My uncle is a senior doctor at the hospital.",
+   "th": "ลุงของฉันเป็นหมออาวุโสที่โรงพยาบาล"
+  },
+  {
+   "en": "Senior students help the new kids find their classes.",
+   "th": "นักเรียนรุ่นพี่ช่วยเด็กใหม่หาห้องเรียน"
+  }
+ ],
+ "b1-work-200": [
+  {
+   "en": "I worked as a junior teacher for two years.",
+   "th": "ฉันทำงานเป็นครูระดับต้นสองปี"
+  },
+  {
+   "en": "The junior staff don't attend this meeting.",
+   "th": "พนักงานระดับต้นไม่ได้เข้าประชุมนี้"
+  }
+ ],
+ "b1-work-201": [
+  {
+   "en": "My cousin is an executive at a bank.",
+   "th": "ลูกพี่ลูกน้องของฉันเป็นผู้บริหารที่ธนาคาร"
+  },
+  {
+   "en": "The executives meet every Monday morning.",
+   "th": "ผู้บริหารประชุมกันทุกเช้าวันจันทร์"
+  }
+ ],
+ "b1-work-202": [
+  {
+   "en": "Who is the founder of this school?",
+   "th": "ใครเป็นผู้ก่อตั้งโรงเรียนนี้"
+  },
+  {
+   "en": "The founder started the shop in his garage.",
+   "th": "ผู้ก่อตั้งเริ่มเปิดร้านในโรงรถของเขา"
+  }
+ ],
+ "b1-work-203": [
+  {
+   "en": "When was this temple established?",
+   "th": "วัดนี้ก่อตั้งขึ้นเมื่อไหร่"
+  },
+  {
+   "en": "Try to establish a routine for the baby.",
+   "th": "พยายามสร้างกิจวัตรให้ลูกน้อย"
+  }
+ ],
+ "b1-work-204": [
+  {
+   "en": "Online recruitment is faster than newspaper ads.",
+   "th": "การสรรหาพนักงานออนไลน์เร็วกว่าการลงโฆษณาในหนังสือพิมพ์"
+  },
+  {
+   "en": "Our school's recruitment of teachers starts in March.",
+   "th": "การสรรหาครูของโรงเรียนเราเริ่มในเดือนมีนาคม"
+  }
+ ],
+ "b1-work-205": [
+  {
+   "en": "Should I accept the job offer or wait?",
+   "th": "ฉันควรรับข้อเสนองานนี้หรือรอดีก่อน"
+  },
+  {
+   "en": "He turned down a job offer in New York.",
+   "th": "เขาปฏิเสธข้อเสนองานที่นิวยอร์ก"
+  }
+ ],
+ "b1-work-206": [
+  {
+   "en": "What's your job title at the new company?",
+   "th": "ชื่อตำแหน่งงานของคุณที่บริษัทใหม่คืออะไร"
+  },
+  {
+   "en": "My job title changed, but my salary didn't.",
+   "th": "ชื่อตำแหน่งงานของฉันเปลี่ยน แต่เงินเดือนไม่เปลี่ยน"
+  }
+ ],
+ "b1-work-207": [
+  {
+   "en": "The job description said nothing about weekend work.",
+   "th": "รายละเอียดงานไม่ได้บอกอะไรเรื่องทำงานวันหยุด"
+  },
+  {
+   "en": "Can you send me the job description by email?",
+   "th": "คุณช่วยส่งรายละเอียดงานมาทางอีเมลได้ไหม"
+  }
+ ],
+ "b1-work-208": [
+  {
+   "en": "Is your new plumber fully qualified?",
+   "th": "ช่างประปาคนใหม่ของคุณผ่านการรับรองครบถ้วนหรือเปล่า"
+  },
+  {
+   "en": "She isn't qualified to teach young children.",
+   "th": "เธอไม่มีคุณสมบัติที่จะสอนเด็กเล็ก"
+  }
+ ],
+ "b1-work-209": [
+  {
+   "en": "My grandfather was a skilled carpenter.",
+   "th": "คุณตาของฉันเป็นช่างไม้ที่ชำนาญ"
+  },
+  {
+   "en": "Are you skilled at cooking Thai food?",
+   "th": "คุณมีทักษะทำอาหารไทยไหม"
+  }
+ ],
+ "b1-work-210": [
+  {
+   "en": "Patience is one of her biggest strengths.",
+   "th": "ความอดทนเป็นจุดแข็งที่ใหญ่ที่สุดอย่างหนึ่งของเธอ"
+  },
+  {
+   "en": "Our team's strength is that we trust each other.",
+   "th": "จุดแข็งของทีมเราคือเราไว้ใจกัน"
+  }
+ ],
+ "b1-work-211": [
+  {
+   "en": "Chocolate is my biggest weakness.",
+   "th": "ช็อกโกแลตคือจุดอ่อนที่ใหญ่ที่สุดของฉัน"
+  },
+  {
+   "en": "What's the weakness in his argument?",
+   "th": "จุดอ่อนในข้อโต้แย้งของเขาคืออะไร"
+  }
+ ],
+ "b1-work-212": [
+  {
+   "en": "My daughter got an award for good attendance.",
+   "th": "ลูกสาวของฉันได้รางวัลมาเรียนสม่ำเสมอ"
+  },
+  {
+   "en": "The restaurant won an award for its noodles.",
+   "th": "ร้านอาหารได้รางวัลจากเมนูก๋วยเตี๋ยว"
+  }
+ ],
+ "b1-work-213": [
+  {
+   "en": "I don't think he appreciates how hard you work.",
+   "th": "ฉันไม่คิดว่าเขาเห็นคุณค่าว่าคุณทำงานหนักแค่ไหน"
+  },
+  {
+   "en": "Thanks for the lift. I really appreciate it.",
+   "th": "ขอบคุณที่ไปส่ง ฉันซาบซึ้งมาก"
+  }
+ ],
+ "b1-work-214": [
+  {
+   "en": "The teacher praised my son for his good behavior.",
+   "th": "ครูชมเชยลูกชายของฉันที่ประพฤติตัวดี"
+  },
+  {
+   "en": "Parents should praise children when they try hard.",
+   "th": "พ่อแม่ควรชมเชยลูกเมื่อพวกเขาพยายาม"
+  }
+ ],
+ "b1-work-215": [
+  {
+   "en": "My mother-in-law criticizes my cooking all the time.",
+   "th": "แม่สามีติการทำอาหารของฉันตลอดเวลา"
+  },
+  {
+   "en": "Many people criticized the new bus timetable.",
+   "th": "หลายคนวิจารณ์ตารางเดินรถเมล์ใหม่"
+  }
+ ],
+ "b1-work-216": [
+  {
+   "en": "The new regulation bans plastic bags in shops.",
+   "th": "กฎระเบียบใหม่ห้ามใช้ถุงพลาสติกในร้านค้า"
+  },
+  {
+   "en": "Are there regulations about pets in this building?",
+   "th": "อาคารนี้มีกฎระเบียบเรื่องสัตว์เลี้ยงไหม"
+  }
+ ],
+ "b1-work-217": [
+  {
+   "en": "Your medical records are confidential.",
+   "th": "ประวัติการรักษาของคุณเป็นความลับ"
+  },
+  {
+   "en": "Can I tell my wife, or is it confidential?",
+   "th": "ฉันบอกภรรยาได้ไหม หรือว่าเป็นความลับ"
+  }
+ ],
+ "b1-work-218": [
+  {
+   "en": "Do students have access to the library at night?",
+   "th": "นักเรียนเข้าห้องสมุดตอนกลางคืนได้ไหม"
+  },
+  {
+   "en": "Many villages still don't have access to clean water.",
+   "th": "หลายหมู่บ้านยังเข้าถึงน้ำสะอาดไม่ได้"
+  }
+ ],
+ "b1-work-219": [
+  {
+   "en": "Being a freelancer means no paid holidays.",
+   "th": "การเป็นฟรีแลนซ์หมายถึงไม่มีวันหยุดที่ได้รับค่าจ้าง"
+  },
+  {
+   "en": "Do you know a good freelancer who takes wedding photos?",
+   "th": "คุณรู้จักฟรีแลนซ์เก่งๆ ที่ถ่ายรูปงานแต่งไหม"
+  }
+ ],
+ "b1-work-220": [
+  {
+   "en": "Are you self-employed or do you work for a company?",
+   "th": "คุณประกอบอาชีพอิสระหรือทำงานให้บริษัท"
+  },
+  {
+   "en": "Self-employed people have to pay their own taxes.",
+   "th": "คนที่ประกอบอาชีพอิสระต้องจ่ายภาษีเอง"
+  }
+ ],
+ "b1-work-221": [
+  {
+   "en": "Most of the town's workforce works in tourism.",
+   "th": "กำลังแรงงานส่วนใหญ่ของเมืองทำงานด้านการท่องเที่ยว"
+  },
+  {
+   "en": "Women make up sixty percent of our workforce.",
+   "th": "ผู้หญิงคิดเป็นหกสิบเปอร์เซ็นต์ของพนักงานทั้งหมดของเรา"
+  }
+ ],
+ "b1-work-222": [
+  {
+   "en": "The teacher takes attendance every morning.",
+   "th": "ครูเช็กชื่อการมาเรียนทุกเช้า"
+  },
+  {
+   "en": "Attendance at the concert was lower than expected.",
+   "th": "ผู้เข้าร่วมคอนเสิร์ตมีน้อยกว่าที่คาดไว้"
+  }
+ ],
+ "b1-work-223": [
+  {
+   "en": "Did you clock in late again today?",
+   "th": "วันนี้คุณตอกบัตรเข้างานสายอีกแล้วเหรอ"
+  },
+  {
+   "en": "We clock in with our fingerprints now.",
+   "th": "ตอนนี้เราตอกบัตรเข้างานด้วยลายนิ้วมือ"
+  }
+ ],
+ "b1-work-224": [
+  {
+   "en": "How does your uncle make a living?",
+   "th": "ลุงของคุณหาเลี้ยงชีพด้วยอะไร"
+  },
+  {
+   "en": "He made a living by selling fruit at the market.",
+   "th": "เขาหาเลี้ยงชีพด้วยการขายผลไม้ที่ตลาด"
+  }
+ ],
+ "b1-work-225": [
+  {
+   "en": "We relocated to the south for my husband's job.",
+   "th": "เราย้ายไปทางใต้เพราะงานของสามี"
+  },
+  {
+   "en": "The school will relocate to a bigger building.",
+   "th": "โรงเรียนจะย้ายไปอาคารที่ใหญ่กว่า"
+  }
+ ],
+ "b1-work-226": [
+  {
+   "en": "I need to replace the batteries in the remote.",
+   "th": "ฉันต้องเปลี่ยนถ่านในรีโมตใหม่"
+  },
+  {
+   "en": "Nothing can replace a mother's love.",
+   "th": "ไม่มีอะไรมาแทนที่ความรักของแม่ได้"
+  }
+ ],
+ "b1-work-227": [
+  {
+   "en": "My old teacher became my mentor.",
+   "th": "ครูเก่าของฉันกลายเป็นที่ปรึกษาของฉัน"
+  },
+  {
+   "en": "Would you like to be a mentor for young students?",
+   "th": "คุณอยากเป็นพี่เลี้ยงให้นักเรียนรุ่นเยาว์ไหม"
+  }
+ ],
+ "b1-work-228": [
+  {
+   "en": "Is lunch included in the seminar?",
+   "th": "การสัมมนารวมอาหารกลางวันด้วยไหม"
+  },
+  {
+   "en": "I fell asleep during the afternoon seminar.",
+   "th": "ฉันหลับไปในระหว่างการสัมมนาช่วงบ่าย"
+  }
+ ],
+ "b1-work-229": [
+  {
+   "en": "My friend is an expert on Thai cooking.",
+   "th": "เพื่อนของฉันเป็นผู้เชี่ยวชาญด้านอาหารไทย"
+  },
+  {
+   "en": "I'm no expert, but I think the tire is flat.",
+   "th": "ฉันไม่ใช่ผู้เชี่ยวชาญ แต่คิดว่ายางแบน"
+  }
+ ],
+ "b1-work-230": [
+  {
+   "en": "We paid a consultant to help plan our wedding.",
+   "th": "เราจ้างที่ปรึกษามาช่วยวางแผนงานแต่ง"
+  },
+  {
+   "en": "The consultant didn't give us any useful advice.",
+   "th": "ที่ปรึกษาไม่ได้ให้คำแนะนำที่มีประโยชน์กับเราเลย"
+  }
+ ],
+ "b1-work-231": [
+  {
+   "en": "Small retailers are struggling this year.",
+   "th": "ผู้ค้าปลีกรายเล็กกำลังลำบากในปีนี้"
+  },
+  {
+   "en": "Which retailer sells the cheapest school uniforms?",
+   "th": "ผู้ค้าปลีกรายไหนขายชุดนักเรียนถูกที่สุด"
+  }
+ ],
+ "b1-work-232": [
+  {
+   "en": "Volunteers distributed food to the flood victims.",
+   "th": "อาสาสมัครแจกจ่ายอาหารให้ผู้ประสบภัยน้ำท่วม"
+  },
+  {
+   "en": "Who will distribute the tickets to the guests?",
+   "th": "ใครจะแจกตั๋วให้แขก"
+  }
+ ],
+ "b1-work-233": [
+  {
+   "en": "My watch tracks how many steps I walk.",
+   "th": "นาฬิกาของฉันติดตามว่าฉันเดินไปกี่ก้าว"
+  },
+  {
+   "en": "Can you track your kids' phones?",
+   "th": "คุณติดตามโทรศัพท์ของลูกๆ ได้ไหม"
+  }
+ ],
+ "b1-work-234": [
+  {
+   "en": "The painter gave us a quote for the whole house.",
+   "th": "ช่างทาสีให้ใบเสนอราคาสำหรับทั้งบ้าน"
+  },
+  {
+   "en": "Is this quote still valid next month?",
+   "th": "ใบเสนอราคานี้ยังใช้ได้เดือนหน้าไหม"
+  }
+ ],
+ "b1-work-235": [
+  {
+   "en": "Is there any affordable housing near the city?",
+   "th": "มีบ้านราคาไม่แพงใกล้เมืองไหม"
+  },
+  {
+   "en": "This gym is affordable for students.",
+   "th": "ฟิตเนสนี้ราคาพอจ่ายได้สำหรับนักเรียน"
+  }
+ ],
+ "b1-work-236": [
+  {
+   "en": "My son is very competitive when he plays games.",
+   "th": "ลูกชายของฉันชอบเอาชนะมากเวลาเล่นเกม"
+  },
+  {
+   "en": "Getting into that university is very competitive.",
+   "th": "การเข้ามหาวิทยาลัยนั้นมีการแข่งขันสูงมาก"
+  }
+ ],
+ "b1-work-237": [
+  {
+   "en": "The negotiation for the house price took a week.",
+   "th": "การเจรจาต่อรองราคาบ้านใช้เวลาหนึ่งสัปดาห์"
+  },
+  {
+   "en": "Salary negotiation makes me nervous.",
+   "th": "การเจรจาต่อรองเงินเดือนทำให้ฉันประหม่า"
+  }
+ ],
+ "b1-work-238": [
+  {
+   "en": "What are the terms of the loan?",
+   "th": "เงื่อนไขของเงินกู้มีอะไรบ้าง"
+  },
+  {
+   "en": "I didn't agree to those terms.",
+   "th": "ฉันไม่ได้ตกลงตามเงื่อนไขเหล่านั้น"
+  }
+ ],
+ "b1-work-239": [
+  {
+   "en": "The fire was caused by a faulty heater.",
+   "th": "ไฟไหม้เกิดจากเครื่องทำความร้อนที่ชำรุด"
+  },
+  {
+   "en": "Is the light switch faulty again?",
+   "th": "สวิตช์ไฟชำรุดอีกแล้วเหรอ"
+  }
+ ],
+ "b1-work-240": [
+  {
+   "en": "Can I return a damaged book to the store?",
+   "th": "ฉันคืนหนังสือที่เสียหายให้ร้านได้ไหม"
+  },
+  {
+   "en": "The storm left many houses damaged.",
+   "th": "พายุทำให้บ้านหลายหลังเสียหาย"
+  }
+ ],
+ "b1-work-241": [
+  {
+   "en": "The nurse reassured me that the test wouldn't hurt.",
+   "th": "พยาบาลทำให้ฉันสบายใจว่าการตรวจจะไม่เจ็บ"
+  },
+  {
+   "en": "I tried to reassure my mom, but she still worried.",
+   "th": "ฉันพยายามทำให้แม่สบายใจ แต่เธอก็ยังกังวล"
+  }
+ ],
+ "b1-work-242": [
+  {
+   "en": "Having a dog is a big commitment.",
+   "th": "การเลี้ยงหมาเป็นข้อผูกมัดที่ใหญ่มาก"
+  },
+  {
+   "en": "His commitment to his students is amazing.",
+   "th": "ความทุ่มเทที่เขามีต่อนักเรียนน่าทึ่งมาก"
+  }
+ ],
+ "b1-work-243": [
+  {
+   "en": "My mom is a dedicated nurse.",
+   "th": "แม่ของฉันเป็นพยาบาลที่ทุ่มเท"
+  },
+  {
+   "en": "The coach is dedicated to helping young players.",
+   "th": "โค้ชทุ่มเทให้กับการช่วยเหลือนักกีฬารุ่นเยาว์"
+  }
+ ],
+ "b1-work-244": [
+  {
+   "en": "Reading helps children develop their language skills.",
+   "th": "การอ่านช่วยให้เด็กพัฒนาทักษะทางภาษา"
+  },
+  {
+   "en": "They're developing the old factory into apartments.",
+   "th": "พวกเขากำลังพัฒนาโรงงานเก่าให้เป็นอพาร์ตเมนต์"
+  }
+ ],
+ "b1-work-245": [
+  {
+   "en": "The new mall is a big development for our town.",
+   "th": "ห้างใหม่เป็นการพัฒนาครั้งใหญ่ของเมืองเรา"
+  },
+  {
+   "en": "Sleep is important for a baby's development.",
+   "th": "การนอนหลับสำคัญต่อพัฒนาการของทารก"
+  }
+ ],
+ "b1-work-246": [
+  {
+   "en": "The doctor asked me to fill out a health questionnaire.",
+   "th": "หมอขอให้ฉันกรอกแบบสอบถามสุขภาพ"
+  },
+  {
+   "en": "How long does the questionnaire take to finish?",
+   "th": "แบบสอบถามนี้ใช้เวลาทำนานเท่าไหร่"
+  }
+ ],
+ "b1-work-247": [
+  {
+   "en": "Our school slogan is painted on the front wall.",
+   "th": "คำขวัญของโรงเรียนเราทาสีไว้บนกำแพงด้านหน้า"
+  },
+  {
+   "en": "Can you think of a slogan for our bake sale?",
+   "th": "คุณช่วยคิดสโลแกนสำหรับงานขายขนมของเราได้ไหม"
+  }
+ ],
+ "b1-work-248": [
+  {
+   "en": "Someone put a leaflet about yoga classes in my mailbox.",
+   "th": "มีคนใส่ใบปลิวคลาสโยคะไว้ในตู้จดหมายของฉัน"
+  },
+  {
+   "en": "Did you read the leaflet from the pharmacy?",
+   "th": "คุณอ่านแผ่นพับจากร้านขายยาหรือยัง"
+  }
+ ],
+ "b1-work-249": [
+  {
+   "en": "The singer doesn't like publicity about her private life.",
+   "th": "นักร้องคนนั้นไม่ชอบการเป็นข่าวเรื่องชีวิตส่วนตัว"
+  },
+  {
+   "en": "We need more publicity for the school fair.",
+   "th": "เราต้องการการประชาสัมพันธ์งานโรงเรียนให้มากกว่านี้"
+  }
+ ],
+ "b1-work-250": [
+  {
+   "en": "The helpdesk couldn't fix my laptop.",
+   "th": "ฝ่ายช่วยเหลือซ่อมแล็ปท็อปของฉันไม่ได้"
+  },
+  {
+   "en": "Is there a helpdesk at the train station?",
+   "th": "ที่สถานีรถไฟมีเฮลป์เดสก์ไหม"
+  }
+ ],
+ "b1-work-251": [
+  {
+   "en": "The courier left the package with my neighbor.",
+   "th": "พนักงานส่งของฝากพัสดุไว้กับเพื่อนบ้านของฉัน"
+  },
+  {
+   "en": "Is it cheaper to send it by post or by courier?",
+   "th": "ส่งทางไปรษณีย์หรือบริการรับส่งด่วนถูกกว่ากัน"
+  }
+ ],
+ "b1-work-252": [
+  {
+   "en": "My daughter loves buying cute stationery.",
+   "th": "ลูกสาวของฉันชอบซื้อเครื่องเขียนน่ารักๆ"
+  },
+  {
+   "en": "Where's the stationery shop near the school?",
+   "th": "ร้านเครื่องเขียนใกล้โรงเรียนอยู่ที่ไหน"
+  }
+ ],
+ "b1-work-253": [
+  {
+   "en": "I've talked to her online, but never in person.",
+   "th": "ฉันคุยกับเธอทางออนไลน์ แต่ไม่เคยเจอตัวจริงเลย"
+  },
+  {
+   "en": "Do I have to pay the bill in person?",
+   "th": "ฉันต้องไปจ่ายบิลด้วยตัวเองไหม"
+  }
+ ],
+ "b1-work-254": [
+  {
+   "en": "I'm not good at networking at big parties.",
+   "th": "ฉันไม่เก่งเรื่องการสร้างเครือข่ายในงานปาร์ตี้ใหญ่ๆ"
+  },
+  {
+   "en": "Networking helped my brother start his business.",
+   "th": "การสร้างเครือข่ายช่วยให้พี่ชายของฉันเริ่มธุรกิจได้"
+  }
+ ],
+ "b1-work-255": [
+  {
+   "en": "The taxi driver made small talk about the weather.",
+   "th": "คนขับแท็กซี่ชวนคุยเรื่องอากาศ"
+  },
+  {
+   "en": "Let's skip the small talk and talk about the problem.",
+   "th": "ข้ามการคุยเล่นไปแล้วคุยเรื่องปัญหากันเถอะ"
+  }
+ ],
+ "b1-work-256": [
+  {
+   "en": "Did you enjoy the team building trip last month?",
+   "th": "คุณสนุกกับทริปสร้างทีมเมื่อเดือนที่แล้วไหม"
+  },
+  {
+   "en": "Our team building day included cooking together.",
+   "th": "วันกิจกรรมสร้างทีมของเรามีการทำอาหารด้วยกัน"
+  }
+ ],
+ "b1-work-257": [
+  {
+   "en": "My library books are overdue again.",
+   "th": "หนังสือห้องสมุดของฉันเลยกำหนดคืนอีกแล้ว"
+  },
+  {
+   "en": "Is the electricity bill overdue?",
+   "th": "ค่าไฟค้างชำระหรือเปล่า"
+  }
+ ],
+ "b1-work-258": [
+  {
+   "en": "Tell Mom I'm running late for dinner.",
+   "th": "บอกแม่ว่าฉันจะไปกินข้าวเย็นช้ากว่ากำหนด"
+  },
+  {
+   "en": "The doctor is running late, so please wait here.",
+   "th": "หมอล่าช้ากว่ากำหนด กรุณารอที่นี่"
+  }
+ ],
+ "b1-work-259": [
+  {
+   "en": "Do you often stay late at the office?",
+   "th": "คุณอยู่ทำงานดึกที่ออฟฟิศบ่อยไหม"
+  },
+  {
+   "en": "I won't stay late tonight. It's my son's birthday.",
+   "th": "คืนนี้ฉันจะไม่อยู่ทำงานดึก วันนี้เป็นวันเกิดลูกชาย"
+  }
+ ],
+ "b1-work-260": [
+  {
+   "en": "Moving house is really stressful.",
+   "th": "การย้ายบ้านเครียดมาก"
+  },
+  {
+   "en": "Was your driving test stressful?",
+   "th": "การสอบใบขับขี่ของคุณเครียดไหม"
+  }
+ ],
+ "b1-work-261": [
+  {
+   "en": "Teachers here are underpaid and overworked.",
+   "th": "ครูที่นี่ได้ค่าจ้างน้อยและทำงานหนักเกินไป"
+  },
+  {
+   "en": "You look overworked. Take a few days off.",
+   "th": "คุณดูทำงานหนักเกินไป ลาพักสักสองสามวันเถอะ"
+  }
+ ],
+ "b1-work-262": [
+  {
+   "en": "Moving closer to work improved my work-life balance.",
+   "th": "การย้ายมาอยู่ใกล้ที่ทำงานทำให้สมดุลชีวิตกับการทำงานของฉันดีขึ้น"
+  },
+  {
+   "en": "Does your new job have a good work-life balance?",
+   "th": "งานใหม่ของคุณมีสมดุลชีวิตกับการทำงานที่ดีไหม"
+  }
+ ],
+ "b1-work-263": [
+  {
+   "en": "The kids had a fire drill at school today.",
+   "th": "วันนี้เด็กๆ ซ้อมหนีไฟที่โรงเรียน"
+  },
+  {
+   "en": "Is the alarm a real fire or just a fire drill?",
+   "th": "เสียงเตือนนั่นเป็นไฟไหม้จริงหรือแค่การซ้อมหนีไฟ"
+  }
+ ],
+ "b1-work-264": [
+  {
+   "en": "Did the mechanic inspect the brakes?",
+   "th": "ช่างตรวจสอบเบรกแล้วหรือยัง"
+  },
+  {
+   "en": "Officials inspected the building after the earthquake.",
+   "th": "เจ้าหน้าที่ตรวจสอบอาคารหลังเกิดแผ่นดินไหว"
+  }
+ ],
+ "b1-work-265": [
+  {
+   "en": "Who will supervise the kids at the pool?",
+   "th": "ใครจะควบคุมดูแลเด็กๆ ที่สระว่ายน้ำ"
+  },
+  {
+   "en": "A teacher supervised the students during the exam.",
+   "th": "ครูคนหนึ่งควบคุมดูแลนักเรียนระหว่างสอบ"
+  }
+ ],
+ "b1-work-266": [
+  {
+   "en": "I report to the store manager every evening.",
+   "th": "ฉันรายงานต่อผู้จัดการร้านทุกเย็น"
+  },
+  {
+   "en": "The nurses report to the head nurse.",
+   "th": "พยาบาลขึ้นตรงต่อหัวหน้าพยาบาล"
+  }
+ ],
+ "b1-work-267": [
+  {
+   "en": "The teacher signed off on our field trip plan.",
+   "th": "ครูเซ็นอนุมัติแผนทัศนศึกษาของเรา"
+  },
+  {
+   "en": "We can't pay until the boss signs off.",
+   "th": "เราจ่ายเงินไม่ได้จนกว่าเจ้านายจะอนุมัติ"
+  }
+ ],
+ "b1-work-268": [
+  {
+   "en": "My main concern is my father's health.",
+   "th": "ความกังวลหลักของฉันคือสุขภาพของพ่อ"
+  },
+  {
+   "en": "Is there any concern about the baby's weight?",
+   "th": "มีความกังวลอะไรเกี่ยวกับน้ำหนักของลูกไหม"
+  }
+ ],
+ "b1-work-269": [
+  {
+   "en": "According to my mom, I was a quiet baby.",
+   "th": "ตามที่แม่บอก ฉันเป็นเด็กเงียบตอนเป็นทารก"
+  },
+  {
+   "en": "According to the weather app, it will rain tonight.",
+   "th": "ตามแอปพยากรณ์อากาศ คืนนี้ฝนจะตก"
+  }
+ ],
+ "b1-work-270": [
+  {
+   "en": "School is closed today due to the flood.",
+   "th": "โรงเรียนปิดวันนี้เนื่องจากน้ำท่วม"
+  },
+  {
+   "en": "Was the delay due to the traffic?",
+   "th": "ความล่าช้าเป็นเพราะรถติดหรือเปล่า"
+  }
+ ],
+ "b1-001": [
+  {
+   "en": "What's the deadline for paying the rent?",
+   "th": "กำหนดจ่ายค่าเช่าคือวันไหน"
+  },
+  {
+   "en": "I always finish my homework right before the deadline.",
+   "th": "ฉันทำการบ้านเสร็จก่อนเส้นตายทุกครั้ง"
+  }
+ ],
+ "b1-002": [
+  {
+   "en": "Should we postpone the picnic because of the rain?",
+   "th": "เราควรเลื่อนปิกนิกออกไปเพราะฝนตกไหม"
+  },
+  {
+   "en": "They postponed the wedding until next spring.",
+   "th": "พวกเขาเลื่อนงานแต่งออกไปเป็นฤดูใบไม้ผลิหน้า"
+  }
+ ],
+ "b1-003": [
+  {
+   "en": "What's on the agenda for today's class?",
+   "th": "วาระของชั้นเรียนวันนี้มีอะไรบ้าง"
+  },
+  {
+   "en": "The agenda didn't include time for questions.",
+   "th": "วาระการประชุมไม่ได้รวมเวลาสำหรับถามคำถาม"
+  }
+ ],
+ "b1-005": [
+  {
+   "en": "Can you forward me the photos from the party?",
+   "th": "คุณช่วยส่งต่อรูปจากงานปาร์ตี้มาให้ฉันได้ไหม"
+  },
+  {
+   "en": "I forwarded the invitation to all my cousins.",
+   "th": "ฉันส่งต่อบัตรเชิญให้ลูกพี่ลูกน้องทุกคน"
+  }
+ ],
+ "b1-007": [
+  {
+   "en": "My supervisor gave me Friday off.",
+   "th": "หัวหน้างานให้ฉันหยุดวันศุกร์"
+  },
+  {
+   "en": "Talk to your supervisor if you feel sick.",
+   "th": "คุยกับหัวหน้างานของคุณถ้ารู้สึกไม่สบาย"
+  }
+ ],
+ "b1-008": [
+  {
+   "en": "Congratulations on your promotion, you really deserve it!",
+   "th": "ยินดีด้วยกับการเลื่อนตำแหน่ง คุณสมควรได้รับจริงๆ"
+  },
+  {
+   "en": "Did your sister get the promotion she wanted?",
+   "th": "พี่สาวของคุณได้เลื่อนตำแหน่งอย่างที่ต้องการไหม"
+  }
+ ],
+ "b1-009": [
+  {
+   "en": "Why did your teacher resign so suddenly?",
+   "th": "ทำไมครูของคุณถึงลาออกกะทันหันแบบนั้น"
+  },
+  {
+   "en": "She won't resign until she finds another job.",
+   "th": "เธอจะไม่ลาออกจนกว่าจะหางานใหม่ได้"
+  }
+ ],
+ "b1-010": [
+  {
+   "en": "Did you apply for a passport yet?",
+   "th": "คุณยื่นขอหนังสือเดินทางแล้วหรือยัง"
+  },
+  {
+   "en": "My son is applying for a scholarship abroad.",
+   "th": "ลูกชายของฉันกำลังสมัครทุนเรียนต่อต่างประเทศ"
+  }
+ ],
+ "b1-011": [
+  {
+   "en": "Which candidate did you vote for?",
+   "th": "คุณลงคะแนนให้ผู้สมัครคนไหน"
+  },
+  {
+   "en": "Each candidate gave a short speech to the students.",
+   "th": "ผู้สมัครแต่ละคนกล่าวสุนทรพจน์สั้นๆ ต่อหน้านักเรียน"
+  }
+ ],
+ "b1-012": [
+  {
+   "en": "Taking care of a pet is a big responsibility.",
+   "th": "การดูแลสัตว์เลี้ยงเป็นความรับผิดชอบที่ใหญ่มาก"
+  },
+  {
+   "en": "Washing the dishes is my brother's responsibility.",
+   "th": "การล้างจานเป็นหน้าที่ของพี่ชายฉัน"
+  }
+ ],
+ "b1-013": [
+  {
+   "en": "Cleaning the bathroom is my least favorite task.",
+   "th": "การทำความสะอาดห้องน้ำเป็นงานที่ฉันชอบน้อยที่สุด"
+  },
+  {
+   "en": "Was the task too difficult for the children?",
+   "th": "งานนี้ยากเกินไปสำหรับเด็กๆ หรือเปล่า"
+  }
+ ],
+ "b1-016": [
+  {
+   "en": "Can we negotiate the rent with the landlord?",
+   "th": "เราต่อรองค่าเช่ากับเจ้าของบ้านได้ไหม"
+  },
+  {
+   "en": "My dad always negotiates when he buys a car.",
+   "th": "พ่อของฉันต่อรองราคาทุกครั้งที่ซื้อรถ"
+  }
+ ],
+ "b1-017": [
+  {
+   "en": "Our proposal for a new playground was rejected.",
+   "th": "ข้อเสนอเรื่องสนามเด็กเล่นใหม่ของเราถูกปฏิเสธ"
+  },
+  {
+   "en": "Did you read my proposal for the family trip?",
+   "th": "คุณอ่านข้อเสนอเรื่องทริปครอบครัวของฉันหรือยัง"
+  }
+ ],
+ "b1-018": [
+  {
+   "en": "What's your budget for the wedding?",
+   "th": "งบประมาณสำหรับงานแต่งของคุณเท่าไหร่"
+  },
+  {
+   "en": "We need to stay within our budget this month.",
+   "th": "เดือนนี้เราต้องใช้จ่ายไม่เกินงบประมาณ"
+  }
+ ],
+ "b1-019": [
+  {
+   "en": "My teacher gave me useful feedback on my essay.",
+   "th": "ครูให้คำติชมที่มีประโยชน์กับเรียงความของฉัน"
+  },
+  {
+   "en": "Do you have any feedback on the new menu?",
+   "th": "คุณมีความคิดเห็นเกี่ยวกับเมนูใหม่ไหม"
+  }
+ ],
+ "b1-020": [
+  {
+   "en": "Can you help me set up my new TV?",
+   "th": "คุณช่วยฉันติดตั้งทีวีเครื่องใหม่ได้ไหม"
+  },
+  {
+   "en": "We set up a small party for Grandma's birthday.",
+   "th": "เราจัดงานเลี้ยงเล็กๆ ในวันเกิดคุณยาย"
+  }
+ ],
+ "b1-021": [
+  {
+   "en": "The doctor will follow up with you next month.",
+   "th": "หมอจะติดตามอาการของคุณเดือนหน้า"
+  },
+  {
+   "en": "Did you follow up on the missing package?",
+   "th": "คุณตามเรื่องพัสดุที่หายไปหรือยัง"
+  }
+ ],
+ "b1-022": [
+  {
+   "en": "How do you deal with a crying baby at night?",
+   "th": "คุณรับมือกับลูกที่ร้องไห้ตอนกลางคืนอย่างไร"
+  },
+  {
+   "en": "I'll deal with the broken door tomorrow.",
+   "th": "พรุ่งนี้ฉันจะจัดการเรื่องประตูที่พัง"
+  }
+ ],
+ "b1-023": [
+  {
+   "en": "Who's in charge of the music for the party?",
+   "th": "ใครรับผิดชอบเรื่องเพลงในงานปาร์ตี้"
+  },
+  {
+   "en": "My older sister was in charge of us when Mom worked.",
+   "th": "พี่สาวคนโตดูแลพวกเราตอนแม่ไปทำงาน"
+  }
+ ],
+ "b1-024": [
+  {
+   "en": "This washing machine is more efficient than our old one.",
+   "th": "เครื่องซักผ้าเครื่องนี้มีประสิทธิภาพมากกว่าเครื่องเก่าของเรา"
+  },
+  {
+   "en": "Is the subway the most efficient way to get downtown?",
+   "th": "รถไฟใต้ดินเป็นวิธีที่มีประสิทธิภาพที่สุดในการเข้าเมืองไหม"
+  }
+ ],
+ "b1-025": [
+  {
+   "en": "Is your driving instructor experienced?",
+   "th": "ครูสอนขับรถของคุณมีประสบการณ์ไหม"
+  },
+  {
+   "en": "I'm not experienced enough to cook for fifty people.",
+   "th": "ฉันมีประสบการณ์ไม่พอที่จะทำอาหารให้คนห้าสิบคน"
+  }
+ ],
+ "b1-026": [
+  {
+   "en": "She left school without any qualifications.",
+   "th": "เธอออกจากโรงเรียนโดยไม่มีคุณวุฒิใดๆ"
+  },
+  {
+   "en": "Do you need a qualification to teach yoga?",
+   "th": "ต้องมีคุณวุฒิถึงจะสอนโยคะได้ไหม"
+  }
+ ],
+ "b1-027": [
+  {
+   "en": "Is this old car still reliable?",
+   "th": "รถเก่าคันนี้ยังเชื่อถือได้อยู่ไหม"
+  },
+  {
+   "en": "My neighbor is reliable, so I gave her my keys.",
+   "th": "เพื่อนบ้านของฉันไว้ใจได้ ฉันเลยให้กุญแจเธอไว้"
+  }
+ ],
+ "b1-028": [
+  {
+   "en": "Did you submit your tax form on time?",
+   "th": "คุณยื่นแบบฟอร์มภาษีทันเวลาไหม"
+  },
+  {
+   "en": "Students must submit their homework online.",
+   "th": "นักเรียนต้องส่งการบ้านทางออนไลน์"
+  }
+ ],
+ "b1-029": [
+  {
+   "en": "My parents don't approve of my boyfriend.",
+   "th": "พ่อแม่ไม่เห็นชอบแฟนของฉัน"
+  },
+  {
+   "en": "Has the bank approved your credit card yet?",
+   "th": "ธนาคารอนุมัติบัตรเครดิตของคุณแล้วหรือยัง"
+  }
+ ],
+ "b1-030": [
+  {
+   "en": "What are the requirements for a student visa?",
+   "th": "ข้อกำหนดในการขอวีซ่านักเรียนมีอะไรบ้าง"
+  },
+  {
+   "en": "Wearing a helmet is a legal requirement here.",
+   "th": "การสวมหมวกกันน็อกเป็นข้อกำหนดตามกฎหมายที่นี่"
+  }
+ ],
+ "b1-031": [
+  {
+   "en": "Is there an issue with your phone?",
+   "th": "โทรศัพท์ของคุณมีปัญหาอะไรหรือเปล่า"
+  },
+  {
+   "en": "Money is a big issue for young families.",
+   "th": "เงินเป็นปัญหาใหญ่ของครอบครัวที่เพิ่งเริ่มต้น"
+  }
+ ],
+ "b1-032": [
+  {
+   "en": "My son is making good progress in math.",
+   "th": "ลูกชายของฉันมีความคืบหน้าดีในวิชาคณิตศาสตร์"
+  },
+  {
+   "en": "There's been no progress on the new bridge.",
+   "th": "สะพานใหม่ไม่มีความคืบหน้าเลย"
+  }
+ ],
+ "b1-033": [
+  {
+   "en": "Can you give me a summary of the movie?",
+   "th": "คุณช่วยเล่าสรุปหนังเรื่องนี้ให้ฉันฟังได้ไหม"
+  },
+  {
+   "en": "I read the summary but not the whole book.",
+   "th": "ฉันอ่านบทสรุปแต่ไม่ได้อ่านหนังสือทั้งเล่ม"
+  }
+ ],
+ "b1-034": [
+  {
+   "en": "I don't want to do overtime this weekend.",
+   "th": "ฉันไม่อยากทำโอทีสุดสัปดาห์นี้"
+  },
+  {
+   "en": "He earns extra money by doing overtime.",
+   "th": "เขาหาเงินเพิ่มด้วยการทำงานล่วงเวลา"
+  }
+ ],
+ "b1-036": [
+  {
+   "en": "Is your employer happy with your work?",
+   "th": "นายจ้างพอใจกับงานของคุณไหม"
+  },
+  {
+   "en": "The hospital is the biggest employer in our town.",
+   "th": "โรงพยาบาลเป็นนายจ้างรายใหญ่ที่สุดในเมืองเรา"
+  }
+ ],
+ "b1-037": [
+  {
+   "en": "The football club recruits young players every year.",
+   "th": "สโมสรฟุตบอลรับสมัครนักเตะรุ่นเยาว์ทุกปี"
+  },
+  {
+   "en": "Is the restaurant recruiting any waiters?",
+   "th": "ร้านอาหารกำลังรับสมัครพนักงานเสิร์ฟอยู่ไหม"
+  }
+ ],
+ "b1-038": [
+  {
+   "en": "I'm really looking forward to the holidays.",
+   "th": "ฉันตั้งตารอวันหยุดมาก"
+  },
+  {
+   "en": "Are you looking forward to your new job?",
+   "th": "คุณตั้งตารองานใหม่ของคุณไหม"
+  }
+ ],
+ "b1-039": [
+  {
+   "en": "Thank you on behalf of the whole family.",
+   "th": "ขอบคุณในนามของครอบครัวทั้งหมด"
+  },
+  {
+   "en": "Can I sign for the package on behalf of my neighbor?",
+   "th": "ฉันเซ็นรับพัสดุแทนเพื่อนบ้านได้ไหม"
+  }
+ ],
+ "b1-040": [
+  {
+   "en": "The builder sent us an invoice for the new roof.",
+   "th": "ช่างก่อสร้างส่งใบแจ้งหนี้ค่าหลังคาใหม่มาให้เรา"
+  },
+  {
+   "en": "Did you pay the invoice from the dentist?",
+   "th": "คุณจ่ายใบแจ้งหนี้ของหมอฟันแล้วหรือยัง"
+  }
+ ],
+ "b1-041": [
+  {
+   "en": "Is there any free time in the itinerary?",
+   "th": "ในกำหนดการเดินทางมีเวลาว่างไหม"
+  },
+  {
+   "en": "I printed the itinerary for my parents.",
+   "th": "ฉันพิมพ์กำหนดการเดินทางให้พ่อแม่"
+  }
+ ],
+ "b1-042": [
+  {
+   "en": "The shop won't give refunds on sale items.",
+   "th": "ร้านไม่คืนเงินสำหรับสินค้าลดราคา"
+  },
+  {
+   "en": "How long will the refund take?",
+   "th": "การคืนเงินจะใช้เวลานานเท่าไหร่"
+  }
+ ],
+ "b1-043": [
+  {
+   "en": "Does the university provide accommodation for students?",
+   "th": "มหาวิทยาลัยจัดที่พักให้นักศึกษาไหม"
+  },
+  {
+   "en": "We found accommodation with a family near the school.",
+   "th": "เราหาที่พักกับครอบครัวหนึ่งใกล้โรงเรียนได้"
+  }
+ ],
+ "b1-045": [
+  {
+   "en": "What's your next destination after Paris?",
+   "th": "จุดหมายปลายทางถัดไปของคุณหลังปารีสคือที่ไหน"
+  },
+  {
+   "en": "Please tell the driver your destination.",
+   "th": "กรุณาบอกจุดหมายปลายทางของคุณกับคนขับ"
+  }
+ ],
+ "b1-049": [
+  {
+   "en": "Is the exchange rate good at the airport?",
+   "th": "อัตราแลกเปลี่ยนที่สนามบินดีไหม"
+  },
+  {
+   "en": "The exchange rate changed a lot this week.",
+   "th": "อัตราแลกเปลี่ยนเปลี่ยนไปมากในสัปดาห์นี้"
+  }
+ ],
+ "b1-053": [
+  {
+   "en": "Did you get an email about the cancellation?",
+   "th": "คุณได้รับอีเมลเรื่องการยกเลิกไหม"
+  },
+  {
+   "en": "The cancellation of the concert upset many fans.",
+   "th": "การยกเลิกคอนเสิร์ตทำให้แฟนๆ หลายคนผิดหวัง"
+  }
+ ],
+ "b1-054": [
+  {
+   "en": "Will I have time to eat before my connection?",
+   "th": "ฉันจะมีเวลากินข้าวก่อนต่อเครื่องไหม"
+  },
+  {
+   "en": "My connection to Bangkok was delayed by two hours.",
+   "th": "เที่ยวต่อไปกรุงเทพฯ ของฉันล่าช้าสองชั่วโมง"
+  }
+ ],
+ "b1-055": [
+  {
+   "en": "Families with children may board first.",
+   "th": "ครอบครัวที่มีเด็กขึ้นเครื่องก่อนได้"
+  },
+  {
+   "en": "What time do we board the ferry?",
+   "th": "เราขึ้นเรือข้ามฟากกี่โมง"
+  }
+ ],
+ "b1-056": [
+  {
+   "en": "The bride walked down the aisle slowly.",
+   "th": "เจ้าสาวเดินไปตามทางเดินอย่างช้าๆ"
+  },
+  {
+   "en": "Don't leave your bag in the aisle.",
+   "th": "อย่าวางกระเป๋าไว้ที่ทางเดิน"
+  }
+ ],
+ "b1-057": [
+  {
+   "en": "Let's meet at baggage claim after the flight.",
+   "th": "เจอกันที่จุดรับกระเป๋าหลังลงเครื่องนะ"
+  },
+  {
+   "en": "My suitcase never came out at baggage claim.",
+   "th": "กระเป๋าเดินทางของฉันไม่ออกมาที่จุดรับกระเป๋าเลย"
+  }
+ ],
+ "b1-058": [
+  {
+   "en": "Is the ferry overbooked again?",
+   "th": "เรือข้ามฟากจองเกินจำนวนอีกแล้วเหรอ"
+  },
+  {
+   "en": "The restaurant was overbooked, so we waited for a table.",
+   "th": "ร้านอาหารรับจองเกินจำนวน เราเลยต้องรอโต๊ะ"
+  }
+ ],
+ "b1-059": [
+  {
+   "en": "How long does your jet lag usually last?",
+   "th": "อาการเจ็ตแล็กของคุณปกติอยู่นานแค่ไหน"
+  },
+  {
+   "en": "I fell asleep at dinner because of jet lag.",
+   "th": "ฉันหลับระหว่างมื้อเย็นเพราะอาการเจ็ตแล็ก"
+  }
+ ],
+ "b1-060": [
+  {
+   "en": "Is the guided tour available in Thai?",
+   "th": "ทัวร์ที่มีไกด์นำมีภาษาไทยไหม"
+  },
+  {
+   "en": "We didn't take the guided tour because it was expensive.",
+   "th": "เราไม่ได้ไปทัวร์ที่มีไกด์นำเพราะแพง"
+  }
+ ],
+ "b1-061": [
+  {
+   "en": "I buy vegetables from the local market.",
+   "th": "ฉันซื้อผักจากตลาดท้องถิ่น"
+  },
+  {
+   "en": "The local school needs more teachers.",
+   "th": "โรงเรียนในท้องถิ่นต้องการครูเพิ่ม"
+  }
+ ],
+ "b1-062": [
+  {
+   "en": "The scenery from the train window was beautiful.",
+   "th": "ทิวทัศน์จากหน้าต่างรถไฟสวยงามมาก"
+  },
+  {
+   "en": "I need a change of scenery after this stressful month.",
+   "th": "ฉันต้องการเปลี่ยนบรรยากาศหลังเดือนที่เครียดนี้"
+  }
+ ],
+ "b1-063": [
+  {
+   "en": "Turn left at the big shopping mall. It's a good landmark.",
+   "th": "เลี้ยวซ้ายที่ห้างใหญ่ เป็นจุดสังเกตที่ดี"
+  },
+  {
+   "en": "Which landmark do you want to visit first?",
+   "th": "คุณอยากไปสถานที่สำคัญแห่งไหนก่อน"
+  }
+ ],
+ "b1-064": [
+  {
+   "en": "Do children pay a lower fare on the bus?",
+   "th": "เด็กจ่ายค่าโดยสารรถเมล์ถูกกว่าไหม"
+  },
+  {
+   "en": "The train fare went up again this year.",
+   "th": "ค่าโดยสารรถไฟขึ้นอีกแล้วปีนี้"
+  }
+ ],
+ "b1-066": [
+  {
+   "en": "A one-way ticket costs almost as much as a return.",
+   "th": "ตั๋วเที่ยวเดียวแพงเกือบเท่าตั๋วไปกลับ"
+  },
+  {
+   "en": "Be careful, you're driving the wrong way on a one-way street.",
+   "th": "ระวัง คุณขับสวนทางบนถนนทางเดียว"
+  }
+ ],
+ "b1-067": [
+  {
+   "en": "Is the round trip cheaper if I book online?",
+   "th": "ถ้าจองออนไลน์ ตั๋วไป-กลับจะถูกกว่าไหม"
+  },
+  {
+   "en": "The round trip to my parents' house takes all day.",
+   "th": "การเดินทางไป-กลับบ้านพ่อแม่ใช้เวลาทั้งวัน"
+  }
+ ],
+ "b1-068": [
+  {
+   "en": "There's a vacancy for a cook at the restaurant.",
+   "th": "ร้านอาหารมีตำแหน่งว่างสำหรับพ่อครัว"
+  },
+  {
+   "en": "All the hotels had no vacancy during the festival.",
+   "th": "โรงแรมทุกแห่งไม่มีห้องว่างช่วงเทศกาล"
+  }
+ ],
+ "b1-069": [
+  {
+   "en": "The neighbors made a complaint about our dog.",
+   "th": "เพื่อนบ้านร้องเรียนเรื่องหมาของเรา"
+  },
+  {
+   "en": "Where can I make a complaint about the bus driver?",
+   "th": "ฉันจะร้องเรียนเรื่องคนขับรถเมล์ได้ที่ไหน"
+  }
+ ],
+ "b1-070": [
+  {
+   "en": "Someone took my umbrella to the lost and found.",
+   "th": "มีคนนำร่มของฉันไปส่งที่แผนกรับแจ้งของหาย"
+  },
+  {
+   "en": "Check the lost and found at the school office.",
+   "th": "ไปดูที่แผนกรับแจ้งของหายที่ห้องธุรการโรงเรียน"
+  }
+ ],
+ "b1-071": [
+  {
+   "en": "Does your travel insurance cover lost luggage?",
+   "th": "ประกันการเดินทางของคุณคุ้มครองกระเป๋าหายไหม"
+  },
+  {
+   "en": "I didn't buy travel insurance, and I regret it.",
+   "th": "ฉันไม่ได้ซื้อประกันการเดินทาง และฉันเสียใจ"
+  }
+ ],
+ "b1-072": [
+  {
+   "en": "The embassy is closed on public holidays.",
+   "th": "สถานทูตปิดในวันหยุดราชการ"
+  },
+  {
+   "en": "Where is the Thai embassy in this city?",
+   "th": "สถานทูตไทยในเมืองนี้อยู่ที่ไหน"
+  }
+ ],
+ "b1-074": [
+  {
+   "en": "Is the hostel safe for women traveling alone?",
+   "th": "โฮสเทลนี้ปลอดภัยสำหรับผู้หญิงที่เดินทางคนเดียวไหม"
+  },
+  {
+   "en": "I met lots of friendly people at the hostel.",
+   "th": "ฉันเจอคนที่เป็นมิตรมากมายที่โฮสเทล"
+  }
+ ],
+ "b1-075": [
+  {
+   "en": "Can I put my laptop in my carry-on?",
+   "th": "ฉันใส่แล็ปท็อปในกระเป๋าถือขึ้นเครื่องได้ไหม"
+  },
+  {
+   "en": "I packed a change of clothes in my carry-on.",
+   "th": "ฉันใส่เสื้อผ้าชุดเปลี่ยนไว้ในกระเป๋าถือขึ้นเครื่อง"
+  }
+ ],
+ "b1-077": [
+  {
+   "en": "Call me if you get lost on the way.",
+   "th": "โทรหาฉันถ้าคุณหลงทางระหว่างทาง"
+  },
+  {
+   "en": "My grandfather got lost in the new shopping mall.",
+   "th": "คุณตาของฉันหลงทางในห้างใหม่"
+  }
+ ],
+ "b1-078": [
+  {
+   "en": "The kids love to explore the forest behind our house.",
+   "th": "เด็กๆ ชอบสำรวจป่าหลังบ้านเรา"
+  },
+  {
+   "en": "Did you have time to explore the city after work?",
+   "th": "คุณมีเวลาเที่ยวชมเมืองหลังเลิกงานไหม"
+  }
+ ],
+ "b1-080": [
+  {
+   "en": "Which terminal does your flight leave from?",
+   "th": "เที่ยวบินของคุณออกจากอาคารผู้โดยสารไหน"
+  },
+  {
+   "en": "I'll pick you up outside Terminal 2.",
+   "th": "ฉันจะไปรับคุณที่หน้าอาคารผู้โดยสารสอง"
+  }
+ ],
+ "b1-081": [
+  {
+   "en": "The car ran out of gas on the way home.",
+   "th": "รถน้ำมันหมดระหว่างทางกลับบ้าน"
+  },
+  {
+   "en": "Did the shop run out of bread again?",
+   "th": "ร้านขนมปังหมดอีกแล้วเหรอ"
+  }
+ ],
+ "b1-083": [
+  {
+   "en": "Can I get this prescription filled here?",
+   "th": "ฉันซื้อยาตามใบสั่งยานี้ที่นี่ได้ไหม"
+  },
+  {
+   "en": "I lost the prescription the doctor gave me.",
+   "th": "ฉันทำใบสั่งยาที่หมอให้มาหาย"
+  }
+ ],
+ "b1-084": [
+  {
+   "en": "What symptoms does your daughter have?",
+   "th": "ลูกสาวของคุณมีอาการอะไรบ้าง"
+  },
+  {
+   "en": "My symptoms got worse during the night.",
+   "th": "อาการของฉันแย่ลงในตอนกลางคืน"
+  }
+ ],
+ "b1-085": [
+  {
+   "en": "Did your dog recover after the surgery?",
+   "th": "หมาของคุณฟื้นตัวหลังผ่าตัดไหม"
+  },
+  {
+   "en": "You'll recover faster if you rest.",
+   "th": "คุณจะหายป่วยเร็วขึ้นถ้าพักผ่อน"
+  }
+ ],
+ "b1-086": [
+  {
+   "en": "Can you afford to go on holiday this year?",
+   "th": "ปีนี้คุณมีเงินพอไปเที่ยวไหม"
+  },
+  {
+   "en": "My parents couldn't afford piano lessons for me.",
+   "th": "พ่อแม่ของฉันจ่ายค่าเรียนเปียโนให้ฉันไม่ไหว"
+  }
+ ],
+ "b1-087": [
+  {
+   "en": "We spent all our savings on the wedding.",
+   "th": "เราใช้เงินเก็บทั้งหมดไปกับงานแต่ง"
+  },
+  {
+   "en": "How much savings do you have for emergencies?",
+   "th": "คุณมีเงินออมไว้ใช้ยามฉุกเฉินเท่าไหร่"
+  }
+ ],
+ "b1-088": [
+  {
+   "en": "The sofa was a bargain at the secondhand shop.",
+   "th": "โซฟาตัวนั้นเป็นของถูกที่ร้านขายของมือสอง"
+  },
+  {
+   "en": "Is this really a bargain, or is it just cheap?",
+   "th": "นี่คุ้มราคาจริงๆ หรือแค่ราคาถูก"
+  }
+ ],
+ "b1-090": [
+  {
+   "en": "We finally paid off all our debt last year.",
+   "th": "ในที่สุดเราก็ใช้หนี้หมดเมื่อปีที่แล้ว"
+  },
+  {
+   "en": "How did he get into so much debt?",
+   "th": "เขาเป็นหนี้มากขนาดนั้นได้อย่างไร"
+  }
+ ],
+ "b1-091": [
+  {
+   "en": "How many people are in your household?",
+   "th": "ครัวเรือนของคุณมีกี่คน"
+  },
+  {
+   "en": "We share the household jobs equally.",
+   "th": "เราแบ่งงานในบ้านกันเท่าๆ กัน"
+  }
+ ],
+ "b1-092": [
+  {
+   "en": "Do your children get money for doing chores?",
+   "th": "ลูกๆ ของคุณได้เงินจากการทำงานบ้านไหม"
+  },
+  {
+   "en": "I hate doing chores on my day off.",
+   "th": "ฉันเกลียดการทำงานบ้านในวันหยุด"
+  }
+ ],
+ "b1-094": [
+  {
+   "en": "Let's tidy up the kitchen before Mom gets home.",
+   "th": "เก็บกวาดครัวก่อนแม่กลับบ้านกันเถอะ"
+  },
+  {
+   "en": "Who tidied up my desk? I can't find anything.",
+   "th": "ใครจัดโต๊ะของฉัน ฉันหาอะไรไม่เจอเลย"
+  }
+ ],
+ "b1-097": [
+  {
+   "en": "Can I take the leftovers home?",
+   "th": "ฉันเอาอาหารที่เหลือกลับบ้านได้ไหม"
+  },
+  {
+   "en": "We don't eat leftovers more than two days old.",
+   "th": "เราไม่กินอาหารที่เหลือค้างเกินสองวัน"
+  }
+ ],
+ "b1-098": [
+  {
+   "en": "How do you get along with your new boss?",
+   "th": "คุณเข้ากับเจ้านายคนใหม่ได้ดีไหม"
+  },
+  {
+   "en": "Our cat doesn't get along with the neighbor's dog.",
+   "th": "แมวของเราเข้ากับหมาของเพื่อนบ้านไม่ได้"
+  }
+ ],
+ "b1-099": [
+  {
+   "en": "The argument started over a parking space.",
+   "th": "การทะเลาะเริ่มจากเรื่องที่จอดรถ"
+  },
+  {
+   "en": "I don't want to have an argument with you.",
+   "th": "ฉันไม่อยากโต้เถียงกับคุณ"
+  }
+ ],
+ "b1-100": [
+  {
+   "en": "Why should I apologize? I didn't do anything wrong.",
+   "th": "ทำไมฉันต้องขอโทษ ฉันไม่ได้ทำอะไรผิด"
+  },
+  {
+   "en": "The waiter apologized for the slow service.",
+   "th": "พนักงานเสิร์ฟขอโทษที่บริการช้า"
+  }
+ ],
+ "b1-101": [
+  {
+   "en": "How's your relationship with your new roommate?",
+   "th": "ความสัมพันธ์กับรูมเมตคนใหม่ของคุณเป็นอย่างไรบ้าง"
+  },
+  {
+   "en": "Their relationship ended after the move abroad.",
+   "th": "ความสัมพันธ์ของพวกเขาจบลงหลังย้ายไปต่างประเทศ"
+  }
+ ],
+ "b1-102": [
+  {
+   "en": "My dad took up fishing after he retired.",
+   "th": "พ่อของฉันเริ่มตกปลาหลังเกษียณ"
+  },
+  {
+   "en": "Why don't you take up a sport this year?",
+   "th": "ทำไมปีนี้คุณไม่เริ่มเล่นกีฬาสักอย่างล่ะ"
+  }
+ ],
+ "b1-103": [
+  {
+   "en": "Do you want to work out with me after work?",
+   "th": "คุณอยากไปออกกำลังกายกับฉันหลังเลิกงานไหม"
+  },
+  {
+   "en": "I didn't work out this week because I was sick.",
+   "th": "สัปดาห์นี้ฉันไม่ได้ออกกำลังกายเพราะป่วย"
+  }
+ ],
+ "b1-104": [
+  {
+   "en": "The doctor told my father to change his diet.",
+   "th": "หมอบอกให้พ่อของฉันเปลี่ยนอาหารการกิน"
+  },
+  {
+   "en": "Does your diet include enough protein?",
+   "th": "อาหารการกินของคุณมีโปรตีนเพียงพอไหม"
+  }
+ ],
+ "b1-105": [
+  {
+   "en": "She hurt her back, but the injury wasn't serious.",
+   "th": "เธอเจ็บหลัง แต่การบาดเจ็บไม่ร้ายแรง"
+  },
+  {
+   "en": "Nobody had any injuries in the car accident.",
+   "th": "ไม่มีใครได้รับบาดเจ็บในอุบัติเหตุรถชน"
+  }
+ ],
+ "b1-106": [
+  {
+   "en": "My arms are sore from carrying the boxes.",
+   "th": "แขนของฉันปวดระบมจากการยกกล่อง"
+  },
+  {
+   "en": "Is your tooth still sore?",
+   "th": "ฟันของคุณยังเจ็บอยู่ไหม"
+  }
+ ],
+ "b1-107": [
+  {
+   "en": "My daughter is allergic to cats.",
+   "th": "ลูกสาวของฉันแพ้แมว"
+  },
+  {
+   "en": "Are you allergic to peanuts?",
+   "th": "คุณแพ้ถั่วลิสงไหม"
+  }
+ ],
+ "b1-108": [
+  {
+   "en": "You look exhausted. Did you sleep last night?",
+   "th": "คุณดูเหนื่อยมาก เมื่อคืนได้นอนหรือเปล่า"
+  },
+  {
+   "en": "The players were exhausted after the long game.",
+   "th": "นักกีฬาหมดแรงหลังการแข่งขันที่ยาวนาน"
+  }
+ ],
+ "b1-109": [
+  {
+   "en": "Are you stressed about the job interview?",
+   "th": "คุณเครียดเรื่องสัมภาษณ์งานไหม"
+  },
+  {
+   "en": "My mom gets stressed when the house is messy.",
+   "th": "แม่ของฉันเครียดเวลาบ้านรก"
+  }
+ ],
+ "b1-110": [
+  {
+   "en": "Who looks after your kids when you're at work?",
+   "th": "ใครดูแลลูกๆ ของคุณตอนคุณไปทำงาน"
+  },
+  {
+   "en": "Please look after my plants while I'm away.",
+   "th": "ช่วยดูแลต้นไม้ของฉันตอนฉันไม่อยู่หน่อย"
+  }
+ ],
+ "b1-111": [
+  {
+   "en": "Did the bank give you the loan?",
+   "th": "ธนาคารให้เงินกู้คุณไหม"
+  },
+  {
+   "en": "I took out a student loan to pay for college.",
+   "th": "ฉันกู้เงินเพื่อการศึกษามาจ่ายค่าเรียนมหาวิทยาลัย"
+  }
+ ],
+ "b1-112": [
+  {
+   "en": "How long will it take to install the new windows?",
+   "th": "การติดตั้งหน้าต่างใหม่จะใช้เวลานานเท่าไหร่"
+  },
+  {
+   "en": "Don't install apps from websites you don't trust.",
+   "th": "อย่าติดตั้งแอปจากเว็บไซต์ที่คุณไม่ไว้ใจ"
+  }
+ ],
+ "b1-113": [
+  {
+   "en": "Do you know a good plumber near here?",
+   "th": "คุณรู้จักช่างประปาเก่งๆ แถวนี้ไหม"
+  },
+  {
+   "en": "The plumber didn't come until Monday.",
+   "th": "ช่างประปาไม่มาจนถึงวันจันทร์"
+  }
+ ],
+ "b1-114": [
+  {
+   "en": "The landlord fixed the air conditioner quickly.",
+   "th": "เจ้าของห้องเช่าซ่อมแอร์ให้อย่างรวดเร็ว"
+  },
+  {
+   "en": "Does your landlord allow pets?",
+   "th": "เจ้าของบ้านเช่าของคุณอนุญาตให้เลี้ยงสัตว์ไหม"
+  }
+ ],
+ "b1-115": [
+  {
+   "en": "How much is the deposit for this room?",
+   "th": "เงินมัดจำห้องนี้เท่าไหร่"
+  },
+  {
+   "en": "We put down a deposit on a new car.",
+   "th": "เราวางเงินมัดจำรถคันใหม่"
+  }
+ ],
+ "b1-116": [
+  {
+   "en": "Is the newspaper subscription worth the money?",
+   "th": "การสมัครสมาชิกหนังสือพิมพ์คุ้มค่าเงินไหม"
+  },
+  {
+   "en": "My subscription ends next month.",
+   "th": "การสมัครสมาชิกของฉันหมดอายุเดือนหน้า"
+  }
+ ],
+ "b1-117": [
+  {
+   "en": "How long does it take you to commute?",
+   "th": "คุณใช้เวลาเดินทางไปกลับที่ทำงานนานเท่าไหร่"
+  },
+  {
+   "en": "I used to commute by car, but now I cycle.",
+   "th": "ฉันเคยขับรถไปกลับที่ทำงาน แต่ตอนนี้ปั่นจักรยาน"
+  }
+ ]
+}

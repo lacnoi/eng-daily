@@ -1,0 +1,4962 @@
+{
+ "a2-006": [
+  {
+   "en": "Could you print this document for me, please?",
+   "th": "ช่วยพิมพ์เอกสารนี้ให้หน่อยได้ไหม"
+  },
+  {
+   "en": "I can't find the document you sent me yesterday.",
+   "th": "ฉันหาเอกสารที่คุณส่งมาเมื่อวานไม่เจอ"
+  }
+ ],
+ "a2-008": [
+  {
+   "en": "The hotel staff helped us carry our bags.",
+   "th": "พนักงานโรงแรมช่วยเราถือกระเป๋า"
+  },
+  {
+   "en": "Ask a member of staff if you need help.",
+   "th": "ถ้าต้องการความช่วยเหลือ ให้ถามพนักงานได้เลย"
+  }
+ ],
+ "a2-009": [
+  {
+   "en": "The shoe department is on the second floor.",
+   "th": "แผนกรองเท้าอยู่ที่ชั้นสอง"
+  },
+  {
+   "en": "Our department has a meeting every Monday.",
+   "th": "แผนกของเรามีประชุมทุกวันจันทร์"
+  }
+ ],
+ "a2-010": [
+  {
+   "en": "Did you get a copy of the contract?",
+   "th": "คุณได้สำเนาสัญญาแล้วหรือยัง"
+  },
+  {
+   "en": "They offered me a one-year contract.",
+   "th": "พวกเขาเสนอสัญญาหนึ่งปีให้ฉัน"
+  }
+ ],
+ "a2-011": [
+  {
+   "en": "She spends half her salary on rent.",
+   "th": "เธอใช้เงินเดือนครึ่งหนึ่งไปกับค่าเช่า"
+  },
+  {
+   "en": "I asked my boss for a higher salary.",
+   "th": "ฉันขอเงินเดือนเพิ่มจากหัวหน้า"
+  }
+ ],
+ "a2-012": [
+  {
+   "en": "The interview took about forty minutes.",
+   "th": "การสัมภาษณ์ใช้เวลาประมาณสี่สิบนาที"
+  },
+  {
+   "en": "I was very nervous before the interview.",
+   "th": "ฉันประหม่ามากก่อนการสัมภาษณ์"
+  }
+ ],
+ "a2-013": [
+  {
+   "en": "Living abroad was a great experience for me.",
+   "th": "การไปอยู่ต่างประเทศเป็นประสบการณ์ที่ดีมากสำหรับฉัน"
+  },
+  {
+   "en": "You don't need any experience for this job.",
+   "th": "งานนี้ไม่ต้องมีประสบการณ์ก็ได้"
+  }
+ ],
+ "a2-014": [
+  {
+   "en": "Cooking is a useful skill to have.",
+   "th": "การทำอาหารเป็นทักษะที่มีประโยชน์"
+  },
+  {
+   "en": "What skills did you learn at school?",
+   "th": "คุณได้เรียนรู้ทักษะอะไรบ้างที่โรงเรียน"
+  }
+ ],
+ "a2-015": [
+  {
+   "en": "Every employee gets ten days of holiday a year.",
+   "th": "พนักงานทุกคนได้วันหยุดปีละสิบวัน"
+  },
+  {
+   "en": "The new employee doesn't know where the printer is.",
+   "th": "พนักงานใหม่ไม่รู้ว่าเครื่องพิมพ์อยู่ตรงไหน"
+  }
+ ],
+ "a2-016": [
+  {
+   "en": "Students in Thailand usually wear a school uniform.",
+   "th": "นักเรียนในไทยมักใส่ชุดนักเรียน"
+  },
+  {
+   "en": "I forgot to wash my uniform last night.",
+   "th": "เมื่อคืนฉันลืมซักชุดยูนิฟอร์ม"
+  }
+ ],
+ "a2-017": [
+  {
+   "en": "She is looking for a part-time job on weekends.",
+   "th": "เธอกำลังหางานพาร์ทไทม์ช่วงสุดสัปดาห์"
+  },
+  {
+   "en": "Is this a full-time or part-time position?",
+   "th": "ตำแหน่งนี้เป็นงานประจำหรืองานพาร์ทไทม์"
+  }
+ ],
+ "a2-018": [
+  {
+   "en": "Can you take my shift on Saturday?",
+   "th": "คุณช่วยทำกะแทนฉันวันเสาร์ได้ไหม"
+  },
+  {
+   "en": "The late shift finishes at midnight.",
+   "th": "กะดึกเลิกตอนเที่ยงคืน"
+  }
+ ],
+ "a2-019": [
+  {
+   "en": "We need to discuss our holiday plans.",
+   "th": "เราต้องคุยเรื่องแผนวันหยุดกัน"
+  },
+  {
+   "en": "I don't want to discuss it on the phone.",
+   "th": "ฉันไม่อยากคุยเรื่องนี้ทางโทรศัพท์"
+  }
+ ],
+ "a2-020": [
+  {
+   "en": "Could you explain the way to the station again?",
+   "th": "ช่วยอธิบายทางไปสถานีอีกครั้งได้ไหม"
+  },
+  {
+   "en": "The teacher didn't explain the homework very well.",
+   "th": "ครูอธิบายการบ้านไม่ค่อยชัดเจน"
+  }
+ ],
+ "a2-021": [
+  {
+   "en": "We organized a small birthday party for Mom.",
+   "th": "เราจัดงานวันเกิดเล็ก ๆ ให้แม่"
+  },
+  {
+   "en": "I'll organize my closet this weekend.",
+   "th": "สุดสัปดาห์นี้ฉันจะจัดตู้เสื้อผ้า"
+  }
+ ],
+ "a2-022": [
+  {
+   "en": "My dad is preparing dinner in the kitchen.",
+   "th": "พ่อกำลังเตรียมอาหารเย็นอยู่ในครัว"
+  },
+  {
+   "en": "Did you prepare for the test?",
+   "th": "คุณเตรียมตัวสอบแล้วหรือยัง"
+  }
+ ],
+ "a2-023": [
+  {
+   "en": "Her presentation was short and clear.",
+   "th": "การนำเสนอของเธอสั้นและชัดเจน"
+  },
+  {
+   "en": "Who is giving the presentation after lunch?",
+   "th": "ใครจะนำเสนองานหลังพักเที่ยง"
+  }
+ ],
+ "a2-024": [
+  {
+   "en": "The conference is in Bangkok next month.",
+   "th": "การประชุมจัดที่กรุงเทพฯ เดือนหน้า"
+  },
+  {
+   "en": "Many people from abroad came to the conference.",
+   "th": "มีคนจากต่างประเทศมาร่วมงานสัมมนาเยอะมาก"
+  }
+ ],
+ "a2-025": [
+  {
+   "en": "I'm having lunch with a client today.",
+   "th": "วันนี้ฉันจะไปกินข้าวกลางวันกับลูกค้า"
+  },
+  {
+   "en": "Our biggest client called this morning.",
+   "th": "ลูกค้ารายใหญ่ที่สุดของเราโทรมาเมื่อเช้า"
+  }
+ ],
+ "a2-026": [
+  {
+   "en": "Don't sign anything until you read it.",
+   "th": "อย่าเซ็นอะไรจนกว่าจะได้อ่านก่อน"
+  },
+  {
+   "en": "Did you sign the card for Lisa?",
+   "th": "คุณเซ็นการ์ดให้ลิซ่าแล้วหรือยัง"
+  }
+ ],
+ "a2-027": [
+  {
+   "en": "They will deliver the sofa on Tuesday.",
+   "th": "เขาจะมาส่งโซฟาวันอังคาร"
+  },
+  {
+   "en": "Can you deliver pizza to this address?",
+   "th": "ส่งพิซซ่ามาที่อยู่นี้ได้ไหม"
+  }
+ ],
+ "a2-028": [
+  {
+   "en": "They are building a new factory outside town.",
+   "th": "พวกเขากำลังสร้างโรงงานใหม่นอกเมือง"
+  },
+  {
+   "en": "The factory closes for two weeks in April.",
+   "th": "โรงงานปิดสองสัปดาห์ในเดือนเมษายน"
+  }
+ ],
+ "a2-029": [
+  {
+   "en": "Teachers don't earn enough in this country.",
+   "th": "ครูในประเทศนี้ได้เงินไม่พอ"
+  },
+  {
+   "en": "He earns extra money by teaching guitar.",
+   "th": "เขาหาเงินพิเศษด้วยการสอนกีตาร์"
+  }
+ ],
+ "a2-030": [
+  {
+   "en": "I applied for three jobs last week.",
+   "th": "สัปดาห์ที่แล้วฉันสมัครงานไปสามที่"
+  },
+  {
+   "en": "Are you going to apply for a passport?",
+   "th": "คุณจะไปทำพาสปอร์ตไหม"
+  }
+ ],
+ "a2-032": [
+  {
+   "en": "I forgot to attach the photo to my email.",
+   "th": "ฉันลืมแนบรูปไปกับอีเมล"
+  },
+  {
+   "en": "Please attach a copy of your ID card.",
+   "th": "กรุณาแนบสำเนาบัตรประชาชน"
+  }
+ ],
+ "a2-033": [
+  {
+   "en": "You can get the form at the front desk.",
+   "th": "คุณรับแบบฟอร์มได้ที่เคาน์เตอร์ด้านหน้า"
+  },
+  {
+   "en": "This form is too long and confusing.",
+   "th": "แบบฟอร์มนี้ยาวและงงมาก"
+  }
+ ],
+ "a2-034": [
+  {
+   "en": "Can you help me fill in this form?",
+   "th": "ช่วยฉันกรอกแบบฟอร์มนี้หน่อยได้ไหม"
+  },
+  {
+   "en": "I filled in my address but forgot my phone number.",
+   "th": "ฉันกรอกที่อยู่แล้วแต่ลืมใส่เบอร์โทรศัพท์"
+  }
+ ],
+ "a2-035": [
+  {
+   "en": "Could you copy these pages for everyone?",
+   "th": "ช่วยถ่ายเอกสารหน้าพวกนี้ให้ทุกคนได้ไหม"
+  },
+  {
+   "en": "Don't copy your friend's homework.",
+   "th": "อย่าลอกการบ้านเพื่อน"
+  }
+ ],
+ "a2-036": [
+  {
+   "en": "The receptionist gave us our room keys.",
+   "th": "พนักงานต้อนรับให้กุญแจห้องกับเรา"
+  },
+  {
+   "en": "Ask the receptionist where the lift is.",
+   "th": "ถามพนักงานต้อนรับว่าลิฟต์อยู่ตรงไหน"
+  }
+ ],
+ "a2-037": [
+  {
+   "en": "The bus never comes on time here.",
+   "th": "รถเมล์แถวนี้ไม่เคยมาตรงเวลาเลย"
+  },
+  {
+   "en": "Please try to be on time tomorrow.",
+   "th": "พรุ่งนี้พยายามมาให้ตรงเวลานะ"
+  }
+ ],
+ "a2-039": [
+  {
+   "en": "I don't agree with you about that movie.",
+   "th": "ฉันไม่เห็นด้วยกับคุณเรื่องหนังเรื่องนั้น"
+  },
+  {
+   "en": "We agreed to meet at seven.",
+   "th": "เราตกลงกันว่าจะเจอกันตอนเจ็ดโมง"
+  }
+ ],
+ "a2-040": [
+  {
+   "en": "I need to complete this report by noon.",
+   "th": "ฉันต้องทำรายงานนี้ให้เสร็จก่อนเที่ยง"
+  },
+  {
+   "en": "Did you complete the online course?",
+   "th": "คุณเรียนคอร์สออนไลน์จบแล้วหรือยัง"
+  }
+ ],
+ "a2-041": [
+  {
+   "en": "I'd like to make a reservation for four people.",
+   "th": "ฉันอยากจองโต๊ะสำหรับสี่คน"
+  },
+  {
+   "en": "Do we need a reservation for this restaurant?",
+   "th": "ร้านนี้ต้องจองก่อนไหม"
+  }
+ ],
+ "a2-042": [
+  {
+   "en": "What time can we check in at the hotel?",
+   "th": "เราเช็กอินที่โรงแรมได้กี่โมง"
+  },
+  {
+   "en": "We checked in online last night.",
+   "th": "เมื่อคืนเราเช็กอินออนไลน์แล้ว"
+  }
+ ],
+ "a2-043": [
+  {
+   "en": "We have to check out before eleven.",
+   "th": "เราต้องเช็กเอาต์ก่อนสิบเอ็ดโมง"
+  },
+  {
+   "en": "Can I leave my bags after I check out?",
+   "th": "เช็กเอาต์แล้วฝากกระเป๋าไว้ได้ไหม"
+  }
+ ],
+ "a2-045": [
+  {
+   "en": "How much luggage can I take on the plane?",
+   "th": "ฉันเอากระเป๋าขึ้นเครื่องได้เท่าไร"
+  },
+  {
+   "en": "Our luggage didn't arrive with us.",
+   "th": "กระเป๋าเดินทางของเรามาไม่ถึงพร้อมเรา"
+  }
+ ],
+ "a2-046": [
+  {
+   "en": "Someone took my suitcase by mistake at the airport.",
+   "th": "มีคนหยิบกระเป๋าเดินทางของฉันไปผิดที่สนามบิน"
+  },
+  {
+   "en": "I bought a new suitcase for the trip.",
+   "th": "ฉันซื้อกระเป๋าเดินทางใบใหม่ไว้ใช้เที่ยวนี้"
+  }
+ ],
+ "a2-047": [
+  {
+   "en": "Our flight was cancelled because of the storm.",
+   "th": "เที่ยวบินของเราถูกยกเลิกเพราะพายุ"
+  },
+  {
+   "en": "How long is the flight to Tokyo?",
+   "th": "เที่ยวบินไปโตเกียวใช้เวลานานเท่าไร"
+  }
+ ],
+ "a2-048": [
+  {
+   "en": "We said goodbye at the departure gate.",
+   "th": "เราบอกลากันที่ประตูขาออก"
+  },
+  {
+   "en": "The departure time has changed to 9:30.",
+   "th": "เวลาออกเดินทางเปลี่ยนเป็นเก้าโมงครึ่ง"
+  }
+ ],
+ "a2-049": [
+  {
+   "en": "Our arrival time is around midnight.",
+   "th": "เวลาที่เรามาถึงคือประมาณเที่ยงคืน"
+  },
+  {
+   "en": "The arrival of the train was announced at last.",
+   "th": "ในที่สุดก็มีประกาศว่ารถไฟมาถึงแล้ว"
+  }
+ ],
+ "a2-050": [
+  {
+   "en": "Sorry for the delay, the traffic was terrible.",
+   "th": "ขอโทษที่มาช้า รถติดมาก"
+  },
+  {
+   "en": "There was a two-hour delay at the airport.",
+   "th": "ที่สนามบินดีเลย์ไปสองชั่วโมง"
+  }
+ ],
+ "a2-051": [
+  {
+   "en": "Which gate does our plane leave from?",
+   "th": "เครื่องบินของเราออกจากประตูไหน"
+  },
+  {
+   "en": "The gate closes twenty minutes before the flight.",
+   "th": "ประตูขึ้นเครื่องปิดก่อนเครื่องออกยี่สิบนาที"
+  }
+ ],
+ "a2-052": [
+  {
+   "en": "The train to Chiang Mai leaves from platform two.",
+   "th": "รถไฟไปเชียงใหม่ออกจากชานชาลาที่สอง"
+  },
+  {
+   "en": "We waited on the platform for half an hour.",
+   "th": "เรารออยู่บนชานชาลาครึ่งชั่วโมง"
+  }
+ ],
+ "a2-053": [
+  {
+   "en": "I can't find my boarding pass.",
+   "th": "ฉันหาบัตรขึ้นเครื่องไม่เจอ"
+  },
+  {
+   "en": "You can show your boarding pass on your phone.",
+   "th": "คุณแสดงบัตรขึ้นเครื่องในโทรศัพท์ได้"
+  }
+ ],
+ "a2-054": [
+  {
+   "en": "Is a single room cheaper than a double?",
+   "th": "ห้องเดี่ยวถูกกว่าห้องคู่ไหม"
+  },
+  {
+   "en": "I booked a single room for two nights.",
+   "th": "ฉันจองห้องเดี่ยวไว้สองคืน"
+  }
+ ],
+ "a2-055": [
+  {
+   "en": "Please leave your key at reception.",
+   "th": "กรุณาฝากกุญแจไว้ที่เคาน์เตอร์ต้อนรับ"
+  },
+  {
+   "en": "Call reception if you need more towels.",
+   "th": "ถ้าต้องการผ้าเช็ดตัวเพิ่ม โทรหาแผนกต้อนรับได้เลย"
+  }
+ ],
+ "a2-056": [
+  {
+   "en": "We are having guests for dinner tonight.",
+   "th": "คืนนี้เรามีแขกมากินข้าวเย็น"
+  },
+  {
+   "en": "Hotel guests can use the pool for free.",
+   "th": "ผู้เข้าพักโรงแรมใช้สระว่ายน้ำได้ฟรี"
+  }
+ ],
+ "a2-057": [
+  {
+   "en": "We took a boat tour around the islands.",
+   "th": "เรานั่งเรือทัวร์รอบเกาะ"
+  },
+  {
+   "en": "The walking tour starts at nine.",
+   "th": "ทัวร์เดินชมเมืองเริ่มเก้าโมง"
+  }
+ ],
+ "a2-058": [
+  {
+   "en": "The beach is full of tourists in December.",
+   "th": "ชายหาดเต็มไปด้วยนักท่องเที่ยวในเดือนธันวาคม"
+  },
+  {
+   "en": "A tourist asked me the way to the temple.",
+   "th": "นักท่องเที่ยวคนหนึ่งถามทางไปวัดกับฉัน"
+  }
+ ],
+ "a2-059": [
+  {
+   "en": "Our guide spoke English and Chinese.",
+   "th": "ไกด์ของเราพูดภาษาอังกฤษและภาษาจีนได้"
+  },
+  {
+   "en": "Do we need a guide to climb the mountain?",
+   "th": "เราต้องมีไกด์ไหมถ้าจะปีนเขา"
+  }
+ ],
+ "a2-060": [
+  {
+   "en": "We did a lot of sightseeing in Rome.",
+   "th": "เราเที่ยวชมสถานที่เยอะมากที่โรม"
+  },
+  {
+   "en": "Let's go sightseeing after lunch.",
+   "th": "กินข้าวกลางวันเสร็จแล้วไปเที่ยวชมเมืองกัน"
+  }
+ ],
+ "a2-061": [
+  {
+   "en": "What kind of souvenir should I bring my mom?",
+   "th": "ฉันควรซื้อของฝากแบบไหนให้แม่ดี"
+  },
+  {
+   "en": "This souvenir shop is too expensive.",
+   "th": "ร้านขายของที่ระลึกร้านนี้แพงเกินไป"
+  }
+ ],
+ "a2-062": [
+  {
+   "en": "Is it your first time abroad?",
+   "th": "นี่เป็นครั้งแรกที่คุณไปต่างประเทศหรือเปล่า"
+  },
+  {
+   "en": "My sister wants to study abroad next year.",
+   "th": "น้องสาวของฉันอยากไปเรียนต่อต่างประเทศปีหน้า"
+  }
+ ],
+ "a2-063": [
+  {
+   "en": "Do you speak any foreign languages?",
+   "th": "คุณพูดภาษาต่างประเทศได้บ้างไหม"
+  },
+  {
+   "en": "Many foreign students study at this school.",
+   "th": "มีนักเรียนต่างชาติเรียนที่โรงเรียนนี้เยอะ"
+  }
+ ],
+ "a2-064": [
+  {
+   "en": "The airport has a currency exchange on every floor.",
+   "th": "สนามบินมีที่แลกสกุลเงินทุกชั้น"
+  },
+  {
+   "en": "You can pay in local currency here.",
+   "th": "ที่นี่จ่ายเป็นสกุลเงินท้องถิ่นได้"
+  }
+ ],
+ "a2-065": [
+  {
+   "en": "Where can I exchange money near here?",
+   "th": "แถวนี้แลกเงินได้ที่ไหน"
+  },
+  {
+   "en": "We exchanged phone numbers after class.",
+   "th": "เราแลกเบอร์โทรศัพท์กันหลังเลิกเรียน"
+  }
+ ],
+ "a2-066": [
+  {
+   "en": "The view from the top is amazing.",
+   "th": "วิวจากข้างบนสวยมาก"
+  },
+  {
+   "en": "I'd like a room with a sea view.",
+   "th": "ฉันอยากได้ห้องที่เห็นวิวทะเล"
+  }
+ ],
+ "a2-067": [
+  {
+   "en": "We rented a car for the weekend.",
+   "th": "เราเช่ารถไว้ใช้ช่วงสุดสัปดาห์"
+  },
+  {
+   "en": "Is it cheaper to rent or buy a house?",
+   "th": "เช่าบ้านหรือซื้อบ้านถูกกว่ากัน"
+  }
+ ],
+ "a2-068": [
+  {
+   "en": "The journey to the island takes three hours.",
+   "th": "การเดินทางไปเกาะใช้เวลาสามชั่วโมง"
+  },
+  {
+   "en": "Did you enjoy the journey?",
+   "th": "คุณสนุกกับการเดินทางไหม"
+  }
+ ],
+ "a2-069": [
+  {
+   "en": "It took ages to get through customs this morning.",
+   "th": "เช้านี้ผ่านด่านศุลกากรนานมาก"
+  },
+  {
+   "en": "Customs opened my bag and checked everything.",
+   "th": "เจ้าหน้าที่ศุลกากรเปิดกระเป๋าฉันและตรวจทุกอย่าง"
+  }
+ ],
+ "a2-070": [
+  {
+   "en": "Do Thai people need a visa for Korea?",
+   "th": "คนไทยต้องใช้วีซ่าไปเกาหลีไหม"
+  },
+  {
+   "en": "My visa runs out next month.",
+   "th": "วีซ่าของฉันจะหมดอายุเดือนหน้า"
+  }
+ ],
+ "a2-072": [
+  {
+   "en": "I didn't have any change for a tip.",
+   "th": "ฉันไม่มีเงินทอนจะให้ทิปเลย"
+  },
+  {
+   "en": "We left a big tip because the food was great.",
+   "th": "เราให้ทิปเยอะเพราะอาหารอร่อยมาก"
+  }
+ ],
+ "a2-073": [
+  {
+   "en": "Is the green curry vegetarian?",
+   "th": "แกงเขียวหวานนี้เป็นมังสวิรัติไหม"
+  },
+  {
+   "en": "My brother has been vegetarian for five years.",
+   "th": "พี่ชายของฉันกินมังสวิรัติมาห้าปีแล้ว"
+  }
+ ],
+ "a2-074": [
+  {
+   "en": "Check the timetable before you leave home.",
+   "th": "ดูตารางเวลาก่อนออกจากบ้าน"
+  },
+  {
+   "en": "The bus timetable changes on holidays.",
+   "th": "ตารางเวลารถเมล์เปลี่ยนในวันหยุด"
+  }
+ ],
+ "a2-075": [
+  {
+   "en": "The market gets very crowded on Sundays.",
+   "th": "ตลาดคนเยอะมากในวันอาทิตย์"
+  },
+  {
+   "en": "I don't like crowded places.",
+   "th": "ฉันไม่ชอบที่ที่คนเยอะ"
+  }
+ ],
+ "a2-076": [
+  {
+   "en": "Have you packed your bag yet?",
+   "th": "คุณจัดกระเป๋าเสร็จหรือยัง"
+  },
+  {
+   "en": "Don't forget to pack a warm jacket.",
+   "th": "อย่าลืมเอาเสื้อแจ็กเก็ตกันหนาวใส่กระเป๋าไปด้วย"
+  }
+ ],
+ "a2-077": [
+  {
+   "en": "What time does your plane land?",
+   "th": "เครื่องบินของคุณลงจอดกี่โมง"
+  },
+  {
+   "en": "We landed safely after a long flight.",
+   "th": "เราลงจอดอย่างปลอดภัยหลังจากบินนานมาก"
+  }
+ ],
+ "a2-078": [
+  {
+   "en": "The plane will take off in ten minutes.",
+   "th": "เครื่องบินจะขึ้นบินในอีกสิบนาที"
+  },
+  {
+   "en": "Our flight couldn't take off because of the fog.",
+   "th": "เที่ยวบินของเราขึ้นบินไม่ได้เพราะหมอก"
+  }
+ ],
+ "a2-079": [
+  {
+   "en": "Is this table available, or is it reserved?",
+   "th": "โต๊ะนี้ว่างไหม หรือมีคนจองแล้ว"
+  },
+  {
+   "en": "Sorry, that size isn't available right now.",
+   "th": "ขอโทษ ไซซ์นั้นไม่มีในตอนนี้"
+  }
+ ],
+ "a2-080": [
+  {
+   "en": "Which airline has the cheapest tickets to Seoul?",
+   "th": "สายการบินไหนมีตั๋วไปโซลถูกที่สุด"
+  },
+  {
+   "en": "The airline lost my bag last year.",
+   "th": "ปีที่แล้วสายการบินทำกระเป๋าฉันหาย"
+  }
+ ],
+ "a2-082": [
+  {
+   "en": "I do the laundry every Sunday morning.",
+   "th": "ฉันซักผ้าทุกเช้าวันอาทิตย์"
+  },
+  {
+   "en": "There's a pile of laundry on the bed.",
+   "th": "มีกองผ้าที่ต้องซักอยู่บนเตียง"
+  }
+ ],
+ "a2-083": [
+  {
+   "en": "Can you vacuum the living room, please?",
+   "th": "ช่วยดูดฝุ่นห้องนั่งเล่นหน่อยได้ไหม"
+  },
+  {
+   "en": "I haven't vacuumed the car for weeks.",
+   "th": "ฉันไม่ได้ดูดฝุ่นในรถมาหลายสัปดาห์แล้ว"
+  }
+ ],
+ "a2-084": [
+  {
+   "en": "Her desk is always very tidy.",
+   "th": "โต๊ะทำงานของเธอเรียบร้อยเสมอ"
+  },
+  {
+   "en": "Keep your room tidy, please.",
+   "th": "เก็บห้องให้เรียบร้อยด้วยนะ"
+  }
+ ],
+ "a2-085": [
+  {
+   "en": "The glasses are in the top cupboard.",
+   "th": "แก้วอยู่ในตู้ชั้นบน"
+  },
+  {
+   "en": "Close the cupboard door after you use it.",
+   "th": "ปิดประตูตู้หลังจากใช้แล้วด้วย"
+  }
+ ],
+ "a2-086": [
+  {
+   "en": "Did you take your medicine this morning?",
+   "th": "เมื่อเช้าคุณกินยาแล้วหรือยัง"
+  },
+  {
+   "en": "Keep the medicine away from children.",
+   "th": "เก็บยาให้พ้นมือเด็ก"
+  }
+ ],
+ "a2-087": [
+  {
+   "en": "I woke up with a bad headache.",
+   "th": "ฉันตื่นมาพร้อมอาการปวดหัวมาก"
+  },
+  {
+   "en": "Coffee helps my headache go away.",
+   "th": "กาแฟช่วยให้อาการปวดหัวของฉันหายไป"
+  }
+ ],
+ "a2-088": [
+  {
+   "en": "The baby had a fever last night.",
+   "th": "เมื่อคืนลูกมีไข้"
+  },
+  {
+   "en": "If your fever doesn't go down, see a doctor.",
+   "th": "ถ้าไข้ไม่ลด ให้ไปหาหมอ"
+  }
+ ],
+ "a2-089": [
+  {
+   "en": "I've had this cough for a week.",
+   "th": "ฉันไอแบบนี้มาหนึ่งสัปดาห์แล้ว"
+  },
+  {
+   "en": "Cover your mouth when you have a cough.",
+   "th": "ปิดปากเวลาไอ"
+  }
+ ],
+ "a2-090": [
+  {
+   "en": "The pharmacy next to the hospital is open all night.",
+   "th": "ร้านขายยาข้างโรงพยาบาลเปิดทั้งคืน"
+  },
+  {
+   "en": "The pharmacy closes at ten tonight.",
+   "th": "ร้านขายยาปิดสี่ทุ่มคืนนี้"
+  }
+ ],
+ "a2-091": [
+  {
+   "en": "I need to change my appointment to Thursday.",
+   "th": "ฉันต้องเลื่อนนัดเป็นวันพฤหัสบดี"
+  },
+  {
+   "en": "Do you have an appointment with the doctor?",
+   "th": "คุณมีนัดกับหมอไหม"
+  }
+ ],
+ "a2-092": [
+  {
+   "en": "I'm scared of going to the dentist.",
+   "th": "ฉันกลัวการไปหาหมอฟัน"
+  },
+  {
+   "en": "My dentist told me to brush more slowly.",
+   "th": "หมอฟันบอกให้ฉันแปรงฟันช้าลง"
+  }
+ ],
+ "a2-093": [
+  {
+   "en": "Fruit is a healthy snack.",
+   "th": "ผลไม้เป็นของว่างที่ดีต่อสุขภาพ"
+  },
+  {
+   "en": "My grandma is ninety and still very healthy.",
+   "th": "ยายของฉันอายุเก้าสิบแล้วแต่ยังสุขภาพดีมาก"
+  }
+ ],
+ "a2-094": [
+  {
+   "en": "I exercise in the park before work.",
+   "th": "ฉันออกกำลังกายในสวนก่อนไปทำงาน"
+  },
+  {
+   "en": "My cat doesn't exercise much, so she's getting fat.",
+   "th": "แมวของฉันไม่ค่อยออกกำลังกายเลยอ้วนขึ้น"
+  }
+ ],
+ "a2-095": [
+  {
+   "en": "Do you have any hobbies?",
+   "th": "คุณมีงานอดิเรกอะไรบ้างไหม"
+  },
+  {
+   "en": "Gardening became my hobby after I retired.",
+   "th": "การทำสวนกลายเป็นงานอดิเรกของฉันหลังเกษียณ"
+  }
+ ],
+ "a2-096": [
+  {
+   "en": "I can never relax on a plane.",
+   "th": "ฉันไม่เคยผ่อนคลายได้เลยเวลาอยู่บนเครื่องบิน"
+  },
+  {
+   "en": "Just relax, the test isn't difficult.",
+   "th": "ผ่อนคลายเถอะ ข้อสอบไม่ยากหรอก"
+  }
+ ],
+ "a2-097": [
+  {
+   "en": "They invited us to their new house.",
+   "th": "พวกเขาชวนเราไปบ้านใหม่"
+  },
+  {
+   "en": "Why didn't you invite Tom to the party?",
+   "th": "ทำไมคุณไม่ชวนทอมมางานปาร์ตี้"
+  }
+ ],
+ "a2-098": [
+  {
+   "en": "How do you celebrate New Year in your country?",
+   "th": "ประเทศของคุณฉลองปีใหม่อย่างไร"
+  },
+  {
+   "en": "We celebrated our tenth anniversary at the beach.",
+   "th": "เราฉลองครบรอบสิบปีที่ชายหาด"
+  }
+ ],
+ "a2-099": [
+  {
+   "en": "We're going to a wedding in Phuket.",
+   "th": "เราจะไปงานแต่งงานที่ภูเก็ต"
+  },
+  {
+   "en": "What should I wear to the wedding?",
+   "th": "ฉันควรใส่ชุดอะไรไปงานแต่งงาน"
+  }
+ ],
+ "a2-100": [
+  {
+   "en": "The receipt says I paid twice.",
+   "th": "ใบเสร็จบอกว่าฉันจ่ายเงินไปสองครั้ง"
+  },
+  {
+   "en": "Did the cashier give you a receipt?",
+   "th": "พนักงานเก็บเงินให้ใบเสร็จคุณหรือเปล่า"
+  }
+ ],
+ "a2-101": [
+  {
+   "en": "Older people get a discount on the train.",
+   "th": "ผู้สูงอายุได้ส่วนลดค่ารถไฟ"
+  },
+  {
+   "en": "Can you give me a discount if I buy two?",
+   "th": "ถ้าซื้อสองชิ้นลดให้หน่อยได้ไหม"
+  }
+ ],
+ "a2-102": [
+  {
+   "en": "This ring isn't the right size for my finger.",
+   "th": "แหวนวงนี้ขนาดไม่พอดีกับนิ้วฉัน"
+  },
+  {
+   "en": "The rooms here are a nice size.",
+   "th": "ห้องที่นี่ขนาดกำลังดี"
+  }
+ ],
+ "a2-103": [
+  {
+   "en": "Can I try on these jeans?",
+   "th": "ฉันขอลองกางเกงยีนส์ตัวนี้ได้ไหม"
+  },
+  {
+   "en": "I tried on five dresses but didn't buy any.",
+   "th": "ฉันลองชุดไปห้าชุดแต่ไม่ได้ซื้อสักชุด"
+  }
+ ],
+ "a2-104": [
+  {
+   "en": "Do you take cash or only cards?",
+   "th": "รับเงินสดไหม หรือรับแค่บัตร"
+  },
+  {
+   "en": "I don't have any cash on me.",
+   "th": "ฉันไม่มีเงินสดติดตัวเลย"
+  }
+ ],
+ "a2-105": [
+  {
+   "en": "Can I borrow your pen for a minute?",
+   "th": "ขอยืมปากกาแป๊บหนึ่งได้ไหม"
+  },
+  {
+   "en": "I borrowed this book from the library.",
+   "th": "ฉันยืมหนังสือเล่มนี้มาจากห้องสมุด"
+  }
+ ],
+ "a2-106": [
+  {
+   "en": "Could you lend me fifty baht?",
+   "th": "ให้ฉันยืมห้าสิบบาทได้ไหม"
+  },
+  {
+   "en": "I never lend my car to anyone.",
+   "th": "ฉันไม่เคยให้ใครยืมรถเลย"
+  }
+ ],
+ "a2-107": [
+  {
+   "en": "The man next door repairs old radios.",
+   "th": "ชายบ้านข้าง ๆ ซ่อมวิทยุเก่า"
+  },
+  {
+   "en": "My dad repaired the broken chair.",
+   "th": "พ่อซ่อมเก้าอี้ที่พังแล้ว"
+  }
+ ],
+ "a2-108": [
+  {
+   "en": "These shoes are really comfortable.",
+   "th": "รองเท้าคู่นี้ใส่สบายมาก"
+  },
+  {
+   "en": "Make yourself comfortable while you wait.",
+   "th": "ทำตัวตามสบายระหว่างรอนะ"
+  }
+ ],
+ "a2-109": [
+  {
+   "en": "Our neighbors are very noisy at night.",
+   "th": "เพื่อนบ้านเราเสียงดังมากตอนกลางคืน"
+  },
+  {
+   "en": "It's too noisy in here to talk.",
+   "th": "ในนี้เสียงดังเกินกว่าจะคุยกันได้"
+  }
+ ],
+ "a2-110": [
+  {
+   "en": "Are pets allowed in this apartment?",
+   "th": "อพาร์ตเมนต์นี้เลี้ยงสัตว์ได้ไหม"
+  },
+  {
+   "en": "My first pet was a little brown dog.",
+   "th": "สัตว์เลี้ยงตัวแรกของฉันคือหมาตัวเล็กสีน้ำตาล"
+  }
+ ],
+ "a2-111": [
+  {
+   "en": "Who will feed the cat while we're away?",
+   "th": "ใครจะให้อาหารแมวตอนที่เราไม่อยู่"
+  },
+  {
+   "en": "Please don't feed the monkeys.",
+   "th": "กรุณาอย่าให้อาหารลิง"
+  }
+ ],
+ "a2-112": [
+  {
+   "en": "Can you send me the recipe for this soup?",
+   "th": "ส่งสูตรซุปนี้ให้ฉันหน่อยได้ไหม"
+  },
+  {
+   "en": "I followed the recipe, but the cake was dry.",
+   "th": "ฉันทำตามสูตรแล้วแต่เค้กก็ยังแห้ง"
+  }
+ ],
+ "a2-113": [
+  {
+   "en": "Let the soup boil for ten more minutes.",
+   "th": "ต้มซุปต่ออีกสิบนาที"
+  },
+  {
+   "en": "Is the water boiling yet?",
+   "th": "น้ำเดือดหรือยัง"
+  }
+ ],
+ "a2-114": [
+  {
+   "en": "She fried some rice with eggs for breakfast.",
+   "th": "เธอผัดข้าวใส่ไข่เป็นอาหารเช้า"
+  },
+  {
+   "en": "Don't fry the fish too long.",
+   "th": "อย่าทอดปลานานเกินไป"
+  }
+ ],
+ "a2-115": [
+  {
+   "en": "I'm looking for a cheap place to stay.",
+   "th": "ฉันกำลังหาที่พักราคาถูก"
+  },
+  {
+   "en": "What are you looking for in the drawer?",
+   "th": "คุณหาอะไรอยู่ในลิ้นชัก"
+  }
+ ],
+ "a2-116": [
+  {
+   "en": "Can you pick me up from the airport?",
+   "th": "มารับฉันที่สนามบินได้ไหม"
+  },
+  {
+   "en": "Could you pick up some bread on your way?",
+   "th": "ช่วยแวะซื้อขนมปังระหว่างทางได้ไหม"
+  }
+ ],
+ "a2-117": [
+  {
+   "en": "It takes my daughter an hour to get dressed.",
+   "th": "ลูกสาวฉันใช้เวลาแต่งตัวหนึ่งชั่วโมง"
+  },
+  {
+   "en": "I got dressed in the dark this morning.",
+   "th": "เมื่อเช้าฉันแต่งตัวในความมืด"
+  }
+ ],
+ "a2-118": [
+  {
+   "en": "I was so bored during the long meeting.",
+   "th": "ฉันเบื่อมากตอนประชุมนาน ๆ"
+  },
+  {
+   "en": "Are you bored? Let's play a game.",
+   "th": "เบื่อไหม มาเล่นเกมกันเถอะ"
+  }
+ ],
+ "a2-119": [
+  {
+   "en": "Can you take out the trash tonight?",
+   "th": "คืนนี้ช่วยเอาขยะไปทิ้งหน่อยได้ไหม"
+  },
+  {
+   "en": "Don't throw trash on the street.",
+   "th": "อย่าทิ้งขยะบนถนน"
+  }
+ ],
+ "a2-120": [
+  {
+   "en": "I'll buy the groceries on my way home.",
+   "th": "ฉันจะซื้อของกินของใช้ตอนกลับบ้าน"
+  },
+  {
+   "en": "We get our groceries delivered on Fridays.",
+   "th": "เราสั่งของกินของใช้มาส่งทุกวันศุกร์"
+  }
+ ],
+ "b1-daily-001": [
+  {
+   "en": "There's a strange ache in my tooth.",
+   "th": "ฟันฉันปวดแปลก ๆ"
+  },
+  {
+   "en": "Sitting all day gives me aches and pains.",
+   "th": "การนั่งทั้งวันทำให้ฉันปวดเมื่อยไปหมด"
+  }
+ ],
+ "b1-daily-002": [
+  {
+   "en": "The nurse checked my blood pressure.",
+   "th": "พยาบาลวัดความดันโลหิตให้ฉัน"
+  },
+  {
+   "en": "My blood pressure goes up when I'm stressed.",
+   "th": "ความดันโลหิตของฉันขึ้นเวลาเครียด"
+  }
+ ],
+ "b1-daily-003": [
+  {
+   "en": "How did you get that bruise on your arm?",
+   "th": "คุณได้รอยช้ำที่แขนมาจากไหน"
+  },
+  {
+   "en": "That bruise will go away in a week.",
+   "th": "รอยฟกช้ำนั้นจะหายภายในสัปดาห์เดียว"
+  }
+ ],
+ "b1-daily-004": [
+  {
+   "en": "Is there a cure for the common cold?",
+   "th": "มีวิธีรักษาไข้หวัดให้หายไหม"
+  },
+  {
+   "en": "Doctors are still looking for a cure.",
+   "th": "หมอยังคงหาวิธีรักษาให้หายอยู่"
+  }
+ ],
+ "b1-daily-005": [
+  {
+   "en": "Washing your hands can stop the disease from spreading.",
+   "th": "การล้างมือช่วยหยุดไม่ให้โรคแพร่กระจาย"
+  },
+  {
+   "en": "My grandfather has a heart disease.",
+   "th": "คุณตาของฉันเป็นโรคหัวใจ"
+  }
+ ],
+ "b1-daily-006": [
+  {
+   "en": "The cut on my finger healed quickly.",
+   "th": "แผลที่นิ้วของฉันหายเร็ว"
+  },
+  {
+   "en": "It will take a few weeks for your leg to heal.",
+   "th": "ขาของคุณจะใช้เวลาสองสามสัปดาห์กว่าจะหาย"
+  }
+ ],
+ "b1-daily-007": [
+  {
+   "en": "She missed school because of illness.",
+   "th": "เธอขาดเรียนเพราะป่วย"
+  },
+  {
+   "en": "He recovered from a long illness last year.",
+   "th": "เขาหายจากอาการป่วยที่เป็นมานานเมื่อปีที่แล้ว"
+  }
+ ],
+ "b1-daily-008": [
+  {
+   "en": "The operation went very well.",
+   "th": "การผ่าตัดเป็นไปได้ด้วยดี"
+  },
+  {
+   "en": "Will I need an operation on my knee?",
+   "th": "ฉันต้องผ่าตัดเข่าไหม"
+  }
+ ],
+ "b1-daily-009": [
+  {
+   "en": "I sprained my wrist playing volleyball.",
+   "th": "ฉันข้อมือเคล็ดตอนเล่นวอลเลย์บอล"
+  },
+  {
+   "en": "Be careful not to sprain your ankle on the stairs.",
+   "th": "ระวังข้อเท้าแพลงตอนลงบันได"
+  }
+ ],
+ "b1-daily-010": [
+  {
+   "en": "The treatment will take about three months.",
+   "th": "การรักษาจะใช้เวลาประมาณสามเดือน"
+  },
+  {
+   "en": "Is this treatment covered by insurance?",
+   "th": "การรักษานี้ประกันจ่ายให้ไหม"
+  }
+ ],
+ "b1-daily-011": [
+  {
+   "en": "Have you had the flu vaccine this year?",
+   "th": "ปีนี้คุณฉีดวัคซีนไข้หวัดใหญ่แล้วหรือยัง"
+  },
+  {
+   "en": "Children get their first vaccine as babies.",
+   "th": "เด็ก ๆ ได้รับวัคซีนเข็มแรกตั้งแต่ยังเป็นทารก"
+  }
+ ],
+ "b1-daily-012": [
+  {
+   "en": "Clean the wound and cover it.",
+   "th": "ทำความสะอาดบาดแผลแล้วปิดไว้"
+  },
+  {
+   "en": "Will this wound leave a scar?",
+   "th": "แผลนี้จะเป็นแผลเป็นไหม"
+  }
+ ],
+ "b1-daily-013": [
+  {
+   "en": "The school teaches kids about nutrition.",
+   "th": "โรงเรียนสอนเด็ก ๆ เรื่องโภชนาการ"
+  },
+  {
+   "en": "She is studying nutrition at university.",
+   "th": "เธอเรียนด้านโภชนาการที่มหาวิทยาลัย"
+  }
+ ],
+ "b1-daily-014": [
+  {
+   "en": "I feel great after a morning workout.",
+   "th": "ฉันรู้สึกดีมากหลังออกกำลังกายตอนเช้า"
+  },
+  {
+   "en": "My workout today was really hard.",
+   "th": "การออกกำลังกายวันนี้หนักมาก"
+  }
+ ],
+ "b1-daily-015": [
+  {
+   "en": "How much is a yearly membership?",
+   "th": "ค่าสมาชิกรายปีเท่าไร"
+  },
+  {
+   "en": "I cancelled my gym membership last month.",
+   "th": "ฉันยกเลิกการเป็นสมาชิกฟิตเนสเมื่อเดือนที่แล้ว"
+  }
+ ],
+ "b1-daily-016": [
+  {
+   "en": "Remember to stretch after running.",
+   "th": "อย่าลืมยืดเส้นยืดสายหลังวิ่ง"
+  },
+  {
+   "en": "I stretch my back every hour at work.",
+   "th": "ฉันยืดหลังทุกชั่วโมงตอนทำงาน"
+  }
+ ],
+ "b1-daily-017": [
+  {
+   "en": "My muscles hurt after yesterday's game.",
+   "th": "กล้ามเนื้อฉันเจ็บหลังเล่นเกมเมื่อวาน"
+  },
+  {
+   "en": "I pulled a muscle playing football.",
+   "th": "ฉันกล้ามเนื้ออักเสบตอนเล่นฟุตบอล"
+  }
+ ],
+ "b1-daily-018": [
+  {
+   "en": "How many calories are in this drink?",
+   "th": "เครื่องดื่มนี้มีกี่แคลอรี"
+  },
+  {
+   "en": "Walking burns fewer calories than running.",
+   "th": "การเดินเผาผลาญแคลอรีน้อยกว่าการวิ่ง"
+  }
+ ],
+ "b1-daily-019": [
+  {
+   "en": "Since I quit my job, I've put on weight.",
+   "th": "ตั้งแต่ลาออกจากงาน ฉันน้ำหนักขึ้น"
+  },
+  {
+   "en": "Don't worry about putting on weight, just eat well.",
+   "th": "ไม่ต้องกังวลเรื่องน้ำหนักขึ้น แค่กินให้ดีก็พอ"
+  }
+ ],
+ "b1-daily-020": [
+  {
+   "en": "My son came down with a fever after the trip.",
+   "th": "ลูกชายฉันเป็นไข้หลังกลับจากทริป"
+  },
+  {
+   "en": "Don't come down with something before your exam.",
+   "th": "อย่าล้มป่วยก่อนสอบนะ"
+  }
+ ],
+ "b1-daily-021": [
+  {
+   "en": "Have you gotten over your cold yet?",
+   "th": "คุณหายหวัดหรือยัง"
+  },
+  {
+   "en": "He never got over losing his dog.",
+   "th": "เขาไม่เคยทำใจได้เรื่องที่หมาตาย"
+  }
+ ],
+ "b1-daily-022": [
+  {
+   "en": "She nearly passed out in the hot bus.",
+   "th": "เธอเกือบเป็นลมบนรถเมล์ที่ร้อนจัด"
+  },
+  {
+   "en": "I almost passed out when I saw the blood.",
+   "th": "ฉันเกือบเป็นลมตอนเห็นเลือด"
+  }
+ ],
+ "b1-daily-023": [
+  {
+   "en": "The boat ride made me throw up.",
+   "th": "การนั่งเรือทำให้ฉันอ้วก"
+  },
+  {
+   "en": "He threw up after eating bad seafood.",
+   "th": "เขาอาเจียนหลังกินอาหารทะเลที่ไม่สด"
+  }
+ ],
+ "b1-daily-024": [
+  {
+   "en": "I'm trying to cut down on coffee.",
+   "th": "ฉันพยายามลดกาแฟลง"
+  },
+  {
+   "en": "We need to cut down on eating out.",
+   "th": "เราต้องลดการกินข้าวนอกบ้าน"
+  }
+ ],
+ "b1-daily-025": [
+  {
+   "en": "She gave up her job to travel the world.",
+   "th": "เธอลาออกจากงานเพื่อไปเที่ยวรอบโลก"
+  },
+  {
+   "en": "Don't give up, you're almost there.",
+   "th": "อย่ายอมแพ้ ใกล้ถึงแล้ว"
+  }
+ ],
+ "b1-daily-026": [
+  {
+   "en": "I go for a check-up once a year.",
+   "th": "ฉันไปตรวจสุขภาพปีละครั้ง"
+  },
+  {
+   "en": "The check-up showed everything was normal.",
+   "th": "ผลตรวจสุขภาพออกมาปกติทุกอย่าง"
+  }
+ ],
+ "b1-daily-027": [
+  {
+   "en": "The surgeon has done this operation many times.",
+   "th": "ศัลยแพทย์ทำการผ่าตัดนี้มาหลายครั้งแล้ว"
+  },
+  {
+   "en": "My cousin wants to become a surgeon.",
+   "th": "ลูกพี่ลูกน้องของฉันอยากเป็นศัลยแพทย์"
+  }
+ ],
+ "b1-daily-028": [
+  {
+   "en": "Exercise helps me deal with stress.",
+   "th": "การออกกำลังกายช่วยให้ฉันรับมือกับความเครียด"
+  },
+  {
+   "en": "Too much stress can make you sick.",
+   "th": "ความเครียดมากเกินไปทำให้ป่วยได้"
+  }
+ ],
+ "b1-daily-029": [
+  {
+   "en": "Working too much is bad for your mental health.",
+   "th": "การทำงานมากเกินไปไม่ดีต่อสุขภาพจิต"
+  },
+  {
+   "en": "Our company offers mental health support.",
+   "th": "บริษัทของเรามีบริการดูแลสุขภาพจิต"
+  }
+ ],
+ "b1-daily-030": [
+  {
+   "en": "Moving to the countryside changed my lifestyle.",
+   "th": "การย้ายไปอยู่ต่างจังหวัดเปลี่ยนวิถีชีวิตของฉัน"
+  },
+  {
+   "en": "He has a very busy lifestyle.",
+   "th": "เขามีไลฟ์สไตล์ที่ยุ่งมาก"
+  }
+ ],
+ "b1-daily-031": [
+  {
+   "en": "My ankle is still swollen.",
+   "th": "ข้อเท้าของฉันยังบวมอยู่"
+  },
+  {
+   "en": "Why is your face so swollen?",
+   "th": "ทำไมหน้าคุณบวมขนาดนั้น"
+  }
+ ],
+ "b1-daily-032": [
+  {
+   "en": "He had a heart attack at the age of sixty.",
+   "th": "เขาหัวใจวายตอนอายุหกสิบ"
+  },
+  {
+   "en": "Stress can lead to a heart attack.",
+   "th": "ความเครียดอาจนำไปสู่ภาวะหัวใจวาย"
+  }
+ ],
+ "b1-daily-033": [
+  {
+   "en": "You look pale. Are you OK?",
+   "th": "คุณดูซีดนะ เป็นอะไรหรือเปล่า"
+  },
+  {
+   "en": "The child looked pale and tired after school.",
+   "th": "เด็กดูซีดและเหนื่อยหลังเลิกเรียน"
+  }
+ ],
+ "b1-daily-034": [
+  {
+   "en": "Our new puppy is very energetic.",
+   "th": "ลูกหมาตัวใหม่ของเรามีพลังมาก"
+  },
+  {
+   "en": "I don't feel very energetic today.",
+   "th": "วันนี้ฉันไม่ค่อยมีแรงเลย"
+  }
+ ],
+ "b1-daily-035": [
+  {
+   "en": "I checked my bank balance on my phone.",
+   "th": "ฉันเช็กยอดเงินในบัญชีผ่านโทรศัพท์"
+  },
+  {
+   "en": "Yoga is good for your balance.",
+   "th": "โยคะดีต่อการทรงตัว"
+  }
+ ],
+ "b1-daily-036": [
+  {
+   "en": "Will I pay interest if I borrow this money?",
+   "th": "ถ้าฉันยืมเงินนี้ ฉันต้องจ่ายดอกเบี้ยไหม"
+  },
+  {
+   "en": "He showed no interest in the game.",
+   "th": "เขาไม่แสดงความสนใจในเกมเลย"
+  }
+ ],
+ "b1-daily-037": [
+  {
+   "en": "I'm saving up to visit my family next year.",
+   "th": "ฉันกำลังเก็บเงินไว้ไปเยี่ยมครอบครัวปีหน้า"
+  },
+  {
+   "en": "They saved up for two years to buy a car.",
+   "th": "พวกเขาเก็บเงินสองปีเพื่อซื้อรถ"
+  }
+ ],
+ "b1-daily-038": [
+  {
+   "en": "Rent is my biggest monthly expense.",
+   "th": "ค่าเช่าเป็นค่าใช้จ่ายรายเดือนที่มากที่สุดของฉัน"
+  },
+  {
+   "en": "I write down all my expenses in a notebook.",
+   "th": "ฉันจดค่าใช้จ่ายทั้งหมดไว้ในสมุด"
+  }
+ ],
+ "b1-daily-039": [
+  {
+   "en": "The cost of living went up a lot this year.",
+   "th": "ค่าครองชีพขึ้นเยอะมากปีนี้"
+  },
+  {
+   "en": "Is the cost of living high in Singapore?",
+   "th": "ค่าครองชีพที่สิงคโปร์สูงไหม"
+  }
+ ],
+ "b1-daily-040": [
+  {
+   "en": "He became wealthy by selling houses.",
+   "th": "เขาร่ำรวยจากการขายบ้าน"
+  },
+  {
+   "en": "Only wealthy people can live in that area.",
+   "th": "มีแต่คนรวยเท่านั้นที่อยู่ย่านนั้นได้"
+  }
+ ],
+ "b1-daily-041": [
+  {
+   "en": "I'm always broke before payday.",
+   "th": "ฉันถังแตกทุกครั้งก่อนวันเงินเดือนออก"
+  },
+  {
+   "en": "We were always broke when we were students.",
+   "th": "ตอนเป็นนักศึกษาเราถังแตกตลอด"
+  }
+ ],
+ "b1-daily-042": [
+  {
+   "en": "How much pocket money do your kids get?",
+   "th": "ลูก ๆ ของคุณได้ค่าขนมเท่าไร"
+  },
+  {
+   "en": "He spent all his pocket money on candy.",
+   "th": "เขาใช้ค่าขนมทั้งหมดไปกับลูกอม"
+  }
+ ],
+ "b1-daily-043": [
+  {
+   "en": "The bank sends me a statement every month.",
+   "th": "ธนาคารส่งสเตทเมนต์ให้ฉันทุกเดือน"
+  },
+  {
+   "en": "I need three months of bank statements for my visa.",
+   "th": "ฉันต้องใช้รายการเดินบัญชีสามเดือนเพื่อขอวีซ่า"
+  }
+ ],
+ "b1-daily-044": [
+  {
+   "en": "These jackets are on sale this week.",
+   "th": "เสื้อแจ็กเก็ตพวกนี้ลดราคาสัปดาห์นี้"
+  },
+  {
+   "en": "I only buy clothes when they're on sale.",
+   "th": "ฉันซื้อเสื้อผ้าเฉพาะตอนลดราคา"
+  }
+ ],
+ "b1-daily-045": [
+  {
+   "en": "Is this phone new or second-hand?",
+   "th": "โทรศัพท์เครื่องนี้ใหม่หรือมือสอง"
+  },
+  {
+   "en": "Second-hand books are much cheaper.",
+   "th": "หนังสือมือสองถูกกว่ามาก"
+  }
+ ],
+ "b1-daily-046": [
+  {
+   "en": "I finally paid off my credit card.",
+   "th": "ในที่สุดฉันก็จ่ายหนี้บัตรเครดิตหมดแล้ว"
+  },
+  {
+   "en": "All that practice really paid off.",
+   "th": "การฝึกซ้อมทั้งหมดนั้นได้ผลคุ้มค่าจริง ๆ"
+  }
+ ],
+ "b1-daily-047": [
+  {
+   "en": "You can return your purchase within thirty days.",
+   "th": "คุณคืนสินค้าที่ซื้อได้ภายในสามสิบวัน"
+  },
+  {
+   "en": "Buying a house is a big purchase.",
+   "th": "การซื้อบ้านเป็นการซื้อครั้งใหญ่"
+  }
+ ],
+ "b1-daily-048": [
+  {
+   "en": "She gave me some good financial advice.",
+   "th": "เธอให้คำแนะนำทางการเงินดี ๆ กับฉัน"
+  },
+  {
+   "en": "We're not in a good financial situation right now.",
+   "th": "ตอนนี้สถานะทางการเงินของเราไม่ค่อยดี"
+  }
+ ],
+ "b1-daily-049": [
+  {
+   "en": "Do you have travel insurance for the trip?",
+   "th": "คุณมีประกันการเดินทางสำหรับทริปนี้ไหม"
+  },
+  {
+   "en": "Car insurance is expensive for young drivers.",
+   "th": "ประกันรถยนต์แพงสำหรับคนขับอายุน้อย"
+  }
+ ],
+ "b1-daily-050": [
+  {
+   "en": "My English isn't great, but I can get by.",
+   "th": "ภาษาอังกฤษฉันไม่เก่ง แต่ก็พอเอาตัวรอดได้"
+  },
+  {
+   "en": "How do you get by on such a small salary?",
+   "th": "คุณอยู่ได้อย่างไรด้วยเงินเดือนน้อยขนาดนั้น"
+  }
+ ],
+ "b1-daily-051": [
+  {
+   "en": "The new tenant moves in next week.",
+   "th": "ผู้เช่าคนใหม่จะย้ายเข้ามาสัปดาห์หน้า"
+  },
+  {
+   "en": "The tenants complained about the broken heater.",
+   "th": "ผู้เช่าบ่นเรื่องเครื่องทำความร้อนเสีย"
+  }
+ ],
+ "b1-daily-052": [
+  {
+   "en": "Our lease ends in June.",
+   "th": "สัญญาเช่าของเราหมดเดือนมิถุนายน"
+  },
+  {
+   "en": "Can we break the lease early?",
+   "th": "เรายกเลิกสัญญาเช่าก่อนกำหนดได้ไหม"
+  }
+ ],
+ "b1-daily-053": [
+  {
+   "en": "Is the apartment furnished or empty?",
+   "th": "อพาร์ตเมนต์นี้มีเฟอร์นิเจอร์หรือเป็นห้องเปล่า"
+  },
+  {
+   "en": "We rented a furnished house near the beach.",
+   "th": "เราเช่าบ้านที่มีเฟอร์นิเจอร์พร้อมใกล้ชายหาด"
+  }
+ ],
+ "b1-daily-054": [
+  {
+   "en": "Are utilities included in the rent?",
+   "th": "ค่าเช่ารวมค่าน้ำค่าไฟหรือยัง"
+  },
+  {
+   "en": "Our utilities went up a lot this summer.",
+   "th": "ค่าน้ำค่าไฟของเราขึ้นเยอะมากหน้าร้อนนี้"
+  }
+ ],
+ "b1-daily-055": [
+  {
+   "en": "When can we move in?",
+   "th": "เราย้ายเข้าได้เมื่อไร"
+  },
+  {
+   "en": "My girlfriend moved in with me last month.",
+   "th": "แฟนย้ายมาอยู่กับฉันเมื่อเดือนที่แล้ว"
+  }
+ ],
+ "b1-daily-056": [
+  {
+   "en": "The tenants moved out without paying the rent.",
+   "th": "ผู้เช่าย้ายออกไปโดยไม่จ่ายค่าเช่า"
+  },
+  {
+   "en": "Why did you move out of your parents' house?",
+   "th": "ทำไมคุณถึงย้ายออกจากบ้านพ่อแม่"
+  }
+ ],
+ "b1-daily-057": [
+  {
+   "en": "It cost a lot to fix up the old kitchen.",
+   "th": "การซ่อมแซมครัวเก่าใช้เงินเยอะมาก"
+  },
+  {
+   "en": "I'd like to fix up my bike this weekend.",
+   "th": "สุดสัปดาห์นี้ฉันอยากซ่อมจักรยานให้ดีขึ้น"
+  }
+ ],
+ "b1-daily-058": [
+  {
+   "en": "We decorated the room with balloons.",
+   "th": "เราตกแต่งห้องด้วยลูกโป่ง"
+  },
+  {
+   "en": "Who decorated your apartment? It looks great.",
+   "th": "ใครแต่งอพาร์ตเมนต์ให้คุณ สวยมากเลย"
+  }
+ ],
+ "b1-daily-059": [
+  {
+   "en": "There's a spider on the ceiling.",
+   "th": "มีแมงมุมอยู่บนเพดาน"
+  },
+  {
+   "en": "The ceiling in the bathroom is leaking.",
+   "th": "เพดานในห้องน้ำรั่ว"
+  }
+ ],
+ "b1-daily-060": [
+  {
+   "en": "Is there a basement in your new house?",
+   "th": "บ้านใหม่ของคุณมีชั้นใต้ดินไหม"
+  },
+  {
+   "en": "The basement flooded after the heavy rain.",
+   "th": "ชั้นใต้ดินน้ำท่วมหลังฝนตกหนัก"
+  }
+ ],
+ "b1-daily-061": [
+  {
+   "en": "A pipe burst in the kitchen last night.",
+   "th": "ท่อในครัวแตกเมื่อคืน"
+  },
+  {
+   "en": "The water pipes are very old.",
+   "th": "ท่อน้ำเก่ามากแล้ว"
+  }
+ ],
+ "b1-daily-062": [
+  {
+   "en": "Leaves are blocking the drain outside.",
+   "th": "ใบไม้อุดท่อระบายน้ำข้างนอก"
+  },
+  {
+   "en": "The drain in the shower is blocked again.",
+   "th": "ท่อระบายน้ำในห้องอาบน้ำตันอีกแล้ว"
+  }
+ ],
+ "b1-daily-063": [
+  {
+   "en": "Do you have the right tools for this job?",
+   "th": "คุณมีเครื่องมือที่เหมาะกับงานนี้ไหม"
+  },
+  {
+   "en": "You can borrow my tools anytime.",
+   "th": "คุณยืมเครื่องมือของฉันได้ตลอดเลย"
+  }
+ ],
+ "b1-daily-064": [
+  {
+   "en": "Can you pass me the hammer?",
+   "th": "ส่งค้อนให้ฉันหน่อยได้ไหม"
+  },
+  {
+   "en": "Where did you put the hammer?",
+   "th": "คุณเอาค้อนไปไว้ที่ไหน"
+  }
+ ],
+ "b1-daily-065": [
+  {
+   "en": "Is this land private property?",
+   "th": "ที่ดินนี้เป็นทรัพย์สินส่วนตัวหรือเปล่า"
+  },
+  {
+   "en": "Please don't touch other people's property.",
+   "th": "กรุณาอย่าแตะต้องทรัพย์สินของคนอื่น"
+  }
+ ],
+ "b1-daily-066": [
+  {
+   "en": "Switch off the TV before you go to bed.",
+   "th": "ปิดทีวีก่อนเข้านอน"
+  },
+  {
+   "en": "Did you switch off the oven?",
+   "th": "คุณปิดเตาอบแล้วหรือยัง"
+  }
+ ],
+ "b1-daily-067": [
+  {
+   "en": "Sorry about the mess in the kitchen.",
+   "th": "ขอโทษที่ครัวรกนะ"
+  },
+  {
+   "en": "The kids made a mess with the paint.",
+   "th": "เด็ก ๆ ทำสีเลอะเทอะไปหมด"
+  }
+ ],
+ "b1-daily-068": [
+  {
+   "en": "I mow the lawn every two weeks.",
+   "th": "ฉันตัดหญ้าทุกสองสัปดาห์"
+  },
+  {
+   "en": "Please keep off the lawn.",
+   "th": "กรุณาอย่าเดินบนสนามหญ้า"
+  }
+ ],
+ "b1-daily-069": [
+  {
+   "en": "We'll pay off our mortgage in ten years.",
+   "th": "เราจะผ่อนเงินกู้บ้านหมดในอีกสิบปี"
+  },
+  {
+   "en": "They got a mortgage from the bank.",
+   "th": "พวกเขากู้เงินซื้อบ้านจากธนาคาร"
+  }
+ ],
+ "b1-daily-070": [
+  {
+   "en": "My husband and I share the housework.",
+   "th": "ฉันกับสามีแบ่งงานบ้านกันทำ"
+  },
+  {
+   "en": "I hate doing housework on weekends.",
+   "th": "ฉันเกลียดการทำงานบ้านในวันหยุดสุดสัปดาห์"
+  }
+ ],
+ "b1-daily-071": [
+  {
+   "en": "They fell out over some money.",
+   "th": "พวกเขาผิดใจกันเรื่องเงิน"
+  },
+  {
+   "en": "Have you fallen out with your best friend?",
+   "th": "คุณทะเลาะกับเพื่อนสนิทหรือเปล่า"
+  }
+ ],
+ "b1-daily-072": [
+  {
+   "en": "Did you hear that Tom and Amy broke up?",
+   "th": "ได้ยินหรือยังว่าทอมกับเอมี่เลิกกันแล้ว"
+  },
+  {
+   "en": "They broke up, but they're still good friends.",
+   "th": "พวกเขาเลิกกันแล้ว แต่ยังเป็นเพื่อนที่ดีต่อกัน"
+  }
+ ],
+ "b1-daily-073": [
+  {
+   "en": "They argued, but they made up the next day.",
+   "th": "พวกเขาทะเลาะกัน แต่วันต่อมาก็คืนดีกัน"
+  },
+  {
+   "en": "He made up a story about being sick.",
+   "th": "เขาแต่งเรื่องว่าป่วย"
+  }
+ ],
+ "b1-daily-074": [
+  {
+   "en": "How long have you been going out with him?",
+   "th": "คุณคบกับเขามานานแค่ไหนแล้ว"
+  },
+  {
+   "en": "I'm going out with my friends tonight.",
+   "th": "คืนนี้ฉันจะไปเที่ยวกับเพื่อน ๆ"
+  }
+ ],
+ "b1-daily-075": [
+  {
+   "en": "The divorce was hard for the children.",
+   "th": "การหย่าร้างเป็นเรื่องยากสำหรับลูก ๆ"
+  },
+  {
+   "en": "They got a divorce after ten years of marriage.",
+   "th": "พวกเขาหย่ากันหลังแต่งงานมาสิบปี"
+  }
+ ],
+ "b1-daily-076": [
+  {
+   "en": "My brother got engaged last weekend.",
+   "th": "พี่ชายของฉันหมั้นเมื่อสุดสัปดาห์ที่แล้ว"
+  },
+  {
+   "en": "How long have you two been engaged?",
+   "th": "พวกคุณสองคนหมั้นกันมานานเท่าไรแล้ว"
+  }
+ ],
+ "b1-daily-077": [
+  {
+   "en": "All our relatives came for New Year.",
+   "th": "ญาติ ๆ ทุกคนมาช่วงปีใหม่"
+  },
+  {
+   "en": "I'm staying with a relative in Chiang Mai.",
+   "th": "ฉันพักอยู่กับญาติที่เชียงใหม่"
+  }
+ ],
+ "b1-daily-078": [
+  {
+   "en": "I don't trust online reviews.",
+   "th": "ฉันไม่เชื่อรีวิวออนไลน์"
+  },
+  {
+   "en": "You can trust her with your secret.",
+   "th": "คุณบอกความลับกับเธอได้ ไว้ใจได้"
+  }
+ ],
+ "b1-daily-079": [
+  {
+   "en": "I rely on my phone for everything.",
+   "th": "ฉันพึ่งโทรศัพท์ทุกเรื่อง"
+  },
+  {
+   "en": "We can't rely on the bus in the rain.",
+   "th": "เราพึ่งรถเมล์ไม่ได้ตอนฝนตก"
+  }
+ ],
+ "b1-daily-080": [
+  {
+   "en": "Do you look up to anyone in your family?",
+   "th": "คุณยึดใครในครอบครัวเป็นแบบอย่างไหม"
+  },
+  {
+   "en": "Kids look up to their sports heroes.",
+   "th": "เด็ก ๆ ยึดนักกีฬาที่ชื่นชอบเป็นแบบอย่าง"
+  }
+ ],
+ "b1-daily-081": [
+  {
+   "en": "She brought up three children on her own.",
+   "th": "เธอเลี้ยงลูกสามคนด้วยตัวคนเดียว"
+  },
+  {
+   "en": "Why did you bring up money in front of everyone?",
+   "th": "ทำไมคุณยกเรื่องเงินขึ้นมาพูดต่อหน้าทุกคน"
+  }
+ ],
+ "b1-daily-082": [
+  {
+   "en": "Your son really takes after you.",
+   "th": "ลูกชายคุณเหมือนคุณมากจริง ๆ"
+  },
+  {
+   "en": "I take after my mom more than my dad.",
+   "th": "ฉันเหมือนแม่มากกว่าพ่อ"
+  }
+ ],
+ "b1-daily-083": [
+  {
+   "en": "I'd like to get to know your family better.",
+   "th": "ฉันอยากทำความรู้จักครอบครัวคุณให้มากขึ้น"
+  },
+  {
+   "en": "It took me a while to get to know my coworkers.",
+   "th": "ฉันใช้เวลาสักพักกว่าจะรู้จักเพื่อนร่วมงาน"
+  }
+ ],
+ "b1-daily-084": [
+  {
+   "en": "Do you still keep in touch with your teacher?",
+   "th": "คุณยังติดต่อกับครูของคุณอยู่ไหม"
+  },
+  {
+   "en": "It's hard to keep in touch when you're busy.",
+   "th": "ติดต่อกันไว้ยากเวลาที่ยุ่ง"
+  }
+ ],
+ "b1-daily-085": [
+  {
+   "en": "We lost touch when I moved to another city.",
+   "th": "เราขาดการติดต่อกันตอนฉันย้ายไปอีกเมือง"
+  },
+  {
+   "en": "Don't lose touch with your old friends.",
+   "th": "อย่าขาดการติดต่อกับเพื่อนเก่า"
+  }
+ ],
+ "b1-daily-086": [
+  {
+   "en": "Her personality is very different from her sister's.",
+   "th": "นิสัยของเธอต่างจากพี่สาวมาก"
+  },
+  {
+   "en": "Personality is more important than looks.",
+   "th": "นิสัยสำคัญกว่าหน้าตา"
+  }
+ ],
+ "b1-daily-087": [
+  {
+   "en": "He showed real character in a hard situation.",
+   "th": "เขาแสดงให้เห็นนิสัยที่แท้จริงในสถานการณ์ยาก"
+  },
+  {
+   "en": "Which character in the movie did you like best?",
+   "th": "คุณชอบตัวละครไหนในหนังมากที่สุด"
+  }
+ ],
+ "b1-daily-088": [
+  {
+   "en": "Don't be selfish, share your snacks.",
+   "th": "อย่าเห็นแก่ตัวสิ แบ่งขนมกันบ้าง"
+  },
+  {
+   "en": "It was selfish of me to forget your birthday.",
+   "th": "ฉันเห็นแก่ตัวที่ลืมวันเกิดคุณ"
+  }
+ ],
+ "b1-daily-089": [
+  {
+   "en": "Drivers get impatient in heavy traffic.",
+   "th": "คนขับรถใจร้อนเวลารถติดหนัก"
+  },
+  {
+   "en": "Don't be so impatient, the food is coming.",
+   "th": "อย่าใจร้อนนักสิ อาหารกำลังมา"
+  }
+ ],
+ "b1-daily-090": [
+  {
+   "en": "My roommate is very easygoing.",
+   "th": "เพื่อนร่วมห้องของฉันเป็นคนสบาย ๆ มาก"
+  },
+  {
+   "en": "Our boss is easygoing about dress codes.",
+   "th": "หัวหน้าเราไม่เรื่องมากเรื่องการแต่งตัว"
+  }
+ ],
+ "b1-daily-091": [
+  {
+   "en": "That's a very sensible idea.",
+   "th": "นั่นเป็นความคิดที่มีเหตุผลมาก"
+  },
+  {
+   "en": "Wear sensible shoes for the hike.",
+   "th": "ใส่รองเท้าที่เหมาะสมสำหรับเดินป่า"
+  }
+ ],
+ "b1-daily-092": [
+  {
+   "en": "My skin is sensitive to the sun.",
+   "th": "ผิวของฉันแพ้แดดง่าย"
+  },
+  {
+   "en": "He is very sensitive about his weight.",
+   "th": "เขาอ่อนไหวมากเรื่องน้ำหนักตัว"
+  }
+ ],
+ "b1-daily-093": [
+  {
+   "en": "Why are you being so stubborn today?",
+   "th": "ทำไมวันนี้คุณดื้อจัง"
+  },
+  {
+   "en": "Don't be stubborn, just say sorry.",
+   "th": "อย่าหัวรั้นสิ แค่ขอโทษก็พอ"
+  }
+ ],
+ "b1-daily-094": [
+  {
+   "en": "She's an ambitious young lawyer.",
+   "th": "เธอเป็นทนายหนุ่มสาวที่ทะเยอทะยาน"
+  },
+  {
+   "en": "Their plans for the business are very ambitious.",
+   "th": "แผนธุรกิจของพวกเขามีความมุ่งมั่นสูงมาก"
+  }
+ ],
+ "b1-daily-095": [
+  {
+   "en": "Are you jealous of your brother's success?",
+   "th": "คุณอิจฉาความสำเร็จของพี่ชายหรือเปล่า"
+  },
+  {
+   "en": "I'm a little jealous of your long holiday.",
+   "th": "ฉันอิจฉาวันหยุดยาวของคุณนิดหน่อย"
+  }
+ ],
+ "b1-daily-096": [
+  {
+   "en": "Dogs are very loyal animals.",
+   "th": "หมาเป็นสัตว์ที่ซื่อสัตย์มาก"
+  },
+  {
+   "en": "She has been a loyal customer for years.",
+   "th": "เธอเป็นลูกค้าประจำมาหลายปีแล้ว"
+  }
+ ],
+ "b1-daily-097": [
+  {
+   "en": "That was a mean thing to say.",
+   "th": "นั่นเป็นคำพูดที่ใจร้ายมาก"
+  },
+  {
+   "en": "He's too mean to buy anyone a coffee.",
+   "th": "เขาขี้เหนียวเกินกว่าจะเลี้ยงกาแฟใคร"
+  }
+ ],
+ "b1-daily-098": [
+  {
+   "en": "Stop being so bossy, I know what to do.",
+   "th": "เลิกสั่งได้แล้ว ฉันรู้ว่าต้องทำอะไร"
+  },
+  {
+   "en": "Nobody likes a bossy team leader.",
+   "th": "ไม่มีใครชอบหัวหน้าทีมที่ชอบบงการ"
+  }
+ ],
+ "b1-daily-099": [
+  {
+   "en": "The taxi driver was very talkative.",
+   "th": "คนขับแท็กซี่ช่างพูดมาก"
+  },
+  {
+   "en": "My son is talkative at home but quiet at school.",
+   "th": "ลูกชายฉันพูดเก่งที่บ้านแต่เงียบที่โรงเรียน"
+  }
+ ],
+ "b1-daily-100": [
+  {
+   "en": "Nurses need to be caring and patient.",
+   "th": "พยาบาลต้องเอาใจใส่และอดทน"
+  },
+  {
+   "en": "Thank you for being such a caring friend.",
+   "th": "ขอบคุณที่เป็นเพื่อนที่ห่วงใยกันขนาดนี้"
+  }
+ ],
+ "b1-daily-101": [
+  {
+   "en": "I can't forgive him for lying to me.",
+   "th": "ฉันให้อภัยเขาที่โกหกฉันไม่ได้"
+  },
+  {
+   "en": "Please forgive me for being late.",
+   "th": "ขอโทษที่มาสายนะ ยกโทษให้ด้วย"
+  }
+ ],
+ "b1-daily-102": [
+  {
+   "en": "Nobody blamed you for the accident.",
+   "th": "ไม่มีใครโทษคุณเรื่องอุบัติเหตุ"
+  },
+  {
+   "en": "She blamed the weather for her bad mood.",
+   "th": "เธอโทษอากาศว่าทำให้อารมณ์ไม่ดี"
+  }
+ ],
+ "b1-daily-103": [
+  {
+   "en": "I wasn't sure if it was a compliment.",
+   "th": "ฉันไม่แน่ใจว่านั่นเป็นคำชมหรือเปล่า"
+  },
+  {
+   "en": "My boss rarely gives compliments.",
+   "th": "หัวหน้าของฉันไม่ค่อยชมใคร"
+  }
+ ],
+ "b1-daily-104": [
+  {
+   "en": "Gossip spreads fast in a small village.",
+   "th": "เรื่องซุบซิบแพร่เร็วในหมู่บ้านเล็ก ๆ"
+  },
+  {
+   "en": "Have you heard the latest gossip?",
+   "th": "ได้ยินเรื่องซุบซิบล่าสุดหรือยัง"
+  }
+ ],
+ "b1-daily-105": [
+  {
+   "en": "I always feel anxious before flying.",
+   "th": "ฉันรู้สึกกังวลทุกครั้งก่อนขึ้นเครื่องบิน"
+  },
+  {
+   "en": "She was anxious about her exam results.",
+   "th": "เธอกังวลเรื่องผลสอบ"
+  }
+ ],
+ "b1-daily-106": [
+  {
+   "en": "Don't be frightened, the dog is friendly.",
+   "th": "ไม่ต้องกลัว หมาตัวนี้ใจดี"
+  },
+  {
+   "en": "We were frightened by the loud noise.",
+   "th": "เราตกใจกลัวเสียงดัง"
+  }
+ ],
+ "b1-daily-107": [
+  {
+   "en": "I was relieved when the test was over.",
+   "th": "ฉันโล่งใจตอนสอบเสร็จ"
+  },
+  {
+   "en": "We were relieved to find our lost dog.",
+   "th": "เราโล่งใจที่เจอหมาที่หายไป"
+  }
+ ],
+ "b1-daily-108": [
+  {
+   "en": "I'm so grateful you came to visit me.",
+   "th": "ฉันซาบซึ้งมากที่คุณมาเยี่ยม"
+  },
+  {
+   "en": "We should be grateful for what we have.",
+   "th": "เราควรรู้สึกขอบคุณสิ่งที่เรามี"
+  }
+ ],
+ "b1-daily-109": [
+  {
+   "en": "I'm confused about the new train times.",
+   "th": "ฉันสับสนเรื่องเวลารถไฟใหม่"
+  },
+  {
+   "en": "You look confused. Can I help?",
+   "th": "คุณดูงง ๆ นะ ให้ช่วยไหม"
+  }
+ ],
+ "b1-daily-110": [
+  {
+   "en": "I was amazed by how fast she learned.",
+   "th": "ฉันทึ่งว่าเธอเรียนรู้เร็วแค่ไหน"
+  },
+  {
+   "en": "The kids were amazed by the magic show.",
+   "th": "เด็ก ๆ ทึ่งกับการแสดงมายากล"
+  }
+ ],
+ "b1-daily-111": [
+  {
+   "en": "Dad was furious when I crashed the car.",
+   "th": "พ่อโกรธจัดตอนที่ฉันขับรถชน"
+  },
+  {
+   "en": "She's furious with her neighbor for parking there.",
+   "th": "เธอโกรธเพื่อนบ้านมากที่จอดรถตรงนั้น"
+  }
+ ],
+ "b1-daily-112": [
+  {
+   "en": "Don't talk to him, he's in a bad mood.",
+   "th": "อย่าเพิ่งคุยกับเขา เขาอารมณ์ไม่ดีอยู่"
+  },
+  {
+   "en": "Sunny weather always puts me in a good mood.",
+   "th": "อากาศแดดดีทำให้ฉันอารมณ์ดีเสมอ"
+  }
+ ],
+ "b1-daily-113": [
+  {
+   "en": "He doesn't show his emotions very often.",
+   "th": "เขาไม่ค่อยแสดงอารมณ์ออกมา"
+  },
+  {
+   "en": "It's OK to talk about your emotions.",
+   "th": "การพูดถึงความรู้สึกของตัวเองเป็นเรื่องปกติ"
+  }
+ ],
+ "b1-daily-114": [
+  {
+   "en": "He has a fear of deep water.",
+   "th": "เขากลัวน้ำลึก"
+  },
+  {
+   "en": "She shook with fear during the storm.",
+   "th": "เธอตัวสั่นด้วยความกลัวระหว่างพายุ"
+  }
+ ],
+ "b1-daily-115": [
+  {
+   "en": "Try to see it from my point of view.",
+   "th": "ลองมองจากมุมมองของฉันบ้าง"
+  },
+  {
+   "en": "Everyone has a different point of view.",
+   "th": "ทุกคนมีมุมมองที่แตกต่างกัน"
+  }
+ ],
+ "b1-daily-116": [
+  {
+   "en": "As far as I know, the shop is still open.",
+   "th": "เท่าที่รู้ ร้านยังเปิดอยู่"
+  },
+  {
+   "en": "As far as I know, he's not coming tonight.",
+   "th": "เท่าที่รู้ คืนนี้เขาไม่มา"
+  }
+ ],
+ "b1-daily-117": [
+  {
+   "en": "To be honest, I don't like spicy food.",
+   "th": "พูดตามตรง ฉันไม่ชอบอาหารเผ็ด"
+  },
+  {
+   "en": "To be honest, the movie was boring.",
+   "th": "พูดตามตรง หนังน่าเบื่อ"
+  }
+ ],
+ "b1-daily-118": [
+  {
+   "en": "Make up your mind, we're going to be late.",
+   "th": "ตัดสินใจได้แล้ว เดี๋ยวเราจะสาย"
+  },
+  {
+   "en": "I can't make up my mind about the job offer.",
+   "th": "ฉันตัดสินใจเรื่องข้อเสนองานไม่ได้"
+  }
+ ],
+ "b1-daily-119": [
+  {
+   "en": "Nothing will change my mind now.",
+   "th": "ตอนนี้ไม่มีอะไรทำให้ฉันเปลี่ยนใจได้แล้ว"
+  },
+  {
+   "en": "She changed her mind about moving abroad.",
+   "th": "เธอเปลี่ยนใจเรื่องย้ายไปต่างประเทศ"
+  }
+ ],
+ "b1-daily-120": [
+  {
+   "en": "I disagree with the new rules at work.",
+   "th": "ฉันไม่เห็นด้วยกับกฎใหม่ที่ทำงาน"
+  },
+  {
+   "en": "It's fine to disagree with your friends sometimes.",
+   "th": "ไม่เห็นด้วยกับเพื่อนบ้างก็ไม่เป็นไร"
+  }
+ ],
+ "b1-daily-121": [
+  {
+   "en": "He finally admitted that he was wrong.",
+   "th": "ในที่สุดเขาก็ยอมรับว่าเขาผิด"
+  },
+  {
+   "en": "I have to admit, your cooking is great.",
+   "th": "ฉันต้องยอมรับเลยว่าคุณทำอาหารเก่งมาก"
+  }
+ ],
+ "b1-daily-122": [
+  {
+   "en": "If you're in doubt, ask the teacher.",
+   "th": "ถ้าไม่แน่ใจ ให้ถามครู"
+  },
+  {
+   "en": "I have no doubt that you'll get the job.",
+   "th": "ฉันไม่สงสัยเลยว่าคุณจะได้งานนี้"
+  }
+ ],
+ "b1-daily-123": [
+  {
+   "en": "I'll definitely call you tomorrow.",
+   "th": "พรุ่งนี้ฉันจะโทรหาคุณแน่นอน"
+  },
+  {
+   "en": "We definitely need a bigger car.",
+   "th": "เราต้องการรถคันใหญ่กว่านี้แน่นอน"
+  }
+ ],
+ "b1-daily-124": [
+  {
+   "en": "He obviously didn't read the email.",
+   "th": "เห็นได้ชัดว่าเขาไม่ได้อ่านอีเมล"
+  },
+  {
+   "en": "Obviously, I can't come if I'm sick.",
+   "th": "แน่นอนอยู่แล้วว่าฉันมาไม่ได้ถ้าป่วย"
+  }
+ ],
+ "b1-daily-125": [
+  {
+   "en": "I love fruit, especially mangoes.",
+   "th": "ฉันชอบผลไม้ โดยเฉพาะมะม่วง"
+  },
+  {
+   "en": "It's very hot here, especially in April.",
+   "th": "ที่นี่ร้อนมาก โดยเฉพาะเดือนเมษายน"
+  }
+ ],
+ "b1-daily-126": [
+  {
+   "en": "Unfortunately, our flight was delayed.",
+   "th": "โชคไม่ดีที่เที่ยวบินของเราล่าช้า"
+  },
+  {
+   "en": "Unfortunately, I can't come to your party.",
+   "th": "น่าเสียดายที่ฉันไปงานปาร์ตี้ของคุณไม่ได้"
+  }
+ ],
+ "b1-daily-127": [
+  {
+   "en": "I'm fed up with this rainy weather.",
+   "th": "ฉันเบื่อหน่ายกับอากาศฝนตกแบบนี้"
+  },
+  {
+   "en": "She was fed up with her long commute.",
+   "th": "เธอทนไม่ไหวกับการเดินทางไปทำงานไกล ๆ"
+  }
+ ],
+ "b1-daily-128": [
+  {
+   "en": "Try to stay positive during hard times.",
+   "th": "พยายามคิดในแง่บวกในช่วงเวลายาก ๆ"
+  },
+  {
+   "en": "Are you positive you locked the door?",
+   "th": "คุณมั่นใจนะว่าล็อกประตูแล้ว"
+  }
+ ],
+ "b1-daily-129": [
+  {
+   "en": "Why are you always so negative about everything?",
+   "th": "ทำไมคุณถึงมองทุกอย่างในแง่ลบตลอด"
+  },
+  {
+   "en": "The movie got a lot of negative reviews.",
+   "th": "หนังได้รีวิวในแง่ลบเยอะมาก"
+  }
+ ],
+ "b1-daily-130": [
+  {
+   "en": "Did you see today's headlines?",
+   "th": "คุณเห็นพาดหัวข่าววันนี้หรือยัง"
+  },
+  {
+   "en": "The story made headlines around the world.",
+   "th": "เรื่องนี้เป็นพาดหัวข่าวทั่วโลก"
+  }
+ ],
+ "b1-daily-131": [
+  {
+   "en": "The journalist asked the mayor a hard question.",
+   "th": "นักข่าวถามคำถามยาก ๆ กับนายกเทศมนตรี"
+  },
+  {
+   "en": "My aunt worked as a journalist for twenty years.",
+   "th": "ป้าของฉันเป็นนักข่าวมายี่สิบปี"
+  }
+ ],
+ "b1-daily-132": [
+  {
+   "en": "This article explains how to save money.",
+   "th": "บทความนี้อธิบายวิธีเก็บเงิน"
+  },
+  {
+   "en": "Can you send me the link to that article?",
+   "th": "ส่งลิงก์บทความนั้นให้ฉันหน่อยได้ไหม"
+  }
+ ],
+ "b1-daily-133": [
+  {
+   "en": "The game will be broadcast live tonight.",
+   "th": "เกมจะถ่ายทอดสดคืนนี้"
+  },
+  {
+   "en": "The radio station broadcasts news every hour.",
+   "th": "สถานีวิทยุออกอากาศข่าวทุกชั่วโมง"
+  }
+ ],
+ "b1-daily-134": [
+  {
+   "en": "Can you change the channel, please?",
+   "th": "ช่วยเปลี่ยนช่องหน่อยได้ไหม"
+  },
+  {
+   "en": "This channel only shows sports.",
+   "th": "ช่องนี้มีแต่รายการกีฬา"
+  }
+ ],
+ "b1-daily-135": [
+  {
+   "en": "The documentary was about a poor family in India.",
+   "th": "สารคดีเรื่องนั้นเกี่ยวกับครอบครัวยากจนในอินเดีย"
+  },
+  {
+   "en": "Do you prefer documentaries or movies?",
+   "th": "คุณชอบสารคดีหรือภาพยนตร์มากกว่า"
+  }
+ ],
+ "b1-daily-136": [
+  {
+   "en": "A reporter was waiting outside the hospital.",
+   "th": "มีผู้สื่อข่าวรออยู่หน้าโรงพยาบาล"
+  },
+  {
+   "en": "The reporter spoke to people on the street.",
+   "th": "ผู้สื่อข่าวคุยกับคนบนถนน"
+  }
+ ],
+ "b1-daily-137": [
+  {
+   "en": "My friend and I started a podcast about food.",
+   "th": "ฉันกับเพื่อนเริ่มทำพอดแคสต์เกี่ยวกับอาหาร"
+  },
+  {
+   "en": "Do you know a good podcast for learning English?",
+   "th": "คุณรู้จักพอดแคสต์ดี ๆ สำหรับเรียนภาษาอังกฤษไหม"
+  }
+ ],
+ "b1-daily-138": [
+  {
+   "en": "My parents don't use social media at all.",
+   "th": "พ่อแม่ฉันไม่ใช้โซเชียลมีเดียเลย"
+  },
+  {
+   "en": "The restaurant became famous on social media.",
+   "th": "ร้านอาหารนี้ดังในโซเชียลมีเดีย"
+  }
+ ],
+ "b1-daily-139": [
+  {
+   "en": "She posted a photo of her new puppy.",
+   "th": "เธอโพสต์รูปลูกหมาตัวใหม่"
+  },
+  {
+   "en": "Don't post anything you might regret later.",
+   "th": "อย่าโพสต์อะไรที่อาจเสียใจทีหลัง"
+  }
+ ],
+ "b1-daily-140": [
+  {
+   "en": "Thanks for your kind comment.",
+   "th": "ขอบคุณสำหรับความคิดเห็นดี ๆ"
+  },
+  {
+   "en": "I don't read the comments under the news.",
+   "th": "ฉันไม่อ่านคอมเมนต์ใต้ข่าว"
+  }
+ ],
+ "b1-daily-141": [
+  {
+   "en": "How many followers does your account have?",
+   "th": "บัญชีของคุณมีผู้ติดตามกี่คน"
+  },
+  {
+   "en": "She lost a lot of followers after that video.",
+   "th": "เธอเสียผู้ติดตามไปเยอะหลังคลิปนั้น"
+  }
+ ],
+ "b1-daily-142": [
+  {
+   "en": "My uncle keeps sharing fake news in the family chat.",
+   "th": "ลุงของฉันแชร์ข่าวปลอมในแชตครอบครัวตลอด"
+  },
+  {
+   "en": "How can you tell if something is fake news?",
+   "th": "คุณจะรู้ได้อย่างไรว่าอะไรเป็นข่าวปลอม"
+  }
+ ],
+ "b1-daily-143": [
+  {
+   "en": "Please turn off all electronic devices now.",
+   "th": "กรุณาปิดอุปกรณ์อิเล็กทรอนิกส์ทั้งหมดตอนนี้"
+  },
+  {
+   "en": "This small device can track your sleep.",
+   "th": "อุปกรณ์เล็ก ๆ นี้ติดตามการนอนของคุณได้"
+  }
+ ],
+ "b1-daily-144": [
+  {
+   "en": "I was just browsing, I didn't buy anything.",
+   "th": "ฉันแค่เลือกดูเฉย ๆ ไม่ได้ซื้ออะไร"
+  },
+  {
+   "en": "He browses the internet until late at night.",
+   "th": "เขาท่องเว็บจนดึก"
+  }
+ ],
+ "b1-daily-145": [
+  {
+   "en": "I lost the signal in the elevator.",
+   "th": "ฉันสัญญาณหายตอนอยู่ในลิฟต์"
+  },
+  {
+   "en": "Can you hear me? The signal is bad.",
+   "th": "ได้ยินฉันไหม สัญญาณไม่ดีเลย"
+  }
+ ],
+ "b1-daily-146": [
+  {
+   "en": "Go to settings and turn on dark mode.",
+   "th": "ไปที่การตั้งค่าแล้วเปิดโหมดมืด"
+  },
+  {
+   "en": "I didn't touch the settings on your phone.",
+   "th": "ฉันไม่ได้แตะการตั้งค่าในโทรศัพท์ของคุณ"
+  }
+ ],
+ "b1-daily-147": [
+  {
+   "en": "Please respect my privacy and knock first.",
+   "th": "กรุณาเคารพความเป็นส่วนตัวของฉันและเคาะประตูก่อน"
+  },
+  {
+   "en": "I'm worried about my privacy online.",
+   "th": "ฉันกังวลเรื่องความเป็นส่วนตัวในโลกออนไลน์"
+  }
+ ],
+ "b1-daily-148": [
+  {
+   "en": "Streaming movies uses a lot of data.",
+   "th": "การสตรีมหนังใช้เน็ตเยอะมาก"
+  },
+  {
+   "en": "We stopped paying for cable after we got streaming.",
+   "th": "เราเลิกจ่ายค่าเคเบิลหลังจากใช้บริการสตรีมมิง"
+  }
+ ],
+ "b1-daily-149": [
+  {
+   "en": "Don't open that file, it might have a virus.",
+   "th": "อย่าเปิดไฟล์นั้น อาจมีไวรัส"
+  },
+  {
+   "en": "The flu virus spreads quickly in winter.",
+   "th": "ไวรัสไข้หวัดใหญ่แพร่เร็วในฤดูหนาว"
+  }
+ ],
+ "b1-daily-150": [
+  {
+   "en": "My grandparents find new technology difficult.",
+   "th": "ปู่ย่าของฉันรู้สึกว่าเทคโนโลยีใหม่ใช้ยาก"
+  },
+  {
+   "en": "Farmers now use technology to water their fields.",
+   "th": "ตอนนี้ชาวนาใช้เทคโนโลยีรดน้ำในไร่นา"
+  }
+ ],
+ "b1-daily-151": [
+  {
+   "en": "The phone was a great invention.",
+   "th": "โทรศัพท์เป็นสิ่งประดิษฐ์ที่ยอดเยี่ยม"
+  },
+  {
+   "en": "What do you think is the best invention ever?",
+   "th": "คุณคิดว่าสิ่งประดิษฐ์ที่ดีที่สุดคืออะไร"
+  }
+ ],
+ "b1-daily-152": [
+  {
+   "en": "What makes a video go viral?",
+   "th": "อะไรทำให้คลิปเป็นกระแสในโลกออนไลน์"
+  },
+  {
+   "en": "His angry post went viral and he lost his job.",
+   "th": "โพสต์ตอนโกรธของเขาเป็นกระแส แล้วเขาก็ตกงาน"
+  }
+ ],
+ "b1-daily-153": [
+  {
+   "en": "The school is having a big event on Saturday.",
+   "th": "โรงเรียนจะจัดงานใหญ่วันเสาร์"
+  },
+  {
+   "en": "Are you going to the music event tonight?",
+   "th": "คืนนี้คุณจะไปงานดนตรีไหม"
+  }
+ ],
+ "b1-daily-154": [
+  {
+   "en": "When is the assignment due?",
+   "th": "งานนี้ต้องส่งเมื่อไร"
+  },
+  {
+   "en": "I finished my assignment at two in the morning.",
+   "th": "ฉันทำงานที่ได้รับมอบหมายเสร็จตอนตีสอง"
+  }
+ ],
+ "b1-daily-155": [
+  {
+   "en": "What will you do after you graduate?",
+   "th": "เรียนจบแล้วคุณจะทำอะไร"
+  },
+  {
+   "en": "My daughter will graduate in June.",
+   "th": "ลูกสาวฉันจะเรียนจบเดือนมิถุนายน"
+  }
+ ],
+ "b1-daily-156": [
+  {
+   "en": "I failed one class last semester.",
+   "th": "เทอมที่แล้วฉันสอบตกหนึ่งวิชา"
+  },
+  {
+   "en": "How long is a semester at your school?",
+   "th": "ที่โรงเรียนของคุณภาคเรียนหนึ่งยาวเท่าไร"
+  }
+ ],
+ "b1-daily-157": [
+  {
+   "en": "I fell asleep during the lecture.",
+   "th": "ฉันหลับระหว่างการบรรยาย"
+  },
+  {
+   "en": "The lecture was cancelled because the professor was sick.",
+   "th": "การบรรยายถูกยกเลิกเพราะอาจารย์ป่วย"
+  }
+ ],
+ "b1-daily-158": [
+  {
+   "en": "My math tutor comes on Tuesdays.",
+   "th": "ครูสอนพิเศษคณิตศาสตร์มาทุกวันอังคาร"
+  },
+  {
+   "en": "We hired a tutor to help with English.",
+   "th": "เราจ้างครูสอนพิเศษมาช่วยเรื่องภาษาอังกฤษ"
+  }
+ ],
+ "b1-daily-159": [
+  {
+   "en": "She got the highest grade in her class.",
+   "th": "เธอได้เกรดสูงสุดในห้อง"
+  },
+  {
+   "en": "What grade is your daughter in now?",
+   "th": "ลูกสาวคุณเรียนอยู่ชั้นอะไรแล้ว"
+  }
+ ],
+ "b1-daily-160": [
+  {
+   "en": "My essay is due on Monday.",
+   "th": "เรียงความของฉันต้องส่งวันจันทร์"
+  },
+  {
+   "en": "Your essay is too long, try to cut it.",
+   "th": "เรียงความของคุณยาวเกินไป ลองตัดออกบ้าง"
+  }
+ ],
+ "b1-daily-161": [
+  {
+   "en": "She got a scholarship to study in Japan.",
+   "th": "เธอได้ทุนการศึกษาไปเรียนที่ญี่ปุ่น"
+  },
+  {
+   "en": "Did you apply for the scholarship?",
+   "th": "คุณสมัครทุนการศึกษาหรือยัง"
+  }
+ ],
+ "b1-daily-162": [
+  {
+   "en": "He has a lot of knowledge about old cars.",
+   "th": "เขามีความรู้เรื่องรถเก่าเยอะมาก"
+  },
+  {
+   "en": "Reading is a great way to gain knowledge.",
+   "th": "การอ่านเป็นวิธีที่ดีในการเพิ่มความรู้"
+  }
+ ],
+ "b1-daily-163": [
+  {
+   "en": "I memorized the phone number.",
+   "th": "ฉันท่องจำเบอร์โทรศัพท์ได้แล้ว"
+  },
+  {
+   "en": "It's hard to memorize so many new words.",
+   "th": "การท่องจำคำศัพท์ใหม่เยอะขนาดนี้เป็นเรื่องยาก"
+  }
+ ],
+ "b1-daily-164": [
+  {
+   "en": "It's hard to concentrate when I'm hungry.",
+   "th": "ตั้งสมาธิยากเวลาหิว"
+  },
+  {
+   "en": "Concentrate on the road while you drive.",
+   "th": "จดจ่อกับถนนตอนขับรถ"
+  }
+ ],
+ "b1-daily-165": [
+  {
+   "en": "She is fluent in three languages.",
+   "th": "เธอพูดคล่องสามภาษา"
+  },
+  {
+   "en": "How long did it take you to become fluent?",
+   "th": "คุณใช้เวลานานแค่ไหนกว่าจะพูดคล่อง"
+  }
+ ],
+ "b1-daily-166": [
+  {
+   "en": "English pronunciation can be very tricky.",
+   "th": "การออกเสียงภาษาอังกฤษอาจยุ่งยากมาก"
+  },
+  {
+   "en": "Your pronunciation has improved a lot.",
+   "th": "การออกเสียงของคุณดีขึ้นมาก"
+  }
+ ],
+ "b1-daily-167": [
+  {
+   "en": "Reading helps you build your vocabulary.",
+   "th": "การอ่านช่วยเพิ่มคำศัพท์"
+  },
+  {
+   "en": "I learn new vocabulary from movies.",
+   "th": "ฉันเรียนคำศัพท์ใหม่จากหนัง"
+  }
+ ],
+ "b1-daily-168": [
+  {
+   "en": "Go ahead, I'll catch up with you later.",
+   "th": "ไปก่อนเลย เดี๋ยวฉันตามไป"
+  },
+  {
+   "en": "We spent the whole evening catching up.",
+   "th": "เราใช้เวลาทั้งเย็นคุยอัปเดตกัน"
+  }
+ ],
+ "b1-daily-169": [
+  {
+   "en": "If you don't know the word, look it up.",
+   "th": "ถ้าไม่รู้คำนั้นก็เปิดหาดู"
+  },
+  {
+   "en": "Can you look up the train times for me?",
+   "th": "ช่วยค้นเวลารถไฟให้ฉันหน่อยได้ไหม"
+  }
+ ],
+ "b1-daily-170": [
+  {
+   "en": "I can't figure out how to use this machine.",
+   "th": "ฉันคิดไม่ออกว่าใช้เครื่องนี้อย่างไร"
+  },
+  {
+   "en": "We'll figure it out together.",
+   "th": "เราจะหาทางด้วยกัน"
+  }
+ ],
+ "b1-daily-171": [
+  {
+   "en": "My cousin dropped out of high school.",
+   "th": "ลูกพี่ลูกน้องของฉันลาออกจากโรงเรียนมัธยมกลางคัน"
+  },
+  {
+   "en": "Why did she drop out of the course?",
+   "th": "ทำไมเธอถึงเลิกเรียนคอร์สนั้นกลางคัน"
+  }
+ ],
+ "b1-daily-172": [
+  {
+   "en": "Please pay attention to the safety instructions.",
+   "th": "กรุณาตั้งใจฟังคำแนะนำด้านความปลอดภัย"
+  },
+  {
+   "en": "I wasn't paying attention when he said his name.",
+   "th": "ฉันไม่ได้ตั้งใจฟังตอนที่เขาบอกชื่อ"
+  }
+ ],
+ "b1-daily-173": [
+  {
+   "en": "Air pollution is bad in the city this week.",
+   "th": "มลพิษทางอากาศในเมืองแย่มากสัปดาห์นี้"
+  },
+  {
+   "en": "The river is full of pollution from factories.",
+   "th": "แม่น้ำเต็มไปด้วยมลพิษจากโรงงาน"
+  }
+ ],
+ "b1-daily-174": [
+  {
+   "en": "Do you recycle glass bottles?",
+   "th": "คุณรีไซเคิลขวดแก้วไหม"
+  },
+  {
+   "en": "Our building started to recycle paper last year.",
+   "th": "ตึกของเราเริ่มรีไซเคิลกระดาษเมื่อปีที่แล้ว"
+  }
+ ],
+ "b1-daily-175": [
+  {
+   "en": "We all need to take care of the environment.",
+   "th": "เราทุกคนต้องดูแลสิ่งแวดล้อม"
+  },
+  {
+   "en": "Kids learn best in a happy environment.",
+   "th": "เด็กเรียนรู้ได้ดีที่สุดในสิ่งแวดล้อมที่มีความสุข"
+  }
+ ],
+ "b1-daily-176": [
+  {
+   "en": "I have no energy after work.",
+   "th": "หลังเลิกงานฉันหมดแรง"
+  },
+  {
+   "en": "Where do the kids get all that energy?",
+   "th": "เด็ก ๆ เอาเรี่ยวแรงทั้งหมดนั้นมาจากไหน"
+  }
+ ],
+ "b1-daily-177": [
+  {
+   "en": "The flood closed many roads in the north.",
+   "th": "น้ำท่วมทำให้ถนนหลายสายทางเหนือปิด"
+  },
+  {
+   "en": "Our house was damaged in the flood.",
+   "th": "บ้านของเราเสียหายจากน้ำท่วม"
+  }
+ ],
+ "b1-daily-178": [
+  {
+   "en": "This case will protect your phone if you drop it.",
+   "th": "เคสนี้จะปกป้องโทรศัพท์ถ้าคุณทำตก"
+  },
+  {
+   "en": "Parents always want to protect their children.",
+   "th": "พ่อแม่อยากปกป้องลูกเสมอ"
+  }
+ ],
+ "b1-daily-179": [
+  {
+   "en": "I take a reusable cup to the coffee shop.",
+   "th": "ฉันเอาแก้วที่ใช้ซ้ำได้ไปร้านกาแฟ"
+  },
+  {
+   "en": "Reusable bags are better than plastic ones.",
+   "th": "ถุงที่ใช้ซ้ำได้ดีกว่าถุงพลาสติก"
+  }
+ ],
+ "b1-daily-180": [
+  {
+   "en": "I hope I don't run into my ex at the party.",
+   "th": "หวังว่าจะไม่บังเอิญเจอแฟนเก่าที่งานปาร์ตี้"
+  },
+  {
+   "en": "We ran into some friends on the beach.",
+   "th": "เราบังเอิญเจอเพื่อน ๆ ที่ชายหาด"
+  }
+ ],
+ "b1-daily-181": [
+  {
+   "en": "Let's get rid of the old sofa.",
+   "th": "ทิ้งโซฟาเก่ากันเถอะ"
+  },
+  {
+   "en": "This tea will help you get rid of your cold.",
+   "th": "ชานี้จะช่วยให้คุณหายหวัด"
+  }
+ ],
+ "b1-daily-182": [
+  {
+   "en": "I'm still getting used to my new job.",
+   "th": "ฉันยังไม่ค่อยชินกับงานใหม่"
+  },
+  {
+   "en": "You'll get used to the cold weather.",
+   "th": "เดี๋ยวคุณก็ชินกับอากาศหนาว"
+  }
+ ],
+ "b1-daily-183": [
+  {
+   "en": "Walking the dog is part of my morning routine.",
+   "th": "การพาหมาไปเดินเล่นเป็นกิจวัตรตอนเช้าของฉัน"
+  },
+  {
+   "en": "The holidays broke my usual routine.",
+   "th": "วันหยุดทำให้กิจวัตรปกติของฉันเปลี่ยนไป"
+  }
+ ],
+ "b1-daily-184": [
+  {
+   "en": "Old habits are hard to change.",
+   "th": "นิสัยเก่าเปลี่ยนยาก"
+  },
+  {
+   "en": "I'm trying to get into the habit of reading.",
+   "th": "ฉันพยายามสร้างนิสัยรักการอ่าน"
+  }
+ ],
+ "b1-daily-185": [
+  {
+   "en": "Global warming is melting the ice.",
+   "th": "ภาวะโลกร้อนทำให้น้ำแข็งละลาย"
+  },
+  {
+   "en": "What can we do to slow down global warming?",
+   "th": "เราทำอะไรได้บ้างเพื่อชะลอภาวะโลกร้อน"
+  }
+ ],
+ "b1-daily-186": [
+  {
+   "en": "This toy is made of plastic.",
+   "th": "ของเล่นชิ้นนี้ทำจากพลาสติก"
+  },
+  {
+   "en": "We try not to use plastic at home.",
+   "th": "เราพยายามไม่ใช้พลาสติกที่บ้าน"
+  }
+ ],
+ "b1-daily-187": [
+  {
+   "en": "Our hot water comes from a solar heater.",
+   "th": "น้ำร้อนของเรามาจากเครื่องทำน้ำร้อนพลังงานแสงอาทิตย์"
+  },
+  {
+   "en": "Solar energy is popular in sunny countries.",
+   "th": "พลังงานแสงอาทิตย์เป็นที่นิยมในประเทศที่แดดจัด"
+  }
+ ],
+ "b1-daily-188": [
+  {
+   "en": "The drought killed most of the rice.",
+   "th": "ภัยแล้งทำให้ข้าวตายเกือบหมด"
+  },
+  {
+   "en": "Many animals died during the drought.",
+   "th": "สัตว์หลายตัวตายในช่วงภัยแล้ง"
+  }
+ ],
+ "b1-daily-189": [
+  {
+   "en": "I love spending weekends in nature.",
+   "th": "ฉันชอบใช้เวลาวันหยุดกับธรรมชาติ"
+  },
+  {
+   "en": "It's in his nature to help others.",
+   "th": "การช่วยเหลือคนอื่นเป็นนิสัยของเขา"
+  }
+ ],
+ "b1-daily-190": [
+  {
+   "en": "The garbage truck comes on Mondays.",
+   "th": "รถขยะมาทุกวันจันทร์"
+  },
+  {
+   "en": "Please put the garbage in the green bin.",
+   "th": "กรุณาทิ้งขยะในถังสีเขียว"
+  }
+ ],
+ "b1-daily-191": [
+  {
+   "en": "I can smell smoke from the kitchen.",
+   "th": "ฉันได้กลิ่นควันจากในครัว"
+  },
+  {
+   "en": "Smoke from the fires made the sky gray.",
+   "th": "ควันจากไฟป่าทำให้ท้องฟ้าเป็นสีเทา"
+  }
+ ],
+ "b1-daily-192": [
+  {
+   "en": "I use public transportation to get to work.",
+   "th": "ฉันใช้ระบบขนส่งสาธารณะไปทำงาน"
+  },
+  {
+   "en": "Is there public transportation to the beach?",
+   "th": "มีระบบขนส่งสาธารณะไปชายหาดไหม"
+  }
+ ],
+ "b1-daily-193": [
+  {
+   "en": "People who litter should pay a fine.",
+   "th": "คนที่ทิ้งขยะเรี่ยราดควรถูกปรับ"
+  },
+  {
+   "en": "I saw a man litter right in front of me.",
+   "th": "ฉันเห็นผู้ชายคนหนึ่งทิ้งขยะเรี่ยราดต่อหน้าฉัน"
+  }
+ ],
+ "b1-daily-194": [
+  {
+   "en": "The country has many natural disasters.",
+   "th": "ประเทศนี้มีภัยธรรมชาติเยอะ"
+  },
+  {
+   "en": "Are you ready for a natural disaster?",
+   "th": "คุณพร้อมรับมือภัยธรรมชาติหรือยัง"
+  }
+ ],
+ "b1-daily-195": [
+  {
+   "en": "This soap is environmentally friendly.",
+   "th": "สบู่นี้เป็นมิตรกับสิ่งแวดล้อม"
+  },
+  {
+   "en": "We want to build an environmentally friendly house.",
+   "th": "เราอยากสร้างบ้านที่เป็นมิตรกับสิ่งแวดล้อม"
+  }
+ ],
+ "b1-daily-196": [
+  {
+   "en": "Tigers are an endangered animal.",
+   "th": "เสือเป็นสัตว์ใกล้สูญพันธุ์"
+  },
+  {
+   "en": "The zoo helps protect endangered birds.",
+   "th": "สวนสัตว์ช่วยปกป้องนกที่ใกล้สูญพันธุ์"
+  }
+ ],
+ "b1-daily-197": [
+  {
+   "en": "Organic vegetables cost more at the market.",
+   "th": "ผักออร์แกนิกที่ตลาดราคาแพงกว่า"
+  },
+  {
+   "en": "Do you only buy organic food?",
+   "th": "คุณซื้อแต่อาหารออร์แกนิกหรือเปล่า"
+  }
+ ],
+ "b1-daily-198": [
+  {
+   "en": "The second series was better than the first.",
+   "th": "ซีรีส์ภาคสองดีกว่าภาคแรก"
+  },
+  {
+   "en": "She wrote a series of books for children.",
+   "th": "เธอเขียนหนังสือชุดสำหรับเด็ก"
+  }
+ ],
+ "b1-daily-199": [
+  {
+   "en": "Don't tell me what happens in the next episode!",
+   "th": "อย่าบอกฉันนะว่าตอนต่อไปเกิดอะไรขึ้น"
+  },
+  {
+   "en": "I'll watch one more episode and then sleep.",
+   "th": "ฉันจะดูอีกตอนเดียวแล้วนอน"
+  }
+ ],
+ "b1-daily-200": [
+  {
+   "en": "The plot was too hard to follow.",
+   "th": "เนื้อเรื่องตามยากเกินไป"
+  },
+  {
+   "en": "Can you tell me the plot without the ending?",
+   "th": "เล่าเนื้อเรื่องให้ฟังโดยไม่บอกตอนจบได้ไหม"
+  }
+ ],
+ "b1-daily-201": [
+  {
+   "en": "Let's watch a comedy tonight.",
+   "th": "คืนนี้ดูหนังตลกกันเถอะ"
+  },
+  {
+   "en": "That comedy show made me laugh so much.",
+   "th": "รายการตลกนั้นทำให้ฉันหัวเราะมาก"
+  }
+ ],
+ "b1-daily-202": [
+  {
+   "en": "Are horror films too scary for kids?",
+   "th": "หนังสยองขวัญน่ากลัวเกินไปสำหรับเด็กไหม"
+  },
+  {
+   "en": "Do you like horror or action films?",
+   "th": "คุณชอบหนังสยองขวัญหรือหนังแอ็กชัน"
+  }
+ ],
+ "b1-daily-203": [
+  {
+   "en": "I'm reading a long novel about a family.",
+   "th": "ฉันกำลังอ่านนวนิยายยาวเรื่องหนึ่งเกี่ยวกับครอบครัว"
+  },
+  {
+   "en": "Her first novel came out last year.",
+   "th": "นวนิยายเล่มแรกของเธอออกเมื่อปีที่แล้ว"
+  }
+ ],
+ "b1-daily-204": [
+  {
+   "en": "The author is coming to our school next week.",
+   "th": "ผู้แต่งจะมาที่โรงเรียนเราสัปดาห์หน้า"
+  },
+  {
+   "en": "I've read every book by this author.",
+   "th": "ฉันอ่านหนังสือของนักเขียนคนนี้ครบทุกเล่ม"
+  }
+ ],
+ "b1-daily-205": [
+  {
+   "en": "I took a photography class last summer.",
+   "th": "ฉันเรียนถ่ายภาพเมื่อหน้าร้อนที่แล้ว"
+  },
+  {
+   "en": "Photography is an expensive hobby.",
+   "th": "การถ่ายภาพเป็นงานอดิเรกที่แพง"
+  }
+ ],
+ "b1-daily-206": [
+  {
+   "en": "My grandma knitted me a warm hat.",
+   "th": "ยายถักหมวกอุ่น ๆ ให้ฉัน"
+  },
+  {
+   "en": "Can you teach me how to knit?",
+   "th": "สอนฉันถักไหมพรมได้ไหม"
+  }
+ ],
+ "b1-daily-207": [
+  {
+   "en": "My son collects toy cars.",
+   "th": "ลูกชายฉันสะสมรถของเล่น"
+  },
+  {
+   "en": "The teacher collected our homework.",
+   "th": "ครูเก็บการบ้านของพวกเรา"
+  }
+ ],
+ "b1-daily-208": [
+  {
+   "en": "The band uses some traditional Thai instruments.",
+   "th": "วงนี้ใช้เครื่องดนตรีไทยดั้งเดิมบางชิ้น"
+  },
+  {
+   "en": "The piano was my first instrument.",
+   "th": "เปียโนเป็นเครื่องดนตรีชิ้นแรกของฉัน"
+  }
+ ],
+ "b1-daily-209": [
+  {
+   "en": "My brother plays guitar in a band.",
+   "th": "พี่ชายฉันเล่นกีตาร์ในวงดนตรี"
+  },
+  {
+   "en": "The band played until midnight.",
+   "th": "วงดนตรีเล่นจนถึงเที่ยงคืน"
+  }
+ ],
+ "b1-daily-210": [
+  {
+   "en": "My dad fixes old bikes in his spare time.",
+   "th": "พ่อซ่อมจักรยานเก่าในเวลาว่าง"
+  },
+  {
+   "en": "I don't have much spare time these days.",
+   "th": "ช่วงนี้ฉันไม่ค่อยมีเวลาว่าง"
+  }
+ ],
+ "b1-daily-211": [
+  {
+   "en": "We need some entertainment for the kids' party.",
+   "th": "เราต้องหาความบันเทิงสำหรับงานเลี้ยงเด็ก"
+  },
+  {
+   "en": "Watching people at the airport is free entertainment.",
+   "th": "การนั่งดูผู้คนที่สนามบินเป็นความบันเทิงฟรี"
+  }
+ ],
+ "b1-daily-212": [
+  {
+   "en": "We took the kids to an amusement park.",
+   "th": "เราพาเด็ก ๆ ไปสวนสนุก"
+  },
+  {
+   "en": "The amusement park was full of long lines.",
+   "th": "สวนสนุกมีแต่คิวยาว"
+  }
+ ],
+ "b1-daily-213": [
+  {
+   "en": "I got into jazz when I was in college.",
+   "th": "ฉันเริ่มชอบแจ๊สตอนเรียนมหาวิทยาลัย"
+  },
+  {
+   "en": "She hopes to get into a good university.",
+   "th": "เธอหวังว่าจะเข้ามหาวิทยาลัยดี ๆ ได้"
+  }
+ ],
+ "b1-daily-214": [
+  {
+   "en": "The market sells local crafts.",
+   "th": "ตลาดขายงานฝีมือท้องถิ่น"
+  },
+  {
+   "en": "We did a paper craft in class today.",
+   "th": "วันนี้เราทำงานฝีมือจากกระดาษในห้องเรียน"
+  }
+ ],
+ "b1-daily-215": [
+  {
+   "en": "I do a word puzzle every morning.",
+   "th": "ฉันเล่นปริศนาคำศัพท์ทุกเช้า"
+  },
+  {
+   "en": "This puzzle has a thousand pieces.",
+   "th": "จิ๊กซอว์นี้มีหนึ่งพันชิ้น"
+  }
+ ],
+ "b1-daily-216": [
+  {
+   "en": "Not everyone is born with talent.",
+   "th": "ไม่ใช่ทุกคนที่เกิดมาพร้อมพรสวรรค์"
+  },
+  {
+   "en": "The show is looking for young talent.",
+   "th": "รายการนี้กำลังมองหาคนรุ่นใหม่ที่มีพรสวรรค์"
+  }
+ ],
+ "b1-daily-217": [
+  {
+   "en": "Is there a movie theater in the mall?",
+   "th": "ในห้างมีโรงภาพยนตร์ไหม"
+  },
+  {
+   "en": "Let's meet in front of the movie theater.",
+   "th": "เจอกันหน้าโรงภาพยนตร์นะ"
+  }
+ ],
+ "b1-daily-218": [
+  {
+   "en": "I get nervous when I'm on stage.",
+   "th": "ฉันประหม่าเวลาอยู่บนเวที"
+  },
+  {
+   "en": "At this stage, we don't know much.",
+   "th": "ในขั้นตอนนี้เรายังไม่รู้อะไรมาก"
+  }
+ ],
+ "b1-daily-219": [
+  {
+   "en": "Everyone clapped when she finished her song.",
+   "th": "ทุกคนปรบมือตอนเธอร้องเพลงจบ"
+  },
+  {
+   "en": "Let's clap for our hardworking teachers.",
+   "th": "มาปรบมือให้คุณครูที่ทำงานหนักกัน"
+  }
+ ],
+ "b1-daily-220": [
+  {
+   "en": "I'm taking a cooking course this month.",
+   "th": "เดือนนี้ฉันเรียนคอร์สทำอาหาร"
+  },
+  {
+   "en": "How long is the course?",
+   "th": "หลักสูตรนี้ยาวเท่าไร"
+  }
+ ],
+ "b1-daily-221": [
+  {
+   "en": "I did some research before buying the car.",
+   "th": "ฉันค้นคว้าข้อมูลมาก่อนซื้อรถ"
+  },
+  {
+   "en": "Her research is about sleep and memory.",
+   "th": "งานวิจัยของเธอเกี่ยวกับการนอนและความจำ"
+  }
+ ],
+ "b1-daily-222": [
+  {
+   "en": "Did you review the report before sending it?",
+   "th": "คุณทบทวนรายงานก่อนส่งหรือยัง"
+  },
+  {
+   "en": "He reviews new phones on his channel.",
+   "th": "เขารีวิวโทรศัพท์รุ่นใหม่ในช่องของเขา"
+  }
+ ],
+ "b1-daily-223": [
+  {
+   "en": "English grammar is easier than I thought.",
+   "th": "ไวยากรณ์ภาษาอังกฤษง่ายกว่าที่ฉันคิด"
+  },
+  {
+   "en": "Can you check the grammar in my email?",
+   "th": "ช่วยตรวจไวยากรณ์ในอีเมลของฉันได้ไหม"
+  }
+ ],
+ "b1-daily-224": [
+  {
+   "en": "The library is in the middle of campus.",
+   "th": "ห้องสมุดอยู่กลางมหาวิทยาลัย"
+  },
+  {
+   "en": "Do you live on campus or off campus?",
+   "th": "คุณอยู่ในหรือนอกมหาวิทยาลัย"
+  }
+ ],
+ "b1-daily-225": [
+  {
+   "en": "Tuition goes up every year.",
+   "th": "ค่าเล่าเรียนขึ้นทุกปี"
+  },
+  {
+   "en": "My parents paid my tuition.",
+   "th": "พ่อแม่จ่ายค่าเล่าเรียนให้ฉัน"
+  }
+ ],
+ "b1-daily-226": [
+  {
+   "en": "The principal gave a speech at graduation.",
+   "th": "ผู้อำนวยการกล่าวสุนทรพจน์ในวันรับปริญญา"
+  },
+  {
+   "en": "The new principal is very strict.",
+   "th": "ครูใหญ่คนใหม่เข้มงวดมาก"
+  }
+ ],
+ "b1-daily-227": [
+  {
+   "en": "I know this song by heart.",
+   "th": "ฉันจำเพลงนี้ได้ขึ้นใจ"
+  },
+  {
+   "en": "Learn your lines by heart before the show.",
+   "th": "ท่องบทให้ขึ้นใจก่อนการแสดง"
+  }
+ ],
+ "b1-daily-228": [
+  {
+   "en": "I left my textbook on the bus.",
+   "th": "ฉันลืมหนังสือเรียนไว้บนรถเมล์"
+  },
+  {
+   "en": "Textbooks are so expensive at university.",
+   "th": "ตำราในมหาวิทยาลัยแพงมาก"
+  }
+ ],
+ "b1-daily-229": [
+  {
+   "en": "The teacher gave us a surprise quiz today.",
+   "th": "วันนี้ครูให้ทำควิซแบบไม่บอกล่วงหน้า"
+  },
+  {
+   "en": "How did you do on the math quiz?",
+   "th": "คุณทำควิซคณิตศาสตร์ได้อย่างไร"
+  }
+ ],
+ "b1-daily-230": [
+  {
+   "en": "She changed her major to history.",
+   "th": "เธอเปลี่ยนวิชาเอกเป็นประวัติศาสตร์"
+  },
+  {
+   "en": "Choosing a major was a hard decision.",
+   "th": "การเลือกวิชาเอกเป็นการตัดสินใจที่ยาก"
+  }
+ ],
+ "b1-daily-231": [
+  {
+   "en": "He got caught cheating on the test.",
+   "th": "เขาถูกจับได้ว่าลอกข้อสอบ"
+  },
+  {
+   "en": "Don't cheat when we play cards.",
+   "th": "อย่าโกงตอนเราเล่นไพ่"
+  }
+ ],
+ "b1-daily-232": [
+  {
+   "en": "He turned up an hour late to the party.",
+   "th": "เขาโผล่มางานปาร์ตี้สายไปหนึ่งชั่วโมง"
+  },
+  {
+   "en": "Can you turn up the radio?",
+   "th": "เปิดวิทยุให้ดังขึ้นหน่อยได้ไหม"
+  }
+ ],
+ "b1-daily-233": [
+  {
+   "en": "I can't keep up with all the new apps.",
+   "th": "ฉันตามแอปใหม่ ๆ ไม่ทันเลย"
+  },
+  {
+   "en": "Walk slower, I can't keep up with you.",
+   "th": "เดินช้าลงหน่อย ฉันตามคุณไม่ทัน"
+  }
+ ],
+ "b1-daily-234": [
+  {
+   "en": "Slow down, there's a school ahead.",
+   "th": "ขับช้าลงหน่อย ข้างหน้ามีโรงเรียน"
+  },
+  {
+   "en": "Can you slow down? You're talking too fast.",
+   "th": "พูดช้าลงหน่อยได้ไหม คุณพูดเร็วเกินไป"
+  }
+ ],
+ "b1-daily-235": [
+  {
+   "en": "She went through a hard time last year.",
+   "th": "เธอผ่านช่วงเวลาที่ยากลำบากเมื่อปีที่แล้ว"
+  },
+  {
+   "en": "Customs went through every bag.",
+   "th": "เจ้าหน้าที่ศุลกากรตรวจดูกระเป๋าทุกใบ"
+  }
+ ],
+ "b1-daily-236": [
+  {
+   "en": "My son pointed out a bird in the tree.",
+   "th": "ลูกชายชี้ให้ดูนกบนต้นไม้"
+  },
+  {
+   "en": "I'd like to point out that the shop closes early.",
+   "th": "ฉันอยากบอกให้รู้ว่าร้านปิดเร็ว"
+  }
+ ],
+ "b1-daily-237": [
+  {
+   "en": "Who will take care of your plants?",
+   "th": "ใครจะดูแลต้นไม้ของคุณ"
+  },
+  {
+   "en": "Don't worry, I'll take care of the bill.",
+   "th": "ไม่ต้องห่วง ฉันจะจัดการเรื่องค่าอาหารเอง"
+  }
+ ],
+ "b1-daily-238": [
+  {
+   "en": "Make sure you lock the door.",
+   "th": "ทำให้แน่ใจว่าล็อกประตูแล้วนะ"
+  },
+  {
+   "en": "Make sure the stove is off before you leave.",
+   "th": "ตรวจให้แน่ใจว่าปิดเตาแล้วก่อนออกไป"
+  }
+ ],
+ "b1-daily-239": [
+  {
+   "en": "Just do your best in the interview.",
+   "th": "แค่ทำให้ดีที่สุดในการสัมภาษณ์"
+  },
+  {
+   "en": "I did my best, but I still lost.",
+   "th": "ฉันทำดีที่สุดแล้ว แต่ก็ยังแพ้"
+  }
+ ],
+ "b1-daily-240": [
+  {
+   "en": "It's easy to make friends at summer camp.",
+   "th": "หาเพื่อนได้ง่ายที่ค่ายฤดูร้อน"
+  },
+  {
+   "en": "He made friends with his new neighbors.",
+   "th": "เขาผูกมิตรกับเพื่อนบ้านใหม่"
+  }
+ ],
+ "b1-daily-241": [
+  {
+   "en": "I'm going to take part in a fun run.",
+   "th": "ฉันจะเข้าร่วมงานวิ่งการกุศล"
+  },
+  {
+   "en": "Everyone should take part in the discussion.",
+   "th": "ทุกคนควรมีส่วนร่วมในการอภิปราย"
+  }
+ ],
+ "b1-daily-242": [
+  {
+   "en": "The meeting will take place in room five.",
+   "th": "การประชุมจะจัดขึ้นที่ห้องห้า"
+  },
+  {
+   "en": "When did the accident take place?",
+   "th": "อุบัติเหตุเกิดขึ้นเมื่อไร"
+  }
+ ],
+ "b1-daily-243": [
+  {
+   "en": "I've never surfed, but I'll give it a try.",
+   "th": "ฉันไม่เคยเล่นเซิร์ฟ แต่จะลองดู"
+  },
+  {
+   "en": "Why don't you give it a try?",
+   "th": "ทำไมไม่ลองดูล่ะ"
+  }
+ ],
+ "b1-daily-244": [
+  {
+   "en": "Why are you always in a hurry?",
+   "th": "ทำไมคุณรีบร้อนตลอดเลย"
+  },
+  {
+   "en": "Don't eat in a hurry, it's bad for you.",
+   "th": "อย่ากินอย่างรีบร้อน ไม่ดีต่อสุขภาพ"
+  }
+ ],
+ "b1-daily-245": [
+  {
+   "en": "I'm sure he did it on purpose.",
+   "th": "ฉันมั่นใจว่าเขาตั้งใจทำแบบนั้น"
+  },
+  {
+   "en": "I didn't hurt you on purpose.",
+   "th": "ฉันไม่ได้ตั้งใจทำให้คุณเจ็บ"
+  }
+ ],
+ "b1-daily-246": [
+  {
+   "en": "I deleted the photos by mistake.",
+   "th": "ฉันลบรูปไปโดยไม่ได้ตั้งใจ"
+  },
+  {
+   "en": "He got on the wrong train by mistake.",
+   "th": "เขาขึ้นรถไฟผิดขบวนโดยไม่ได้ตั้งใจ"
+  }
+ ],
+ "b1-daily-247": [
+  {
+   "en": "I still see her from time to time.",
+   "th": "ฉันยังเจอเธอเป็นครั้งคราว"
+  },
+  {
+   "en": "We eat out from time to time.",
+   "th": "เราไปกินข้าวนอกบ้านเป็นครั้งคราว"
+  }
+ ],
+ "b1-daily-248": [
+  {
+   "en": "In the end, we stayed home.",
+   "th": "ในที่สุดเราก็อยู่บ้าน"
+  },
+  {
+   "en": "It rained all week, but in the end it was sunny.",
+   "th": "ฝนตกทั้งสัปดาห์ แต่ในที่สุดแดดก็ออก"
+  }
+ ],
+ "b1-daily-249": [
+  {
+   "en": "At least we didn't miss the train.",
+   "th": "อย่างน้อยเราก็ไม่ตกรถไฟ"
+  },
+  {
+   "en": "You should sleep at least seven hours.",
+   "th": "คุณควรนอนอย่างน้อยเจ็ดชั่วโมง"
+  }
+ ],
+ "b1-daily-250": [
+  {
+   "en": "We can leave now or later, it's up to you.",
+   "th": "เราจะไปตอนนี้หรือทีหลังก็ได้ แล้วแต่คุณ"
+  },
+  {
+   "en": "You can stay or go, it's up to you.",
+   "th": "จะอยู่หรือไปก็แล้วแต่คุณ"
+  }
+ ],
+ "b1-daily-251": [
+  {
+   "en": "Never mind the mess, just come in.",
+   "th": "ไม่ต้องสนใจความรกหรอก เข้ามาเลย"
+  },
+  {
+   "en": "Oh, never mind, I found my glasses.",
+   "th": "อ้อ ช่างเถอะ ฉันเจอแว่นแล้ว"
+  }
+ ],
+ "b1-daily-252": [
+  {
+   "en": "No wonder you're tired, you worked all night.",
+   "th": "ไม่แปลกใจเลยที่คุณเหนื่อย คุณทำงานทั้งคืน"
+  },
+  {
+   "en": "No wonder the shop is empty, it's closed.",
+   "th": "ไม่แปลกที่ร้านว่าง ร้านปิดอยู่นี่เอง"
+  }
+ ],
+ "b1-daily-253": [
+  {
+   "en": "Will we go to the beach? It depends on the weather.",
+   "th": "เราจะไปทะเลไหม ขึ้นอยู่กับอากาศ"
+  },
+  {
+   "en": "How long does it take? It depends.",
+   "th": "ใช้เวลานานแค่ไหน แล้วแต่"
+  }
+ ],
+ "b1-daily-254": [
+  {
+   "en": "I love to sleep in on Sundays.",
+   "th": "ฉันชอบนอนตื่นสายวันอาทิตย์"
+  },
+  {
+   "en": "Don't sleep in tomorrow, we have a flight.",
+   "th": "พรุ่งนี้อย่านอนตื่นสายนะ เรามีไฟลต์"
+  }
+ ],
+ "b1-daily-255": [
+  {
+   "en": "I overslept and missed my bus.",
+   "th": "ฉันนอนเพลินจนตกรถเมล์"
+  },
+  {
+   "en": "Did you oversleep again this morning?",
+   "th": "เช้านี้คุณตื่นสายอีกแล้วเหรอ"
+  }
+ ],
+ "b1-daily-256": [
+  {
+   "en": "Can you do an errand for me at the post office?",
+   "th": "ช่วยไปทำธุระที่ไปรษณีย์ให้ฉันหน่อยได้ไหม"
+  },
+  {
+   "en": "She spent Saturday doing errands in town.",
+   "th": "เธอใช้วันเสาร์ไปทำธุระในเมือง"
+  }
+ ],
+ "b1-daily-257": [
+  {
+   "en": "I'm thrilled about our trip to Japan.",
+   "th": "ฉันตื่นเต้นสุด ๆ กับทริปไปญี่ปุ่นของเรา"
+  },
+  {
+   "en": "The kids were thrilled with their presents.",
+   "th": "เด็ก ๆ ดีใจมากกับของขวัญ"
+  }
+ ],
+ "b1-daily-258": [
+  {
+   "en": "The teacher was delighted with our progress.",
+   "th": "ครูปลื้มกับความก้าวหน้าของพวกเรา"
+  },
+  {
+   "en": "She was delighted with her exam results.",
+   "th": "เธอปลื้มกับผลสอบมาก"
+  }
+ ],
+ "b1-daily-259": [
+  {
+   "en": "She has been depressed since her dog died.",
+   "th": "เธอซึมเศร้ามาตั้งแต่หมาของเธอตาย"
+  },
+  {
+   "en": "Rainy days make me a little depressed.",
+   "th": "วันฝนตกทำให้ฉันหดหู่นิดหน่อย"
+  }
+ ],
+ "b1-daily-260": [
+  {
+   "en": "Long trips in a hot car make me miserable.",
+   "th": "การนั่งรถร้อน ๆ นาน ๆ ทำให้ฉันทุกข์ใจมาก"
+  },
+  {
+   "en": "Why do you look so miserable today?",
+   "th": "วันนี้ทำไมคุณดูแย่จัง"
+  }
+ ],
+ "b1-daily-261": [
+  {
+   "en": "The kids were terrified of the thunder.",
+   "th": "เด็ก ๆ กลัวฟ้าร้องมาก"
+  },
+  {
+   "en": "She was terrified during the earthquake.",
+   "th": "เธอหวาดกลัวมากระหว่างแผ่นดินไหว"
+  }
+ ],
+ "b1-daily-262": [
+  {
+   "en": "I was shocked at how much the city had changed.",
+   "th": "ฉันตกใจที่เมืองเปลี่ยนไปมากขนาดนี้"
+  },
+  {
+   "en": "I was shocked to hear about the accident.",
+   "th": "ฉันช็อกเมื่อได้ยินเรื่องอุบัติเหตุ"
+  }
+ ],
+ "b1-daily-263": [
+  {
+   "en": "I feel guilty about missing her party.",
+   "th": "ฉันรู้สึกผิดที่ไม่ได้ไปงานปาร์ตี้ของเธอ"
+  },
+  {
+   "en": "He looked guilty when I asked about the cake.",
+   "th": "เขาดูรู้สึกผิดตอนที่ฉันถามเรื่องเค้ก"
+  }
+ ],
+ "b1-daily-264": [
+  {
+   "en": "Are you pleased with your new apartment?",
+   "th": "คุณพอใจกับอพาร์ตเมนต์ใหม่ไหม"
+  },
+  {
+   "en": "I'm pleased to meet you.",
+   "th": "ยินดีที่ได้รู้จัก"
+  }
+ ],
+ "b1-daily-265": [
+  {
+   "en": "I regret not learning to swim as a child.",
+   "th": "ฉันเสียดายที่ไม่ได้หัดว่ายน้ำตอนเด็ก"
+  },
+  {
+   "en": "Do you regret moving to the city?",
+   "th": "คุณเสียใจไหมที่ย้ายมาอยู่ในเมือง"
+  }
+ ],
+ "b1-daily-266": [
+  {
+   "en": "I'd rather stay home tonight.",
+   "th": "คืนนี้ฉันอยากอยู่บ้านมากกว่า"
+  },
+  {
+   "en": "Would you rather have tea or coffee?",
+   "th": "คุณอยากดื่มชาหรือกาแฟมากกว่า"
+  }
+ ],
+ "b1-daily-267": [
+  {
+   "en": "His story doesn't make sense.",
+   "th": "เรื่องของเขาฟังไม่สมเหตุสมผล"
+  },
+  {
+   "en": "It makes sense to book the tickets early.",
+   "th": "การจองตั๋วล่วงหน้าเป็นเรื่องสมเหตุสมผล"
+  }
+ ],
+ "b1-daily-268": [
+  {
+   "en": "Trains are slow. On the other hand, they're cheap.",
+   "th": "รถไฟช้า แต่ในทางกลับกันก็ราคาถูก"
+  },
+  {
+   "en": "The job pays well. On the other hand, the hours are long.",
+   "th": "งานนี้ได้เงินดี แต่อีกด้านหนึ่งชั่วโมงทำงานก็ยาว"
+  }
+ ],
+ "b1-daily-269": [
+  {
+   "en": "I thought he was rich, but in fact he's broke.",
+   "th": "ฉันคิดว่าเขารวย แต่ที่จริงเขาถังแตก"
+  },
+  {
+   "en": "In fact, I've never been to Bangkok.",
+   "th": "อันที่จริง ฉันไม่เคยไปกรุงเทพฯ เลย"
+  }
+ ],
+ "b1-daily-270": [
+  {
+   "en": "By the way, where did you buy those shoes?",
+   "th": "อ้อ คุณซื้อรองเท้าคู่นั้นมาจากไหน"
+  },
+  {
+   "en": "By the way, I love your new haircut.",
+   "th": "นี่ ฉันชอบทรงผมใหม่ของคุณนะ"
+  }
+ ],
+ "b1-ox1-001": [
+  {
+   "en": "I was about to call you.",
+   "th": "ฉันกำลังจะโทรหาคุณพอดี"
+  },
+  {
+   "en": "Hurry up, the train is about to leave.",
+   "th": "รีบหน่อย รถไฟกำลังจะออกแล้ว"
+  }
+ ],
+ "b1-ox1-002": [
+  {
+   "en": "Are you absolutely sure about this?",
+   "th": "คุณแน่ใจเรื่องนี้แน่นอนแล้วใช่ไหม"
+  },
+  {
+   "en": "The food at the wedding was absolutely delicious.",
+   "th": "อาหารในงานแต่งอร่อยมากจริง ๆ"
+  }
+ ],
+ "b1-ox1-003": [
+  {
+   "en": "The academic year starts in May.",
+   "th": "ปีการศึกษาเริ่มเดือนพฤษภาคม"
+  },
+  {
+   "en": "She's good at sports but weak in academic subjects.",
+   "th": "เธอเก่งกีฬาแต่อ่อนวิชาการ"
+  }
+ ],
+ "b1-ox1-004": [
+  {
+   "en": "Saying sorry was a brave act.",
+   "th": "การขอโทษเป็นการกระทำที่กล้าหาญ"
+  },
+  {
+   "en": "We left the theater after the first act.",
+   "th": "เราออกจากโรงละครหลังจบองก์แรก"
+  }
+ ],
+ "b1-ox1-005": [
+  {
+   "en": "I saw an ad for a cheap flight.",
+   "th": "ฉันเห็นโฆษณาตั๋วเครื่องบินราคาถูก"
+  },
+  {
+   "en": "I skip the ads when I watch videos.",
+   "th": "ฉันข้ามโฆษณาเวลาดูคลิป"
+  }
+ ],
+ "b1-ox1-006": [
+  {
+   "en": "The new garden is a nice addition to the school.",
+   "th": "สวนใหม่เป็นสิ่งที่เพิ่มเข้ามาอย่างดีให้โรงเรียน"
+  },
+  {
+   "en": "In addition to the room, breakfast is free.",
+   "th": "นอกจากห้องพักแล้ว ยังมีอาหารเช้าฟรีด้วย"
+  }
+ ],
+ "b1-ox1-007": [
+  {
+   "en": "I admire people who can speak many languages.",
+   "th": "ฉันชื่นชมคนที่พูดได้หลายภาษา"
+  },
+  {
+   "en": "We stopped to admire the view.",
+   "th": "เราหยุดชื่นชมวิว"
+  }
+ ],
+ "b1-ox1-008": [
+  {
+   "en": "This class is for advanced students.",
+   "th": "ชั้นเรียนนี้สำหรับนักเรียนระดับสูง"
+  },
+  {
+   "en": "The hospital has very advanced equipment.",
+   "th": "โรงพยาบาลมีอุปกรณ์ที่ทันสมัยมาก"
+  }
+ ],
+ "b1-ox1-009": [
+  {
+   "en": "The class is for children aged six to ten.",
+   "th": "ชั้นเรียนนี้สำหรับเด็กอายุหกถึงสิบขวบ"
+  },
+  {
+   "en": "He has two sons aged five and eight.",
+   "th": "เขามีลูกชายสองคนอายุห้าขวบและแปดขวบ"
+  }
+ ],
+ "b1-ox1-010": [
+  {
+   "en": "Call the agent if you have problems with the house.",
+   "th": "ถ้ามีปัญหาเรื่องบ้าน ให้โทรหานายหน้า"
+  },
+  {
+   "en": "We found the apartment through an agent.",
+   "th": "เราได้อพาร์ตเมนต์นี้ผ่านนายหน้า"
+  }
+ ],
+ "b1-ox1-011": [
+  {
+   "en": "There's a traffic jam ahead.",
+   "th": "ข้างหน้ารถติด"
+  },
+  {
+   "en": "The road ahead is closed for repairs.",
+   "th": "ถนนข้างหน้าปิดซ่อม"
+  }
+ ],
+ "b1-ox1-012": [
+  {
+   "en": "AI can help you write emails faster.",
+   "th": "ปัญญาประดิษฐ์ช่วยให้คุณเขียนอีเมลได้เร็วขึ้น"
+  },
+  {
+   "en": "Do you think AI will change our jobs?",
+   "th": "คุณคิดว่าปัญญาประดิษฐ์จะเปลี่ยนงานของเราไหม"
+  }
+ ],
+ "b1-ox1-013": [
+  {
+   "en": "My alarm didn't go off this morning.",
+   "th": "เช้านี้นาฬิกาปลุกของฉันไม่ดัง"
+  },
+  {
+   "en": "The fire alarm rang during class.",
+   "th": "สัญญาณเตือนไฟไหม้ดังระหว่างเรียน"
+  }
+ ],
+ "b1-ox1-014": [
+  {
+   "en": "This is my favorite album of all time.",
+   "th": "นี่คืออัลบั้มที่ฉันชอบที่สุดตลอดกาล"
+  },
+  {
+   "en": "Mom keeps our baby photos in an album.",
+   "th": "แม่เก็บรูปตอนเด็กของเราไว้ในอัลบั้ม"
+  }
+ ],
+ "b1-ox1-015": [
+  {
+   "en": "I don't drink alcohol when I drive.",
+   "th": "ฉันไม่ดื่มแอลกอฮอล์เวลาขับรถ"
+  },
+  {
+   "en": "This shop doesn't sell alcohol after midnight.",
+   "th": "ร้านนี้ไม่ขายเหล้าหลังเที่ยงคืน"
+  }
+ ],
+ "b1-ox1-016": [
+  {
+   "en": "Do you have any drinks that aren't alcoholic?",
+   "th": "มีเครื่องดื่มที่ไม่มีแอลกอฮอล์ไหม"
+  },
+  {
+   "en": "Alcoholic drinks are not allowed in the park.",
+   "th": "ห้ามนำเครื่องดื่มที่มีแอลกอฮอล์เข้าสวนสาธารณะ"
+  }
+ ],
+ "b1-ox1-017": [
+  {
+   "en": "My ambition is to travel to every country in Asia.",
+   "th": "ความใฝ่ฝันของฉันคือการเดินทางไปทุกประเทศในเอเชีย"
+  },
+  {
+   "en": "She has a lot of ambition for someone so young.",
+   "th": "เธอมีความทะเยอทะยานมากสำหรับคนอายุน้อยขนาดนี้"
+  }
+ ],
+ "b1-ox1-018": [
+  {
+   "en": "The doctor will analyze your blood test.",
+   "th": "หมอจะวิเคราะห์ผลตรวจเลือดของคุณ"
+  },
+  {
+   "en": "The coach analyzed the video of the game.",
+   "th": "โค้ชวิเคราะห์วิดีโอการแข่งขัน"
+  }
+ ],
+ "b1-ox1-019": [
+  {
+   "en": "Does my music annoy you?",
+   "th": "เพลงของฉันทำให้คุณรำคาญไหม"
+  },
+  {
+   "en": "It annoys me when people are late.",
+   "th": "ฉันรำคาญเวลาคนมาสาย"
+  }
+ ],
+ "b1-ox1-020": [
+  {
+   "en": "Isn't it annoying when your phone battery dies?",
+   "th": "น่ารำคาญไหมเวลาแบตโทรศัพท์หมด"
+  },
+  {
+   "en": "My little brother can be so annoying.",
+   "th": "น้องชายฉันน่ารำคาญได้มากเลย"
+  }
+ ],
+ "b1-ox1-021": [
+  {
+   "en": "We live two hours apart.",
+   "th": "เราอยู่ห่างกันสองชั่วโมง"
+  },
+  {
+   "en": "The twins have never been apart.",
+   "th": "ฝาแฝดไม่เคยแยกจากกันเลย"
+  }
+ ],
+ "b1-ox1-022": [
+  {
+   "en": "There was an arrest outside the bar last night.",
+   "th": "เมื่อคืนมีการจับกุมที่หน้าบาร์"
+  },
+  {
+   "en": "The arrest was shown on the evening news.",
+   "th": "การจับกุมถูกนำเสนอในข่าวภาคค่ำ"
+  }
+ ],
+ "b1-ox1-023": [
+  {
+   "en": "The café has a cozy atmosphere.",
+   "th": "ร้านกาแฟมีบรรยากาศอบอุ่น"
+  },
+  {
+   "en": "The atmosphere at the concert was amazing.",
+   "th": "บรรยากาศในคอนเสิร์ตยอดเยี่ยมมาก"
+  }
+ ],
+ "b1-ox1-024": [
+  {
+   "en": "She has a great attitude toward work.",
+   "th": "เธอมีทัศนคติที่ดีต่อการทำงาน"
+  },
+  {
+   "en": "I don't like his attitude.",
+   "th": "ฉันไม่ชอบทัศนคติของเขา"
+  }
+ ],
+ "b1-ox1-025": [
+  {
+   "en": "The beach attracts many visitors in summer.",
+   "th": "ชายหาดดึงดูดนักท่องเที่ยวมากมายในหน้าร้อน"
+  },
+  {
+   "en": "How can we attract more customers?",
+   "th": "เราจะดึงดูดลูกค้าให้มากขึ้นได้อย่างไร"
+  }
+ ],
+ "b1-ox1-026": [
+  {
+   "en": "The local authorities closed the road.",
+   "th": "เจ้าหน้าที่ท้องถิ่นปิดถนน"
+  },
+  {
+   "en": "Teachers have authority in the classroom.",
+   "th": "ครูมีอำนาจในห้องเรียน"
+  }
+ ],
+ "b1-ox1-027": [
+  {
+   "en": "Are you aware that the shop is closed?",
+   "th": "คุณรู้ไหมว่าร้านปิดแล้ว"
+  },
+  {
+   "en": "I wasn't aware of the new rule.",
+   "th": "ฉันไม่รู้เรื่องกฎใหม่"
+  }
+ ],
+ "b1-ox1-028": [
+  {
+   "en": "Take one step backwards, please.",
+   "th": "กรุณาถอยหลังหนึ่งก้าว"
+  },
+  {
+   "en": "The car rolled backwards down the hill.",
+   "th": "รถไหลถอยหลังลงเนิน"
+  }
+ ],
+ "b1-ox1-029": [
+  {
+   "en": "The ban on fishing starts next month.",
+   "th": "การห้ามจับปลาเริ่มเดือนหน้า"
+  },
+  {
+   "en": "Should there be a ban on phones in class?",
+   "th": "ควรมีข้อห้ามใช้โทรศัพท์ในห้องเรียนไหม"
+  }
+ ],
+ "b1-ox1-030": [
+  {
+   "en": "The base of the lamp is made of wood.",
+   "th": "ฐานของโคมไฟทำจากไม้"
+  },
+  {
+   "en": "The glass has a crack near the base.",
+   "th": "แก้วมีรอยร้าวใกล้ฐาน"
+  }
+ ],
+ "b1-ox1-031": [
+  {
+   "en": "You need basic computer skills for this job.",
+   "th": "งานนี้ต้องมีทักษะคอมพิวเตอร์พื้นฐาน"
+  },
+  {
+   "en": "The hotel room was basic but clean.",
+   "th": "ห้องพักโรงแรมเรียบง่ายแต่สะอาด"
+  }
+ ],
+ "b1-ox1-032": [
+  {
+   "en": "We meet on a weekly basis.",
+   "th": "เราเจอกันเป็นประจำทุกสัปดาห์"
+  },
+  {
+   "en": "Volunteers work here on a part-time basis.",
+   "th": "อาสาสมัครทำงานที่นี่แบบไม่เต็มเวลา"
+  }
+ ],
+ "b1-ox1-033": [
+  {
+   "en": "The movie is about a famous battle.",
+   "th": "หนังเรื่องนี้เกี่ยวกับการต่อสู้ที่มีชื่อเสียง"
+  },
+  {
+   "en": "Getting the kids to bed is a daily battle.",
+   "th": "การพาลูกเข้านอนเป็นการต่อสู้ทุกวัน"
+  }
+ ],
+ "b1-ox1-034": [
+  {
+   "en": "The beauty of the old town surprised me.",
+   "th": "ความสวยงามของเมืองเก่าทำให้ฉันประหลาดใจ"
+  },
+  {
+   "en": "The beauty of this job is the free time.",
+   "th": "ความดีของงานนี้คือมีเวลาว่าง"
+  }
+ ],
+ "b1-ox1-035": [
+  {
+   "en": "A bee stung me on the arm.",
+   "th": "ผึ้งต่อยฉันที่แขน"
+  },
+  {
+   "en": "There are bees in the garden.",
+   "th": "มีผึ้งอยู่ในสวน"
+  }
+ ],
+ "b1-ox1-036": [
+  {
+   "en": "My grandmother has a strong belief in luck.",
+   "th": "ยายของฉันมีความเชื่อเรื่องโชคอย่างแรงกล้า"
+  },
+  {
+   "en": "It's my belief that everyone can learn.",
+   "th": "ฉันเชื่อว่าทุกคนเรียนรู้ได้"
+  }
+ ],
+ "b1-ox1-037": [
+  {
+   "en": "Did you hear the bell?",
+   "th": "คุณได้ยินเสียงกระดิ่งไหม"
+  },
+  {
+   "en": "The temple bell rings every morning.",
+   "th": "ระฆังวัดดังทุกเช้า"
+  }
+ ],
+ "b1-ox1-038": [
+  {
+   "en": "The bus slowed down at the bend.",
+   "th": "รถเมล์ชะลอความเร็วที่ทางโค้ง"
+  },
+  {
+   "en": "There's a nice café after the next bend.",
+   "th": "มีร้านกาแฟน่ารักหลังทางโค้งถัดไป"
+  }
+ ],
+ "b1-ox1-039": [
+  {
+   "en": "Let's walk around the block after dinner.",
+   "th": "กินข้าวเย็นเสร็จแล้วเดินเล่นรอบช่วงตึกกัน"
+  },
+  {
+   "en": "Put a block of ice in the cooler.",
+   "th": "ใส่น้ำแข็งก้อนหนึ่งในกระติก"
+  }
+ ],
+ "b1-ox1-040": [
+  {
+   "en": "The police found a bomb near the station.",
+   "th": "ตำรวจพบระเบิดใกล้สถานี"
+  },
+  {
+   "en": "The old bomb was found in a field.",
+   "th": "มีคนพบลูกระเบิดเก่าในทุ่งนา"
+  }
+ ],
+ "b1-ox1-041": [
+  {
+   "en": "Please don't bother your dad while he's working.",
+   "th": "อย่ารบกวนพ่อตอนที่พ่อทำงานนะ"
+  },
+  {
+   "en": "It bothers me that he never calls back.",
+   "th": "ฉันกังวลใจที่เขาไม่เคยโทรกลับ"
+  }
+ ],
+ "b1-ox1-042": [
+  {
+   "en": "It was brave of you to tell the truth.",
+   "th": "คุณกล้าหาญมากที่พูดความจริง"
+  },
+  {
+   "en": "You were very brave at the doctor's today.",
+   "th": "วันนี้หนูกล้าหาญมากตอนไปหาหมอ"
+  }
+ ],
+ "b1-ox1-043": [
+  {
+   "en": "Yoga helps you focus on your breathing.",
+   "th": "โยคะช่วยให้คุณจดจ่อกับการหายใจ"
+  },
+  {
+   "en": "His breathing was slow and deep.",
+   "th": "การหายใจของเขาช้าและลึก"
+  }
+ ],
+ "b1-ox1-044": [
+  {
+   "en": "The bride and groom cut the cake together.",
+   "th": "เจ้าบ่าวเจ้าสาวตัดเค้กด้วยกัน"
+  },
+  {
+   "en": "The bride looked nervous but happy.",
+   "th": "เจ้าสาวดูประหม่าแต่มีความสุข"
+  }
+ ],
+ "b1-ox1-045": [
+  {
+   "en": "The kids love blowing bubbles.",
+   "th": "เด็ก ๆ ชอบเป่าฟองสบู่"
+  },
+  {
+   "en": "There are bubbles in the water.",
+   "th": "มีฟองอากาศในน้ำ"
+  }
+ ],
+ "b1-ox1-046": [
+  {
+   "en": "We buried the treasure box under a tree.",
+   "th": "เราฝังกล่องสมบัติไว้ใต้ต้นไม้"
+  },
+  {
+   "en": "My grandparents are buried in their hometown.",
+   "th": "ปู่ย่าของฉันถูกฝังที่บ้านเกิด"
+  }
+ ],
+ "b1-ox1-047": [
+  {
+   "en": "Many years went by before we met again.",
+   "th": "หลายปีผ่านไปก่อนที่เราจะได้เจอกันอีก"
+  },
+  {
+   "en": "Time goes by so fast.",
+   "th": "เวลาผ่านไปเร็วมาก"
+  }
+ ],
+ "b1-ox1-048": [
+  {
+   "en": "I lost my cap on the bus.",
+   "th": "ฉันทำหมวกแก๊ปหายบนรถเมล์"
+  },
+  {
+   "en": "I can't open the cap on this jar.",
+   "th": "ฉันเปิดฝาขวดโหลนี้ไม่ออก"
+  }
+ ],
+ "b1-ox1-049": [
+  {
+   "en": "The captain spoke to the passengers.",
+   "th": "กัปตันพูดกับผู้โดยสาร"
+  },
+  {
+   "en": "Who is the captain of your team?",
+   "th": "ใครเป็นหัวหน้าทีมของคุณ"
+  }
+ ],
+ "b1-ox1-050": [
+  {
+   "en": "Put each photo in the right category.",
+   "th": "ใส่รูปแต่ละรูปให้ถูกหมวดหมู่"
+  },
+  {
+   "en": "She won in the best singer category.",
+   "th": "เธอชนะในประเภทนักร้องยอดเยี่ยม"
+  }
+ ],
+ "b1-ox1-051": [
+  {
+   "en": "There was a big celebration after the game.",
+   "th": "มีการเฉลิมฉลองครั้งใหญ่หลังการแข่งขัน"
+  },
+  {
+   "en": "We had a small celebration at the office.",
+   "th": "เราจัดงานฉลองเล็ก ๆ ที่ออฟฟิศ"
+  }
+ ],
+ "b1-ox1-052": [
+  {
+   "en": "Our hotel is in central Tokyo.",
+   "th": "โรงแรมของเราอยู่ใจกลางโตเกียว"
+  },
+  {
+   "en": "The central market is open every day.",
+   "th": "ตลาดกลางเปิดทุกวัน"
+  }
+ ],
+ "b1-ox1-053": [
+  {
+   "en": "The bike chain is broken.",
+   "th": "โซ่จักรยานขาด"
+  },
+  {
+   "en": "The dog was tied up with a chain.",
+   "th": "หมาถูกล่ามไว้ด้วยโซ่"
+  }
+ ],
+ "b1-ox1-054": [
+  {
+   "en": "He was the school chess champion.",
+   "th": "เขาเป็นแชมป์หมากรุกของโรงเรียน"
+  },
+  {
+   "en": "Who was the champion last year?",
+   "th": "ใครเป็นแชมป์เมื่อปีที่แล้ว"
+  }
+ ],
+ "b1-ox1-055": [
+  {
+   "en": "I read one chapter before bed.",
+   "th": "ฉันอ่านหนังสือหนึ่งบทก่อนนอน"
+  },
+  {
+   "en": "The last chapter made me cry.",
+   "th": "บทสุดท้ายทำให้ฉันร้องไห้"
+  }
+ ],
+ "b1-ox1-056": [
+  {
+   "en": "The factory had a chemical leak last week.",
+   "th": "โรงงานมีสารเคมีรั่วเมื่อสัปดาห์ที่แล้ว"
+  },
+  {
+   "en": "Cooking is a kind of chemical process.",
+   "th": "การทำอาหารเป็นกระบวนการทางเคมีอย่างหนึ่ง"
+  }
+ ],
+ "b1-ox1-057": [
+  {
+   "en": "He fell and hurt his chest.",
+   "th": "เขาล้มและเจ็บหน้าอก"
+  },
+  {
+   "en": "They found an old wooden chest in the attic.",
+   "th": "พวกเขาพบหีบไม้เก่าในห้องใต้หลังคา"
+  }
+ ],
+ "b1-ox1-058": [
+  {
+   "en": "My childhood was spent near the sea.",
+   "th": "วัยเด็กของฉันใช้ชีวิตอยู่ใกล้ทะเล"
+  },
+  {
+   "en": "This song reminds me of my childhood.",
+   "th": "เพลงนี้ทำให้ฉันนึกถึงวัยเด็ก"
+  }
+ ],
+ "b1-ox1-059": [
+  {
+   "en": "Read the last clause of the contract carefully.",
+   "th": "อ่านข้อสุดท้ายของสัญญาให้ดี"
+  },
+  {
+   "en": "Which clause in the lease talks about pets?",
+   "th": "ข้อไหนในสัญญาเช่าพูดถึงสัตว์เลี้ยง"
+  }
+ ],
+ "b1-ox1-060": [
+  {
+   "en": "After a short climb, we saw the waterfall.",
+   "th": "หลังจากปีนขึ้นไปไม่นาน เราก็เห็นน้ำตก"
+  },
+  {
+   "en": "The climb was harder than we expected.",
+   "th": "การปีนยากกว่าที่เราคาดไว้"
+  }
+ ],
+ "b1-ox1-061": [
+  {
+   "en": "Wipe your glasses with a soft cloth.",
+   "th": "เช็ดแว่นด้วยผ้านุ่ม ๆ"
+  },
+  {
+   "en": "She bought some cloth to make a dress.",
+   "th": "เธอซื้อผ้ามาตัดชุด"
+  }
+ ],
+ "b1-ox1-062": [
+  {
+   "en": "Can you give me a clue?",
+   "th": "ให้คำใบ้หน่อยได้ไหม"
+  },
+  {
+   "en": "The police have no clues yet.",
+   "th": "ตำรวจยังไม่มีเบาะแส"
+  }
+ ],
+ "b1-ox1-063": [
+  {
+   "en": "Coal is still used to make electricity.",
+   "th": "ยังมีการใช้ถ่านหินในการผลิตไฟฟ้า"
+  },
+  {
+   "en": "Some countries still burn coal for power.",
+   "th": "บางประเทศยังเผาถ่านหินเพื่อผลิตไฟฟ้า"
+  }
+ ],
+ "b1-ox1-064": [
+  {
+   "en": "Her shoe collection fills two closets.",
+   "th": "รองเท้าที่เธอสะสมเต็มตู้สองใบ"
+  },
+  {
+   "en": "My stamp collection started when I was eight.",
+   "th": "ฉันเริ่มสะสมแสตมป์ตอนอายุแปดขวบ"
+  }
+ ],
+ "b1-ox1-065": [
+  {
+   "en": "I bought some colored pencils for my daughter.",
+   "th": "ฉันซื้อดินสอสีให้ลูกสาว"
+  },
+  {
+   "en": "She likes brightly colored clothes.",
+   "th": "เธอชอบเสื้อผ้าที่มีสีสด"
+  }
+ ],
+ "b1-ox1-066": [
+  {
+   "en": "You can combine the two discounts.",
+   "th": "คุณใช้ส่วนลดสองอย่างรวมกันได้"
+  },
+  {
+   "en": "We combined our two trips into one.",
+   "th": "เรารวมสองทริปเป็นทริปเดียว"
+  }
+ ],
+ "b1-ox1-067": [
+  {
+   "en": "He committed a crime when he was young.",
+   "th": "เขากระทำความผิดตอนยังหนุ่ม"
+  },
+  {
+   "en": "I can't commit to the project right now.",
+   "th": "ตอนนี้ฉันให้คำมั่นกับโปรเจกต์นี้ไม่ได้"
+  }
+ ],
+ "b1-ox1-068": [
+  {
+   "en": "The rules are too complex for kids.",
+   "th": "กฎซับซ้อนเกินไปสำหรับเด็ก"
+  },
+  {
+   "en": "It's a complex problem with no easy answer.",
+   "th": "เป็นปัญหาซับซ้อนที่ไม่มีคำตอบง่าย ๆ"
+  }
+ ],
+ "b1-ox1-069": [
+  {
+   "en": "The show concluded with a big song.",
+   "th": "การแสดงจบลงด้วยเพลงใหญ่"
+  },
+  {
+   "en": "What did you conclude from the results?",
+   "th": "คุณสรุปอะไรได้จากผลลัพธ์"
+  }
+ ],
+ "b1-ox1-070": [
+  {
+   "en": "Too many choices can confuse customers.",
+   "th": "ตัวเลือกที่มากเกินไปทำให้ลูกค้าสับสนได้"
+  },
+  {
+   "en": "Sorry, I don't want to confuse you.",
+   "th": "ขอโทษ ฉันไม่ได้อยากทำให้คุณสับสน"
+  }
+ ],
+ "b1-ox1-071": [
+  {
+   "en": "Every choice has its consequences.",
+   "th": "ทุกการเลือกมีผลที่ตามมา"
+  },
+  {
+   "en": "Missing the flight had serious consequences.",
+   "th": "การตกเครื่องบินมีผลที่ตามมาร้ายแรง"
+  }
+ ],
+ "b1-ox1-072": [
+  {
+   "en": "The test consists of three short parts.",
+   "th": "ข้อสอบประกอบด้วยสามส่วนสั้น ๆ"
+  },
+  {
+   "en": "Breakfast consisted of rice and soup.",
+   "th": "อาหารเช้าประกอบด้วยข้าวกับซุป"
+  }
+ ],
+ "b1-ox1-073": [
+  {
+   "en": "Big TVs consume a lot of electricity.",
+   "th": "ทีวีจอใหญ่ใช้ไฟฟ้าเยอะ"
+  },
+  {
+   "en": "We consume too much sugar.",
+   "th": "เราบริโภคน้ำตาลมากเกินไป"
+  }
+ ],
+ "b1-ox1-074": [
+  {
+   "en": "Put the leftovers in a plastic container.",
+   "th": "ใส่อาหารที่เหลือในกล่องพลาสติก"
+  },
+  {
+   "en": "The container was full of rice.",
+   "th": "ภาชนะเต็มไปด้วยข้าว"
+  }
+ ],
+ "b1-ox1-075": [
+  {
+   "en": "I like the content on her cooking channel.",
+   "th": "ฉันชอบเนื้อหาในช่องทำอาหารของเธอ"
+  },
+  {
+   "en": "Customs checked the contents of my suitcase.",
+   "th": "ศุลกากรตรวจของที่อยู่ข้างในกระเป๋าเดินทางของฉัน"
+  }
+ ],
+ "b1-ox1-076": [
+  {
+   "en": "The baby needs continuous care.",
+   "th": "ทารกต้องการการดูแลอย่างต่อเนื่อง"
+  },
+  {
+   "en": "We heard continuous music from next door all night.",
+   "th": "เราได้ยินเสียงเพลงจากบ้านข้าง ๆ ต่อเนื่องทั้งคืน"
+  }
+ ],
+ "b1-ox1-077": [
+  {
+   "en": "There's a big contrast between city and village life.",
+   "th": "ชีวิตในเมืองกับในหมู่บ้านแตกต่างกันมาก"
+  },
+  {
+   "en": "The black and white make a nice contrast.",
+   "th": "สีดำกับสีขาวตัดกันสวยดี"
+  }
+ ],
+ "b1-ox1-078": [
+  {
+   "en": "Cotton dries quickly in the sun.",
+   "th": "ผ้าฝ้ายแห้งเร็วเวลาตากแดด"
+  },
+  {
+   "en": "Is this dress made of cotton?",
+   "th": "ชุดนี้ทำจากผ้าฝ้ายใช่ไหม"
+  }
+ ],
+ "b1-ox1-079": [
+  {
+   "en": "He had to go to court last week.",
+   "th": "เขาต้องไปศาลเมื่อสัปดาห์ที่แล้ว"
+  },
+  {
+   "en": "The tennis court is behind the hotel.",
+   "th": "สนามเทนนิสอยู่หลังโรงแรม"
+  }
+ ],
+ "b1-ox1-080": [
+  {
+   "en": "The car was covered in dust.",
+   "th": "รถเต็มไปด้วยฝุ่น"
+  },
+  {
+   "en": "The walls were covered with photos.",
+   "th": "ผนังเต็มไปด้วยรูปภาพ"
+  }
+ ],
+ "b1-ox1-081": [
+  {
+   "en": "I'm looking for a cream sweater.",
+   "th": "ฉันกำลังหาเสื้อสเวตเตอร์สีครีม"
+  },
+  {
+   "en": "We painted the bedroom walls cream.",
+   "th": "เราทาผนังห้องนอนเป็นสีครีม"
+  }
+ ],
+ "b1-ox1-082": [
+  {
+   "en": "Selling fake bags is a criminal offense.",
+   "th": "การขายกระเป๋าปลอมเป็นความผิดทางอาญา"
+  },
+  {
+   "en": "He doesn't have a criminal record.",
+   "th": "เขาไม่มีประวัติอาชญากรรม"
+  }
+ ],
+ "b1-ox1-083": [
+  {
+   "en": "That was a cruel joke.",
+   "th": "นั่นเป็นมุกตลกที่โหดร้าย"
+  },
+  {
+   "en": "Life can be cruel sometimes.",
+   "th": "บางครั้งชีวิตก็โหดร้าย"
+  }
+ ],
+ "b1-ox1-084": [
+  {
+   "en": "We visited a cultural center in Chiang Mai.",
+   "th": "เราไปเยี่ยมชมศูนย์วัฒนธรรมที่เชียงใหม่"
+  },
+  {
+   "en": "Food is an important part of our cultural life.",
+   "th": "อาหารเป็นส่วนสำคัญในชีวิตทางวัฒนธรรมของเรา"
+  }
+ ],
+ "b1-ox1-085": [
+  {
+   "en": "The museum is currently closed for repairs.",
+   "th": "ขณะนี้พิพิธภัณฑ์ปิดซ่อม"
+  },
+  {
+   "en": "What are you currently working on?",
+   "th": "ตอนนี้คุณกำลังทำงานอะไรอยู่"
+  }
+ ],
+ "b1-ox1-086": [
+  {
+   "en": "It's a custom to take off your shoes inside.",
+   "th": "การถอดรองเท้าก่อนเข้าบ้านเป็นธรรมเนียม"
+  },
+  {
+   "en": "Giving red envelopes is a New Year custom.",
+   "th": "การให้อั่งเปาเป็นธรรมเนียมช่วงปีใหม่"
+  }
+ ],
+ "b1-ox1-087": [
+  {
+   "en": "The flood did serious damage to the farms.",
+   "th": "น้ำท่วมสร้างความเสียหายร้ายแรงต่อฟาร์ม"
+  },
+  {
+   "en": "Was there any damage to your car?",
+   "th": "รถของคุณเสียหายไหม"
+  }
+ ],
+ "b1-ox1-088": [
+  {
+   "en": "I've lived here for over a decade.",
+   "th": "ฉันอยู่ที่นี่มาเกินสิบปีแล้ว"
+  },
+  {
+   "en": "This is the hottest summer in a decade.",
+   "th": "นี่เป็นหน้าร้อนที่ร้อนที่สุดในรอบสิบปี"
+  }
+ ],
+ "b1-ox1-089": [
+  {
+   "en": "Can you define this word in simple English?",
+   "th": "คุณให้ความหมายคำนี้เป็นภาษาอังกฤษง่าย ๆ ได้ไหม"
+  },
+  {
+   "en": "Your job doesn't define who you are.",
+   "th": "งานไม่ได้กำหนดว่าคุณเป็นใคร"
+  }
+ ],
+ "b1-ox1-090": [
+  {
+   "en": "We don't have a definite answer yet.",
+   "th": "เรายังไม่มีคำตอบที่แน่นอน"
+  },
+  {
+   "en": "Is the date definite, or might it change?",
+   "th": "วันนี้แน่นอนแล้วหรืออาจเปลี่ยนได้"
+  }
+ ],
+ "b1-ox1-091": [
+  {
+   "en": "The definition in this dictionary is easy to understand.",
+   "th": "คำจำกัดความในพจนานุกรมเล่มนี้เข้าใจง่าย"
+  },
+  {
+   "en": "What's the definition of this word?",
+   "th": "คำนี้มีความหมายว่าอะไร"
+  }
+ ],
+ "b1-ox1-092": [
+  {
+   "en": "Despite the rain, we went to the beach.",
+   "th": "แม้ว่าฝนตก เราก็ไปทะเล"
+  },
+  {
+   "en": "She came to work despite her cold.",
+   "th": "เธอมาทำงานทั้ง ๆ ที่เป็นหวัด"
+  }
+ ],
+ "b1-ox1-093": [
+  {
+   "en": "The doctors are trying to determine the cause.",
+   "th": "หมอกำลังพยายามหาสาเหตุให้แน่ชัด"
+  },
+  {
+   "en": "Your effort will determine your results.",
+   "th": "ความพยายามของคุณจะกำหนดผลลัพธ์"
+  }
+ ],
+ "b1-ox1-094": [
+  {
+   "en": "I'm determined to run a marathon this year.",
+   "th": "ฉันตั้งใจแน่วแน่ว่าจะวิ่งมาราธอนปีนี้"
+  },
+  {
+   "en": "He was determined to finish the race.",
+   "th": "เขาตั้งใจแน่วแน่ที่จะวิ่งให้จบ"
+  }
+ ],
+ "b1-ox1-095": [
+  {
+   "en": "Look at the diagram on page ten.",
+   "th": "ดูแผนภาพในหน้าสิบ"
+  },
+  {
+   "en": "Can you draw a diagram for me?",
+   "th": "ช่วยวาดแผนภาพให้ฉันหน่อยได้ไหม"
+  }
+ ],
+ "b1-ox1-096": [
+  {
+   "en": "Her ring has a small diamond.",
+   "th": "แหวนของเธอมีเพชรเม็ดเล็ก"
+  },
+  {
+   "en": "Is that a real diamond or glass?",
+   "th": "นั่นเพชรแท้หรือแก้ว"
+  }
+ ],
+ "b1-ox1-097": [
+  {
+   "en": "I had difficulty finding a parking space.",
+   "th": "ฉันหาที่จอดรถได้ยากมาก"
+  },
+  {
+   "en": "The kids are having difficulty with math.",
+   "th": "เด็ก ๆ มีปัญหากับวิชาคณิตศาสตร์"
+  }
+ ],
+ "b1-ox1-098": [
+  {
+   "en": "This bus goes directly to the airport.",
+   "th": "รถเมล์คันนี้ไปสนามบินโดยตรง"
+  },
+  {
+   "en": "You should talk to him directly.",
+   "th": "คุณควรคุยกับเขาโดยตรง"
+  }
+ ],
+ "b1-ox1-099": [
+  {
+   "en": "There's dirt on your shoes.",
+   "th": "รองเท้าคุณมีดินติดอยู่"
+  },
+  {
+   "en": "Wash the dirt off the vegetables.",
+   "th": "ล้างดินออกจากผัก"
+  }
+ ],
+ "b1-ox1-100": [
+  {
+   "en": "She has a strong dislike of cold weather.",
+   "th": "เธอไม่ชอบอากาศหนาวมาก"
+  },
+  {
+   "en": "I have a dislike for crowded buses.",
+   "th": "ฉันไม่ชอบรถเมล์ที่คนแน่น"
+  }
+ ],
+ "b1-ox1-101": [
+  {
+   "en": "She donated money to the hospital.",
+   "th": "เธอบริจาคเงินให้โรงพยาบาล"
+  },
+  {
+   "en": "Would you like to donate blood today?",
+   "th": "วันนี้คุณอยากบริจาคเลือดไหม"
+  }
+ ],
+ "b1-ox1-102": [
+  {
+   "en": "Are you dressed yet? The taxi is here.",
+   "th": "แต่งตัวเสร็จหรือยัง แท็กซี่มาแล้ว"
+  },
+  {
+   "en": "Why are you all dressed up tonight?",
+   "th": "คืนนี้ทำไมคุณแต่งตัวเต็มยศ"
+  }
+ ],
+ "b1-ox1-103": [
+  {
+   "en": "I felt a drop of rain on my face.",
+   "th": "ฉันรู้สึกถึงหยดฝนบนหน้า"
+  },
+  {
+   "en": "We noticed a sudden drop in temperature.",
+   "th": "เราสังเกตว่าอุณหภูมิลดลงกะทันหัน"
+  }
+ ],
+ "b1-ox1-104": [
+  {
+   "en": "My son wants to learn the drums.",
+   "th": "ลูกชายฉันอยากเรียนตีกลอง"
+  },
+  {
+   "en": "I could hear the drums from far away.",
+   "th": "ฉันได้ยินเสียงกลองจากที่ไกล"
+  }
+ ],
+ "b1-ox1-105": [
+  {
+   "en": "My friend got drunk on just two beers.",
+   "th": "เพื่อนฉันเมาแค่เบียร์สองขวด"
+  },
+  {
+   "en": "Don't get drunk at the office party.",
+   "th": "อย่าเมาที่งานเลี้ยงบริษัทนะ"
+  }
+ ],
+ "b1-ox1-106": [
+  {
+   "en": "The earthquake shook the whole building.",
+   "th": "แผ่นดินไหวทำให้ตึกทั้งหลังสั่น"
+  },
+  {
+   "en": "Nobody was hurt in the earthquake.",
+   "th": "ไม่มีใครบาดเจ็บจากแผ่นดินไหว"
+  }
+ ],
+ "b1-ox1-107": [
+  {
+   "en": "We traveled around the eastern part of the country.",
+   "th": "เราเที่ยวรอบภาคตะวันออกของประเทศ"
+  },
+  {
+   "en": "The sun rises in the eastern sky.",
+   "th": "ดวงอาทิตย์ขึ้นทางท้องฟ้าด้านตะวันออก"
+  }
+ ],
+ "b1-ox1-108": [
+  {
+   "en": "The country is having economic problems.",
+   "th": "ประเทศกำลังมีปัญหาทางเศรษฐกิจ"
+  },
+  {
+   "en": "Tourism brings economic growth to the island.",
+   "th": "การท่องเที่ยวนำการเติบโตทางเศรษฐกิจมาสู่เกาะ"
+  }
+ ],
+ "b1-ox1-109": [
+  {
+   "en": "The economy is getting better this year.",
+   "th": "ปีนี้เศรษฐกิจกำลังดีขึ้น"
+  },
+  {
+   "en": "The economy is slowing down this year.",
+   "th": "ปีนี้เศรษฐกิจชะลอตัว"
+  }
+ ],
+ "b1-ox1-110": [
+  {
+   "en": "Write your name on the edge of the paper.",
+   "th": "เขียนชื่อที่ขอบกระดาษ"
+  },
+  {
+   "en": "The cup fell off the edge of the table.",
+   "th": "ถ้วยตกจากขอบโต๊ะ"
+  }
+ ],
+ "b1-ox1-111": [
+  {
+   "en": "The editor asked me to change the ending.",
+   "th": "บรรณาธิการขอให้ฉันเปลี่ยนตอนจบ"
+  },
+  {
+   "en": "The editor didn't like my first draft.",
+   "th": "บรรณาธิการไม่ชอบร่างแรกของฉัน"
+  }
+ ],
+ "b1-ox1-112": [
+  {
+   "en": "We need to educate kids about online safety.",
+   "th": "เราต้องให้ความรู้เด็ก ๆ เรื่องความปลอดภัยออนไลน์"
+  },
+  {
+   "en": "He was educated at a school in England.",
+   "th": "เขาได้รับการศึกษาที่โรงเรียนในอังกฤษ"
+  }
+ ],
+ "b1-ox1-113": [
+  {
+   "en": "Her parents are both highly educated.",
+   "th": "พ่อแม่ของเธอมีการศึกษาสูงทั้งคู่"
+  },
+  {
+   "en": "Educated people are not always wise.",
+   "th": "คนมีการศึกษาไม่ได้ฉลาดเสมอไป"
+  }
+ ],
+ "b1-ox1-114": [
+  {
+   "en": "We bought some educational toys for the baby.",
+   "th": "เราซื้อของเล่นเสริมความรู้ให้ลูก"
+  },
+  {
+   "en": "Is this game educational or just for fun?",
+   "th": "เกมนี้ให้ความรู้หรือแค่เพื่อความสนุก"
+  }
+ ],
+ "b1-ox1-115": [
+  {
+   "en": "She manages her time very effectively.",
+   "th": "เธอบริหารเวลาได้อย่างมีประสิทธิภาพมาก"
+  },
+  {
+   "en": "She explains things very effectively.",
+   "th": "เธออธิบายเรื่องต่าง ๆ ได้อย่างมีประสิทธิภาพมาก"
+  }
+ ],
+ "b1-ox1-116": [
+  {
+   "en": "Who are you going to vote for in the election?",
+   "th": "คุณจะเลือกใครในการเลือกตั้ง"
+  },
+  {
+   "en": "The election is next Sunday.",
+   "th": "การเลือกตั้งคือวันอาทิตย์หน้า"
+  }
+ ],
+ "b1-ox1-117": [
+  {
+   "en": "Trust is an important element of any team.",
+   "th": "ความไว้ใจเป็นองค์ประกอบสำคัญของทุกทีม"
+  },
+  {
+   "en": "Water is made of two elements.",
+   "th": "น้ำประกอบด้วยธาตุสองชนิด"
+  }
+ ]
+}

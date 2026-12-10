@@ -1,0 +1,4962 @@
+{
+ "a1-daily-001": [
+  {
+   "en": "Our son wants to be a doctor one day.",
+   "th": "ลูกชายของเราอยากเป็นหมอสักวันหนึ่ง"
+  },
+  {
+   "en": "Did your son finish his homework last night?",
+   "th": "เมื่อคืนลูกชายคุณทำการบ้านเสร็จไหม"
+  }
+ ],
+ "a1-daily-002": [
+  {
+   "en": "My daughter called me from her office today.",
+   "th": "วันนี้ลูกสาวฉันโทรหาฉันจากที่ทำงาน"
+  },
+  {
+   "en": "Is your daughter coming to the party tomorrow?",
+   "th": "พรุ่งนี้ลูกสาวคุณจะมางานปาร์ตี้ไหม"
+  }
+ ],
+ "a1-daily-003": [
+  {
+   "en": "My wife and I went to the beach last week.",
+   "th": "ฉันกับภรรยาไปทะเลเมื่อสัปดาห์ที่แล้ว"
+  },
+  {
+   "en": "Does your wife like spicy food?",
+   "th": "ภรรยาคุณชอบอาหารเผ็ดไหม"
+  }
+ ],
+ "a1-daily-004": [
+  {
+   "en": "Her husband works at the hospital at night.",
+   "th": "สามีของเธอทำงานที่โรงพยาบาลตอนกลางคืน"
+  },
+  {
+   "en": "Is your husband at home right now?",
+   "th": "ตอนนี้สามีคุณอยู่บ้านไหม"
+  }
+ ],
+ "a1-daily-005": [
+  {
+   "en": "My parents are coming to visit next month.",
+   "th": "พ่อแม่ฉันจะมาเยี่ยมเดือนหน้า"
+  },
+  {
+   "en": "Do your parents speak English?",
+   "th": "พ่อแม่คุณพูดภาษาอังกฤษได้ไหม"
+  }
+ ],
+ "a1-daily-006": [
+  {
+   "en": "My grandmother makes the best mango sticky rice.",
+   "th": "ยายของฉันทำข้าวเหนียวมะม่วงอร่อยที่สุด"
+  },
+  {
+   "en": "Did you call your grandmother on her birthday?",
+   "th": "คุณโทรหาย่าในวันเกิดของท่านหรือเปล่า"
+  }
+ ],
+ "a1-daily-007": [
+  {
+   "en": "My grandfather walks in the park every morning.",
+   "th": "ปู่ของฉันเดินเล่นในสวนสาธารณะทุกเช้า"
+  },
+  {
+   "en": "Her grandfather was a farmer when he was young.",
+   "th": "ตาของเธอเคยเป็นชาวนาตอนยังหนุ่ม"
+  }
+ ],
+ "a1-daily-008": [
+  {
+   "en": "Every child in the class has a new book.",
+   "th": "เด็กทุกคนในห้องมีหนังสือเล่มใหม่"
+  },
+  {
+   "en": "How many children do your parents have?",
+   "th": "พ่อแม่คุณมีลูกกี่คน"
+  }
+ ],
+ "a1-daily-009": [
+  {
+   "en": "I met my friend at the coffee shop yesterday.",
+   "th": "เมื่อวานฉันเจอเพื่อนที่ร้านกาแฟ"
+  },
+  {
+   "en": "Are your friends coming to dinner tonight?",
+   "th": "เพื่อน ๆ ของคุณจะมากินข้าวเย็นคืนนี้ไหม"
+  }
+ ],
+ "a1-daily-010": [
+  {
+   "en": "A man in a blue shirt helped me at the station.",
+   "th": "ผู้ชายใส่เสื้อสีน้ำเงินช่วยฉันที่สถานี"
+  },
+  {
+   "en": "Who is the man next to your sister?",
+   "th": "ผู้ชายที่อยู่ข้างพี่สาวคุณคือใคร"
+  }
+ ],
+ "a1-daily-011": [
+  {
+   "en": "The woman at the front desk is very kind.",
+   "th": "ผู้หญิงที่โต๊ะต้อนรับใจดีมาก"
+  },
+  {
+   "en": "Do you know that woman in the photo?",
+   "th": "คุณรู้จักผู้หญิงคนนั้นในรูปไหม"
+  }
+ ],
+ "a1-daily-012": [
+  {
+   "en": "A little boy is crying in the store.",
+   "th": "มีเด็กผู้ชายตัวเล็ก ๆ กำลังร้องไห้อยู่ในร้าน"
+  },
+  {
+   "en": "The boys played soccer after school yesterday.",
+   "th": "เมื่อวานเด็กผู้ชายเล่นฟุตบอลหลังเลิกเรียน"
+  }
+ ],
+ "a1-daily-013": [
+  {
+   "en": "The girl next door plays the piano every evening.",
+   "th": "เด็กผู้หญิงบ้านข้าง ๆ เล่นเปียโนทุกเย็น"
+  },
+  {
+   "en": "Are those girls in your English class?",
+   "th": "เด็กผู้หญิงพวกนั้นอยู่ในชั้นเรียนภาษาอังกฤษของคุณไหม"
+  }
+ ],
+ "a1-daily-014": [
+  {
+   "en": "My aunt works at a bank in the city.",
+   "th": "ป้าของฉันทำงานที่ธนาคารในเมือง"
+  },
+  {
+   "en": "Is your aunt staying with you this week?",
+   "th": "สัปดาห์นี้น้าของคุณมาพักอยู่ด้วยไหม"
+  }
+ ],
+ "a1-daily-015": [
+  {
+   "en": "My uncle drove us to the airport last night.",
+   "th": "เมื่อคืนลุงขับรถไปส่งเราที่สนามบิน"
+  },
+  {
+   "en": "Does your uncle still live in the countryside?",
+   "th": "ลุงของคุณยังอยู่ต่างจังหวัดไหม"
+  }
+ ],
+ "a1-daily-016": [
+  {
+   "en": "My cousin is getting married next year.",
+   "th": "ลูกพี่ลูกน้องของฉันจะแต่งงานปีหน้า"
+  },
+  {
+   "en": "How many cousins do you have?",
+   "th": "คุณมีลูกพี่ลูกน้องกี่คน"
+  }
+ ],
+ "a1-daily-017": [
+  {
+   "en": "Please clean your bedroom before dinner.",
+   "th": "ช่วยทำความสะอาดห้องนอนก่อนกินข้าวเย็นด้วย"
+  },
+  {
+   "en": "Is there a TV in the hotel bedroom?",
+   "th": "ในห้องนอนของโรงแรมมีทีวีไหม"
+  }
+ ],
+ "a1-daily-018": [
+  {
+   "en": "The bathroom light doesn't work.",
+   "th": "ไฟในห้องน้ำไม่ติด"
+  },
+  {
+   "en": "Excuse me, is there a bathroom on this floor?",
+   "th": "ขอโทษ ชั้นนี้มีห้องน้ำไหม"
+  }
+ ],
+ "a1-daily-019": [
+  {
+   "en": "My parents are sitting in the living room.",
+   "th": "พ่อแม่ของฉันนั่งอยู่ในห้องนั่งเล่น"
+  },
+  {
+   "en": "Let's put the new sofa in the living room.",
+   "th": "เอาโซฟาตัวใหม่ไปไว้ในห้องนั่งเล่นกันเถอะ"
+  }
+ ],
+ "a1-daily-020": [
+  {
+   "en": "Can you close the window? It's cold.",
+   "th": "ช่วยปิดหน้าต่างได้ไหม หนาวจัง"
+  },
+  {
+   "en": "I'd like a seat by the window, please.",
+   "th": "ฉันขอที่นั่งริมหน้าต่าง"
+  }
+ ],
+ "a1-daily-021": [
+  {
+   "en": "Can we have a table for four, please?",
+   "th": "ขอโต๊ะสำหรับสี่คนได้ไหม"
+  },
+  {
+   "en": "I left my keys on the kitchen table.",
+   "th": "ฉันวางกุญแจไว้บนโต๊ะในครัว"
+  }
+ ],
+ "a1-daily-022": [
+  {
+   "en": "This chair is broken, so don't sit on it.",
+   "th": "เก้าอี้ตัวนี้พัง อย่านั่งนะ"
+  },
+  {
+   "en": "Excuse me, is this chair free?",
+   "th": "เก้าอี้ตัวนี้ว่างไหม"
+  }
+ ],
+ "a1-daily-023": [
+  {
+   "en": "My dad fell asleep on the sofa again.",
+   "th": "พ่อของฉันหลับบนโซฟาอีกแล้ว"
+  },
+  {
+   "en": "How much is this gray sofa?",
+   "th": "โซฟาสีเทาตัวนี้ราคาเท่าไร"
+  }
+ ],
+ "a1-daily-024": [
+  {
+   "en": "We grow tomatoes in our garden.",
+   "th": "เราปลูกมะเขือเทศในสวนของเรา"
+  },
+  {
+   "en": "Did you water the garden this morning?",
+   "th": "เช้านี้คุณรดน้ำสวนหรือยัง"
+  }
+ ],
+ "a1-daily-025": [
+  {
+   "en": "Don't put your wet bag on the floor.",
+   "th": "อย่าวางกระเป๋าเปียกไว้บนพื้น"
+  },
+  {
+   "en": "The restaurant is on the fifth floor.",
+   "th": "ร้านอาหารอยู่ชั้นห้า"
+  }
+ ],
+ "a1-daily-026": [
+  {
+   "en": "We painted the walls blue last weekend.",
+   "th": "เมื่อสุดสัปดาห์ที่แล้วเราทาผนังเป็นสีฟ้า"
+  },
+  {
+   "en": "Can I put this picture on the wall?",
+   "th": "ฉันแขวนรูปนี้บนผนังได้ไหม"
+  }
+ ],
+ "a1-daily-027": [
+  {
+   "en": "I bought a new lamp for my desk.",
+   "th": "ฉันซื้อโคมไฟใหม่มาไว้ที่โต๊ะทำงาน"
+  },
+  {
+   "en": "The lamp in the living room is too bright.",
+   "th": "โคมไฟในห้องนั่งเล่นสว่างเกินไป"
+  }
+ ],
+ "a1-daily-028": [
+  {
+   "en": "The hotel shower doesn't have hot water.",
+   "th": "ฝักบัวในโรงแรมไม่มีน้ำร้อน"
+  },
+  {
+   "en": "I need a quick shower before work.",
+   "th": "ฉันต้องอาบน้ำเร็ว ๆ ก่อนไปทำงาน"
+  }
+ ],
+ "a1-daily-029": [
+  {
+   "en": "Can I have a green apple, please?",
+   "th": "ขอแอปเปิลเขียวลูกหนึ่งได้ไหม"
+  },
+  {
+   "en": "How much are these apples?",
+   "th": "แอปเปิลพวกนี้ราคาเท่าไร"
+  }
+ ],
+ "a1-daily-030": [
+  {
+   "en": "These bananas are not ready to eat yet.",
+   "th": "กล้วยพวกนี้ยังไม่สุกพอจะกิน"
+  },
+  {
+   "en": "She put a banana in her bag for lunch.",
+   "th": "เธอใส่กล้วยไว้ในกระเป๋าไว้กินตอนกลางวัน"
+  }
+ ],
+ "a1-daily-031": [
+  {
+   "en": "Is this soup made with chicken?",
+   "th": "ซุปนี้ทำจากไก่ใช่ไหม"
+  },
+  {
+   "en": "We had fried chicken for dinner last night.",
+   "th": "เมื่อคืนเรากินไก่ทอดเป็นมื้อเย็น"
+  }
+ ],
+ "a1-daily-032": [
+  {
+   "en": "Do you want fish or chicken tonight?",
+   "th": "คืนนี้คุณอยากกินปลาหรือไก่"
+  },
+  {
+   "en": "My uncle caught a big fish yesterday.",
+   "th": "เมื่อวานลุงของฉันจับปลาตัวใหญ่ได้"
+  }
+ ],
+ "a1-daily-033": [
+  {
+   "en": "This meat is too hard to cut.",
+   "th": "เนื้อนี้แข็งเกินกว่าจะหั่นได้"
+  },
+  {
+   "en": "Do you have any dishes without meat?",
+   "th": "มีอาหารที่ไม่มีเนื้อสัตว์ไหม"
+  }
+ ],
+ "a1-daily-034": [
+  {
+   "en": "My son doesn't like green vegetables.",
+   "th": "ลูกชายฉันไม่ชอบผักสีเขียว"
+  },
+  {
+   "en": "We buy fresh vegetables every Saturday.",
+   "th": "เราซื้อผักสดทุกวันเสาร์"
+  }
+ ],
+ "a1-daily-035": [
+  {
+   "en": "My mother made soup when I was sick.",
+   "th": "แม่ทำซุปให้ตอนที่ฉันป่วย"
+  },
+  {
+   "en": "Would you like soup or salad?",
+   "th": "คุณอยากได้ซุปหรือสลัด"
+  }
+ ],
+ "a1-daily-036": [
+  {
+   "en": "Do you take milk in your tea?",
+   "th": "คุณใส่นมในชาไหม"
+  },
+  {
+   "en": "Let's have tea and cake this afternoon.",
+   "th": "บ่ายนี้มาดื่มชากินเค้กกันเถอะ"
+  }
+ ],
+ "a1-daily-037": [
+  {
+   "en": "This juice is too sweet for me.",
+   "th": "น้ำผลไม้นี้หวานเกินไปสำหรับฉัน"
+  },
+  {
+   "en": "We need more juice for the party.",
+   "th": "เราต้องการน้ำผลไม้เพิ่มสำหรับงานปาร์ตี้"
+  }
+ ],
+ "a1-daily-038": [
+  {
+   "en": "I'm trying to eat less sugar.",
+   "th": "ฉันพยายามกินน้ำตาลให้น้อยลง"
+  },
+  {
+   "en": "Can you pass me the sugar, please?",
+   "th": "ช่วยส่งน้ำตาลให้หน่อยได้ไหม"
+  }
+ ],
+ "a1-daily-039": [
+  {
+   "en": "Who wants another piece of cake?",
+   "th": "ใครอยากได้เค้กอีกชิ้นบ้าง"
+  },
+  {
+   "en": "I baked a cake for my mother yesterday.",
+   "th": "เมื่อวานฉันอบเค้กให้แม่"
+  }
+ ],
+ "a1-daily-040": [
+  {
+   "en": "Can I have the noodles without meat?",
+   "th": "ขอก๋วยเตี๋ยวแบบไม่ใส่เนื้อได้ไหม"
+  },
+  {
+   "en": "We ate noodles at the night market.",
+   "th": "เรากินก๋วยเตี๋ยวที่ตลาดกลางคืน"
+  }
+ ],
+ "a1-daily-041": [
+  {
+   "en": "I'll bring a sandwich to work tomorrow.",
+   "th": "พรุ่งนี้ฉันจะเอาแซนด์วิชไปกินที่ทำงาน"
+  },
+  {
+   "en": "This chicken sandwich is really good.",
+   "th": "แซนด์วิชไก่อันนี้อร่อยมาก"
+  }
+ ],
+ "a1-daily-042": [
+  {
+   "en": "Let's get some ice cream after the movie.",
+   "th": "ดูหนังเสร็จแล้วไปกินไอศกรีมกันเถอะ"
+  },
+  {
+   "en": "There's no ice cream left in the freezer.",
+   "th": "ไม่มีไอศกรีมเหลืออยู่ในช่องแช่แข็งแล้ว"
+  }
+ ],
+ "a1-daily-043": [
+  {
+   "en": "Do you have this shirt in a smaller size?",
+   "th": "เสื้อเชิ้ตตัวนี้มีไซซ์เล็กกว่านี้ไหม"
+  },
+  {
+   "en": "I spilled coffee on my shirt this morning.",
+   "th": "เช้านี้ฉันทำกาแฟหกใส่เสื้อเชิ้ต"
+  }
+ ],
+ "a1-daily-044": [
+  {
+   "en": "I bought this T-shirt on vacation.",
+   "th": "ฉันซื้อเสื้อยืดตัวนี้ตอนไปเที่ยว"
+  },
+  {
+   "en": "Can I wear a T-shirt to the office?",
+   "th": "ฉันใส่เสื้อยืดไปออฟฟิศได้ไหม"
+  }
+ ],
+ "a1-daily-045": [
+  {
+   "en": "I need new pants for my job interview.",
+   "th": "ฉันต้องการกางเกงตัวใหม่สำหรับไปสัมภาษณ์งาน"
+  },
+  {
+   "en": "Are these pants too tight?",
+   "th": "กางเกงตัวนี้คับเกินไปไหม"
+  }
+ ],
+ "a1-daily-046": [
+  {
+   "en": "What dress are you wearing to the wedding?",
+   "th": "คุณจะใส่ชุดไหนไปงานแต่งงาน"
+  },
+  {
+   "en": "This dress was on sale last week.",
+   "th": "ชุดนี้ลดราคาเมื่อสัปดาห์ที่แล้ว"
+  }
+ ],
+ "a1-daily-047": [
+  {
+   "en": "These shoes are good for walking.",
+   "th": "รองเท้าคู่นี้ใส่เดินสบาย"
+  },
+  {
+   "en": "Where did you buy those shoes?",
+   "th": "คุณซื้อรองเท้าคู่นั้นที่ไหน"
+  }
+ ],
+ "a1-daily-048": [
+  {
+   "en": "I can't find my other sock.",
+   "th": "ฉันหาถุงเท้าอีกข้างไม่เจอ"
+  },
+  {
+   "en": "Wear warm socks because it's cold tonight.",
+   "th": "ใส่ถุงเท้าหนา ๆ นะ คืนนี้อากาศหนาว"
+  }
+ ],
+ "a1-daily-049": [
+  {
+   "en": "I left my hat on the bus.",
+   "th": "ฉันลืมหมวกไว้บนรถเมล์"
+  },
+  {
+   "en": "Do you need a hat for the beach?",
+   "th": "คุณต้องใช้หมวกไปทะเลไหม"
+  }
+ ],
+ "a1-daily-050": [
+  {
+   "en": "Should I bring a jacket tonight?",
+   "th": "คืนนี้ฉันควรเอาเสื้อแจ็กเก็ตไปด้วยไหม"
+  },
+  {
+   "en": "She bought a leather jacket at the market.",
+   "th": "เธอซื้อเสื้อแจ็กเก็ตหนังที่ตลาด"
+  }
+ ],
+ "a1-daily-051": [
+  {
+   "en": "Do you have this skirt in black?",
+   "th": "กระโปรงตัวนี้มีสีดำไหม"
+  },
+  {
+   "en": "She wore a long skirt to the party.",
+   "th": "เธอใส่กระโปรงยาวไปงานปาร์ตี้"
+  }
+ ],
+ "a1-daily-052": [
+  {
+   "en": "You should wear a coat today.",
+   "th": "วันนี้คุณควรใส่เสื้อโค้ท"
+  },
+  {
+   "en": "I don't usually wear a tie to work.",
+   "th": "ปกติฉันไม่ได้ใส่เนกไทไปทำงาน"
+  }
+ ],
+ "a1-daily-053": [
+  {
+   "en": "He hit his head on the door.",
+   "th": "เขาเอาหัวโขกประตู"
+  },
+  {
+   "en": "Don't turn your head when you drive.",
+   "th": "อย่าหันหัวตอนขับรถ"
+  }
+ ],
+ "a1-daily-054": [
+  {
+   "en": "Can you give me a hand with this box?",
+   "th": "ช่วยฉันยกกล่องนี้หน่อยได้ไหม"
+  },
+  {
+   "en": "Raise your hand if you have a question.",
+   "th": "ยกมือขึ้นถ้ามีคำถาม"
+  }
+ ],
+ "a1-daily-055": [
+  {
+   "en": "My eyes are tired from the computer.",
+   "th": "ตาฉันล้าจากการใช้คอมพิวเตอร์"
+  },
+  {
+   "en": "Keep your eyes on the road, please.",
+   "th": "มองถนนไว้ด้วย"
+  }
+ ],
+ "a1-daily-056": [
+  {
+   "en": "The music is too loud for my ears.",
+   "th": "เพลงดังเกินไปสำหรับหูฉัน"
+  },
+  {
+   "en": "She has a small cut on her ear.",
+   "th": "เธอมีแผลเล็ก ๆ ที่หู"
+  }
+ ],
+ "a1-daily-057": [
+  {
+   "en": "My mouth is dry, so I need water.",
+   "th": "ปากฉันแห้ง ต้องการน้ำหน่อย"
+  },
+  {
+   "en": "The baby put a toy in his mouth.",
+   "th": "เด็กทารกเอาของเล่นใส่ปาก"
+  }
+ ],
+ "a1-daily-058": [
+  {
+   "en": "I stepped on a stone and hurt my foot.",
+   "th": "ฉันเหยียบก้อนหินแล้วเจ็บเท้า"
+  },
+  {
+   "en": "Is it far to walk there on foot?",
+   "th": "ถ้าเดินไปที่นั่นไกลไหม"
+  }
+ ],
+ "a1-daily-059": [
+  {
+   "en": "I broke my leg when I was a child.",
+   "th": "ฉันขาหักตอนเป็นเด็ก"
+  },
+  {
+   "en": "Stretch your legs after a long flight.",
+   "th": "ยืดขาหลังจากนั่งเครื่องบินนาน ๆ"
+  }
+ ],
+ "a1-daily-060": [
+  {
+   "en": "She is carrying her baby in her arms.",
+   "th": "เธออุ้มลูกไว้ในอ้อมแขน"
+  },
+  {
+   "en": "Did you hurt your arm at the gym?",
+   "th": "คุณเจ็บแขนที่ยิมหรือเปล่า"
+  }
+ ],
+ "a1-daily-061": [
+  {
+   "en": "I felt sick on the boat yesterday.",
+   "th": "เมื่อวานฉันรู้สึกไม่สบายตอนอยู่บนเรือ"
+  },
+  {
+   "en": "She can't come to work because she's sick.",
+   "th": "เธอมาทำงานไม่ได้เพราะไม่สบาย"
+  }
+ ],
+ "a1-daily-062": [
+  {
+   "en": "What time can I see the doctor?",
+   "th": "ฉันจะพบหมอได้กี่โมง"
+  },
+  {
+   "en": "The doctor told me to rest for two days.",
+   "th": "หมอบอกให้ฉันพักสองวัน"
+  }
+ ],
+ "a1-daily-063": [
+  {
+   "en": "How do I get to the hospital from here?",
+   "th": "จากที่นี่ไปโรงพยาบาลยังไง"
+  },
+  {
+   "en": "She works as a nurse at the hospital.",
+   "th": "เธอทำงานเป็นพยาบาลที่โรงพยาบาล"
+  }
+ ],
+ "a1-daily-064": [
+  {
+   "en": "I hurt my hand when I was cooking.",
+   "th": "ฉันเจ็บมือตอนทำอาหาร"
+  },
+  {
+   "en": "My knee doesn't hurt anymore.",
+   "th": "เข่าฉันไม่เจ็บแล้ว"
+  }
+ ],
+ "a1-daily-065": [
+  {
+   "en": "The office is closed on Monday morning.",
+   "th": "ออฟฟิศปิดเช้าวันจันทร์"
+  },
+  {
+   "en": "Can we meet on Monday instead?",
+   "th": "เราเจอกันวันจันทร์แทนได้ไหม"
+  }
+ ],
+ "a1-daily-066": [
+  {
+   "en": "The new store opens on Tuesday.",
+   "th": "ร้านใหม่จะเปิดวันอังคาร"
+  },
+  {
+   "en": "I didn't go to the gym on Tuesday.",
+   "th": "วันอังคารฉันไม่ได้ไปยิม"
+  }
+ ],
+ "a1-daily-067": [
+  {
+   "en": "We have a meeting every Wednesday afternoon.",
+   "th": "เรามีประชุมทุกบ่ายวันพุธ"
+  },
+  {
+   "en": "Is the doctor free on Wednesday?",
+   "th": "วันพุธหมอว่างไหม"
+  }
+ ],
+ "a1-daily-068": [
+  {
+   "en": "My flight leaves on Thursday night.",
+   "th": "เที่ยวบินของฉันออกคืนวันพฤหัสบดี"
+  },
+  {
+   "en": "Can you finish the report by Thursday?",
+   "th": "คุณทำรายงานเสร็จภายในวันพฤหัสบดีได้ไหม"
+  }
+ ],
+ "a1-daily-069": [
+  {
+   "en": "Let's go to the movies on Friday.",
+   "th": "วันศุกร์ไปดูหนังกันเถอะ"
+  },
+  {
+   "en": "I worked late last Friday.",
+   "th": "วันศุกร์ที่แล้วฉันทำงานดึก"
+  }
+ ],
+ "a1-daily-070": [
+  {
+   "en": "The market is very busy on Saturday.",
+   "th": "ตลาดคนเยอะมากในวันเสาร์"
+  },
+  {
+   "en": "We're having a party next Saturday.",
+   "th": "วันเสาร์หน้าเราจะจัดงานปาร์ตี้"
+  }
+ ],
+ "a1-daily-071": [
+  {
+   "en": "The bank isn't open on Sunday.",
+   "th": "ธนาคารไม่เปิดวันอาทิตย์"
+  },
+  {
+   "en": "What did you do last Sunday?",
+   "th": "วันอาทิตย์ที่แล้วคุณทำอะไร"
+  }
+ ],
+ "a1-daily-072": [
+  {
+   "en": "We went camping last weekend.",
+   "th": "สุดสัปดาห์ที่แล้วเราไปตั้งแคมป์"
+  },
+  {
+   "en": "I have to work this weekend.",
+   "th": "สุดสัปดาห์นี้ฉันต้องทำงาน"
+  }
+ ],
+ "a1-daily-073": [
+  {
+   "en": "Do you think it will rain tomorrow?",
+   "th": "คุณคิดว่าพรุ่งนี้ฝนจะตกไหม"
+  },
+  {
+   "en": "I'll call you tomorrow morning.",
+   "th": "พรุ่งนี้เช้าฉันจะโทรหาคุณ"
+  }
+ ],
+ "a1-daily-074": [
+  {
+   "en": "Did you see the news yesterday?",
+   "th": "เมื่อวานคุณดูข่าวไหม"
+  },
+  {
+   "en": "I bought this shirt yesterday.",
+   "th": "ฉันซื้อเสื้อตัวนี้เมื่อวาน"
+  }
+ ],
+ "a1-daily-075": [
+  {
+   "en": "We moved to a new apartment last month.",
+   "th": "เราย้ายไปอพาร์ตเมนต์ใหม่เมื่อเดือนที่แล้ว"
+  },
+  {
+   "en": "How much is the rent each month?",
+   "th": "ค่าเช่าเดือนละเท่าไร"
+  }
+ ],
+ "a1-daily-076": [
+  {
+   "en": "I started this job two years ago.",
+   "th": "ฉันเริ่มงานนี้เมื่อสองปีก่อน"
+  },
+  {
+   "en": "What are your plans for next year?",
+   "th": "ปีหน้าคุณมีแผนอะไรบ้าง"
+  }
+ ],
+ "a1-daily-077": [
+  {
+   "en": "The train was an hour late.",
+   "th": "รถไฟมาช้าไปหนึ่งชั่วโมง"
+  },
+  {
+   "en": "How many hours do you work a day?",
+   "th": "คุณทำงานวันละกี่ชั่วโมง"
+  }
+ ],
+ "a1-daily-078": [
+  {
+   "en": "I'll be there in five minutes.",
+   "th": "อีกห้านาทีฉันจะไปถึง"
+  },
+  {
+   "en": "Can I talk to you for a minute?",
+   "th": "ขอคุยกับคุณสักนาทีได้ไหม"
+  }
+ ],
+ "a1-daily-079": [
+  {
+   "en": "Are you free this afternoon?",
+   "th": "บ่ายนี้คุณว่างไหม"
+  },
+  {
+   "en": "The package arrived in the afternoon.",
+   "th": "พัสดุมาถึงตอนบ่าย"
+  }
+ ],
+ "a1-daily-080": [
+  {
+   "en": "We went for a walk in the evening.",
+   "th": "เราไปเดินเล่นกันตอนเย็น"
+  },
+  {
+   "en": "What are you doing this evening?",
+   "th": "เย็นนี้คุณทำอะไร"
+  }
+ ],
+ "a1-daily-081": [
+  {
+   "en": "What do you want for your birthday?",
+   "th": "คุณอยากได้อะไรเป็นของขวัญวันเกิด"
+  },
+  {
+   "en": "We had a party for my son's birthday.",
+   "th": "เราจัดงานวันเกิดให้ลูกชาย"
+  }
+ ],
+ "a1-daily-082": [
+  {
+   "en": "Stop the car when the light is red.",
+   "th": "หยุดรถเมื่อไฟเป็นสีแดง"
+  },
+  {
+   "en": "Do you have this bag in red?",
+   "th": "กระเป๋าใบนี้มีสีแดงไหม"
+  }
+ ],
+ "a1-daily-083": [
+  {
+   "en": "I painted my bedroom blue.",
+   "th": "ฉันทาห้องนอนเป็นสีฟ้า"
+  },
+  {
+   "en": "She bought a blue dress for the party.",
+   "th": "เธอซื้อชุดสีน้ำเงินไว้ใส่ไปงานปาร์ตี้"
+  }
+ ],
+ "a1-daily-084": [
+  {
+   "en": "Wait until the light turns green.",
+   "th": "รอจนกว่าไฟจะเปลี่ยนเป็นสีเขียว"
+  },
+  {
+   "en": "Is your car green or gray?",
+   "th": "รถของคุณสีเขียวหรือสีเทา"
+  }
+ ],
+ "a1-daily-085": [
+  {
+   "en": "The taxis here are yellow.",
+   "th": "แท็กซี่ที่นี่เป็นสีเหลือง"
+  },
+  {
+   "en": "I don't like yellow shirts.",
+   "th": "ฉันไม่ชอบเสื้อสีเหลือง"
+  }
+ ],
+ "a1-daily-086": [
+  {
+   "en": "Can I wear black pants to the wedding?",
+   "th": "ฉันใส่กางเกงสีดำไปงานแต่งได้ไหม"
+  },
+  {
+   "en": "My phone is the black one on the table.",
+   "th": "โทรศัพท์ของฉันคือเครื่องสีดำบนโต๊ะ"
+  }
+ ],
+ "a1-daily-087": [
+  {
+   "en": "Do you want white or brown rice?",
+   "th": "คุณอยากได้ข้าวขาวหรือข้าวกล้อง"
+  },
+  {
+   "en": "Her new car is white.",
+   "th": "รถคันใหม่ของเธอเป็นสีขาว"
+  }
+ ],
+ "a1-daily-088": [
+  {
+   "en": "We need a bigger table for the party.",
+   "th": "เราต้องการโต๊ะที่ใหญ่กว่านี้สำหรับงานปาร์ตี้"
+  },
+  {
+   "en": "Is this bag too big for the plane?",
+   "th": "กระเป๋าใบนี้ใหญ่เกินไปสำหรับขึ้นเครื่องไหม"
+  }
+ ],
+ "a1-daily-089": [
+  {
+   "en": "Can I have a small coffee, please?",
+   "th": "ขอกาแฟแก้วเล็กแก้วหนึ่ง"
+  },
+  {
+   "en": "The hotel room was very small.",
+   "th": "ห้องพักในโรงแรมเล็กมาก"
+  }
+ ],
+ "a1-daily-090": [
+  {
+   "en": "We have a new teacher this year.",
+   "th": "ปีนี้เรามีครูคนใหม่"
+  },
+  {
+   "en": "Is that a new watch?",
+   "th": "นั่นนาฬิกาเรือนใหม่เหรอ"
+  }
+ ],
+ "a1-daily-091": [
+  {
+   "en": "My phone is old, but it still works.",
+   "th": "โทรศัพท์ของฉันเก่าแล้ว แต่ยังใช้ได้"
+  },
+  {
+   "en": "My grandfather is too old to drive now.",
+   "th": "ตอนนี้ปู่แก่เกินกว่าจะขับรถได้แล้ว"
+  }
+ ],
+ "a1-daily-092": [
+  {
+   "en": "Is this curry too hot for you?",
+   "th": "แกงนี้เผ็ดเกินไปสำหรับคุณไหม"
+  },
+  {
+   "en": "The car was really hot after the sun.",
+   "th": "รถร้อนมากหลังจากจอดตากแดด"
+  }
+ ],
+ "a1-daily-093": [
+  {
+   "en": "Your hands are cold. Are you OK?",
+   "th": "มือคุณเย็นจัง เป็นอะไรหรือเปล่า"
+  },
+  {
+   "en": "It was very cold in the office today.",
+   "th": "วันนี้ในออฟฟิศหนาวมาก"
+  }
+ ],
+ "a1-daily-094": [
+  {
+   "en": "Is the food at that restaurant good?",
+   "th": "อาหารที่ร้านนั้นอร่อยไหม"
+  },
+  {
+   "en": "She is very good at math.",
+   "th": "เธอเก่งคณิตศาสตร์มาก"
+  }
+ ],
+ "a1-daily-095": [
+  {
+   "en": "The end of the movie was very sad.",
+   "th": "ตอนจบของหนังเศร้ามาก"
+  },
+  {
+   "en": "He was sad when his dog died.",
+   "th": "เขาเศร้าตอนที่หมาของเขาตาย"
+  }
+ ],
+ "a1-daily-096": [
+  {
+   "en": "Are you angry because I was late?",
+   "th": "คุณโกรธเพราะฉันมาสายหรือเปล่า"
+  },
+  {
+   "en": "The customer was angry about the price.",
+   "th": "ลูกค้าโกรธเรื่องราคา"
+  }
+ ],
+ "a1-daily-097": [
+  {
+   "en": "I went to bed late last night.",
+   "th": "เมื่อคืนฉันเข้านอนดึก"
+  },
+  {
+   "en": "What time do your kids go to bed?",
+   "th": "ลูก ๆ ของคุณเข้านอนกี่โมง"
+  }
+ ],
+ "a1-daily-098": [
+  {
+   "en": "Can I take a shower before we go out?",
+   "th": "ขออาบน้ำก่อนเราออกไปข้างนอกได้ไหม"
+  },
+  {
+   "en": "I took a shower after the gym.",
+   "th": "ฉันอาบน้ำหลังเล่นยิม"
+  }
+ ],
+ "a1-daily-099": [
+  {
+   "en": "Did you brush your teeth?",
+   "th": "แปรงฟันหรือยัง"
+  },
+  {
+   "en": "Brush the dog's hair once a week.",
+   "th": "แปรงขนหมาสัปดาห์ละครั้ง"
+  }
+ ],
+ "a1-daily-100": [
+  {
+   "en": "Did you watch the game last night?",
+   "th": "เมื่อคืนคุณดูการแข่งขันไหม"
+  },
+  {
+   "en": "Can you watch my bag for a minute?",
+   "th": "ช่วยดูกระเป๋าให้ฉันแป๊บหนึ่งได้ไหม"
+  }
+ ],
+ "a1-daily-101": [
+  {
+   "en": "Are you listening to me?",
+   "th": "คุณฟังฉันอยู่หรือเปล่า"
+  },
+  {
+   "en": "I listened to the radio in the car.",
+   "th": "ฉันฟังวิทยุในรถ"
+  }
+ ],
+ "a1-daily-102": [
+  {
+   "en": "Let's walk to the market. It's not far.",
+   "th": "เดินไปตลาดกันเถอะ ไม่ไกลหรอก"
+  },
+  {
+   "en": "She walked home after the party.",
+   "th": "เธอเดินกลับบ้านหลังงานปาร์ตี้"
+  }
+ ],
+ "a1-daily-103": [
+  {
+   "en": "Can I play with your dog?",
+   "th": "ฉันเล่นกับหมาของคุณได้ไหม"
+  },
+  {
+   "en": "We played cards all night.",
+   "th": "เราเล่นไพ่กันทั้งคืน"
+  }
+ ],
+ "a1-daily-104": [
+  {
+   "en": "I don't like this kind of music.",
+   "th": "ฉันไม่ชอบเพลงแบบนี้"
+  },
+  {
+   "en": "My kids really liked the new teacher.",
+   "th": "ลูก ๆ ของฉันชอบครูคนใหม่มาก"
+  }
+ ],
+ "a1-daily-105": [
+  {
+   "en": "Do you want to come with us?",
+   "th": "คุณอยากไปกับพวกเราไหม"
+  },
+  {
+   "en": "She wants a new job next year.",
+   "th": "เธออยากได้งานใหม่ปีหน้า"
+  }
+ ],
+ "a1-daily-106": [
+  {
+   "en": "Don't open the door to strangers.",
+   "th": "อย่าเปิดประตูให้คนแปลกหน้า"
+  },
+  {
+   "en": "Can you open this bottle for me?",
+   "th": "ช่วยเปิดขวดนี้ให้ฉันหน่อยได้ไหม"
+  }
+ ],
+ "a1-daily-107": [
+  {
+   "en": "What time did you come home last night?",
+   "th": "เมื่อคืนคุณกลับมาบ้านกี่โมง"
+  },
+  {
+   "en": "Can you come to the office early tomorrow?",
+   "th": "พรุ่งนี้คุณมาออฟฟิศเช้าได้ไหม"
+  }
+ ],
+ "a1-daily-108": [
+  {
+   "en": "My sister lives near the airport.",
+   "th": "พี่สาวฉันอาศัยอยู่ใกล้สนามบิน"
+  },
+  {
+   "en": "We lived in Japan for two years.",
+   "th": "เราเคยอาศัยอยู่ที่ญี่ปุ่นสองปี"
+  }
+ ],
+ "a1-daily-109": [
+  {
+   "en": "I lost some money on the bus.",
+   "th": "ฉันทำเงินหายบนรถเมล์"
+  },
+  {
+   "en": "We're saving money for a new car.",
+   "th": "เรากำลังเก็บเงินซื้อรถใหม่"
+  }
+ ],
+ "a1-daily-110": [
+  {
+   "en": "The price of rice went up this year.",
+   "th": "ราคาข้าวขึ้นปีนี้"
+  },
+  {
+   "en": "Does the price include breakfast?",
+   "th": "ราคานี้รวมอาหารเช้าด้วยไหม"
+  }
+ ],
+ "a1-daily-111": [
+  {
+   "en": "Is there a store near the hotel?",
+   "th": "ใกล้โรงแรมมีร้านค้าไหม"
+  },
+  {
+   "en": "What time does the store close tonight?",
+   "th": "คืนนี้ร้านปิดกี่โมง"
+  }
+ ],
+ "a1-daily-112": [
+  {
+   "en": "There's a night market every Friday.",
+   "th": "มีตลาดกลางคืนทุกวันศุกร์"
+  },
+  {
+   "en": "I bought these shoes at the market.",
+   "th": "ฉันซื้อรองเท้าคู่นี้ที่ตลาด"
+  }
+ ],
+ "a1-daily-113": [
+  {
+   "en": "Who paid for dinner last night?",
+   "th": "เมื่อคืนใครเป็นคนจ่ายค่าอาหารเย็น"
+  },
+  {
+   "en": "Do I pay now or later?",
+   "th": "ฉันต้องจ่ายตอนนี้หรือทีหลัง"
+  }
+ ],
+ "a1-daily-114": [
+  {
+   "en": "My neighbor sold his car last week.",
+   "th": "เพื่อนบ้านของฉันขายรถไปเมื่อสัปดาห์ที่แล้ว"
+  },
+  {
+   "en": "Does this shop sell phone cards?",
+   "th": "ร้านนี้ขายบัตรโทรศัพท์ไหม"
+  }
+ ],
+ "a1-daily-115": [
+  {
+   "en": "Can you turn the music down, please?",
+   "th": "ช่วยเปิดเพลงให้เบาลงหน่อยได้ไหม"
+  },
+  {
+   "en": "We danced to the music at the wedding.",
+   "th": "เราเต้นตามเพลงในงานแต่งงาน"
+  }
+ ],
+ "a1-daily-116": [
+  {
+   "en": "Did you like the movie last night?",
+   "th": "คุณชอบหนังเมื่อคืนไหม"
+  },
+  {
+   "en": "What time does the movie start?",
+   "th": "หนังเริ่มกี่โมง"
+  }
+ ],
+ "a1-daily-117": [
+  {
+   "en": "Can I borrow this book until Friday?",
+   "th": "ฉันขอยืมหนังสือเล่มนี้ถึงวันศุกร์ได้ไหม"
+  },
+  {
+   "en": "I left my book on the train.",
+   "th": "ฉันลืมหนังสือไว้บนรถไฟ"
+  }
+ ],
+ "a1-daily-118": [
+  {
+   "en": "Basketball is a popular sport at my school.",
+   "th": "บาสเกตบอลเป็นกีฬายอดนิยมที่โรงเรียนของฉัน"
+  },
+  {
+   "en": "I don't watch sports on TV.",
+   "th": "ฉันไม่ดูกีฬาทางทีวี"
+  }
+ ],
+ "a1-daily-119": [
+  {
+   "en": "Did our team win the game?",
+   "th": "ทีมของเราชนะการแข่งขันไหม"
+  },
+  {
+   "en": "This game is too hard for children.",
+   "th": "เกมนี้ยากเกินไปสำหรับเด็ก"
+  }
+ ],
+ "a1-daily-120": [
+  {
+   "en": "We danced all night at the wedding.",
+   "th": "เราเต้นกันทั้งคืนในงานแต่งงาน"
+  },
+  {
+   "en": "I can't dance, but I like music.",
+   "th": "ฉันเต้นไม่เป็น แต่ฉันชอบดนตรี"
+  }
+ ],
+ "a1-daily-121": [
+  {
+   "en": "We sang songs at my birthday party.",
+   "th": "เราร้องเพลงกันในงานวันเกิดของฉัน"
+  },
+  {
+   "en": "Will you sing at the wedding?",
+   "th": "คุณจะร้องเพลงในงานแต่งงานไหม"
+  }
+ ],
+ "a1-daily-122": [
+  {
+   "en": "Don't swim after a big meal.",
+   "th": "อย่าว่ายน้ำหลังกินข้าวอิ่ม ๆ"
+  },
+  {
+   "en": "We swam in the hotel pool yesterday.",
+   "th": "เมื่อวานเราว่ายน้ำในสระของโรงแรม"
+  }
+ ],
+ "a1-daily-123": [
+  {
+   "en": "She drew a picture of her family.",
+   "th": "เธอวาดรูปครอบครัวของเธอ"
+  },
+  {
+   "en": "I can't draw very well.",
+   "th": "ฉันวาดรูปไม่ค่อยเก่ง"
+  }
+ ],
+ "a1-daily-124": [
+  {
+   "en": "My kids love going to the beach.",
+   "th": "ลูก ๆ ของฉันชอบไปทะเลมาก"
+  },
+  {
+   "en": "I really love this song on the radio!",
+   "th": "ฉันชอบเพลงนี้ในวิทยุมากจริง ๆ"
+  }
+ ],
+ "a1-daily-125": [
+  {
+   "en": "I didn't feel well yesterday.",
+   "th": "เมื่อวานฉันรู้สึกไม่ค่อยสบาย"
+  },
+  {
+   "en": "Do you feel cold in here?",
+   "th": "คุณรู้สึกหนาวในนี้ไหม"
+  }
+ ],
+ "a1-daily-126": [
+  {
+   "en": "I'm always thirsty after I play tennis.",
+   "th": "ฉันกระหายน้ำทุกครั้งหลังเล่นเทนนิส"
+  },
+  {
+   "en": "Were you thirsty after the long walk?",
+   "th": "คุณกระหายน้ำหลังเดินไกลไหม"
+  }
+ ],
+ "a1-daily-127": [
+  {
+   "en": "My daughter was scared during the storm.",
+   "th": "ลูกสาวฉันกลัวตอนที่มีพายุ"
+  },
+  {
+   "en": "Don't be scared, the dog is friendly.",
+   "th": "ไม่ต้องกลัว หมาตัวนี้ไม่ดุ"
+  }
+ ],
+ "a1-daily-128": [
+  {
+   "en": "The doctor said my eyes are fine.",
+   "th": "หมอบอกว่าตาของฉันปกติดี"
+  },
+  {
+   "en": "Is everything fine at home?",
+   "th": "ที่บ้านทุกอย่างเรียบร้อยดีไหม"
+  }
+ ],
+ "a1-daily-129": [
+  {
+   "en": "She painted her bedroom pink.",
+   "th": "เธอทาห้องนอนเป็นสีชมพู"
+  },
+  {
+   "en": "Do you have this shirt in pink?",
+   "th": "เสื้อตัวนี้มีสีชมพูไหม"
+  }
+ ],
+ "a1-daily-130": [
+  {
+   "en": "Sorry, I didn't hear you.",
+   "th": "ขอโทษ ฉันไม่ได้ยินที่คุณพูด"
+  },
+  {
+   "en": "We were sorry to hear about your grandfather.",
+   "th": "เราเสียใจที่ได้ยินข่าวเรื่องคุณตาของคุณ"
+  }
+ ],
+ "a1-ox1-001": [
+  {
+   "en": "We stayed at a small hotel near the beach.",
+   "th": "เราพักที่โรงแรมเล็ก ๆ ใกล้ชายหาด"
+  },
+  {
+   "en": "Do you have a pen I can use?",
+   "th": "คุณมีปากกาให้ฉันยืมสักด้ามไหม"
+  }
+ ],
+ "a1-ox1-002": [
+  {
+   "en": "The sky above was full of stars.",
+   "th": "ท้องฟ้าข้างบนเต็มไปด้วยดวงดาว"
+  },
+  {
+   "en": "Can you hear the noise from the room above?",
+   "th": "คุณได้ยินเสียงจากห้องข้างบนไหม"
+  }
+ ],
+ "a1-ox1-003": [
+  {
+   "en": "The shop is just across from the bank.",
+   "th": "ร้านอยู่ตรงข้ามธนาคารพอดี"
+  },
+  {
+   "en": "Can you help me get across?",
+   "th": "ช่วยพาฉันข้ามไปหน่อยได้ไหม"
+  }
+ ],
+ "a1-ox1-004": [
+  {
+   "en": "The police didn't take any action.",
+   "th": "ตำรวจไม่ได้ดำเนินการอะไรเลย"
+  },
+  {
+   "en": "Do you like action games?",
+   "th": "คุณชอบเกมแอ็กชันไหม"
+  }
+ ],
+ "a1-ox1-005": [
+  {
+   "en": "What activities do you do on weekends?",
+   "th": "สุดสัปดาห์คุณทำกิจกรรมอะไรบ้าง"
+  },
+  {
+   "en": "The hotel has activities for children.",
+   "th": "โรงแรมมีกิจกรรมสำหรับเด็ก"
+  }
+ ],
+ "a1-ox1-006": [
+  {
+   "en": "Who is your favorite actor?",
+   "th": "นักแสดงคนโปรดของคุณคือใคร"
+  },
+  {
+   "en": "My cousin works as an actor in Bangkok.",
+   "th": "ลูกพี่ลูกน้องของฉันทำงานเป็นนักแสดงที่กรุงเทพฯ"
+  }
+ ],
+ "a1-ox1-007": [
+  {
+   "en": "The actress was very good in that movie.",
+   "th": "นักแสดงหญิงเล่นดีมากในหนังเรื่องนั้น"
+  },
+  {
+   "en": "Is she a singer or an actress?",
+   "th": "เธอเป็นนักร้องหรือนักแสดงหญิง"
+  }
+ ],
+ "a1-ox1-008": [
+  {
+   "en": "Did you add sugar to my coffee?",
+   "th": "คุณใส่น้ำตาลในกาแฟของฉันหรือเปล่า"
+  },
+  {
+   "en": "Please add my name to the list.",
+   "th": "ช่วยเพิ่มชื่อฉันในรายชื่อด้วย"
+  }
+ ],
+ "a1-ox1-009": [
+  {
+   "en": "What is the age of your house?",
+   "th": "บ้านของคุณอายุกี่ปีแล้ว"
+  },
+  {
+   "en": "He started working at the age of sixteen.",
+   "th": "เขาเริ่มทำงานตอนอายุสิบหก"
+  }
+ ],
+ "a1-ox1-010": [
+  {
+   "en": "We met three years ago at a party.",
+   "th": "เราเจอกันเมื่อสามปีก่อนที่งานปาร์ตี้"
+  },
+  {
+   "en": "The bus left five minutes ago.",
+   "th": "รถเมล์ออกไปเมื่อห้านาทีที่แล้ว"
+  }
+ ],
+ "a1-ox1-011": [
+  {
+   "en": "The air in the city is very dirty today.",
+   "th": "วันนี้อากาศในเมืองสกปรกมาก"
+  },
+  {
+   "en": "I need some fresh air.",
+   "th": "ฉันต้องการอากาศบริสุทธิ์สักหน่อย"
+  }
+ ],
+ "a1-ox1-012": [
+  {
+   "en": "I'm hungry, and I'm also tired.",
+   "th": "ฉันหิว แล้วก็เหนื่อยด้วย"
+  },
+  {
+   "en": "Can you also buy some milk?",
+   "th": "ช่วยซื้อนมมาด้วยได้ไหม"
+  }
+ ],
+ "a1-ox1-013": [
+  {
+   "en": "Do you have an umbrella I can borrow?",
+   "th": "คุณมีร่มให้ฉันยืมสักคันไหม"
+  },
+  {
+   "en": "She works as an engineer in the city.",
+   "th": "เธอทำงานเป็นวิศวกรในเมือง"
+  }
+ ],
+ "a1-ox1-014": [
+  {
+   "en": "We had rice and fish for lunch.",
+   "th": "เรากินข้าวกับปลาเป็นมื้อกลางวัน"
+  },
+  {
+   "en": "Turn left and walk for two minutes.",
+   "th": "เลี้ยวซ้ายแล้วเดินไปสองนาที"
+  }
+ ],
+ "a1-ox1-015": [
+  {
+   "en": "Are animals allowed in this hotel?",
+   "th": "โรงแรมนี้อนุญาตให้นำสัตว์เข้ามาไหม"
+  },
+  {
+   "en": "My son wants to work with animals.",
+   "th": "ลูกชายฉันอยากทำงานกับสัตว์"
+  }
+ ],
+ "a1-ox1-016": [
+  {
+   "en": "Let's wait for another bus.",
+   "th": "รอรถเมล์คันอื่นกันเถอะ"
+  },
+  {
+   "en": "I need another hour to finish this.",
+   "th": "ฉันต้องใช้เวลาอีกชั่วโมงเพื่อทำสิ่งนี้ให้เสร็จ"
+  }
+ ],
+ "a1-ox1-017": [
+  {
+   "en": "Did anyone call me this morning?",
+   "th": "เช้านี้มีใครโทรหาฉันไหม"
+  },
+  {
+   "en": "Please don't tell anyone about the party.",
+   "th": "อย่าบอกใครเรื่องงานปาร์ตี้นะ"
+  }
+ ],
+ "a1-ox1-018": [
+  {
+   "en": "Did you eat anything for breakfast?",
+   "th": "คุณกินอะไรเป็นอาหารเช้าหรือยัง"
+  },
+  {
+   "en": "Is there anything I can do to help?",
+   "th": "มีอะไรที่ฉันช่วยได้ไหม"
+  }
+ ],
+ "a1-ox1-019": [
+  {
+   "en": "We're looking for an apartment near the station.",
+   "th": "เรากำลังหาอพาร์ตเมนต์ใกล้สถานี"
+  },
+  {
+   "en": "Is your apartment big enough for two people?",
+   "th": "อพาร์ตเมนต์ของคุณใหญ่พอสำหรับสองคนไหม"
+  }
+ ],
+ "a1-ox1-020": [
+  {
+   "en": "It's very hot in Thailand in April.",
+   "th": "ที่ประเทศไทยร้อนมากในเดือนเมษายน"
+  },
+  {
+   "en": "We are going to Japan in April.",
+   "th": "เราจะไปญี่ปุ่นในเดือนเมษายน"
+  }
+ ],
+ "a1-ox1-021": [
+  {
+   "en": "There are many good restaurants in this area.",
+   "th": "ย่านนี้มีร้านอาหารอร่อย ๆ เยอะ"
+  },
+  {
+   "en": "Please wait in the waiting area.",
+   "th": "กรุณารอในพื้นที่รอ"
+  }
+ ],
+ "a1-ox1-022": [
+  {
+   "en": "The tickets cost around fifty dollars.",
+   "th": "ตั๋วราคาประมาณห้าสิบดอลลาร์"
+  },
+  {
+   "en": "Is there a pharmacy around here?",
+   "th": "แถวนี้มีร้านขายยาไหม"
+  }
+ ],
+ "a1-ox1-023": [
+  {
+   "en": "My daughter is very good at art.",
+   "th": "ลูกสาวของฉันเก่งศิลปะมาก"
+  },
+  {
+   "en": "Did you visit the art museum yesterday?",
+   "th": "เมื่อวานคุณไปพิพิธภัณฑ์ศิลปะหรือเปล่า"
+  }
+ ],
+ "a1-ox1-024": [
+  {
+   "en": "The artist sold three paintings at the market.",
+   "th": "ศิลปินขายภาพวาดได้สามภาพที่ตลาด"
+  },
+  {
+   "en": "Do you know the name of this artist?",
+   "th": "คุณรู้ชื่อศิลปินคนนี้ไหม"
+  }
+ ],
+ "a1-ox1-025": [
+  {
+   "en": "I'll be at home all day tomorrow.",
+   "th": "พรุ่งนี้ฉันจะอยู่บ้านทั้งวัน"
+  },
+  {
+   "en": "We arrived at the airport at midnight.",
+   "th": "เรามาถึงสนามบินตอนเที่ยงคืน"
+  }
+ ],
+ "a1-ox1-026": [
+  {
+   "en": "School starts again in August.",
+   "th": "โรงเรียนจะเปิดอีกครั้งในเดือนสิงหาคม"
+  },
+  {
+   "en": "It rained a lot last August.",
+   "th": "เดือนสิงหาคมปีที่แล้วฝนตกมาก"
+  }
+ ],
+ "a1-ox1-027": [
+  {
+   "en": "Autumn is the best time to visit Korea.",
+   "th": "ฤดูใบไม้ร่วงเป็นช่วงที่ดีที่สุดที่จะไปเกาหลี"
+  },
+  {
+   "en": "Do you like autumn or spring more?",
+   "th": "คุณชอบฤดูใบไม้ร่วงหรือฤดูใบไม้ผลิมากกว่ากัน"
+  }
+ ],
+ "a1-ox1-028": [
+  {
+   "en": "Please stay away from the fire.",
+   "th": "อยู่ห่างจากไฟไว้นะ"
+  },
+  {
+   "en": "We're going away for the weekend.",
+   "th": "เราจะไปเที่ยวต่างถิ่นช่วงสุดสัปดาห์"
+  }
+ ],
+ "a1-ox1-029": [
+  {
+   "en": "The ball went over the wall.",
+   "th": "ลูกบอลข้ามกำแพงไป"
+  },
+  {
+   "en": "Can you kick the ball back to us?",
+   "th": "ช่วยเตะลูกบอลกลับมาให้เราหน่อยได้ไหม"
+  }
+ ],
+ "a1-ox1-030": [
+  {
+   "en": "Let's meet at the bar after work.",
+   "th": "เจอกันที่บาร์หลังเลิกงานนะ"
+  },
+  {
+   "en": "Is the bar open on Sunday nights?",
+   "th": "บาร์เปิดคืนวันอาทิตย์ไหม"
+  }
+ ],
+ "a1-ox1-031": [
+  {
+   "en": "Our hotel room has a big bath.",
+   "th": "ห้องพักโรงแรมของเรามีอ่างอาบน้ำใหญ่"
+  },
+  {
+   "en": "The dog really needs a bath.",
+   "th": "หมาตัวนี้ต้องอาบน้ำจริง ๆ แล้ว"
+  }
+ ],
+ "a1-ox1-032": [
+  {
+   "en": "Don't be late for the meeting.",
+   "th": "อย่ามาประชุมสายนะ"
+  },
+  {
+   "en": "Where were you last night?",
+   "th": "เมื่อคืนคุณอยู่ที่ไหน"
+  }
+ ],
+ "a1-ox1-033": [
+  {
+   "en": "I took a taxi because it was raining.",
+   "th": "ฉันนั่งแท็กซี่เพราะฝนตก"
+  },
+  {
+   "en": "Why are you late? Because the bus was slow.",
+   "th": "ทำไมมาสาย เพราะรถเมล์ช้า"
+  }
+ ],
+ "a1-ox1-034": [
+  {
+   "en": "I couldn't sleep because of the noise.",
+   "th": "ฉันนอนไม่หลับเพราะเสียงดัง"
+  },
+  {
+   "en": "The flight was canceled because of bad weather.",
+   "th": "เที่ยวบินถูกยกเลิกเพราะอากาศไม่ดี"
+  }
+ ],
+ "a1-ox1-035": [
+  {
+   "en": "My little brother became a father last year.",
+   "th": "น้องชายของฉันได้เป็นพ่อเมื่อปีที่แล้ว"
+  },
+  {
+   "en": "It's becoming hot, so let's go inside.",
+   "th": "อากาศเริ่มร้อนแล้ว เข้าไปข้างในกันเถอะ"
+  }
+ ],
+ "a1-ox1-036": [
+  {
+   "en": "Two beers and one orange juice, please.",
+   "th": "ขอเบียร์สองแก้วกับน้ำส้มหนึ่งแก้ว"
+  },
+  {
+   "en": "I don't drink beer during the week.",
+   "th": "ฉันไม่ดื่มเบียร์ในวันธรรมดา"
+  }
+ ],
+ "a1-ox1-037": [
+  {
+   "en": "The beginning of the book is a little slow.",
+   "th": "ตอนต้นของหนังสือดำเนินเรื่องช้าไปหน่อย"
+  },
+  {
+   "en": "I was nervous at the beginning of my new job.",
+   "th": "ฉันประหม่าตอนเริ่มงานใหม่"
+  }
+ ],
+ "a1-ox1-038": [
+  {
+   "en": "I can't believe it's already December.",
+   "th": "ไม่อยากเชื่อเลยว่านี่ธันวาคมแล้ว"
+  },
+  {
+   "en": "Nobody believed me when I told them.",
+   "th": "ไม่มีใครเชื่อฉันตอนที่ฉันบอกพวกเขา"
+  }
+ ],
+ "a1-ox1-039": [
+  {
+   "en": "From the plane, we saw the city below.",
+   "th": "จากบนเครื่องบิน เรามองเห็นเมืองข้างล่าง"
+  },
+  {
+   "en": "Please see the map below for directions.",
+   "th": "กรุณาดูแผนที่ด้านล่างเพื่อดูเส้นทาง"
+  }
+ ],
+ "a1-ox1-040": [
+  {
+   "en": "What's the best way to get to the airport?",
+   "th": "ไปสนามบินทางไหนดีที่สุด"
+  },
+  {
+   "en": "That was the best vacation of my life.",
+   "th": "นั่นเป็นวันหยุดที่ดีที่สุดในชีวิตฉัน"
+  }
+ ],
+ "a1-ox1-041": [
+  {
+   "en": "Is there a better time to call you?",
+   "th": "มีเวลาที่ดีกว่านี้ที่จะโทรหาคุณไหม"
+  },
+  {
+   "en": "Your English is getting better every day.",
+   "th": "ภาษาอังกฤษของคุณดีขึ้นทุกวัน"
+  }
+ ],
+ "a1-ox1-042": [
+  {
+   "en": "Someone stole my bicycle last night.",
+   "th": "เมื่อคืนมีคนขโมยจักรยานของฉัน"
+  },
+  {
+   "en": "Can we rent bicycles at the hotel?",
+   "th": "เราเช่าจักรยานที่โรงแรมได้ไหม"
+  }
+ ],
+ "a1-ox1-043": [
+  {
+   "en": "Do you hear that bird outside?",
+   "th": "คุณได้ยินเสียงนกข้างนอกนั่นไหม"
+  },
+  {
+   "en": "The birds wake me up every morning.",
+   "th": "นกปลุกฉันทุกเช้า"
+  }
+ ],
+ "a1-ox1-044": [
+  {
+   "en": "I started a blog about my travels.",
+   "th": "ฉันเริ่มเขียนบล็อกเกี่ยวกับการเดินทางของฉัน"
+  },
+  {
+   "en": "Did you read her new blog post?",
+   "th": "คุณอ่านโพสต์ใหม่ในบล็อกของเธอหรือยัง"
+  }
+ ],
+ "a1-ox1-045": [
+  {
+   "en": "The man with blonde hair is my boss.",
+   "th": "ผู้ชายผมสีบลอนด์คือหัวหน้าของฉัน"
+  },
+  {
+   "en": "Was her hair always blonde?",
+   "th": "ผมของเธอเป็นสีบลอนด์มาตลอดเลยเหรอ"
+  }
+ ],
+ "a1-ox1-046": [
+  {
+   "en": "Drinking water is good for your body.",
+   "th": "การดื่มน้ำดีต่อร่างกาย"
+  },
+  {
+   "en": "My body was tired after the long trip.",
+   "th": "ร่างกายของฉันเหนื่อยหลังการเดินทางไกล"
+  }
+ ],
+ "a1-ox1-047": [
+  {
+   "en": "These boots are great for the rain.",
+   "th": "รองเท้าบูทคู่นี้เหมาะกับหน้าฝนมาก"
+  },
+  {
+   "en": "How much are the brown boots?",
+   "th": "รองเท้าบูทสีน้ำตาลราคาเท่าไร"
+  }
+ ],
+ "a1-ox1-048": [
+  {
+   "en": "The meeting this morning was so boring.",
+   "th": "การประชุมเมื่อเช้าน่าเบื่อมาก"
+  },
+  {
+   "en": "Is the book boring, or do you like it?",
+   "th": "หนังสือน่าเบื่อไหม หรือคุณชอบมัน"
+  }
+ ],
+ "a1-ox1-049": [
+  {
+   "en": "My daughter was born in March.",
+   "th": "ลูกสาวของฉันเกิดเดือนมีนาคม"
+  },
+  {
+   "en": "What year were you born?",
+   "th": "คุณเกิดปีอะไร"
+  }
+ ],
+ "a1-ox1-050": [
+  {
+   "en": "Both hotels are near the beach.",
+   "th": "โรงแรมทั้งสองแห่งอยู่ใกล้ชายหาด"
+  },
+  {
+   "en": "Can I have both cakes, please?",
+   "th": "ขอเค้กทั้งสองชิ้นได้ไหม"
+  }
+ ],
+ "a1-ox1-051": [
+  {
+   "en": "My boyfriend is cooking dinner tonight.",
+   "th": "คืนนี้แฟนของฉันทำอาหารเย็น"
+  },
+  {
+   "en": "How long have you known your boyfriend?",
+   "th": "คุณรู้จักแฟนมานานแค่ไหนแล้ว"
+  }
+ ],
+ "a1-ox1-052": [
+  {
+   "en": "The leaves turn brown in the fall.",
+   "th": "ใบไม้เปลี่ยนเป็นสีน้ำตาลในฤดูใบไม้ร่วง"
+  },
+  {
+   "en": "Do you want white or brown bread?",
+   "th": "คุณอยากได้ขนมปังขาวหรือขนมปังโฮลวีต"
+  }
+ ],
+ "a1-ox1-053": [
+  {
+   "en": "The city wants to build a new bridge.",
+   "th": "เมืองนี้ต้องการสร้างสะพานใหม่"
+  },
+  {
+   "en": "We built a sandcastle on the beach.",
+   "th": "เราสร้างปราสาททรายบนชายหาด"
+  }
+ ],
+ "a1-ox1-054": [
+  {
+   "en": "The hotel was nice, but the food was bad.",
+   "th": "โรงแรมดี แต่อาหารไม่อร่อย"
+  },
+  {
+   "en": "I called him, but he didn't answer.",
+   "th": "ฉันโทรหาเขา แต่เขาไม่รับ"
+  }
+ ],
+ "a1-ox1-055": [
+  {
+   "en": "Can I have some butter for my toast?",
+   "th": "ขอเนยสำหรับขนมปังปิ้งหน่อยได้ไหม"
+  },
+  {
+   "en": "We don't have any butter in the fridge.",
+   "th": "ในตู้เย็นไม่มีเนยเลย"
+  }
+ ],
+ "a1-ox1-056": [
+  {
+   "en": "I have to go now. Bye!",
+   "th": "ฉันต้องไปแล้ว บาย"
+  },
+  {
+   "en": "Say bye to your grandmother before we leave.",
+   "th": "บอกลายายก่อนเราจะออกไปนะ"
+  }
+ ],
+ "a1-ox1-057": [
+  {
+   "en": "I work at a cafe on weekends.",
+   "th": "ฉันทำงานที่ร้านกาแฟช่วงสุดสัปดาห์"
+  },
+  {
+   "en": "Is there a quiet cafe near here?",
+   "th": "แถวนี้มีร้านกาแฟเงียบ ๆ ไหม"
+  }
+ ],
+ "a1-ox1-058": [
+  {
+   "en": "I cannot find my phone anywhere.",
+   "th": "ฉันหาโทรศัพท์ไม่เจอเลย"
+  },
+  {
+   "en": "We cannot go out because of the rain.",
+   "th": "เราออกไปข้างนอกไม่ได้เพราะฝนตก"
+  }
+ ],
+ "a1-ox1-059": [
+  {
+   "en": "Please use capital letters on the form.",
+   "th": "กรุณาใช้ตัวพิมพ์ใหญ่ในแบบฟอร์ม"
+  },
+  {
+   "en": "Should this word start with a capital letter?",
+   "th": "คำนี้ควรขึ้นต้นด้วยตัวพิมพ์ใหญ่ไหม"
+  }
+ ],
+ "a1-ox1-060": [
+  {
+   "en": "Do you want carrots in your salad?",
+   "th": "คุณอยากใส่แครอทในสลัดไหม"
+  },
+  {
+   "en": "I bought a bag of carrots at the market.",
+   "th": "ฉันซื้อแครอทหนึ่งถุงที่ตลาด"
+  }
+ ],
+ "a1-ox1-061": [
+  {
+   "en": "The cat is sitting on the window again.",
+   "th": "แมวนั่งอยู่ที่หน้าต่างอีกแล้ว"
+  },
+  {
+   "en": "Did you feed the cat this morning?",
+   "th": "เช้านี้คุณให้อาหารแมวหรือยัง"
+  }
+ ],
+ "a1-ox1-062": [
+  {
+   "en": "One stamp costs about sixty cents.",
+   "th": "แสตมป์ดวงหนึ่งราคาประมาณหกสิบเซนต์"
+  },
+  {
+   "en": "The price went up by ten cents.",
+   "th": "ราคาขึ้นไปสิบเซนต์"
+  }
+ ],
+ "a1-ox1-063": [
+  {
+   "en": "How do I get to the shopping center?",
+   "th": "ไปศูนย์การค้ายังไง"
+  },
+  {
+   "en": "She lives in the center of town.",
+   "th": "เธออาศัยอยู่ใจกลางเมือง"
+  }
+ ],
+ "a1-ox1-064": [
+  {
+   "en": "This house is almost a century old.",
+   "th": "บ้านหลังนี้อายุเกือบหนึ่งศตวรรษแล้ว"
+  },
+  {
+   "en": "The church was built in the last century.",
+   "th": "โบสถ์หลังนี้สร้างขึ้นในศตวรรษที่แล้ว"
+  }
+ ],
+ "a1-ox1-065": [
+  {
+   "en": "Do you want extra cheese on your pizza?",
+   "th": "คุณอยากเพิ่มชีสบนพิซซ่าไหม"
+  },
+  {
+   "en": "My son doesn't like cheese.",
+   "th": "ลูกชายฉันไม่ชอบชีส"
+  }
+ ],
+ "a1-ox1-066": [
+  {
+   "en": "I bought some chocolate for my friends.",
+   "th": "ฉันซื้อช็อกโกแลตมาฝากเพื่อน ๆ"
+  },
+  {
+   "en": "Don't eat too much chocolate before dinner.",
+   "th": "อย่ากินช็อกโกแลตมากเกินไปก่อนมื้อเย็น"
+  }
+ ],
+ "a1-ox1-067": [
+  {
+   "en": "Which hotel did you choose?",
+   "th": "คุณเลือกโรงแรมไหน"
+  },
+  {
+   "en": "It's hard to choose a gift for my dad.",
+   "th": "เลือกของขวัญให้พ่อยากจัง"
+  }
+ ],
+ "a1-ox1-068": [
+  {
+   "en": "The cinema was full on Saturday night.",
+   "th": "โรงภาพยนตร์เต็มเมื่อคืนวันเสาร์"
+  },
+  {
+   "en": "How often do you go to the cinema?",
+   "th": "คุณไปโรงภาพยนตร์บ่อยแค่ไหน"
+  }
+ ],
+ "a1-ox1-069": [
+  {
+   "en": "I missed my morning class because of the traffic.",
+   "th": "ฉันพลาดคาบเรียนตอนเช้าเพราะรถติด"
+  },
+  {
+   "en": "Is there a cooking class near here?",
+   "th": "แถวนี้มีคลาสสอนทำอาหารไหม"
+  }
+ ],
+ "a1-ox1-070": [
+  {
+   "en": "The children are drawing in the classroom.",
+   "th": "เด็ก ๆ กำลังวาดรูปอยู่ในห้องเรียน"
+  },
+  {
+   "en": "Our classroom has a new computer.",
+   "th": "ห้องเรียนของเรามีคอมพิวเตอร์เครื่องใหม่"
+  }
+ ],
+ "a1-ox1-071": [
+  {
+   "en": "What clothes should I pack for the trip?",
+   "th": "ฉันควรเอาเสื้อผ้าอะไรไปเที่ยวบ้าง"
+  },
+  {
+   "en": "My clothes are still wet from the rain.",
+   "th": "เสื้อผ้าของฉันยังเปียกจากฝน"
+  }
+ ],
+ "a1-ox1-072": [
+  {
+   "en": "Our book club meets every Thursday.",
+   "th": "ชมรมหนังสือของเราพบกันทุกวันพฤหัสบดี"
+  },
+  {
+   "en": "Do you want to join our running club?",
+   "th": "คุณอยากเข้าชมรมวิ่งของเราไหม"
+  }
+ ],
+ "a1-ox1-073": [
+  {
+   "en": "Don't forget your coat. It's windy outside.",
+   "th": "อย่าลืมเสื้อโค้ตนะ ข้างนอกลมแรง"
+  },
+  {
+   "en": "I left my coat at the restaurant.",
+   "th": "ฉันลืมเสื้อโค้ตไว้ที่ร้านอาหาร"
+  }
+ ],
+ "a1-ox1-074": [
+  {
+   "en": "What did you study in college?",
+   "th": "คุณเรียนอะไรตอนอยู่มหาวิทยาลัย"
+  },
+  {
+   "en": "My daughter is starting college next year.",
+   "th": "ลูกสาวของฉันจะเข้ามหาวิทยาลัยปีหน้า"
+  }
+ ],
+ "a1-ox1-075": [
+  {
+   "en": "Do you have this bag in another color?",
+   "th": "กระเป๋าใบนี้มีสีอื่นไหม"
+  },
+  {
+   "en": "I don't like the color of our kitchen.",
+   "th": "ฉันไม่ชอบสีห้องครัวของเรา"
+  }
+ ],
+ "a1-ox1-076": [
+  {
+   "en": "Rice is very common in Asian food.",
+   "th": "ข้าวพบได้ทั่วไปในอาหารเอเชีย"
+  },
+  {
+   "en": "Is this a common problem with this car?",
+   "th": "นี่เป็นปัญหาที่พบบ่อยของรถรุ่นนี้ไหม"
+  }
+ ],
+ "a1-ox1-077": [
+  {
+   "en": "I had a nice conversation with my neighbor.",
+   "th": "ฉันคุยกับเพื่อนบ้านได้อย่างสนุก"
+  },
+  {
+   "en": "Sorry, I didn't want to stop your conversation.",
+   "th": "ขอโทษ ฉันไม่ได้ตั้งใจขัดจังหวะการพูดคุยของคุณ"
+  }
+ ],
+ "a1-ox1-078": [
+  {
+   "en": "My husband does most of the cooking.",
+   "th": "สามีของฉันทำอาหารเกือบทั้งหมด"
+  },
+  {
+   "en": "Do you like Italian cooking?",
+   "th": "คุณชอบอาหารแบบอิตาเลียนไหม"
+  }
+ ],
+ "a1-ox1-079": [
+  {
+   "en": "Keep the milk in a cool place.",
+   "th": "เก็บนมไว้ในที่เย็น"
+  },
+  {
+   "en": "That's a cool jacket! Where did you get it?",
+   "th": "แจ็กเก็ตเท่จัง ได้มาจากไหน"
+  }
+ ],
+ "a1-ox1-080": [
+  {
+   "en": "Please check that your phone number is correct.",
+   "th": "กรุณาตรวจสอบว่าเบอร์โทรศัพท์ของคุณถูกต้อง"
+  },
+  {
+   "en": "Excuse me, was my answer correct?",
+   "th": "ขอโทษ คำตอบของฉันถูกไหม"
+  }
+ ],
+ "a1-ox1-081": [
+  {
+   "en": "Could you speak more slowly, please?",
+   "th": "ช่วยพูดช้าลงหน่อยได้ไหม"
+  },
+  {
+   "en": "We couldn't find a taxi last night.",
+   "th": "เมื่อคืนเราหาแท็กซี่ไม่ได้"
+  }
+ ],
+ "a1-ox1-082": [
+  {
+   "en": "There are cows in the field near our house.",
+   "th": "มีวัวอยู่ในทุ่งใกล้บ้านเรา"
+  },
+  {
+   "en": "We drink milk from the farm's cows.",
+   "th": "เราดื่มนมจากวัวของฟาร์ม"
+  }
+ ],
+ "a1-ox1-083": [
+  {
+   "en": "She created a new menu for the restaurant.",
+   "th": "เธอสร้างเมนูใหม่ให้ร้านอาหาร"
+  },
+  {
+   "en": "How do I create a new folder?",
+   "th": "ฉันจะสร้างโฟลเดอร์ใหม่ได้ยังไง"
+  }
+ ],
+ "a1-ox1-084": [
+  {
+   "en": "I love learning about different cultures.",
+   "th": "ฉันชอบเรียนรู้เกี่ยวกับวัฒนธรรมที่ต่างกัน"
+  },
+  {
+   "en": "Is it hard to get used to the culture there?",
+   "th": "การปรับตัวเข้ากับวัฒนธรรมที่นั่นยากไหม"
+  }
+ ],
+ "a1-ox1-085": [
+  {
+   "en": "My dad fixed my bike yesterday.",
+   "th": "เมื่อวานพ่อซ่อมจักรยานให้ฉัน"
+  },
+  {
+   "en": "Is your dad still working at the bank?",
+   "th": "พ่อของคุณยังทำงานที่ธนาคารอยู่ไหม"
+  }
+ ],
+ "a1-ox1-086": [
+  {
+   "en": "The dancer hurt her foot before the show.",
+   "th": "นักเต้นเจ็บเท้าก่อนการแสดง"
+  },
+  {
+   "en": "My daughter wants to be a dancer.",
+   "th": "ลูกสาวฉันอยากเป็นนักเต้น"
+  }
+ ],
+ "a1-ox1-087": [
+  {
+   "en": "Is there dancing at the wedding tonight?",
+   "th": "คืนนี้ในงานแต่งงานมีเต้นรำไหม"
+  },
+  {
+   "en": "My sister takes dancing lessons on Saturday.",
+   "th": "พี่สาวฉันเรียนเต้นรำทุกวันเสาร์"
+  }
+ ],
+ "a1-ox1-088": [
+  {
+   "en": "Is it dangerous to walk here at night?",
+   "th": "เดินแถวนี้ตอนกลางคืนอันตรายไหม"
+  },
+  {
+   "en": "Don't drive fast. The road is dangerous.",
+   "th": "อย่าขับเร็ว ถนนอันตราย"
+  }
+ ],
+ "a1-ox1-089": [
+  {
+   "en": "Don't walk home alone when it's dark.",
+   "th": "อย่าเดินกลับบ้านคนเดียวตอนมืด"
+  },
+  {
+   "en": "Do you want the light or dark chocolate?",
+   "th": "คุณอยากได้ช็อกโกแลตแบบนมหรือแบบเข้ม"
+  }
+ ],
+ "a1-ox1-090": [
+  {
+   "en": "My dear friend, it's so good to see you.",
+   "th": "เพื่อนรัก ดีใจมากที่ได้เจอเธอ"
+  },
+  {
+   "en": "She wrote \"Dear Sir\" at the top of the email.",
+   "th": "เธอเขียนว่า \"เรียนท่าน\" ไว้ที่หัวอีเมล"
+  }
+ ],
+ "a1-ox1-091": [
+  {
+   "en": "My cousin is getting married in December.",
+   "th": "ลูกพี่ลูกน้องของฉันจะแต่งงานเดือนธันวาคม"
+  },
+  {
+   "en": "Were you on vacation last December?",
+   "th": "ธันวาคมปีที่แล้วคุณไปเที่ยวหรือเปล่า"
+  }
+ ],
+ "a1-ox1-092": [
+  {
+   "en": "The police asked for a description of the man.",
+   "th": "ตำรวจขอให้อธิบายลักษณะของผู้ชายคนนั้น"
+  },
+  {
+   "en": "The description on the website was wrong.",
+   "th": "คำอธิบายบนเว็บไซต์ไม่ถูกต้อง"
+  }
+ ],
+ "a1-ox1-093": [
+  {
+   "en": "The design of this kitchen is very modern.",
+   "th": "การออกแบบครัวนี้ทันสมัยมาก"
+  },
+  {
+   "en": "Do you like the new design of the app?",
+   "th": "คุณชอบดีไซน์ใหม่ของแอปไหม"
+  }
+ ],
+ "a1-ox1-094": [
+  {
+   "en": "Listen to the dialogue and repeat each line.",
+   "th": "ฟังบทสนทนาแล้วพูดตามทีละประโยค"
+  },
+  {
+   "en": "We wrote a short dialogue in class today.",
+   "th": "วันนี้เราเขียนบทสนทนาสั้น ๆ ในชั้นเรียน"
+  }
+ ],
+ "a1-ox1-095": [
+  {
+   "en": "Can I borrow your dictionary for a minute?",
+   "th": "ขอยืมพจนานุกรมของคุณแป๊บหนึ่งได้ไหม"
+  },
+  {
+   "en": "This word isn't in my dictionary.",
+   "th": "คำนี้ไม่มีในพจนานุกรมของฉัน"
+  }
+ ],
+ "a1-ox1-096": [
+  {
+   "en": "Many fish died because the water was dirty.",
+   "th": "ปลาตายจำนวนมากเพราะน้ำสกปรก"
+  },
+  {
+   "en": "Her old cat died last winter.",
+   "th": "แมวแก่ของเธอตายเมื่อฤดูหนาวที่แล้ว"
+  }
+ ],
+ "a1-ox1-097": [
+  {
+   "en": "I can't see any difference between the two.",
+   "th": "ฉันมองไม่เห็นความแตกต่างระหว่างสองอันนี้เลย"
+  },
+  {
+   "en": "What's the difference in time between here and London?",
+   "th": "เวลาที่นี่กับลอนดอนต่างกันเท่าไร"
+  }
+ ],
+ "a1-ox1-098": [
+  {
+   "en": "The city looks different at night.",
+   "th": "เมืองดูแตกต่างไปในตอนกลางคืน"
+  },
+  {
+   "en": "Can I try a different size?",
+   "th": "ขอลองไซซ์อื่นได้ไหม"
+  }
+ ],
+ "a1-ox1-099": [
+  {
+   "en": "The hotel room was dirty when we arrived.",
+   "th": "ห้องพักโรงแรมสกปรกตอนที่เรามาถึง"
+  },
+  {
+   "en": "Don't touch your face with dirty hands.",
+   "th": "อย่าเอามือที่สกปรกจับหน้า"
+  }
+ ],
+ "a1-ox1-100": [
+  {
+   "en": "Does your dog bite people it doesn't know?",
+   "th": "หมาของคุณกัดคนแปลกหน้าไหม"
+  },
+  {
+   "en": "Our neighbor's dog barked all night.",
+   "th": "หมาของเพื่อนบ้านเห่าทั้งคืน"
+  }
+ ],
+ "a1-ox1-101": [
+  {
+   "en": "Can you turn the music down a little?",
+   "th": "ช่วยลดเสียงเพลงลงหน่อยได้ไหม"
+  },
+  {
+   "en": "She walked down to the river.",
+   "th": "เธอเดินลงไปที่แม่น้ำ"
+  }
+ ],
+ "a1-ox1-102": [
+  {
+   "en": "I fell asleep during the movie.",
+   "th": "ฉันหลับระหว่างดูหนัง"
+  },
+  {
+   "en": "The shop is closed during the holidays.",
+   "th": "ร้านปิดในช่วงวันหยุด"
+  }
+ ],
+ "a1-ox1-103": [
+  {
+   "en": "The mangoes are thirty baht each.",
+   "th": "มะม่วงลูกละสามสิบบาท"
+  },
+  {
+   "en": "The kids got one balloon each.",
+   "th": "เด็ก ๆ ได้ลูกโป่งคนละลูก"
+  }
+ ],
+ "a1-ox1-104": [
+  {
+   "en": "The store opens at eight in the morning.",
+   "th": "ร้านเปิดตอนแปดโมงเช้า"
+  },
+  {
+   "en": "We waited eight hours at the airport.",
+   "th": "เรารอที่สนามบินแปดชั่วโมง"
+  }
+ ],
+ "a1-ox1-105": [
+  {
+   "en": "My son turns eighteen next month.",
+   "th": "ลูกชายของฉันจะอายุสิบแปดเดือนหน้า"
+  },
+  {
+   "en": "The trip takes about eighteen hours.",
+   "th": "การเดินทางใช้เวลาประมาณสิบแปดชั่วโมง"
+  }
+ ],
+ "a1-ox1-106": [
+  {
+   "en": "About eighty people came to the wedding.",
+   "th": "มีคนมางานแต่งงานประมาณแปดสิบคน"
+  },
+  {
+   "en": "The speed limit here is eighty kilometers an hour.",
+   "th": "ที่นี่จำกัดความเร็วแปดสิบกิโลเมตรต่อชั่วโมง"
+  }
+ ],
+ "a1-ox1-107": [
+  {
+   "en": "Can we ride an elephant at the park?",
+   "th": "เราขี่ช้างที่สวนได้ไหม"
+  },
+  {
+   "en": "The baby elephant drank from the river.",
+   "th": "ลูกช้างดื่มน้ำจากแม่น้ำ"
+  }
+ ],
+ "a1-ox1-108": [
+  {
+   "en": "The shop closes at eleven tonight.",
+   "th": "คืนนี้ร้านปิดตอนห้าทุ่ม"
+  },
+  {
+   "en": "There are eleven players on a soccer team.",
+   "th": "ทีมฟุตบอลมีผู้เล่นสิบเอ็ดคน"
+  }
+ ],
+ "a1-ox1-109": [
+  {
+   "en": "What else did you buy at the market?",
+   "th": "คุณซื้ออะไรอีกที่ตลาด"
+  },
+  {
+   "en": "Is there anyone else in the office?",
+   "th": "มีใครอื่นอยู่ในออฟฟิศไหม"
+  }
+ ],
+ "a1-ox1-110": [
+  {
+   "en": "Did you sleep enough last night?",
+   "th": "เมื่อคืนคุณนอนพอไหม"
+  },
+  {
+   "en": "The soup isn't hot enough.",
+   "th": "ซุปยังร้อนไม่พอ"
+  }
+ ],
+ "a1-ox1-111": [
+  {
+   "en": "How many euros do I need for the taxi?",
+   "th": "ฉันต้องใช้เงินกี่ยูโรสำหรับค่าแท็กซี่"
+  },
+  {
+   "en": "The ticket cost twenty euros.",
+   "th": "ตั๋วราคายี่สิบยูโร"
+  }
+ ],
+ "a1-ox1-112": [
+  {
+   "en": "Have you ever eaten durian?",
+   "th": "คุณเคยกินทุเรียนไหม"
+  },
+  {
+   "en": "Nobody ever calls me on the weekend.",
+   "th": "ไม่เคยมีใครโทรหาฉันในวันหยุดสุดสัปดาห์เลย"
+  }
+ ],
+ "a1-ox1-113": [
+  {
+   "en": "The bus comes every ten minutes.",
+   "th": "รถเมล์มาทุกสิบนาที"
+  },
+  {
+   "en": "I go to the gym every Tuesday.",
+   "th": "ฉันไปยิมทุกวันอังคาร"
+  }
+ ],
+ "a1-ox1-114": [
+  {
+   "en": "Is everybody ready to go?",
+   "th": "ทุกคนพร้อมไปหรือยัง"
+  },
+  {
+   "en": "Everybody was tired after the trip.",
+   "th": "ทุกคนเหนื่อยหลังการเดินทาง"
+  }
+ ],
+ "a1-ox1-115": [
+  {
+   "en": "Does everyone have a ticket?",
+   "th": "ทุกคนมีตั๋วหรือยัง"
+  },
+  {
+   "en": "Everyone at work was very kind to me.",
+   "th": "ทุกคนที่ทำงานใจดีกับฉันมาก"
+  }
+ ],
+ "a1-ox1-116": [
+  {
+   "en": "Did you pack everything for the trip?",
+   "th": "คุณจัดของทุกอย่างสำหรับการเดินทางหรือยัง"
+  },
+  {
+   "en": "Everything in this shop is on sale.",
+   "th": "ทุกอย่างในร้านนี้ลดราคา"
+  }
+ ],
+ "a1-ox1-117": [
+  {
+   "en": "When is your driving exam?",
+   "th": "สอบใบขับขี่ของคุณเมื่อไร"
+  },
+  {
+   "en": "I didn't sleep well before the exam.",
+   "th": "ฉันนอนไม่ค่อยหลับก่อนสอบ"
+  }
+ ],
+ "a1-ox1-118": [
+  {
+   "en": "This is a good example of Thai food.",
+   "th": "นี่เป็นตัวอย่างที่ดีของอาหารไทย"
+  },
+  {
+   "en": "The teacher wrote an example on the board.",
+   "th": "ครูเขียนตัวอย่างบนกระดาน"
+  }
+ ],
+ "a1-ox1-119": [
+  {
+   "en": "We had an exciting day at the beach.",
+   "th": "เรามีวันที่น่าตื่นเต้นที่ชายหาด"
+  },
+  {
+   "en": "Is the new job exciting?",
+   "th": "งานใหม่น่าตื่นเต้นไหม"
+  }
+ ],
+ "a1-ox1-120": [
+  {
+   "en": "Is there an extra charge for breakfast?",
+   "th": "มีค่าใช้จ่ายเพิ่มสำหรับอาหารเช้าไหม"
+  },
+  {
+   "en": "We need an extra chair for Grandma.",
+   "th": "เราต้องการเก้าอี้เพิ่มอีกตัวสำหรับคุณยาย"
+  }
+ ],
+ "a1-ox1-121": [
+  {
+   "en": "I washed my face with cold water.",
+   "th": "ฉันล้างหน้าด้วยน้ำเย็น"
+  },
+  {
+   "en": "Why is your face so red?",
+   "th": "ทำไมหน้าคุณแดงจัง"
+  }
+ ],
+ "a1-ox1-122": [
+  {
+   "en": "In fact, I've never been to the beach.",
+   "th": "ที่จริงแล้วฉันไม่เคยไปทะเลเลย"
+  },
+  {
+   "en": "The fact is we don't have enough money.",
+   "th": "ข้อเท็จจริงคือเรามีเงินไม่พอ"
+  }
+ ],
+ "a1-ox1-123": [
+  {
+   "en": "Is this sentence true or false?",
+   "th": "ประโยคนี้จริงหรือไม่จริง"
+  },
+  {
+   "en": "He gave a false name to the police.",
+   "th": "เขาให้ชื่อปลอมกับตำรวจ"
+  }
+ ],
+ "a1-ox1-124": [
+  {
+   "en": "You look fantastic in that dress!",
+   "th": "คุณดูดีมากในชุดนั้น"
+  },
+  {
+   "en": "The view from the hotel was fantastic.",
+   "th": "วิวจากโรงแรมยอดเยี่ยมมาก"
+  }
+ ],
+ "a1-ox1-125": [
+  {
+   "en": "We bought fresh eggs from a farm.",
+   "th": "เราซื้อไข่สดจากฟาร์ม"
+  },
+  {
+   "en": "Did you grow up on a farm?",
+   "th": "คุณโตมาในฟาร์มหรือเปล่า"
+  }
+ ],
+ "a1-ox1-126": [
+  {
+   "en": "The doctor said I'm a little fat.",
+   "th": "หมอบอกว่าฉันอ้วนนิดหน่อย"
+  },
+  {
+   "en": "Our dog got fat during the holidays.",
+   "th": "หมาของเราอ้วนขึ้นช่วงวันหยุด"
+  }
+ ],
+ "a1-ox1-127": [
+  {
+   "en": "This is my favorite restaurant in town.",
+   "th": "นี่คือร้านอาหารที่ฉันชอบที่สุดในเมือง"
+  },
+  {
+   "en": "Who is your favorite singer?",
+   "th": "นักร้องที่คุณชอบที่สุดคือใคร"
+  }
+ ],
+ "a1-ox1-128": [
+  {
+   "en": "We're going skiing in February.",
+   "th": "เราจะไปเล่นสกีในเดือนกุมภาพันธ์"
+  },
+  {
+   "en": "Was it cold last February?",
+   "th": "เดือนกุมภาพันธ์ปีที่แล้วอากาศหนาวไหม"
+  }
+ ],
+ "a1-ox1-129": [
+  {
+   "en": "I had a strange feeling in the empty house.",
+   "th": "ฉันรู้สึกแปลก ๆ ในบ้านที่ว่างเปล่า"
+  },
+  {
+   "en": "It's a great feeling to finish a big project.",
+   "th": "การทำโปรเจกต์ใหญ่ให้เสร็จเป็นความรู้สึกที่ดีมาก"
+  }
+ ],
+ "a1-ox1-130": [
+  {
+   "en": "I stayed in Tokyo for a few days.",
+   "th": "ฉันพักอยู่ที่โตเกียวไม่กี่วัน"
+  },
+  {
+   "en": "Can I ask you a few questions?",
+   "th": "ขอถามคุณสักสองสามคำถามได้ไหม"
+  }
+ ],
+ "a1-ox1-131": [
+  {
+   "en": "The meeting starts in fifteen minutes.",
+   "th": "การประชุมจะเริ่มในอีกสิบห้านาที"
+  },
+  {
+   "en": "I paid fifteen dollars for this shirt.",
+   "th": "ฉันจ่ายเงินสิบห้าดอลลาร์สำหรับเสื้อตัวนี้"
+  }
+ ],
+ "a1-ox1-132": [
+  {
+   "en": "This is our fifth year in this house.",
+   "th": "นี่เป็นปีที่ห้าที่เราอยู่บ้านหลังนี้"
+  },
+  {
+   "en": "Turn left at the fifth street.",
+   "th": "เลี้ยวซ้ายที่ถนนสายที่ห้า"
+  }
+ ],
+ "a1-ox1-133": [
+  {
+   "en": "My father turned fifty last week.",
+   "th": "พ่อของฉันอายุครบห้าสิบเมื่อสัปดาห์ที่แล้ว"
+  },
+  {
+   "en": "Can you lend me fifty baht?",
+   "th": "ให้ฉันยืมเงินห้าสิบบาทได้ไหม"
+  }
+ ],
+ "a1-ox1-134": [
+  {
+   "en": "Can you fill the car with gas?",
+   "th": "ช่วยเติมน้ำมันรถให้เต็มได้ไหม"
+  },
+  {
+   "en": "The room was filled with people.",
+   "th": "ห้องเต็มไปด้วยผู้คน"
+  }
+ ],
+ "a1-ox1-135": [
+  {
+   "en": "Did you like the film?",
+   "th": "คุณชอบภาพยนตร์เรื่องนั้นไหม"
+  },
+  {
+   "en": "This film is too scary for children.",
+   "th": "หนังเรื่องนี้น่ากลัวเกินไปสำหรับเด็ก"
+  }
+ ],
+ "a1-ox1-136": [
+  {
+   "en": "Is this your final answer?",
+   "th": "นี่คือคำตอบสุดท้ายของคุณใช่ไหม"
+  },
+  {
+   "en": "We watched the final game together.",
+   "th": "เราดูการแข่งขันนัดสุดท้ายด้วยกัน"
+  }
+ ],
+ "a1-ox1-137": [
+  {
+   "en": "I'll be ready in five minutes.",
+   "th": "อีกห้านาทีฉันจะพร้อม"
+  },
+  {
+   "en": "We stayed five nights at the hotel.",
+   "th": "เราพักที่โรงแรมห้าคืน"
+  }
+ ],
+ "a1-ox1-138": [
+  {
+   "en": "What a beautiful flower in your garden!",
+   "th": "ดอกไม้ในสวนของคุณสวยจัง"
+  },
+  {
+   "en": "I bought flowers for my mom's birthday.",
+   "th": "ฉันซื้อดอกไม้ให้แม่ในวันเกิด"
+  }
+ ],
+ "a1-ox1-139": [
+  {
+   "en": "Follow this road to the end.",
+   "th": "ตามถนนเส้นนี้ไปจนสุด"
+  },
+  {
+   "en": "Did you follow the doctor's advice?",
+   "th": "คุณทำตามคำแนะนำของหมอหรือเปล่า"
+  }
+ ],
+ "a1-ox1-140": [
+  {
+   "en": "Do you want to watch football tonight?",
+   "th": "คืนนี้คุณอยากดูฟุตบอลไหม"
+  },
+  {
+   "en": "My son plays football for his school.",
+   "th": "ลูกชายฉันเล่นฟุตบอลให้โรงเรียน"
+  }
+ ],
+ "a1-ox1-141": [
+  {
+   "en": "Is this seat for me?",
+   "th": "ที่นั่งนี้สำหรับฉันหรือเปล่า"
+  },
+  {
+   "en": "We waited for an hour at the bus stop.",
+   "th": "เรารอที่ป้ายรถเมล์เป็นเวลาหนึ่งชั่วโมง"
+  }
+ ],
+ "a1-ox1-142": [
+  {
+   "en": "The drive takes about forty minutes.",
+   "th": "การขับรถใช้เวลาประมาณสี่สิบนาที"
+  },
+  {
+   "en": "My boss is forty years old next month.",
+   "th": "เดือนหน้าเจ้านายของฉันจะอายุสี่สิบ"
+  }
+ ],
+ "a1-ox1-143": [
+  {
+   "en": "I'd like a table for four, please.",
+   "th": "ขอโต๊ะสำหรับสี่คน"
+  },
+  {
+   "en": "We have class four days a week.",
+   "th": "เรามีเรียนสัปดาห์ละสี่วัน"
+  }
+ ],
+ "a1-ox1-144": [
+  {
+   "en": "The trip takes fourteen days.",
+   "th": "การเดินทางใช้เวลาสิบสี่วัน"
+  },
+  {
+   "en": "I bought fourteen eggs at the market.",
+   "th": "ฉันซื้อไข่สิบสี่ฟองที่ตลาด"
+  }
+ ],
+ "a1-ox1-145": [
+  {
+   "en": "Take the fourth street on the right.",
+   "th": "เลี้ยวเข้าถนนสายที่สี่ทางขวา"
+  },
+  {
+   "en": "This is the fourth time he's been late.",
+   "th": "นี่เป็นครั้งที่สี่แล้วที่เขามาสาย"
+  }
+ ],
+ "a1-ox1-146": [
+  {
+   "en": "I got an email from my boss.",
+   "th": "ฉันได้รับอีเมลจากหัวหน้า"
+  },
+  {
+   "en": "How far is it from here to the airport?",
+   "th": "จากที่นี่ไปสนามบินไกลแค่ไหน"
+  }
+ ],
+ "a1-ox1-147": [
+  {
+   "en": "Can I sit in the front row?",
+   "th": "ฉันนั่งแถวหน้าได้ไหม"
+  },
+  {
+   "en": "We ate in the front room of the restaurant.",
+   "th": "เรากินข้าวในห้องด้านหน้าของร้านอาหาร"
+  }
+ ],
+ "a1-ox1-148": [
+  {
+   "en": "The hotel was full, so we went to another.",
+   "th": "โรงแรมเต็ม เราเลยไปที่อื่น"
+  },
+  {
+   "en": "Is your bag full, or can I put this in?",
+   "th": "กระเป๋าของคุณเต็มหรือยัง หรือฉันใส่อันนี้ได้อีกไหม"
+  }
+ ],
+ "a1-ox1-149": [
+  {
+   "en": "My brother is very funny at parties.",
+   "th": "พี่ชายของฉันตลกมากในงานปาร์ตี้"
+  },
+  {
+   "en": "What's so funny about this photo?",
+   "th": "รูปนี้มีอะไรตลกนักหนา"
+  }
+ ],
+ "a1-ox1-150": [
+  {
+   "en": "Geography was my favorite class in school.",
+   "th": "ภูมิศาสตร์เป็นวิชาที่ฉันชอบที่สุดตอนเรียน"
+  },
+  {
+   "en": "She teaches geography at a high school.",
+   "th": "เธอสอนภูมิศาสตร์ที่โรงเรียนมัธยม"
+  }
+ ],
+ "a1-ox1-151": [
+  {
+   "en": "How do I get to the station from here?",
+   "th": "จากที่นี่ไปสถานียังไง"
+  },
+  {
+   "en": "Did you get my message?",
+   "th": "คุณได้รับข้อความของฉันไหม"
+  }
+ ],
+ "a1-ox1-152": [
+  {
+   "en": "My girlfriend and I went to the beach.",
+   "th": "ฉันกับแฟนไปทะเลกัน"
+  },
+  {
+   "en": "Does your girlfriend like Thai food?",
+   "th": "แฟนของคุณชอบอาหารไทยไหม"
+  }
+ ],
+ "a1-ox1-153": [
+  {
+   "en": "Each grandparent gave me a small gift.",
+   "th": "ปู่ย่าตายายแต่ละคนให้ของขวัญเล็ก ๆ กับฉัน"
+  },
+  {
+   "en": "Are your grandparents coming for the holidays?",
+   "th": "ปู่ย่าตายายของคุณจะมาช่วงวันหยุดไหม"
+  }
+ ],
+ "a1-ox1-154": [
+  {
+   "en": "The weather was great on our trip.",
+   "th": "อากาศดีมากตลอดการเดินทางของเรา"
+  },
+  {
+   "en": "You did a great job today.",
+   "th": "วันนี้คุณทำงานได้ดีมาก"
+  }
+ ],
+ "a1-ox1-155": [
+  {
+   "en": "Do you have this jacket in gray?",
+   "th": "แจ็กเก็ตตัวนี้มีสีเทาไหม"
+  },
+  {
+   "en": "It was a cold, gray morning.",
+   "th": "เป็นเช้าที่หนาวและฟ้าสีเทา"
+  }
+ ],
+ "a1-ox1-156": [
+  {
+   "en": "These plants grow well in the sun.",
+   "th": "ต้นไม้พวกนี้เติบโตได้ดีกลางแดด"
+  },
+  {
+   "en": "Your son has grown so much this year!",
+   "th": "ลูกชายคุณโตขึ้นมากเลยปีนี้"
+  }
+ ],
+ "a1-ox1-157": [
+  {
+   "en": "Good guess! How did you know?",
+   "th": "เดาเก่งจัง รู้ได้ยังไง"
+  },
+  {
+   "en": "I'll give you three guesses.",
+   "th": "ฉันจะให้คุณเดาสามครั้ง"
+  }
+ ],
+ "a1-ox1-158": [
+  {
+   "en": "I got my hair cut yesterday.",
+   "th": "เมื่อวานฉันไปตัดผมมา"
+  },
+  {
+   "en": "There's dog hair on the sofa.",
+   "th": "มีขนหมาอยู่บนโซฟา"
+  }
+ ],
+ "a1-ox1-159": [
+  {
+   "en": "What happened at work today?",
+   "th": "วันนี้เกิดอะไรขึ้นที่ทำงาน"
+  },
+  {
+   "en": "Don't worry, it won't happen again.",
+   "th": "ไม่ต้องห่วง มันจะไม่เกิดขึ้นอีก"
+  }
+ ],
+ "a1-ox1-160": [
+  {
+   "en": "Do you have a room for tonight?",
+   "th": "คุณมีห้องว่างสำหรับคืนนี้ไหม"
+  },
+  {
+   "en": "We had pizza for dinner last night.",
+   "th": "เมื่อคืนเรากินพิซซ่าเป็นมื้อเย็น"
+  }
+ ],
+ "a1-ox1-161": [
+  {
+   "en": "Do I have to pay now?",
+   "th": "ฉันต้องจ่ายเงินตอนนี้เลยไหม"
+  },
+  {
+   "en": "She had to leave work early yesterday.",
+   "th": "เมื่อวานเธอต้องออกจากงานก่อนเวลา"
+  }
+ ],
+ "a1-ox1-162": [
+  {
+   "en": "He didn't come to the meeting today.",
+   "th": "วันนี้เขาไม่ได้มาประชุม"
+  },
+  {
+   "en": "Is he your brother or your cousin?",
+   "th": "เขาเป็นพี่ชายหรือลูกพี่ลูกน้องของคุณ"
+  }
+ ],
+ "a1-ox1-163": [
+  {
+   "en": "Walking every day is good for your health.",
+   "th": "การเดินทุกวันดีต่อสุขภาพ"
+  },
+  {
+   "en": "How is your father's health now?",
+   "th": "ตอนนี้สุขภาพพ่อของคุณเป็นยังไงบ้าง"
+  }
+ ],
+ "a1-ox1-164": [
+  {
+   "en": "I didn't hear the phone ring.",
+   "th": "ฉันไม่ได้ยินเสียงโทรศัพท์ดัง"
+  },
+  {
+   "en": "Did you hear about the new store?",
+   "th": "คุณได้ยินเรื่องร้านใหม่หรือยัง"
+  }
+ ],
+ "a1-ox1-165": [
+  {
+   "en": "She left her bag in the taxi.",
+   "th": "เธอลืมกระเป๋าของเธอไว้ในแท็กซี่"
+  },
+  {
+   "en": "Is that her car outside?",
+   "th": "นั่นรถของเธอที่อยู่ข้างนอกหรือเปล่า"
+  }
+ ],
+ "a1-ox1-166": [
+  {
+   "en": "Hey, do you want to get lunch?",
+   "th": "นี่ อยากไปกินข้าวกลางวันไหม"
+  },
+  {
+   "en": "Hey, you dropped your wallet!",
+   "th": "เฮ้ คุณทำกระเป๋าสตางค์ตก"
+  }
+ ],
+ "a1-ox1-167": [
+  {
+   "en": "Hi, is this seat free?",
+   "th": "หวัดดี ที่นั่งนี้ว่างไหม"
+  },
+  {
+   "en": "She said hi to me at the store.",
+   "th": "เธอทักทายฉันที่ร้าน"
+  }
+ ],
+ "a1-ox1-168": [
+  {
+   "en": "The walls in this room are very high.",
+   "th": "ผนังห้องนี้สูงมาก"
+  },
+  {
+   "en": "The price of gas is too high.",
+   "th": "ราคาน้ำมันสูงเกินไป"
+  }
+ ],
+ "a1-ox1-169": [
+  {
+   "en": "Did you tell him about the party?",
+   "th": "คุณบอกเขาเรื่องงานปาร์ตี้หรือยัง"
+  },
+  {
+   "en": "I saw him at the market yesterday.",
+   "th": "เมื่อวานฉันเห็นเขาที่ตลาด"
+  }
+ ],
+ "a1-ox1-170": [
+  {
+   "en": "He left his phone at home again.",
+   "th": "เขาลืมโทรศัพท์ของเขาไว้ที่บ้านอีกแล้ว"
+  },
+  {
+   "en": "Is that his dog in the garden?",
+   "th": "นั่นหมาของเขาในสวนใช่ไหม"
+  }
+ ],
+ "a1-ox1-171": [
+  {
+   "en": "We learned about world history today.",
+   "th": "วันนี้เราเรียนประวัติศาสตร์โลก"
+  },
+  {
+   "en": "Do you know the history of this temple?",
+   "th": "คุณรู้ประวัติศาสตร์ของวัดนี้ไหม"
+  }
+ ],
+ "a1-ox1-172": [
+  {
+   "en": "The teacher gave us a lot of homework.",
+   "th": "ครูให้การบ้านเรามาเยอะ"
+  },
+  {
+   "en": "Can you help me with my homework?",
+   "th": "ช่วยฉันทำการบ้านหน่อยได้ไหม"
+  }
+ ],
+ "a1-ox1-173": [
+  {
+   "en": "We rode horses on the beach.",
+   "th": "เราขี่ม้าบนชายหาด"
+  },
+  {
+   "en": "The horse ate the apple from my hand.",
+   "th": "ม้ากินแอปเปิลจากมือของฉัน"
+  }
+ ],
+ "a1-ox1-174": [
+  {
+   "en": "How much is this jacket?",
+   "th": "เสื้อแจ็กเก็ตตัวนี้ราคาเท่าไร"
+  },
+  {
+   "en": "How did you learn English so fast?",
+   "th": "คุณเรียนภาษาอังกฤษเร็วขนาดนี้ได้ยังไง"
+  }
+ ],
+ "a1-ox1-175": [
+  {
+   "en": "I was tired. However, I finished my work.",
+   "th": "ฉันเหนื่อย อย่างไรก็ตามฉันก็ทำงานเสร็จ"
+  },
+  {
+   "en": "The food was cheap. However, it wasn't very good.",
+   "th": "อาหารราคาถูก อย่างไรก็ตามมันไม่ค่อยอร่อย"
+  }
+ ],
+ "a1-ox1-176": [
+  {
+   "en": "I didn't sleep well last night.",
+   "th": "เมื่อคืนฉันนอนไม่ค่อยหลับ"
+  },
+  {
+   "en": "Can I help you with your bags?",
+   "th": "ให้ฉันช่วยถือกระเป๋าไหม"
+  }
+ ],
+ "a1-ox1-177": [
+  {
+   "en": "Be careful, there's ice on the road.",
+   "th": "ระวังนะ มีน้ำแข็งบนถนน"
+  },
+  {
+   "en": "No ice in my water, please.",
+   "th": "ขอน้ำเปล่าไม่ใส่น้ำแข็ง"
+  }
+ ],
+ "a1-ox1-178": [
+  {
+   "en": "Do you have any ideas for the party?",
+   "th": "คุณมีไอเดียสำหรับงานปาร์ตี้ไหม"
+  },
+  {
+   "en": "It was my idea to go to the beach.",
+   "th": "การไปทะเลเป็นความคิดของฉัน"
+  }
+ ],
+ "a1-ox1-179": [
+  {
+   "en": "If you're hungry, there's food in the fridge.",
+   "th": "ถ้าหิว มีอาหารอยู่ในตู้เย็น"
+  },
+  {
+   "en": "Can you ask him if he's free tonight?",
+   "th": "ช่วยถามเขาหน่อยว่าคืนนี้ว่างไหม"
+  }
+ ],
+ "a1-ox1-180": [
+  {
+   "en": "Can you imagine living on an island?",
+   "th": "คุณนึกภาพการอาศัยอยู่บนเกาะออกไหม"
+  },
+  {
+   "en": "I imagined the city would be bigger.",
+   "th": "ฉันนึกว่าเมืองจะใหญ่กว่านี้"
+  }
+ ],
+ "a1-ox1-181": [
+  {
+   "en": "Is the doctor in today?",
+   "th": "วันนี้หมออยู่ไหม"
+  },
+  {
+   "en": "The door was open, so I walked in.",
+   "th": "ประตูเปิดอยู่ ฉันเลยเดินเข้าไป"
+  }
+ ],
+ "a1-ox1-182": [
+  {
+   "en": "Does the price include tax?",
+   "th": "ราคานี้รวมภาษีแล้วหรือยัง"
+  },
+  {
+   "en": "The tour includes lunch and a boat trip.",
+   "th": "ทัวร์นี้รวมอาหารกลางวันและการนั่งเรือ"
+  }
+ ],
+ "a1-ox1-183": [
+  {
+   "en": "My son is interested in science.",
+   "th": "ลูกชายของฉันสนใจวิทยาศาสตร์"
+  },
+  {
+   "en": "I'm not interested in sports.",
+   "th": "ฉันไม่สนใจกีฬา"
+  }
+ ],
+ "a1-ox1-184": [
+  {
+   "en": "We visited an interesting museum yesterday.",
+   "th": "เมื่อวานเราไปพิพิธภัณฑ์ที่น่าสนใจ"
+  },
+  {
+   "en": "Is your new cooking class interesting?",
+   "th": "คลาสทำอาหารใหม่ของคุณน่าสนใจไหม"
+  }
+ ],
+ "a1-ox1-185": [
+  {
+   "en": "He jumped into the pool.",
+   "th": "เขากระโดดลงไปในสระ"
+  },
+  {
+   "en": "Can you put this into your bag?",
+   "th": "ช่วยใส่สิ่งนี้ลงในกระเป๋าของคุณได้ไหม"
+  }
+ ],
+ "a1-ox1-186": [
+  {
+   "en": "The cat hurt its leg.",
+   "th": "แมวเจ็บขาของมัน"
+  },
+  {
+   "en": "This hotel is known for its great food.",
+   "th": "โรงแรมนี้มีชื่อเสียงเรื่องอาหารอร่อย"
+  }
+ ],
+ "a1-ox1-187": [
+  {
+   "en": "It's very cold here in January.",
+   "th": "ที่นี่หนาวมากในเดือนมกราคม"
+  },
+  {
+   "en": "We moved to Bangkok last January.",
+   "th": "เราย้ายมากรุงเทพฯ เมื่อเดือนมกราคมปีที่แล้ว"
+  }
+ ],
+ "a1-ox1-188": [
+  {
+   "en": "Can I wear jeans to the party?",
+   "th": "ฉันใส่กางเกงยีนส์ไปงานปาร์ตี้ได้ไหม"
+  },
+  {
+   "en": "I bought new jeans at the mall.",
+   "th": "ฉันซื้อกางเกงยีนส์ใหม่ที่ห้าง"
+  }
+ ],
+ "a1-ox1-189": [
+  {
+   "en": "We're going to Europe in July.",
+   "th": "เราจะไปยุโรปในเดือนกรกฎาคม"
+  },
+  {
+   "en": "Did you take a vacation last July?",
+   "th": "เดือนกรกฎาคมปีที่แล้วคุณได้ไปพักร้อนไหม"
+  }
+ ],
+ "a1-ox1-190": [
+  {
+   "en": "The new school year starts in June.",
+   "th": "ปีการศึกษาใหม่เริ่มในเดือนมิถุนายน"
+  },
+  {
+   "en": "Is June a good time to visit?",
+   "th": "เดือนมิถุนายนเป็นช่วงที่ดีสำหรับไปเที่ยวไหม"
+  }
+ ],
+ "a1-ox1-191": [
+  {
+   "en": "Sorry, the last train just left.",
+   "th": "ขอโทษ รถไฟเที่ยวสุดท้ายเพิ่งออกไป"
+  },
+  {
+   "en": "I just want a small coffee.",
+   "th": "ฉันแค่อยากได้กาแฟแก้วเล็ก"
+  }
+ ],
+ "a1-ox1-192": [
+  {
+   "en": "Keep the door closed, please.",
+   "th": "กรุณาปิดประตูไว้"
+  },
+  {
+   "en": "Can I keep this book until Monday?",
+   "th": "ฉันเก็บหนังสือเล่มนี้ไว้ถึงวันจันทร์ได้ไหม"
+  }
+ ],
+ "a1-ox1-193": [
+  {
+   "en": "The hotel is one kilometer from the beach.",
+   "th": "โรงแรมอยู่ห่างจากชายหาดหนึ่งกิโลเมตร"
+  },
+  {
+   "en": "How many kilometers did you run today?",
+   "th": "วันนี้คุณวิ่งไปกี่กิโลเมตร"
+  }
+ ],
+ "a1-ox1-194": [
+  {
+   "en": "Do you have this shirt in a large?",
+   "th": "เสื้อตัวนี้มีไซซ์ใหญ่ไหม"
+  },
+  {
+   "en": "A large group of tourists came in.",
+   "th": "นักท่องเที่ยวกลุ่มใหญ่เดินเข้ามา"
+  }
+ ],
+ "a1-ox1-195": [
+  {
+   "en": "His story got a big laugh.",
+   "th": "เรื่องของเขาทำให้ทุกคนหัวเราะลั่น"
+  },
+  {
+   "en": "I heard a laugh from the next room.",
+   "th": "ฉันได้ยินเสียงหัวเราะจากห้องข้าง ๆ"
+  }
+ ],
+ "a1-ox1-196": [
+  {
+   "en": "How much is one swimming lesson?",
+   "th": "เรียนว่ายน้ำครั้งหนึ่งราคาเท่าไร"
+  },
+  {
+   "en": "I missed my English lesson yesterday.",
+   "th": "เมื่อวานฉันพลาดบทเรียนภาษาอังกฤษ"
+  }
+ ],
+ "a1-ox1-197": [
+  {
+   "en": "Let's take a taxi. It's late.",
+   "th": "นั่งแท็กซี่กันเถอะ ดึกแล้ว"
+  },
+  {
+   "en": "Will your boss let you leave early?",
+   "th": "เจ้านายจะให้คุณกลับก่อนเวลาไหม"
+  }
+ ],
+ "a1-ox1-198": [
+  {
+   "en": "My life changed when I moved here.",
+   "th": "ชีวิตของฉันเปลี่ยนไปเมื่อฉันย้ายมาที่นี่"
+  },
+  {
+   "en": "Is life in the country quiet?",
+   "th": "ชีวิตในชนบทเงียบสงบไหม"
+  }
+ ],
+ "a1-ox1-199": [
+  {
+   "en": "I need a light jacket for the evening.",
+   "th": "ฉันต้องการเสื้อแจ็กเก็ตบาง ๆ สำหรับตอนเย็น"
+  },
+  {
+   "en": "Do you have this in light green?",
+   "th": "อันนี้มีสีเขียวอ่อนไหม"
+  }
+ ],
+ "a1-ox1-200": [
+  {
+   "en": "Please wait in line for your ticket.",
+   "th": "กรุณาต่อแถวรอซื้อตั๋ว"
+  },
+  {
+   "en": "The line for the bathroom is very long.",
+   "th": "แถวเข้าห้องน้ำยาวมาก"
+  }
+ ],
+ "a1-ox1-201": [
+  {
+   "en": "The lion ate a lot of meat.",
+   "th": "สิงโตกินเนื้อไปเยอะ"
+  },
+  {
+   "en": "Are lions dangerous to people?",
+   "th": "สิงโตอันตรายต่อคนไหม"
+  }
+ ],
+ "a1-ox1-202": [
+  {
+   "en": "We stayed in a little hotel by the sea.",
+   "th": "เราพักที่โรงแรมเล็ก ๆ ริมทะเล"
+  },
+  {
+   "en": "The little girl lost her shoe.",
+   "th": "เด็กหญิงตัวเล็กทำรองเท้าหาย"
+  }
+ ],
+ "a1-ox1-203": [
+  {
+   "en": "The line at the bank was very long.",
+   "th": "แถวที่ธนาคารยาวมาก"
+  },
+  {
+   "en": "How long is the flight to Tokyo?",
+   "th": "เที่ยวบินไปโตเกียวใช้เวลานานแค่ไหน"
+  }
+ ],
+ "a1-ox1-204": [
+  {
+   "en": "We laughed a lot at the party.",
+   "th": "เราหัวเราะกันมากในงานปาร์ตี้"
+  },
+  {
+   "en": "Prices went up a lot this year.",
+   "th": "ปีนี้ราคาสินค้าขึ้นไปมาก"
+  }
+ ],
+ "a1-ox1-205": [
+  {
+   "en": "How do I use this machine?",
+   "th": "เครื่องนี้ใช้ยังไง"
+  },
+  {
+   "en": "The ticket machine isn't working.",
+   "th": "เครื่องขายตั๋วเสีย"
+  }
+ ],
+ "a1-ox1-206": [
+  {
+   "en": "Can I read your magazine when you finish?",
+   "th": "ฉันขออ่านนิตยสารของคุณเมื่อคุณอ่านเสร็จได้ไหม"
+  },
+  {
+   "en": "My photo was in a travel magazine.",
+   "th": "รูปของฉันได้ลงในนิตยสารท่องเที่ยว"
+  }
+ ],
+ "a1-ox1-207": [
+  {
+   "en": "The main entrance is on the left.",
+   "th": "ทางเข้าหลักอยู่ทางซ้าย"
+  },
+  {
+   "en": "Rice is the main food in Thailand.",
+   "th": "ข้าวเป็นอาหารหลักในประเทศไทย"
+  }
+ ],
+ "a1-ox1-208": [
+  {
+   "en": "I didn't take many photos on the trip.",
+   "th": "ฉันถ่ายรูปไม่มากในทริปนี้"
+  },
+  {
+   "en": "How many days are you staying?",
+   "th": "คุณจะพักกี่วัน"
+  }
+ ],
+ "a1-ox2-001": [
+  {
+   "en": "We start the new project in March.",
+   "th": "เราจะเริ่มโครงการใหม่ในเดือนมีนาคม"
+  },
+  {
+   "en": "Is March a busy month for you?",
+   "th": "เดือนมีนาคมเป็นเดือนที่ยุ่งสำหรับคุณไหม"
+  }
+ ],
+ "a1-ox2-002": [
+  {
+   "en": "My sister had her baby in May.",
+   "th": "พี่สาวของฉันคลอดลูกในเดือนพฤษภาคม"
+  },
+  {
+   "en": "The hotel is cheaper in May.",
+   "th": "โรงแรมราคาถูกลงในเดือนพฤษภาคม"
+  }
+ ],
+ "a1-ox2-003": [
+  {
+   "en": "Maybe I left my keys in the car.",
+   "th": "บางทีฉันอาจลืมกุญแจไว้ในรถ"
+  },
+  {
+   "en": "Maybe you should see a doctor.",
+   "th": "บางทีคุณควรไปหาหมอนะ"
+  }
+ ],
+ "a1-ox2-004": [
+  {
+   "en": "Can you send me the photos?",
+   "th": "ส่งรูปมาให้ฉันหน่อยได้ไหม"
+  },
+  {
+   "en": "My friend waited for me at the station.",
+   "th": "เพื่อนรอฉันอยู่ที่สถานี"
+  }
+ ],
+ "a1-ox2-005": [
+  {
+   "en": "The meaning of this sign isn't clear.",
+   "th": "ความหมายของป้ายนี้ไม่ชัดเจน"
+  },
+  {
+   "en": "Can you explain the meaning of this sentence?",
+   "th": "ช่วยอธิบายความหมายของประโยคนี้ได้ไหม"
+  }
+ ],
+ "a1-ox2-006": [
+  {
+   "en": "Are you a member of the gym?",
+   "th": "คุณเป็นสมาชิกของยิมนี้ไหม"
+  },
+  {
+   "en": "Members get ten percent off.",
+   "th": "สมาชิกได้ส่วนลดสิบเปอร์เซ็นต์"
+  }
+ ],
+ "a1-ox2-007": [
+  {
+   "en": "The tree is about ten meters tall.",
+   "th": "ต้นไม้สูงประมาณสิบเมตร"
+  },
+  {
+   "en": "Turn right after one hundred meters.",
+   "th": "เลี้ยวขวาหลังจากหนึ่งร้อยเมตร"
+  }
+ ],
+ "a1-ox2-008": [
+  {
+   "en": "The party ended after midnight.",
+   "th": "งานปาร์ตี้เลิกหลังเที่ยงคืน"
+  },
+  {
+   "en": "Our flight lands at midnight.",
+   "th": "เที่ยวบินของเราลงจอดตอนเที่ยงคืน"
+  }
+ ],
+ "a1-ox2-009": [
+  {
+   "en": "How many miles is it to the next town?",
+   "th": "ไปเมืองถัดไปอีกกี่ไมล์"
+  },
+  {
+   "en": "I drive ten miles to work every day.",
+   "th": "ฉันขับรถไปทำงานสิบไมล์ทุกวัน"
+  }
+ ],
+ "a1-ox2-010": [
+  {
+   "en": "A million people visit this temple every year.",
+   "th": "มีคนหนึ่งล้านคนมาเที่ยววัดนี้ทุกปี"
+  },
+  {
+   "en": "Thanks a million for your help!",
+   "th": "ขอบคุณมาก ๆ ที่ช่วยเหลือ"
+  }
+ ],
+ "a1-ox2-011": [
+  {
+   "en": "My brother builds model cars.",
+   "th": "พี่ชายของฉันประกอบรถยนต์จำลอง"
+  },
+  {
+   "en": "Is she a model or an actress?",
+   "th": "เธอเป็นนางแบบหรือนักแสดง"
+  }
+ ],
+ "a1-ox2-012": [
+  {
+   "en": "Can I talk to you for a moment?",
+   "th": "ขอคุยกับคุณสักครู่ได้ไหม"
+  },
+  {
+   "en": "I'm not free at the moment.",
+   "th": "ตอนนี้ฉันไม่ว่าง"
+  }
+ ],
+ "a1-ox2-013": [
+  {
+   "en": "You need to sleep more.",
+   "th": "คุณต้องนอนให้มากขึ้น"
+  },
+  {
+   "en": "This hotel is more comfortable than the last one.",
+   "th": "โรงแรมนี้สบายกว่าที่แล้ว"
+  }
+ ],
+ "a1-ox2-014": [
+  {
+   "en": "Which city did you like most?",
+   "th": "คุณชอบเมืองไหนที่สุด"
+  },
+  {
+   "en": "This is the most expensive restaurant in town.",
+   "th": "นี่คือร้านอาหารที่แพงที่สุดในเมือง"
+  }
+ ],
+ "a1-ox2-015": [
+  {
+   "en": "Thanks so much for dinner.",
+   "th": "ขอบคุณมากสำหรับมื้อเย็น"
+  },
+  {
+   "en": "This phone is much cheaper online.",
+   "th": "โทรศัพท์เครื่องนี้ราคาถูกกว่ามากถ้าซื้อออนไลน์"
+  }
+ ],
+ "a1-ox2-016": [
+  {
+   "en": "Mom, can you pick me up after school?",
+   "th": "แม่ มารับหนูหลังเลิกเรียนได้ไหม"
+  },
+  {
+   "en": "My mom works at the hospital.",
+   "th": "แม่ของฉันทำงานที่โรงพยาบาล"
+  }
+ ],
+ "a1-ox2-017": [
+  {
+   "en": "You must show your ticket at the door.",
+   "th": "คุณต้องแสดงตั๋วที่ประตู"
+  },
+  {
+   "en": "We must leave now, or we'll be late.",
+   "th": "เราต้องออกไปตอนนี้ ไม่อย่างนั้นจะสาย"
+  }
+ ],
+ "a1-ox2-018": [
+  {
+   "en": "I can't find my glasses.",
+   "th": "ฉันหาแว่นของฉันไม่เจอ"
+  },
+  {
+   "en": "My brother is visiting next week.",
+   "th": "พี่ชายของฉันจะมาเยี่ยมสัปดาห์หน้า"
+  }
+ ],
+ "a1-ox2-019": [
+  {
+   "en": "I like the natural colors in this room.",
+   "th": "ฉันชอบสีธรรมชาติในห้องนี้"
+  },
+  {
+   "en": "Your English sounds very natural.",
+   "th": "ภาษาอังกฤษของคุณฟังดูเป็นธรรมชาติมาก"
+  }
+ ],
+ "a1-ox2-020": [
+  {
+   "en": "Our neighbors are very noisy at night.",
+   "th": "เพื่อนบ้านของเราเสียงดังมากตอนกลางคืน"
+  },
+  {
+   "en": "Can our neighbor feed the cat this week?",
+   "th": "สัปดาห์นี้เพื่อนบ้านช่วยให้อาหารแมวได้ไหม"
+  }
+ ],
+ "a1-ox2-021": [
+  {
+   "en": "Did you hear the news about the storm?",
+   "th": "คุณได้ยินข่าวเรื่องพายุไหม"
+  },
+  {
+   "en": "No news is good news.",
+   "th": "ไม่มีข่าวก็คือข่าวดี"
+  }
+ ],
+ "a1-ox2-022": [
+  {
+   "en": "Is today's newspaper on the table?",
+   "th": "หนังสือพิมพ์ของวันนี้อยู่บนโต๊ะไหม"
+  },
+  {
+   "en": "I don't read the newspaper anymore.",
+   "th": "ฉันไม่อ่านหนังสือพิมพ์อีกแล้ว"
+  }
+ ],
+ "a1-ox2-023": [
+  {
+   "en": "I work nine hours a day.",
+   "th": "ฉันทำงานวันละเก้าชั่วโมง"
+  },
+  {
+   "en": "The shop closes at nine tonight.",
+   "th": "คืนนี้ร้านปิดสามทุ่ม"
+  }
+ ],
+ "a1-ox2-024": [
+  {
+   "en": "The tickets cost nineteen dollars each.",
+   "th": "ตั๋วราคาใบละสิบเก้าดอลลาร์"
+  },
+  {
+   "en": "She started college at nineteen.",
+   "th": "เธอเริ่มเข้ามหาวิทยาลัยตอนอายุสิบเก้า"
+  }
+ ],
+ "a1-ox2-025": [
+  {
+   "en": "The flight was ninety minutes late.",
+   "th": "เที่ยวบินช้าไปเก้าสิบนาที"
+  },
+  {
+   "en": "About ninety people work in our office.",
+   "th": "มีคนทำงานในออฟฟิศของเราประมาณเก้าสิบคน"
+  }
+ ],
+ "a1-ox2-026": [
+  {
+   "en": "Sorry, there are no rooms left tonight.",
+   "th": "ขอโทษ คืนนี้ไม่มีห้องว่างเหลือแล้ว"
+  },
+  {
+   "en": "No problem, I can wait.",
+   "th": "ไม่มีปัญหา ฉันรอได้"
+  }
+ ],
+ "a1-ox2-027": [
+  {
+   "en": "Nobody told me about the meeting.",
+   "th": "ไม่มีใครบอกฉันเรื่องการประชุม"
+  },
+  {
+   "en": "Nobody was hungry after the big lunch.",
+   "th": "ไม่มีใครหิวเลยหลังมื้อกลางวันมื้อใหญ่"
+  }
+ ],
+ "a1-ox2-028": [
+  {
+   "en": "No one answered the phone at the hotel.",
+   "th": "ไม่มีใครรับโทรศัพท์ที่โรงแรม"
+  },
+  {
+   "en": "No one in my family can cook well.",
+   "th": "ไม่มีใครในครอบครัวฉันทำอาหารเก่ง"
+  }
+ ],
+ "a1-ox2-029": [
+  {
+   "en": "My nose is running because of the cold.",
+   "th": "จมูกฉันมีน้ำมูกไหลเพราะเป็นหวัด"
+  },
+  {
+   "en": "He broke his nose playing football.",
+   "th": "เขาจมูกหักตอนเล่นฟุตบอล"
+  }
+ ],
+ "a1-ox2-030": [
+  {
+   "en": "Sorry, that's not my bag.",
+   "th": "ขอโทษ นั่นไม่ใช่กระเป๋าของฉัน"
+  },
+  {
+   "en": "Why are you not at work today?",
+   "th": "ทำไมวันนี้คุณไม่ไปทำงาน"
+  }
+ ],
+ "a1-ox2-031": [
+  {
+   "en": "I ate nothing all day.",
+   "th": "ทั้งวันฉันไม่ได้กินอะไรเลย"
+  },
+  {
+   "en": "There's nothing on TV tonight.",
+   "th": "คืนนี้ไม่มีอะไรน่าดูทางทีวี"
+  }
+ ],
+ "a1-ox2-032": [
+  {
+   "en": "My contract ends in November.",
+   "th": "สัญญาของฉันหมดในเดือนพฤศจิกายน"
+  },
+  {
+   "en": "We went to Chiang Mai last November.",
+   "th": "เราไปเชียงใหม่เมื่อเดือนพฤศจิกายนปีที่แล้ว"
+  }
+ ],
+ "a1-ox2-033": [
+  {
+   "en": "Don't leave any objects in the hallway.",
+   "th": "อย่าวางสิ่งของไว้ที่ทางเดิน"
+  },
+  {
+   "en": "The museum has objects from China.",
+   "th": "พิพิธภัณฑ์มีวัตถุจากประเทศจีน"
+  }
+ ],
+ "a1-ox2-034": [
+  {
+   "en": "We're having a party in October.",
+   "th": "เราจะจัดงานปาร์ตี้ในเดือนตุลาคม"
+  },
+  {
+   "en": "Did you start your new job in October?",
+   "th": "คุณเริ่มงานใหม่ในเดือนตุลาคมใช่ไหม"
+  }
+ ],
+ "a1-ox2-035": [
+  {
+   "en": "Can I have a glass of water?",
+   "th": "ขอน้ำสักแก้วได้ไหม"
+  },
+  {
+   "en": "She is one of my best friends.",
+   "th": "เธอเป็นหนึ่งในเพื่อนสนิทของฉัน"
+  }
+ ],
+ "a1-ox2-036": [
+  {
+   "en": "Please take your shoes off inside.",
+   "th": "กรุณาถอดรองเท้าเมื่ออยู่ข้างใน"
+  },
+  {
+   "en": "Did you turn the stove off?",
+   "th": "คุณปิดเตาแล้วหรือยัง"
+  }
+ ],
+ "a1-ox2-037": [
+  {
+   "en": "Do you often eat out?",
+   "th": "คุณกินข้าวนอกบ้านบ่อยไหม"
+  },
+  {
+   "en": "It doesn't often snow here.",
+   "th": "ที่นี่หิมะไม่ค่อยตก"
+  }
+ ],
+ "a1-ox2-038": [
+  {
+   "en": "Oh no, I missed the last bus!",
+   "th": "โอ้ ไม่นะ ฉันพลาดรถเมล์คันสุดท้าย"
+  },
+  {
+   "en": "Oh, you're a nurse? That's great.",
+   "th": "อ้อ คุณเป็นพยาบาลเหรอ ดีจัง"
+  }
+ ],
+ "a1-ox2-039": [
+  {
+   "en": "Are you OK? You look tired.",
+   "th": "คุณโอเคไหม ดูเหนื่อย ๆ นะ"
+  },
+  {
+   "en": "The hotel was OK, but the beach was great.",
+   "th": "โรงแรมก็โอเค แต่ชายหาดดีมาก"
+  }
+ ],
+ "a1-ox2-040": [
+  {
+   "en": "Why is the light on in the kitchen?",
+   "th": "ทำไมไฟในครัวเปิดอยู่"
+  },
+  {
+   "en": "Keep your shoes on, it's a dirty floor.",
+   "th": "ใส่รองเท้าไว้นะ พื้นสกปรก"
+  }
+ ],
+ "a1-ox2-041": [
+  {
+   "en": "I visited that temple once with my parents.",
+   "th": "ฉันเคยไปวัดนั้นครั้งหนึ่งกับพ่อแม่"
+  },
+  {
+   "en": "Take this medicine once a day after breakfast.",
+   "th": "กินยานี้วันละครั้งหลังอาหารเช้า"
+  }
+ ],
+ "a1-ox2-042": [
+  {
+   "en": "We only have one bathroom in our apartment.",
+   "th": "อพาร์ตเมนต์ของเรามีห้องน้ำแค่ห้องเดียว"
+  },
+  {
+   "en": "One ticket to Chiang Mai, please.",
+   "th": "ขอตั๋วไปเชียงใหม่หนึ่งใบ"
+  }
+ ],
+ "a1-ox2-043": [
+  {
+   "en": "He was the only person at the bus stop.",
+   "th": "เขาเป็นคนเดียวที่อยู่ที่ป้ายรถเมล์"
+  },
+  {
+   "en": "Is this the only road to the beach?",
+   "th": "นี่เป็นถนนสายเดียวที่ไปชายหาดใช่ไหม"
+  }
+ ],
+ "a1-ox2-044": [
+  {
+   "en": "My sister and I have opposite ideas about money.",
+   "th": "ฉันกับพี่สาวมีความคิดเรื่องเงินตรงข้ามกัน"
+  },
+  {
+   "en": "The hotel is on the opposite side of the river.",
+   "th": "โรงแรมอยู่อีกฝั่งตรงข้ามของแม่น้ำ"
+  }
+ ],
+ "a1-ox2-045": [
+  {
+   "en": "Is your birthday in May or June?",
+   "th": "วันเกิดคุณเดือนพฤษภาคมหรือมิถุนายน"
+  },
+  {
+   "en": "Hurry up, or we'll miss the train.",
+   "th": "รีบหน่อย หรือไม่อย่างนั้นเราจะตกรถไฟ"
+  }
+ ],
+ "a1-ox2-046": [
+  {
+   "en": "The leaves turn orange in the fall.",
+   "th": "ใบไม้เปลี่ยนเป็นสีส้มในฤดูใบไม้ร่วง"
+  },
+  {
+   "en": "Do you have this T-shirt in orange?",
+   "th": "เสื้อยืดตัวนี้มีสีส้มไหม"
+  }
+ ],
+ "a1-ox2-047": [
+  {
+   "en": "Where are the other guests?",
+   "th": "แขกคนอื่น ๆ อยู่ที่ไหน"
+  },
+  {
+   "en": "I lost my other glove on the train.",
+   "th": "ฉันทำถุงมืออีกข้างหายบนรถไฟ"
+  }
+ ],
+ "a1-ox2-048": [
+  {
+   "en": "Our flight was delayed for two hours.",
+   "th": "เที่ยวบินของเราล่าช้าไปสองชั่วโมง"
+  },
+  {
+   "en": "Did you meet our new neighbor?",
+   "th": "คุณเจอเพื่อนบ้านใหม่ของเราหรือยัง"
+  }
+ ],
+ "a1-ox2-049": [
+  {
+   "en": "Please take the trash out tonight.",
+   "th": "คืนนี้ช่วยเอาขยะออกไปทิ้งด้วย"
+  },
+  {
+   "en": "We went out for a walk after dinner.",
+   "th": "เราออกไปเดินเล่นหลังมื้อเย็น"
+  }
+ ],
+ "a1-ox2-050": [
+  {
+   "en": "The rainy season is almost over.",
+   "th": "หน้าฝนใกล้จะหมดแล้ว"
+  },
+  {
+   "en": "Is the meeting over yet?",
+   "th": "ประชุมเสร็จหรือยัง"
+  }
+ ],
+ "a1-ox2-051": [
+  {
+   "en": "I'd like to start my own business.",
+   "th": "ฉันอยากเริ่มธุรกิจของตัวเอง"
+  },
+  {
+   "en": "Do the kids have their own rooms?",
+   "th": "เด็ก ๆ มีห้องของตัวเองไหม"
+  }
+ ],
+ "a1-ox2-052": [
+  {
+   "en": "Don't touch the door. The paint is wet.",
+   "th": "อย่าจับประตู สียังเปียกอยู่"
+  },
+  {
+   "en": "How much paint do we need for the kitchen?",
+   "th": "เราต้องใช้สีเท่าไรสำหรับห้องครัว"
+  }
+ ],
+ "a1-ox2-053": [
+  {
+   "en": "We bought a painting at the night market.",
+   "th": "เราซื้อภาพวาดที่ตลาดกลางคืน"
+  },
+  {
+   "en": "Who made this painting of the mountains?",
+   "th": "ใครเป็นคนวาดภาพภูเขานี้"
+  }
+ ],
+ "a1-ox2-054": [
+  {
+   "en": "I need a new pair of glasses.",
+   "th": "ฉันต้องการแว่นตาคู่ใหม่"
+  },
+  {
+   "en": "How much is this pair of jeans?",
+   "th": "กางเกงยีนส์ตัวนี้ราคาเท่าไร"
+  }
+ ],
+ "a1-ox2-055": [
+  {
+   "en": "The answer is in the second paragraph.",
+   "th": "คำตอบอยู่ในย่อหน้าที่สอง"
+  },
+  {
+   "en": "Can you read the last paragraph again?",
+   "th": "ช่วยอ่านย่อหน้าสุดท้ายอีกครั้งได้ไหม"
+  }
+ ],
+ "a1-ox2-056": [
+  {
+   "en": "Each parent must sign the school form.",
+   "th": "ผู้ปกครองแต่ละคนต้องเซ็นแบบฟอร์มของโรงเรียน"
+  },
+  {
+   "en": "Being a parent is hard but fun.",
+   "th": "การเป็นพ่อแม่นั้นยากแต่สนุก"
+  }
+ ],
+ "a1-ox2-057": [
+  {
+   "en": "Which part of the city do you live in?",
+   "th": "คุณอาศัยอยู่ส่วนไหนของเมือง"
+  },
+  {
+   "en": "The best part of the trip was the food.",
+   "th": "ส่วนที่ดีที่สุดของทริปคืออาหาร"
+  }
+ ],
+ "a1-ox2-058": [
+  {
+   "en": "Who did you meet at the party?",
+   "th": "คุณเจอใครที่งานปาร์ตี้บ้าง"
+  },
+  {
+   "en": "The office party is next Friday.",
+   "th": "งานเลี้ยงของออฟฟิศคือวันศุกร์หน้า"
+  }
+ ],
+ "a1-ox2-059": [
+  {
+   "en": "Prices went up over the past year.",
+   "th": "ราคาสินค้าขึ้นในช่วงปีที่ผ่านมา"
+  },
+  {
+   "en": "I didn't sleep well for the past three nights.",
+   "th": "สามคืนที่ผ่านมาฉันนอนไม่ค่อยหลับ"
+  }
+ ],
+ "a1-ox2-060": [
+  {
+   "en": "This apartment is perfect for a small family.",
+   "th": "อพาร์ตเมนต์นี้เหมาะมากสำหรับครอบครัวเล็ก"
+  },
+  {
+   "en": "Nobody is perfect, so don't worry.",
+   "th": "ไม่มีใครสมบูรณ์แบบหรอก ไม่ต้องกังวล"
+  }
+ ],
+ "a1-ox2-061": [
+  {
+   "en": "I don't have class in the third period.",
+   "th": "ฉันไม่มีเรียนคาบที่สาม"
+  },
+  {
+   "en": "The store is closed for a short period.",
+   "th": "ร้านปิดเป็นช่วงเวลาสั้น ๆ"
+  }
+ ],
+ "a1-ox2-062": [
+  {
+   "en": "You're the first person to call me today.",
+   "th": "คุณเป็นคนแรกที่โทรหาฉันวันนี้"
+  },
+  {
+   "en": "Only one person can go in at a time.",
+   "th": "เข้าได้ทีละคนเท่านั้น"
+  }
+ ],
+ "a1-ox2-063": [
+  {
+   "en": "Please don't read my personal emails.",
+   "th": "อย่าอ่านอีเมลส่วนตัวของฉัน"
+  },
+  {
+   "en": "Sorry, I can't come because of a personal problem.",
+   "th": "ขอโทษ ฉันมาไม่ได้เพราะมีปัญหาส่วนตัว"
+  }
+ ],
+ "a1-ox2-064": [
+  {
+   "en": "Can I take a photograph inside the museum?",
+   "th": "ฉันถ่ายรูปในพิพิธภัณฑ์ได้ไหม"
+  },
+  {
+   "en": "We need a photograph for your passport.",
+   "th": "เราต้องใช้รูปถ่ายสำหรับทำหนังสือเดินทางของคุณ"
+  }
+ ],
+ "a1-ox2-065": [
+  {
+   "en": "I learned a useful phrase at work today.",
+   "th": "วันนี้ฉันได้เรียนวลีที่มีประโยชน์ที่ทำงาน"
+  },
+  {
+   "en": "Can you say that phrase again slowly?",
+   "th": "ช่วยพูดวลีนั้นช้า ๆ อีกครั้งได้ไหม"
+  }
+ ],
+ "a1-ox2-066": [
+  {
+   "en": "I took piano lessons when I was a child.",
+   "th": "ฉันเคยเรียนเปียโนตอนเป็นเด็ก"
+  },
+  {
+   "en": "Can you play the piano?",
+   "th": "คุณเล่นเปียโนเป็นไหม"
+  }
+ ],
+ "a1-ox2-067": [
+  {
+   "en": "We put a picture of our family on the wall.",
+   "th": "เราแขวนรูปครอบครัวไว้บนผนัง"
+  },
+  {
+   "en": "Can you send me the pictures from the trip?",
+   "th": "ส่งรูปจากทริปมาให้ฉันหน่อยได้ไหม"
+  }
+ ],
+ "a1-ox2-068": [
+  {
+   "en": "There's a piece of glass on the floor.",
+   "th": "มีเศษแก้วชิ้นหนึ่งอยู่บนพื้น"
+  },
+  {
+   "en": "Would you like another piece of pizza?",
+   "th": "คุณอยากได้พิซซ่าอีกชิ้นไหม"
+  }
+ ],
+ "a1-ox2-069": [
+  {
+   "en": "My grandfather keeps pigs on his farm.",
+   "th": "ปู่ของฉันเลี้ยงหมูไว้ในฟาร์ม"
+  },
+  {
+   "en": "The baby pig ran into the garden.",
+   "th": "ลูกหมูวิ่งเข้าไปในสวน"
+  }
+ ],
+ "a1-ox2-070": [
+  {
+   "en": "Do you want pizza or noodles for lunch?",
+   "th": "คุณอยากกินพิซซ่าหรือก๋วยเตี๋ยวเป็นมื้อกลางวัน"
+  },
+  {
+   "en": "The pizza here is too expensive.",
+   "th": "พิซซ่าที่นี่แพงเกินไป"
+  }
+ ],
+ "a1-ox2-071": [
+  {
+   "en": "Can we meet at my place tonight?",
+   "th": "คืนนี้เจอกันที่บ้านฉันได้ไหม"
+  },
+  {
+   "en": "I can't find a place to park.",
+   "th": "ฉันหาที่จอดรถไม่ได้"
+  }
+ ],
+ "a1-ox2-072": [
+  {
+   "en": "Don't forget to water the plants.",
+   "th": "อย่าลืมรดน้ำต้นไม้นะ"
+  },
+  {
+   "en": "This plant needs a lot of sun.",
+   "th": "ต้นไม้นี้ต้องการแดดเยอะ"
+  }
+ ],
+ "a1-ox2-073": [
+  {
+   "en": "What's the point of this meeting?",
+   "th": "การประชุมนี้มีประเด็นอะไร"
+  },
+  {
+   "en": "She got the most points in the game.",
+   "th": "เธอได้คะแนนมากที่สุดในเกม"
+  }
+ ],
+ "a1-ox2-074": [
+  {
+   "en": "Is the pool open in the evening?",
+   "th": "สระว่ายน้ำเปิดตอนเย็นไหม"
+  },
+  {
+   "en": "The water in the pool is very cold.",
+   "th": "น้ำในสระว่ายน้ำเย็นมาก"
+  }
+ ],
+ "a1-ox2-075": [
+  {
+   "en": "The poor dog was lost in the rain.",
+   "th": "หมาน่าสงสารหลงทางท่ามกลางสายฝน"
+  },
+  {
+   "en": "Many poor families live near the river.",
+   "th": "ครอบครัวยากจนหลายครอบครัวอาศัยอยู่ใกล้แม่น้ำ"
+  }
+ ],
+ "a1-ox2-076": [
+  {
+   "en": "Is it possible to pay by phone?",
+   "th": "จ่ายเงินผ่านโทรศัพท์ได้ไหม"
+  },
+  {
+   "en": "I'll call you back as soon as possible.",
+   "th": "ฉันจะโทรกลับหาคุณโดยเร็วที่สุด"
+  }
+ ],
+ "a1-ox2-077": [
+  {
+   "en": "Do you want rice or potatoes with that?",
+   "th": "คุณอยากได้ข้าวหรือมันฝรั่งกับอาหารจานนั้น"
+  },
+  {
+   "en": "My mom made potato soup for dinner.",
+   "th": "แม่ทำซุปมันฝรั่งเป็นมื้อเย็น"
+  }
+ ],
+ "a1-ox2-078": [
+  {
+   "en": "Can I pay in pounds here?",
+   "th": "ที่นี่จ่ายเป็นเงินปอนด์ได้ไหม"
+  },
+  {
+   "en": "I lost five pounds last month.",
+   "th": "เดือนที่แล้วน้ำหนักฉันลดไปห้าปอนด์"
+  }
+ ],
+ "a1-ox2-079": [
+  {
+   "en": "You need to practice speaking every day.",
+   "th": "คุณต้องฝึกพูดทุกวัน"
+  },
+  {
+   "en": "Did you practice for the game?",
+   "th": "คุณซ้อมสำหรับการแข่งขันหรือยัง"
+  }
+ ],
+ "a1-ox2-080": [
+  {
+   "en": "Who was present at the meeting?",
+   "th": "ใครอยู่ในที่ประชุมบ้าง"
+  },
+  {
+   "en": "Is this your present phone number?",
+   "th": "นี่คือเบอร์โทรศัพท์ปัจจุบันของคุณใช่ไหม"
+  }
+ ],
+ "a1-ox2-081": [
+  {
+   "en": "What a pretty garden you have!",
+   "th": "สวนของคุณสวยจัง"
+  },
+  {
+   "en": "My little sister has a very pretty smile.",
+   "th": "น้องสาวของฉันยิ้มน่ารักมาก"
+  }
+ ],
+ "a1-ox2-082": [
+  {
+   "en": "My son watches a cooking program every Sunday.",
+   "th": "ลูกชายของฉันดูรายการทำอาหารทุกวันอาทิตย์"
+  },
+  {
+   "en": "Did you install the new program?",
+   "th": "คุณติดตั้งโปรแกรมใหม่หรือยัง"
+  }
+ ],
+ "a1-ox2-083": [
+  {
+   "en": "The flowers in the park are purple.",
+   "th": "ดอกไม้ในสวนสาธารณะเป็นสีม่วง"
+  },
+  {
+   "en": "Is purple your favorite color?",
+   "th": "สีม่วงเป็นสีที่คุณชอบที่สุดใช่ไหม"
+  }
+ ],
+ "a1-ox2-084": [
+  {
+   "en": "Let's take a quick break.",
+   "th": "พักสั้น ๆ กันเถอะ"
+  },
+  {
+   "en": "The quick way is through the park.",
+   "th": "ทางที่เร็วคือตัดผ่านสวนสาธารณะ"
+  }
+ ],
+ "a1-ox2-085": [
+  {
+   "en": "The doctor quickly checked my arm.",
+   "th": "หมอรีบตรวจแขนฉันอย่างรวดเร็ว"
+  },
+  {
+   "en": "Time goes so quickly on vacation.",
+   "th": "เวลาผ่านไปเร็วมากตอนไปเที่ยว"
+  }
+ ],
+ "a1-ox2-086": [
+  {
+   "en": "The hotel was quite far from the beach.",
+   "th": "โรงแรมค่อนข้างไกลจากชายหาด"
+  },
+  {
+   "en": "My new job is quite interesting.",
+   "th": "งานใหม่ของฉันค่อนข้างน่าสนใจ"
+  }
+ ],
+ "a1-ox2-087": [
+  {
+   "en": "I heard the news on the radio.",
+   "th": "ฉันได้ยินข่าวทางวิทยุ"
+  },
+  {
+   "en": "Can you turn the radio down a little?",
+   "th": "ช่วยเบาเสียงวิทยุลงหน่อยได้ไหม"
+  }
+ ],
+ "a1-ox2-088": [
+  {
+   "en": "The writer answered letters from her readers.",
+   "th": "นักเขียนตอบจดหมายจากผู้อ่านของเธอ"
+  },
+  {
+   "en": "My son is a slow reader but loves books.",
+   "th": "ลูกชายของฉันอ่านช้าแต่รักหนังสือ"
+  }
+ ],
+ "a1-ox2-089": [
+  {
+   "en": "I do my reading on the train.",
+   "th": "ฉันอ่านหนังสือบนรถไฟ"
+  },
+  {
+   "en": "Is reading good for your English?",
+   "th": "การอ่านดีต่อภาษาอังกฤษของคุณไหม"
+  }
+ ],
+ "a1-ox2-090": [
+  {
+   "en": "Is this bag real leather?",
+   "th": "กระเป๋าใบนี้เป็นหนังแท้ไหม"
+  },
+  {
+   "en": "The movie is based on a real story.",
+   "th": "หนังเรื่องนี้สร้างจากเรื่องจริง"
+  }
+ ],
+ "a1-ox2-091": [
+  {
+   "en": "I really need a vacation.",
+   "th": "ฉันต้องการวันหยุดพักผ่อนจริง ๆ"
+  },
+  {
+   "en": "Did you really eat the whole pizza?",
+   "th": "คุณกินพิซซ่าหมดทั้งถาดจริง ๆ เหรอ"
+  }
+ ],
+ "a1-ox2-092": [
+  {
+   "en": "I didn't go to work for a good reason.",
+   "th": "ฉันไม่ได้ไปทำงานเพราะมีเหตุผลที่ดี"
+  },
+  {
+   "en": "Can you tell me the reason you left?",
+   "th": "บอกเหตุผลที่คุณออกมาได้ไหม"
+  }
+ ],
+ "a1-ox2-093": [
+  {
+   "en": "My uncle got rich from his restaurant.",
+   "th": "ลุงของฉันรวยจากร้านอาหารของเขา"
+  },
+  {
+   "en": "You don't need to be rich to be happy.",
+   "th": "คุณไม่จำเป็นต้องรวยถึงจะมีความสุข"
+  }
+ ],
+ "a1-ox2-094": [
+  {
+   "en": "This soup needs more salt.",
+   "th": "ซุปนี้ต้องใส่เกลือเพิ่ม"
+  },
+  {
+   "en": "The doctor told me to eat less salt.",
+   "th": "หมอบอกให้ฉันกินเกลือน้อยลง"
+  }
+ ],
+ "a1-ox2-095": [
+  {
+   "en": "I go to the same cafe every day.",
+   "th": "ฉันไปร้านกาแฟร้านเดิมทุกวัน"
+  },
+  {
+   "en": "Are these two shirts the same size?",
+   "th": "เสื้อสองตัวนี้ไซซ์เดียวกันไหม"
+  }
+ ],
+ "a1-ox2-096": [
+  {
+   "en": "She said she'd be here at six.",
+   "th": "เธอบอกว่าจะมาถึงที่นี่ตอนหกโมง"
+  },
+  {
+   "en": "How do you say this word in English?",
+   "th": "คำนี้ภาษาอังกฤษพูดว่าอะไร"
+  }
+ ],
+ "a1-ox2-097": [
+  {
+   "en": "My daughter wants to study science at college.",
+   "th": "ลูกสาวของฉันอยากเรียนวิทยาศาสตร์ที่มหาวิทยาลัย"
+  },
+  {
+   "en": "We went to the science museum on Saturday.",
+   "th": "เราไปพิพิธภัณฑ์วิทยาศาสตร์เมื่อวันเสาร์"
+  }
+ ],
+ "a1-ox2-098": [
+  {
+   "en": "The scientists found a new kind of fish.",
+   "th": "นักวิทยาศาสตร์ค้นพบปลาชนิดใหม่"
+  },
+  {
+   "en": "Did you want to be a scientist as a child?",
+   "th": "ตอนเด็ก ๆ คุณอยากเป็นนักวิทยาศาสตร์ไหม"
+  }
+ ],
+ "a1-ox2-099": [
+  {
+   "en": "Where is the kids' section in this store?",
+   "th": "แผนกเด็กอยู่ตรงไหนในร้านนี้"
+  },
+  {
+   "en": "We sat in the front section of the plane.",
+   "th": "เรานั่งส่วนหน้าของเครื่องบิน"
+  }
+ ],
+ "a1-ox2-100": [
+  {
+   "en": "I didn't understand the last sentence.",
+   "th": "ฉันไม่เข้าใจประโยคสุดท้าย"
+  },
+  {
+   "en": "Can you read this sentence out loud?",
+   "th": "ช่วยอ่านประโยคนี้ออกเสียงได้ไหม"
+  }
+ ],
+ "a1-ox2-101": [
+  {
+   "en": "My son was born in September.",
+   "th": "ลูกชายของฉันเกิดเดือนกันยายน"
+  },
+  {
+   "en": "We're moving to a new office in September.",
+   "th": "เราจะย้ายไปออฟฟิศใหม่ในเดือนกันยายน"
+  }
+ ],
+ "a1-ox2-102": [
+  {
+   "en": "We stayed seven nights in Phuket.",
+   "th": "เราพักที่ภูเก็ตเจ็ดคืน"
+  },
+  {
+   "en": "The store closes at seven on Sundays.",
+   "th": "วันอาทิตย์ร้านปิดตอนหนึ่งทุ่ม"
+  }
+ ],
+ "a1-ox2-103": [
+  {
+   "en": "I got my first job when I was seventeen.",
+   "th": "ฉันได้งานแรกตอนอายุสิบเจ็ด"
+  },
+  {
+   "en": "The flight takes about seventeen hours.",
+   "th": "เที่ยวบินใช้เวลาประมาณสิบเจ็ดชั่วโมง"
+  }
+ ],
+ "a1-ox2-104": [
+  {
+   "en": "About seventy people work at the factory.",
+   "th": "มีคนทำงานที่โรงงานประมาณเจ็ดสิบคน"
+  },
+  {
+   "en": "The hotel costs seventy dollars a night.",
+   "th": "โรงแรมราคาคืนละเจ็ดสิบดอลลาร์"
+  }
+ ],
+ "a1-ox2-105": [
+  {
+   "en": "She didn't answer my message.",
+   "th": "เธอไม่ได้ตอบข้อความของฉัน"
+  },
+  {
+   "en": "Is she coming to dinner tonight?",
+   "th": "คืนนี้เธอจะมากินข้าวเย็นไหม"
+  }
+ ],
+ "a1-ox2-106": [
+  {
+   "en": "We saw a lot of sheep in the mountains.",
+   "th": "เราเห็นแกะเยอะมากบนภูเขา"
+  },
+  {
+   "en": "How many sheep does the farmer have?",
+   "th": "ชาวนามีแกะกี่ตัว"
+  }
+ ],
+ "a1-ox2-107": [
+  {
+   "en": "I lost one shoe at the beach.",
+   "th": "ฉันทำรองเท้าหายข้างหนึ่งที่ชายหาด"
+  },
+  {
+   "en": "There's a stone in my shoe.",
+   "th": "มีก้อนหินอยู่ในรองเท้าของฉัน"
+  }
+ ],
+ "a1-ox2-108": [
+  {
+   "en": "Did you do the shopping this morning?",
+   "th": "เช้านี้คุณไปซื้อของมาหรือยัง"
+  },
+  {
+   "en": "I don't like shopping on busy days.",
+   "th": "ฉันไม่ชอบซื้อของในวันที่คนเยอะ"
+  }
+ ],
+ "a1-ox2-109": [
+  {
+   "en": "The line was short, so we got in quickly.",
+   "th": "แถวสั้น เราเลยเข้าไปได้เร็ว"
+  },
+  {
+   "en": "He's short, but he plays basketball well.",
+   "th": "เขาตัวเตี้ย แต่เล่นบาสเกตบอลเก่ง"
+  }
+ ],
+ "a1-ox2-110": [
+  {
+   "en": "Should I bring anything to the party?",
+   "th": "ฉันควรเอาอะไรไปงานปาร์ตี้ไหม"
+  },
+  {
+   "en": "You shouldn't drive when you're tired.",
+   "th": "คุณไม่ควรขับรถตอนที่เหนื่อย"
+  }
+ ],
+ "a1-ox2-111": [
+  {
+   "en": "My job is similar to my father's job.",
+   "th": "งานของฉันคล้ายกับงานของพ่อ"
+  },
+  {
+   "en": "The two hotels look very similar.",
+   "th": "โรงแรมสองแห่งนี้ดูคล้ายกันมาก"
+  }
+ ],
+ "a1-ox2-112": [
+  {
+   "en": "The singer was late for the show.",
+   "th": "นักร้องมาสายสำหรับการแสดง"
+  },
+  {
+   "en": "My brother is a singer in a small band.",
+   "th": "พี่ชายของฉันเป็นนักร้องในวงเล็ก ๆ"
+  }
+ ],
+ "a1-ox2-113": [
+  {
+   "en": "The traffic situation is bad this morning.",
+   "th": "สถานการณ์การจราจรเช้านี้แย่มาก"
+  },
+  {
+   "en": "Can you explain the situation to my boss?",
+   "th": "ช่วยอธิบายสถานการณ์ให้เจ้านายของฉันฟังได้ไหม"
+  }
+ ],
+ "a1-ox2-114": [
+  {
+   "en": "We need six eggs for this cake.",
+   "th": "เราต้องใช้ไข่หกฟองสำหรับเค้กนี้"
+  },
+  {
+   "en": "The train leaves at six tomorrow morning.",
+   "th": "พรุ่งนี้รถไฟออกตอนหกโมงเช้า"
+  }
+ ],
+ "a1-ox2-115": [
+  {
+   "en": "My daughter turns sixteen in June.",
+   "th": "ลูกสาวของฉันจะอายุสิบหกในเดือนมิถุนายน"
+  },
+  {
+   "en": "The trip took sixteen hours by bus.",
+   "th": "การเดินทางโดยรถบัสใช้เวลาสิบหกชั่วโมง"
+  }
+ ],
+ "a1-ox2-116": [
+  {
+   "en": "The speed limit here is sixty.",
+   "th": "ที่นี่จำกัดความเร็วที่หกสิบ"
+  },
+  {
+   "en": "About sixty people came to the meeting.",
+   "th": "มีคนมาประชุมประมาณหกสิบคน"
+  }
+ ],
+ "a1-ox2-117": [
+  {
+   "en": "Be careful, there are snakes near the river.",
+   "th": "ระวังนะ มีงูอยู่ใกล้แม่น้ำ"
+  },
+  {
+   "en": "The snake went under the house.",
+   "th": "งูเลื้อยเข้าไปใต้บ้าน"
+  }
+ ],
+ "a1-ox2-118": [
+  {
+   "en": "Thank you so much for the flowers.",
+   "th": "ขอบคุณมากสำหรับดอกไม้"
+  },
+  {
+   "en": "The movie was so long that I fell asleep.",
+   "th": "หนังยาวมากจนฉันหลับไป"
+  }
+ ],
+ "a1-ox2-119": [
+  {
+   "en": "I bought some fruit at the market.",
+   "th": "ฉันซื้อผลไม้มาบ้างที่ตลาด"
+  },
+  {
+   "en": "Do you want some help with that?",
+   "th": "คุณอยากให้ช่วยเรื่องนั้นบ้างไหม"
+  }
+ ],
+ "a1-ox2-120": [
+  {
+   "en": "Somebody took my umbrella from the office.",
+   "th": "มีใครบางคนเอาร่มของฉันไปจากออฟฟิศ"
+  },
+  {
+   "en": "Did somebody call the police?",
+   "th": "มีใครโทรเรียกตำรวจหรือยัง"
+  }
+ ],
+ "a1-ox2-121": [
+  {
+   "en": "Someone is knocking on the door.",
+   "th": "มีใครบางคนกำลังเคาะประตู"
+  },
+  {
+   "en": "Excuse me, is someone sitting here?",
+   "th": "ขอโทษ มีใครนั่งตรงนี้ไหม"
+  }
+ ],
+ "a1-ox2-122": [
+  {
+   "en": "I'd like to drink something cold.",
+   "th": "ฉันอยากดื่มอะไรเย็น ๆ"
+  },
+  {
+   "en": "Did you forget something at the hotel?",
+   "th": "คุณลืมอะไรไว้ที่โรงแรมหรือเปล่า"
+  }
+ ],
+ "a1-ox2-123": [
+  {
+   "en": "What's the name of this song?",
+   "th": "เพลงนี้ชื่ออะไร"
+  },
+  {
+   "en": "We sang a song for Grandma's birthday.",
+   "th": "เราร้องเพลงให้คุณยายในวันเกิด"
+  }
+ ],
+ "a1-ox2-124": [
+  {
+   "en": "I heard a strange sound in the kitchen.",
+   "th": "ฉันได้ยินเสียงแปลก ๆ ในครัว"
+  },
+  {
+   "en": "The sound on my phone isn't working.",
+   "th": "เสียงในโทรศัพท์ของฉันไม่ทำงาน"
+  }
+ ],
+ "a1-ox2-125": [
+  {
+   "en": "Is there space for one more person?",
+   "th": "มีที่ว่างสำหรับอีกคนไหม"
+  },
+  {
+   "en": "My son wants to go to space one day.",
+   "th": "ลูกชายของฉันอยากไปอวกาศสักวัน"
+  }
+ ],
+ "a1-ox2-126": [
+  {
+   "en": "We cooked a special dinner for my parents.",
+   "th": "เราทำอาหารเย็นมื้อพิเศษให้พ่อแม่"
+  },
+  {
+   "en": "Is there anything special about this place?",
+   "th": "ที่นี่มีอะไรพิเศษไหม"
+  }
+ ],
+ "a1-ox2-127": [
+  {
+   "en": "I can never spell this word correctly.",
+   "th": "ฉันสะกดคำนี้ไม่เคยถูกเลย"
+  },
+  {
+   "en": "Please spell your last name for me.",
+   "th": "กรุณาสะกดนามสกุลของคุณให้ฉันหน่อย"
+  }
+ ],
+ "a1-ox2-128": [
+  {
+   "en": "My son got ten out of ten on his spelling test.",
+   "th": "ลูกชายของฉันได้สิบเต็มสิบในการสอบสะกดคำ"
+  },
+  {
+   "en": "Is the spelling of my name right?",
+   "th": "ชื่อของฉันสะกดถูกไหม"
+  }
+ ],
+ "a1-ox2-129": [
+  {
+   "en": "The weather is nice here in spring.",
+   "th": "ที่นี่อากาศดีในฤดูใบไม้ผลิ"
+  },
+  {
+   "en": "Are you going to Japan this spring?",
+   "th": "ฤดูใบไม้ผลิปีนี้คุณจะไปญี่ปุ่นไหม"
+  }
+ ],
+ "a1-ox2-130": [
+  {
+   "en": "We looked at the stars from the beach.",
+   "th": "เรามองดูดาวจากชายหาด"
+  },
+  {
+   "en": "The hotel got five stars online.",
+   "th": "โรงแรมได้ห้าดาวทางออนไลน์"
+  }
+ ],
+ "a1-ox2-131": [
+  {
+   "en": "Listen and choose the correct statement.",
+   "th": "ฟังแล้วเลือกข้อความที่ถูกต้อง"
+  },
+  {
+   "en": "His statement to the police wasn't true.",
+   "th": "คำให้การของเขากับตำรวจไม่จริง"
+  }
+ ],
+ "a1-ox2-132": [
+  {
+   "en": "Tell me the story of how you met.",
+   "th": "เล่าเรื่องที่พวกคุณพบกันให้ฉันฟังหน่อย"
+  },
+  {
+   "en": "That story was so funny.",
+   "th": "เรื่องนั้นตลกมาก"
+  }
+ ],
+ "a1-ox2-133": [
+  {
+   "en": "You need strong shoes for the mountain.",
+   "th": "คุณต้องใช้รองเท้าที่แข็งแรงสำหรับขึ้นเขา"
+  },
+  {
+   "en": "The wind was very strong last night.",
+   "th": "เมื่อคืนลมแรงมาก"
+  }
+ ],
+ "a1-ox2-134": [
+  {
+   "en": "My dad's study is full of books.",
+   "th": "ห้องทำงานของพ่อเต็มไปด้วยหนังสือ"
+  },
+  {
+   "en": "How are your studies going?",
+   "th": "การเรียนของคุณเป็นยังไงบ้าง"
+  }
+ ],
+ "a1-ox2-135": [
+  {
+   "en": "I don't like the style of this jacket.",
+   "th": "ฉันไม่ชอบสไตล์ของแจ็กเก็ตตัวนี้"
+  },
+  {
+   "en": "Her house is in a traditional Thai style.",
+   "th": "บ้านของเธอเป็นแบบไทยดั้งเดิม"
+  }
+ ],
+ "a1-ox2-136": [
+  {
+   "en": "We're going camping this summer.",
+   "th": "ฤดูร้อนนี้เราจะไปตั้งแคมป์"
+  },
+  {
+   "en": "Where did you go last summer?",
+   "th": "ฤดูร้อนที่แล้วคุณไปไหนมา"
+  }
+ ],
+ "a1-ox2-137": [
+  {
+   "en": "Are you sure this is the right bus?",
+   "th": "คุณแน่ใจไหมว่านี่คือรถเมล์คันที่ถูก"
+  },
+  {
+   "en": "I'm sure she'll love the gift.",
+   "th": "ฉันแน่ใจว่าเธอจะชอบของขวัญ"
+  }
+ ],
+ "a1-ox2-138": [
+  {
+   "en": "I left my sweater at the office.",
+   "th": "ฉันลืมเสื้อกันหนาวไว้ที่ออฟฟิศ"
+  },
+  {
+   "en": "Do you need a sweater on the plane?",
+   "th": "คุณต้องใช้เสื้อกันหนาวบนเครื่องบินไหม"
+  }
+ ],
+ "a1-ox2-139": [
+  {
+   "en": "The doctor said swimming is good for my back.",
+   "th": "หมอบอกว่าการว่ายน้ำดีต่อหลังของฉัน"
+  },
+  {
+   "en": "Is swimming allowed at this beach?",
+   "th": "ชายหาดนี้อนุญาตให้ว่ายน้ำไหม"
+  }
+ ],
+ "a1-ox2-140": [
+  {
+   "en": "How tall is your son now?",
+   "th": "ตอนนี้ลูกชายของคุณสูงเท่าไร"
+  },
+  {
+   "en": "The hotel is the tall building on the left.",
+   "th": "โรงแรมคือตึกสูงทางซ้าย"
+  }
+ ],
+ "a1-ox2-141": [
+  {
+   "en": "My mom taught me how to swim.",
+   "th": "แม่สอนฉันว่ายน้ำ"
+  },
+  {
+   "en": "Who teaches your English class this year?",
+   "th": "ปีนี้ใครสอนวิชาภาษาอังกฤษของคุณ"
+  }
+ ],
+ "a1-ox2-142": [
+  {
+   "en": "You can call the hotel by telephone.",
+   "th": "คุณโทรศัพท์ไปที่โรงแรมได้"
+  },
+  {
+   "en": "There's a telephone in the hotel lobby.",
+   "th": "มีโทรศัพท์อยู่ที่ล็อบบี้ของโรงแรม"
+  }
+ ],
+ "a1-ox2-143": [
+  {
+   "en": "Is there a television in the hotel room?",
+   "th": "ในห้องพักโรงแรมมีโทรทัศน์ไหม"
+  },
+  {
+   "en": "My grandfather watches television all day.",
+   "th": "ปู่ของฉันดูโทรทัศน์ทั้งวัน"
+  }
+ ],
+ "a1-ox2-144": [
+  {
+   "en": "I've lived here for ten years.",
+   "th": "ฉันอาศัยอยู่ที่นี่มาสิบปีแล้ว"
+  },
+  {
+   "en": "The museum opens at ten.",
+   "th": "พิพิธภัณฑ์เปิดตอนสิบโมง"
+  }
+ ],
+ "a1-ox2-145": [
+  {
+   "en": "I hurt my arm playing tennis.",
+   "th": "ฉันเจ็บแขนตอนเล่นเทนนิส"
+  },
+  {
+   "en": "Is there a tennis court at the hotel?",
+   "th": "โรงแรมมีสนามเทนนิสไหม"
+  }
+ ],
+ "a1-ox2-146": [
+  {
+   "en": "I need to take a blood test tomorrow.",
+   "th": "พรุ่งนี้ฉันต้องตรวจเลือด"
+  },
+  {
+   "en": "Did you study for the test?",
+   "th": "คุณอ่านหนังสือเตรียมสอบหรือยัง"
+  }
+ ],
+ "a1-ox2-147": [
+  {
+   "en": "The hotel was nicer than the photos.",
+   "th": "โรงแรมดีกว่าในรูป"
+  },
+  {
+   "en": "It's cheaper to go by train than by plane.",
+   "th": "ไปรถไฟถูกกว่าไปเครื่องบิน"
+  }
+ ],
+ "a1-ox2-148": [
+  {
+   "en": "I called to thank her for the gift.",
+   "th": "ฉันโทรไปขอบคุณเธอสำหรับของขวัญ"
+  },
+  {
+   "en": "Thank you for waiting so long for me.",
+   "th": "ขอบคุณที่รอฉันนานขนาดนี้"
+  }
+ ],
+ "a1-ox2-149": [
+  {
+   "en": "Where is the nearest bank?",
+   "th": "ธนาคารที่ใกล้ที่สุดอยู่ที่ไหน"
+  },
+  {
+   "en": "Can you turn off the light, please?",
+   "th": "ช่วยปิดไฟหน่อยได้ไหม"
+  }
+ ],
+ "a1-ox2-150": [
+  {
+   "en": "What time does the theater open?",
+   "th": "โรงละครเปิดกี่โมง"
+  },
+  {
+   "en": "We went to the theater for my birthday.",
+   "th": "เราไปโรงละครในวันเกิดของฉัน"
+  }
+ ],
+ "a1-ox2-151": [
+  {
+   "en": "They sold their car last month.",
+   "th": "พวกเขาขายรถของพวกเขาเมื่อเดือนที่แล้ว"
+  },
+  {
+   "en": "Is that their new house?",
+   "th": "นั่นบ้านใหม่ของพวกเขาเหรอ"
+  }
+ ],
+ "a1-ox2-152": [
+  {
+   "en": "Did you tell them about the party?",
+   "th": "คุณบอกพวกเขาเรื่องงานปาร์ตี้หรือยัง"
+  },
+  {
+   "en": "I'll call them after lunch.",
+   "th": "ฉันจะโทรหาพวกเขาหลังมื้อกลางวัน"
+  }
+ ],
+ "a1-ox2-153": [
+  {
+   "en": "We had dinner, and then we watched a movie.",
+   "th": "เรากินข้าวเย็นแล้วก็ดูหนัง"
+  },
+  {
+   "en": "I was a student then, so I had no money.",
+   "th": "ตอนนั้นฉันเป็นนักเรียน เลยไม่มีเงิน"
+  }
+ ],
+ "a1-ox2-154": [
+  {
+   "en": "They didn't come to the party.",
+   "th": "พวกเขาไม่ได้มางานปาร์ตี้"
+  },
+  {
+   "en": "Are they your new neighbors?",
+   "th": "พวกเขาเป็นเพื่อนบ้านใหม่ของคุณเหรอ"
+  }
+ ],
+ "a1-ox2-155": [
+  {
+   "en": "Did you remember to pack your things?",
+   "th": "คุณจำได้ไหมว่าต้องเก็บของของคุณ"
+  },
+  {
+   "en": "The first thing I do is drink coffee.",
+   "th": "สิ่งแรกที่ฉันทำคือดื่มกาแฟ"
+  }
+ ],
+ "a1-ox2-156": [
+  {
+   "en": "Do you think the shop is still open?",
+   "th": "คุณคิดว่าร้านยังเปิดอยู่ไหม"
+  },
+  {
+   "en": "I'm thinking about a new job.",
+   "th": "ฉันกำลังคิดเรื่องงานใหม่"
+  }
+ ],
+ "a1-ox2-157": [
+  {
+   "en": "My daughter is thirteen next week.",
+   "th": "ลูกสาวของฉันจะอายุสิบสามสัปดาห์หน้า"
+  },
+  {
+   "en": "We waited thirteen minutes for the bus.",
+   "th": "เรารอรถเมล์สิบสามนาที"
+  }
+ ],
+ "a1-ox2-158": [
+  {
+   "en": "The class has thirty students.",
+   "th": "ชั้นเรียนนี้มีนักเรียนสามสิบคน"
+  },
+  {
+   "en": "I'll be back in thirty minutes.",
+   "th": "อีกสามสิบนาทีฉันจะกลับมา"
+  }
+ ]
+}

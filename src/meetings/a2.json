@@ -1,0 +1,1932 @@
+[
+ {
+  "id": "a2-m01",
+  "level": "A2",
+  "cat": "work",
+  "title": "ประชุมทีมประจำสัปดาห์",
+  "speakers": [
+   "Anna",
+   "Mark",
+   "Sara",
+   "Ben"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Good morning, everyone. Let's start our weekly team meeting.",
+    "th": "สวัสดีตอนเช้าทุกคน มาเริ่มประชุมทีมประจำสัปดาห์กันเลย"
+   },
+   {
+    "speaker": 1,
+    "en": "Sure. I finished the sales report on Friday.",
+    "th": "ได้เลย ผมทำรายงานยอดขายเสร็จเมื่อวันศุกร์"
+   },
+   {
+    "speaker": 0,
+    "en": "Great, thank you. Sara, how is the new brochure going?",
+    "th": "ดีมาก ขอบคุณ ซาร่า โบรชัวร์ใหม่ไปถึงไหนแล้ว"
+   },
+   {
+    "speaker": 2,
+    "en": "It's almost ready, but I need the new photos first.",
+    "th": "ใกล้เสร็จแล้ว แต่ฉันต้องได้รูปใหม่ก่อน"
+   },
+   {
+    "speaker": 3,
+    "en": "I can send you the photos this afternoon.",
+    "th": "ผมส่งรูปให้ได้บ่ายนี้"
+   },
+   {
+    "speaker": 2,
+    "en": "Perfect. Then I can finish it by Wednesday.",
+    "th": "เยี่ยมเลย งั้นฉันทำเสร็จได้ภายในวันพุธ"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Ben, can you take care of the printing too?",
+    "th": "ดี เบน ช่วยดูแลเรื่องสั่งพิมพ์ด้วยได้ไหม"
+   },
+   {
+    "speaker": 3,
+    "en": "Yes, no problem. I'll call the print shop on Thursday.",
+    "th": "ได้ ไม่มีปัญหา ผมจะโทรหาร้านพิมพ์วันพฤหัส"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks. Any questions? ... OK, let's meet again next Monday.",
+    "th": "ขอบคุณ มีคำถามไหม ... โอเค เจอกันอีกทีวันจันทร์หน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทำไมโบรชัวร์ใหม่ยังไม่เสร็จ",
+    "options": [
+     "ยังไม่ได้รูปใหม่",
+     "ยังไม่ได้รายงานยอดขาย",
+     "ร้านพิมพ์ปิด",
+     "ซาร่าลาป่วย"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะดูแลเรื่องสั่งพิมพ์โบรชัวร์",
+    "options": [
+     "มาร์ค",
+     "เบน",
+     "ซาร่า",
+     "แอนนา"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ซาร่าจะทำโบรชัวร์เสร็จเมื่อไร",
+    "options": [
+     "วันศุกร์",
+     "วันพฤหัส",
+     "วันพุธ",
+     "วันจันทร์หน้า"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a2-m02",
+  "level": "A2",
+  "cat": "work",
+  "title": "วางแผนต้อนรับลูกค้า",
+  "speakers": [
+   "David",
+   "Lisa",
+   "Tom"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "OK, let's start. Our client from Japan is visiting next Tuesday.",
+    "th": "โอเค เริ่มกันเลย ลูกค้าจากญี่ปุ่นจะมาเยี่ยมวันอังคารหน้า"
+   },
+   {
+    "speaker": 1,
+    "en": "How many people are coming?",
+    "th": "จะมากันกี่คน"
+   },
+   {
+    "speaker": 0,
+    "en": "Three people. They will arrive at ten in the morning.",
+    "th": "สามคน จะมาถึงตอนสิบโมงเช้า"
+   },
+   {
+    "speaker": 2,
+    "en": "Should we book a restaurant for lunch?",
+    "th": "เราควรจองร้านอาหารสำหรับมื้อกลางวันไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes. Tom, can you take care of the restaurant?",
+    "th": "ใช่ ทอม ช่วยดูแลเรื่องร้านอาหารได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure. I'll book the Italian place near the office.",
+    "th": "ได้ครับ ผมจะจองร้านอิตาเลียนใกล้ออฟฟิศ"
+   },
+   {
+    "speaker": 1,
+    "en": "I can show them the factory after lunch.",
+    "th": "ฉันพาพวกเขาชมโรงงานหลังมื้อกลางวันได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Good idea. And I'll prepare the presentation.",
+    "th": "ความคิดดี แล้วผมจะเตรียมการนำเสนอเอง"
+   },
+   {
+    "speaker": 1,
+    "en": "Do they need a car from the airport?",
+    "th": "พวกเขาต้องการรถรับจากสนามบินไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "No, they have a car. Any questions? Let's meet again on Friday.",
+    "th": "ไม่ต้อง เขามีรถแล้ว มีคำถามไหม เจอกันอีกทีวันศุกร์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ลูกค้าจะมาถึงกี่โมง",
+    "options": [
+     "สิบโมงเช้า",
+     "เก้าโมงเช้า",
+     "เที่ยงตรง",
+     "บ่ายสองโมง"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะพาลูกค้าชมโรงงาน",
+    "options": [
+     "ทอม",
+     "เดวิด",
+     "ลิซ่า",
+     "ไม่มีใคร"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ทำไมไม่ต้องจัดรถรับจากสนามบิน",
+    "options": [
+     "ลูกค้านั่งแท็กซี่มา",
+     "ลูกค้ามีรถอยู่แล้ว",
+     "ไม่มีรถว่าง",
+     "ลูกค้าพักใกล้ออฟฟิศ"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-m03",
+  "level": "A2",
+  "cat": "work",
+  "title": "สินค้าส่งช้า",
+  "speakers": [
+   "Karen",
+   "Paul",
+   "Nina",
+   "Sam"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's start. We have a problem with the order for Green Garden Shop.",
+    "th": "เริ่มกันเลย เรามีปัญหากับออร์เดอร์ของร้านกรีนการ์เดน"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes, the boxes are still at our warehouse.",
+    "th": "ใช่ กล่องยังอยู่ที่โกดังของเรา"
+   },
+   {
+    "speaker": 0,
+    "en": "Why? They should arrive today.",
+    "th": "ทำไมล่ะ ควรจะถึงวันนี้แล้ว"
+   },
+   {
+    "speaker": 1,
+    "en": "Our delivery truck broke down yesterday.",
+    "th": "รถส่งของของเราเสียเมื่อวานนี้"
+   },
+   {
+    "speaker": 2,
+    "en": "Can we use another delivery company?",
+    "th": "เราใช้บริษัทขนส่งเจ้าอื่นได้ไหม"
+   },
+   {
+    "speaker": 3,
+    "en": "Yes, I know one. They can deliver tomorrow morning.",
+    "th": "ได้ ผมรู้จักเจ้าหนึ่ง เขาส่งได้พรุ่งนี้เช้า"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Sam, can you take care of that today?",
+    "th": "ดี แซม ช่วยจัดการเรื่องนั้นวันนี้ได้ไหม"
+   },
+   {
+    "speaker": 3,
+    "en": "Sure, I'll call them after this meeting.",
+    "th": "ได้ครับ ผมจะโทรหาเขาหลังประชุมนี้"
+   },
+   {
+    "speaker": 0,
+    "en": "Nina, please call the customer and say sorry.",
+    "th": "นีน่า ช่วยโทรหาลูกค้าและขอโทษเขาด้วยนะ"
+   },
+   {
+    "speaker": 2,
+    "en": "OK. Maybe we can give them a small discount, too.",
+    "th": "โอเค บางทีเราอาจให้ส่วนลดเล็กน้อยด้วย"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, five percent is fine. Let's meet again tomorrow at nine.",
+    "th": "ได้ ห้าเปอร์เซ็นต์ก็โอเค เจอกันอีกทีพรุ่งนี้เก้าโมง"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทำไมสินค้าส่งไม่ทัน",
+    "options": [
+     "โกดังปิด",
+     "ลูกค้าเปลี่ยนที่อยู่",
+     "รถส่งของเสีย",
+     "สินค้าหมด"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครจะโทรหาบริษัทขนส่งเจ้าใหม่",
+    "options": [
+     "แซม",
+     "พอล",
+     "นีน่า",
+     "คาเรน"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ที่ประชุมตกลงให้ส่วนลดลูกค้าเท่าไร",
+    "options": [
+     "ห้าเปอร์เซ็นต์",
+     "สิบเปอร์เซ็นต์",
+     "สามเปอร์เซ็นต์",
+     "ไม่ให้ส่วนลด"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a2-m04",
+  "level": "A2",
+  "cat": "work",
+  "title": "เลือกซัพพลายเออร์ใหม่",
+  "speakers": [
+   "Mike",
+   "Julia",
+   "Ken"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's start. Today we need to choose a new paper supplier.",
+    "th": "เริ่มกันเลย วันนี้เราต้องเลือกซัพพลายเออร์กระดาษเจ้าใหม่"
+   },
+   {
+    "speaker": 1,
+    "en": "We have two choices: Blue Star and Paper Plus.",
+    "th": "เรามีสองตัวเลือก คือบลูสตาร์กับเปเปอร์พลัส"
+   },
+   {
+    "speaker": 2,
+    "en": "Blue Star is cheaper, but they are often late.",
+    "th": "บลูสตาร์ถูกกว่า แต่มักส่งช้า"
+   },
+   {
+    "speaker": 1,
+    "en": "Paper Plus costs a little more, but they deliver in two days.",
+    "th": "เปเปอร์พลัสแพงกว่านิดหน่อย แต่ส่งภายในสองวัน"
+   },
+   {
+    "speaker": 0,
+    "en": "Fast delivery is very important for us.",
+    "th": "การส่งเร็วสำคัญมากสำหรับเรา"
+   },
+   {
+    "speaker": 2,
+    "en": "I agree. Let's choose Paper Plus.",
+    "th": "ผมเห็นด้วย เลือกเปเปอร์พลัสเถอะ"
+   },
+   {
+    "speaker": 0,
+    "en": "OK, Paper Plus it is. Julia, can you take care of the contract?",
+    "th": "โอเค ตกลงเปเปอร์พลัส จูเลีย ช่วยดูแลเรื่องสัญญาได้ไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes. I'll send it to them by Thursday.",
+    "th": "ได้ค่ะ ฉันจะส่งให้เขาภายในวันพฤหัส"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks. Any questions? No? Let's meet again next week.",
+    "th": "ขอบคุณ มีคำถามไหม ไม่มีนะ เจอกันอีกทีสัปดาห์หน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมเลือกซัพพลายเออร์เจ้าไหน",
+    "options": [
+     "บลูสตาร์",
+     "ทั้งสองเจ้า",
+     "ยังไม่ได้เลือก",
+     "เปเปอร์พลัส"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทำไมจึงเลือกเจ้านี้",
+    "options": [
+     "ส่งของเร็ว",
+     "ราคาถูกที่สุด",
+     "กระดาษคุณภาพดีกว่า",
+     "อยู่ใกล้ออฟฟิศ"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "จูเลียจะส่งสัญญาภายในวันไหน",
+    "options": [
+     "วันศุกร์",
+     "วันอังคาร",
+     "สัปดาห์หน้า",
+     "วันพฤหัส"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a2-m05",
+  "level": "A2",
+  "cat": "work",
+  "title": "ตารางการอบรม",
+  "speakers": [
+   "Emma",
+   "Jack",
+   "Mia",
+   "Leo"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Hi, everyone. Let's start. We need to plan the safety training.",
+    "th": "สวัสดีทุกคน เริ่มกันเลย เราต้องวางแผนการอบรมความปลอดภัย"
+   },
+   {
+    "speaker": 1,
+    "en": "When is the training?",
+    "th": "อบรมเมื่อไร"
+   },
+   {
+    "speaker": 0,
+    "en": "It's next month. We have two days, the twelfth and the thirteenth.",
+    "th": "เดือนหน้า มีสองวัน คือวันที่สิบสองกับสิบสาม"
+   },
+   {
+    "speaker": 2,
+    "en": "Can new staff go on the first day?",
+    "th": "พนักงานใหม่ไปวันแรกได้ไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, that's a good plan. Everyone else can go on the second day.",
+    "th": "ได้ เป็นแผนที่ดี คนอื่นๆ ไปวันที่สองได้"
+   },
+   {
+    "speaker": 3,
+    "en": "Where is the training? Our meeting room is small.",
+    "th": "อบรมที่ไหน ห้องประชุมเราเล็ก"
+   },
+   {
+    "speaker": 1,
+    "en": "We can use the big room on the third floor.",
+    "th": "เราใช้ห้องใหญ่ที่ชั้นสามได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Leo, can you take care of booking the room?",
+    "th": "ดี ลีโอ ช่วยดูแลเรื่องจองห้องได้ไหม"
+   },
+   {
+    "speaker": 3,
+    "en": "Sure. I'll book it today.",
+    "th": "ได้ครับ ผมจะจองวันนี้"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Mia, please send the list of new staff to me.",
+    "th": "เยี่ยม มีอา ช่วยส่งรายชื่อพนักงานใหม่ให้ฉันด้วย"
+   },
+   {
+    "speaker": 2,
+    "en": "OK, I'll send it by Friday.",
+    "th": "โอเค ฉันจะส่งภายในวันศุกร์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "พนักงานใหม่จะเข้าอบรมวันไหน",
+    "options": [
+     "วันที่สิบสอง",
+     "วันที่สิบสาม",
+     "ทั้งสองวัน",
+     "วันศุกร์"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ทำไมจึงต้องใช้ห้องที่ชั้นสาม",
+    "options": [
+     "ห้องประชุมเดิมกำลังซ่อม",
+     "ห้องประชุมเดิมเล็กเกินไป",
+     "ชั้นสามใกล้ลิฟต์",
+     "ห้องเดิมไม่มีโปรเจกเตอร์"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะส่งรายชื่อพนักงานใหม่",
+    "options": [
+     "ลีโอ",
+     "แจ็ค",
+     "เอ็มม่า",
+     "มีอา"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a2-m06",
+  "level": "A2",
+  "cat": "work",
+  "title": "ลูกค้าร้องเรียน",
+  "speakers": [
+   "Laura",
+   "Chris",
+   "Amy"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's start. We got an angry email from a customer this morning.",
+    "th": "เริ่มกันเลย เช้านี้เราได้อีเมลไม่พอใจจากลูกค้าคนหนึ่ง"
+   },
+   {
+    "speaker": 1,
+    "en": "What is the problem?",
+    "th": "ปัญหาคืออะไร"
+   },
+   {
+    "speaker": 0,
+    "en": "She bought a coffee machine, and it doesn't work.",
+    "th": "เธอซื้อเครื่องชงกาแฟไป แล้วมันใช้ไม่ได้"
+   },
+   {
+    "speaker": 2,
+    "en": "Did she call our help line first?",
+    "th": "เธอโทรหาสายช่วยเหลือของเราก่อนไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, but nobody answered. She waited for thirty minutes.",
+    "th": "โทรแล้ว แต่ไม่มีใครรับ เธอรอสามสิบนาที"
+   },
+   {
+    "speaker": 1,
+    "en": "That's bad. We can send her a new machine.",
+    "th": "แย่เลย เราส่งเครื่องใหม่ให้เธอได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, let's do that. Chris, can you take care of it?",
+    "th": "ใช่ ทำแบบนั้นเลย คริส ช่วยดูแลเรื่องนี้ได้ไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Sure. I'll send it today.",
+    "th": "ได้ครับ ผมจะส่งวันนี้"
+   },
+   {
+    "speaker": 2,
+    "en": "And I'll check why nobody answered the phone.",
+    "th": "แล้วฉันจะตรวจดูว่าทำไมไม่มีใครรับโทรศัพท์"
+   },
+   {
+    "speaker": 0,
+    "en": "Thank you. Any questions? OK, let's meet again on Thursday.",
+    "th": "ขอบคุณ มีคำถามไหม โอเค เจอกันอีกทีวันพฤหัส"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ลูกค้าไม่พอใจเรื่องอะไร",
+    "options": [
+     "ได้สินค้าผิดสี",
+     "สินค้าส่งช้า",
+     "ราคาแพงเกินไป",
+     "เครื่องชงกาแฟใช้ไม่ได้"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ที่ประชุมตัดสินใจทำอะไรให้ลูกค้า",
+    "options": [
+     "คืนเงินเต็มจำนวน",
+     "ส่งเครื่องใหม่ให้",
+     "ส่งช่างไปซ่อม",
+     "ให้คูปองส่วนลด"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "เอมี่จะทำอะไร",
+    "options": [
+     "ส่งเครื่องใหม่",
+     "โทรขอโทษลูกค้า",
+     "เขียนอีเมลตอบลูกค้า",
+     "ตรวจดูว่าทำไมไม่มีคนรับโทรศัพท์"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a2-m07",
+  "level": "A2",
+  "cat": "work",
+  "title": "จองทริปไปทำงาน",
+  "speakers": [
+   "Peter",
+   "Kate",
+   "Josh",
+   "Linda"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "OK, let's start. Kate and Josh are going to Singapore next month.",
+    "th": "โอเค เริ่มกันเลย เคทกับจอชจะไปสิงคโปร์เดือนหน้า"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes, we have a meeting there on the fifteenth.",
+    "th": "ใช่ เรามีประชุมที่นั่นวันที่สิบห้า"
+   },
+   {
+    "speaker": 2,
+    "en": "Should we fly on the fourteenth?",
+    "th": "เราควรบินวันที่สิบสี่ไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, go one day early. Then you can rest.",
+    "th": "ใช่ ไปก่อนหนึ่งวัน จะได้พักผ่อน"
+   },
+   {
+    "speaker": 3,
+    "en": "I can book the flights and the hotel.",
+    "th": "ฉันจองตั๋วเครื่องบินกับโรงแรมให้ได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks, Linda. Please find a hotel near the client's office.",
+    "th": "ขอบคุณ ลินดา ช่วยหาโรงแรมใกล้ออฟฟิศลูกค้านะ"
+   },
+   {
+    "speaker": 3,
+    "en": "Sure. Do you want a morning flight?",
+    "th": "ได้ค่ะ อยากได้เที่ยวบินตอนเช้าไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes, please. Not too early, maybe around nine.",
+    "th": "ใช่ ขอไม่เช้าเกินไป ประมาณเก้าโมง"
+   },
+   {
+    "speaker": 2,
+    "en": "And can we come back on the seventeenth?",
+    "th": "แล้วเรากลับวันที่สิบเจ็ดได้ไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "That's fine. Any questions? Let's meet again on Monday.",
+    "th": "ได้ มีคำถามไหม เจอกันอีกทีวันจันทร์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "เคทกับจอชจะบินไปสิงคโปร์วันที่เท่าไร",
+    "options": [
+     "วันที่สิบห้า",
+     "วันที่สิบเจ็ด",
+     "วันที่สิบสี่",
+     "วันที่สิบสาม"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ทำไมจึงไปก่อนวันประชุมหนึ่งวัน",
+    "options": [
+     "ตั๋ววันนั้นถูกกว่า",
+     "ต้องเตรียมเอกสาร",
+     "ลูกค้าขอให้ไปก่อน",
+     "จะได้พักผ่อน"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะจองตั๋วเครื่องบินและโรงแรม",
+    "options": [
+     "ปีเตอร์",
+     "เคท",
+     "ลินดา",
+     "จอช"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a2-m08",
+  "level": "A2",
+  "cat": "work",
+  "title": "เตรียมงานนำเสนอ",
+  "speakers": [
+   "Rachel",
+   "Dan",
+   "Sophie"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's start. Our presentation for the bank is on Friday.",
+    "th": "เริ่มกันเลย งานนำเสนอให้ธนาคารคือวันศุกร์"
+   },
+   {
+    "speaker": 1,
+    "en": "How long is it?",
+    "th": "ยาวเท่าไร"
+   },
+   {
+    "speaker": 0,
+    "en": "Twenty minutes, and then ten minutes for questions.",
+    "th": "ยี่สิบนาที แล้วก็สิบนาทีสำหรับตอบคำถาม"
+   },
+   {
+    "speaker": 2,
+    "en": "I can make the slides. I have the numbers already.",
+    "th": "ฉันทำสไลด์ได้ ฉันมีตัวเลขอยู่แล้ว"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Please finish them by Wednesday.",
+    "th": "เยี่ยม ช่วยทำให้เสร็จภายในวันพุธนะ"
+   },
+   {
+    "speaker": 1,
+    "en": "Who will speak at the meeting?",
+    "th": "ใครจะเป็นคนพูดในที่ประชุม"
+   },
+   {
+    "speaker": 0,
+    "en": "Dan, I think you should speak. Your English is very clear.",
+    "th": "แดน ฉันคิดว่าคุณควรเป็นคนพูด ภาษาอังกฤษคุณชัดมาก"
+   },
+   {
+    "speaker": 1,
+    "en": "OK, but can we practice on Thursday?",
+    "th": "โอเค แต่เราซ้อมกันวันพฤหัสได้ไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, good idea. Let's meet again on Thursday at two.",
+    "th": "ได้ ความคิดดี เจอกันอีกทีวันพฤหัสบ่ายสองโมง"
+   },
+   {
+    "speaker": 2,
+    "en": "Any questions about the slides? Just send me a message.",
+    "th": "มีคำถามเรื่องสไลด์ก็ส่งข้อความมาหาฉันได้เลย"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ใครจะเป็นคนพูดนำเสนอ",
+    "options": [
+     "โซฟี",
+     "เรเชล",
+     "ทั้งสามคน",
+     "แดน"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทำไมเลือกคนนี้เป็นคนพูด",
+    "options": [
+     "ภาษาอังกฤษชัดมาก",
+     "เป็นคนทำสไลด์",
+     "รู้จักลูกค้าดี",
+     "เป็นหัวหน้าทีม"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ทีมจะซ้อมกันเมื่อไร",
+    "options": [
+     "วันพุธบ่ายสองโมง",
+     "วันศุกร์เช้า",
+     "วันพฤหัสบ่ายสองโมง",
+     "วันพฤหัสเช้า"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a2-m09",
+  "level": "A2",
+  "cat": "work",
+  "title": "ผังออฟฟิศใหม่",
+  "speakers": [
+   "Alice",
+   "George",
+   "Hannah",
+   "Ryan"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Good afternoon. Let's start. We need a new office layout.",
+    "th": "สวัสดีตอนบ่าย เริ่มกันเลย เราต้องจัดผังออฟฟิศใหม่"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes, we have four new people next month.",
+    "th": "ใช่ เดือนหน้าเรามีพนักงานใหม่สี่คน"
+   },
+   {
+    "speaker": 2,
+    "en": "Where can they sit? The office is already full.",
+    "th": "พวกเขาจะนั่งตรงไหน ออฟฟิศเต็มแล้ว"
+   },
+   {
+    "speaker": 3,
+    "en": "We can move the big printer to the kitchen area.",
+    "th": "เราย้ายเครื่องพิมพ์ใหญ่ไปไว้ที่โซนครัวได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Good idea. Then we have space for four desks.",
+    "th": "ความคิดดี งั้นเราจะมีที่สำหรับโต๊ะสี่ตัว"
+   },
+   {
+    "speaker": 1,
+    "en": "We also need a quiet room for phone calls.",
+    "th": "เราต้องการห้องเงียบสำหรับคุยโทรศัพท์ด้วย"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes. We can use the small storage room for that.",
+    "th": "ใช่ เราใช้ห้องเก็บของเล็กสำหรับเรื่องนั้นได้"
+   },
+   {
+    "speaker": 2,
+    "en": "I can order the new desks and chairs.",
+    "th": "ฉันสั่งโต๊ะกับเก้าอี้ใหม่ได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks, Hannah. Ryan, can you take care of moving the printer?",
+    "th": "ขอบคุณ ฮันนาห์ ไรอัน ช่วยดูแลเรื่องย้ายเครื่องพิมพ์ได้ไหม"
+   },
+   {
+    "speaker": 3,
+    "en": "Sure, I'll do it this weekend.",
+    "th": "ได้ครับ ผมจะทำสุดสัปดาห์นี้"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Any questions? Let's meet again next Tuesday.",
+    "th": "เยี่ยม มีคำถามไหม เจอกันอีกทีวันอังคารหน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทำไมต้องจัดผังออฟฟิศใหม่",
+    "options": [
+     "ออฟฟิศจะย้ายที่",
+     "เครื่องพิมพ์เสีย",
+     "มีพนักงานใหม่สี่คน",
+     "ต้องการห้องประชุมเพิ่ม"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ห้องคุยโทรศัพท์จะใช้ห้องไหน",
+    "options": [
+     "โซนครัว",
+     "ห้องประชุมใหญ่",
+     "ห้องเก็บของเล็ก",
+     "ห้องของหัวหน้า"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ไรอันจะย้ายเครื่องพิมพ์เมื่อไร",
+    "options": [
+     "สุดสัปดาห์นี้",
+     "วันอังคารหน้า",
+     "เดือนหน้า",
+     "พรุ่งนี้"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a2-m10",
+  "level": "A2",
+  "cat": "work",
+  "title": "จัดคนทำงานแทนช่วงวันหยุด",
+  "speakers": [
+   "Susan",
+   "Matt",
+   "Grace"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's start. We need to talk about holiday cover in December.",
+    "th": "เริ่มกันเลย เราต้องคุยเรื่องคนทำงานแทนช่วงวันหยุดเดือนธันวาคม"
+   },
+   {
+    "speaker": 1,
+    "en": "I'm on holiday from the twentieth to the twenty-eighth.",
+    "th": "ผมลาพักตั้งแต่วันที่ยี่สิบถึงยี่สิบแปด"
+   },
+   {
+    "speaker": 2,
+    "en": "And I'm away from the twenty-seventh to the third.",
+    "th": "ส่วนฉันไม่อยู่ตั้งแต่วันที่ยี่สิบเจ็ดถึงวันที่สาม"
+   },
+   {
+    "speaker": 0,
+    "en": "So you are both away on the twenty-seventh and twenty-eighth.",
+    "th": "งั้นพวกคุณไม่อยู่ทั้งคู่ในวันที่ยี่สิบเจ็ดกับยี่สิบแปด"
+   },
+   {
+    "speaker": 2,
+    "en": "Oh, sorry. I can start my holiday on the twenty-ninth.",
+    "th": "อ้าว ขอโทษนะ ฉันเริ่มลาวันที่ยี่สิบเก้าก็ได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Thank you, Grace. That helps a lot.",
+    "th": "ขอบคุณ เกรซ ช่วยได้มากเลย"
+   },
+   {
+    "speaker": 1,
+    "en": "Grace, can you check my emails while I'm away?",
+    "th": "เกรซ ช่วยเช็กอีเมลผมระหว่างที่ผมไม่อยู่ได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure. Please write me a short list of your open tasks.",
+    "th": "ได้สิ ช่วยเขียนรายการงานที่ค้างอยู่สั้นๆ ให้ฉันด้วย"
+   },
+   {
+    "speaker": 1,
+    "en": "OK, I'll give it to you next Friday.",
+    "th": "โอเค ผมจะให้คุณวันศุกร์หน้า"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Any questions? Let's meet again on the fifteenth.",
+    "th": "ดี มีคำถามไหม เจอกันอีกทีวันที่สิบห้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "เกรซเปลี่ยนวันเริ่มลาเป็นวันที่เท่าไร",
+    "options": [
+     "วันที่ยี่สิบเจ็ด",
+     "วันที่ยี่สิบเก้า",
+     "วันที่ยี่สิบ",
+     "วันที่สาม"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะเช็กอีเมลของแมตต์ระหว่างที่เขาลา",
+    "options": [
+     "ซูซาน",
+     "เกรซ",
+     "แมตต์เอง",
+     "ไม่มีใคร"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "แมตต์จะให้รายการงานที่ค้างกับเกรซเมื่อไร",
+    "options": [
+     "วันที่สิบห้า",
+     "วันศุกร์หน้า",
+     "วันที่ยี่สิบ",
+     "พรุ่งนี้"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-m11",
+  "level": "A2",
+  "cat": "work",
+  "title": "ปัญหาเว็บไซต์",
+  "speakers": [
+   "Oliver",
+   "Jenny",
+   "Adam",
+   "Zoe"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's start. Our website was very slow this morning.",
+    "th": "เริ่มกันเลย เช้านี้เว็บไซต์ของเราช้ามาก"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes, many customers called us about it.",
+    "th": "ใช่ ลูกค้าหลายคนโทรมาเรื่องนี้"
+   },
+   {
+    "speaker": 2,
+    "en": "I checked it. There were too many visitors because of our sale.",
+    "th": "ผมตรวจแล้ว มีคนเข้ามากเกินไปเพราะโปรลดราคาของเรา"
+   },
+   {
+    "speaker": 0,
+    "en": "Can we fix it before the weekend?",
+    "th": "เราแก้ให้ได้ก่อนสุดสัปดาห์ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes. We need a bigger server. It costs two hundred dollars a month.",
+    "th": "ได้ เราต้องใช้เซิร์ฟเวอร์ที่ใหญ่ขึ้น ราคาเดือนละสองร้อยดอลลาร์"
+   },
+   {
+    "speaker": 0,
+    "en": "OK, that's fine. Adam, can you take care of it?",
+    "th": "โอเค ได้ อดัม ช่วยดูแลเรื่องนี้ได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure. It will be ready by Friday.",
+    "th": "ได้ครับ จะพร้อมภายในวันศุกร์"
+   },
+   {
+    "speaker": 3,
+    "en": "Should we tell our customers?",
+    "th": "เราควรแจ้งลูกค้าไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, Zoe. Please write a short message on the home page.",
+    "th": "ใช่ โซอี้ ช่วยเขียนข้อความสั้นๆ ไว้ที่หน้าแรกด้วยนะ"
+   },
+   {
+    "speaker": 1,
+    "en": "I can answer the customer emails today.",
+    "th": "ฉันตอบอีเมลลูกค้าวันนี้ได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Great, thanks. Let's meet again on Friday afternoon.",
+    "th": "เยี่ยม ขอบคุณ เจอกันอีกทีบ่ายวันศุกร์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทำไมเว็บไซต์ช้า",
+    "options": [
+     "เซิร์ฟเวอร์เสีย",
+     "อินเทอร์เน็ตออฟฟิศล่ม",
+     "มีคนเข้ามากเพราะโปรลดราคา",
+     "มีคนแฮ็กเว็บไซต์"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "เซิร์ฟเวอร์ใหม่ราคาเท่าไร",
+    "options": [
+     "เดือนละหนึ่งร้อยดอลลาร์",
+     "เดือนละสองร้อยดอลลาร์",
+     "ปีละสองร้อยดอลลาร์",
+     "สองพันดอลลาร์"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะเขียนข้อความแจ้งลูกค้าที่หน้าแรก",
+    "options": [
+     "เจนนี่",
+     "โซอี้",
+     "อดัม",
+     "โอลิเวอร์"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-m12",
+  "level": "A2",
+  "cat": "work",
+  "title": "ทบทวนยอดขายประจำเดือน",
+  "speakers": [
+   "Helen",
+   "Steve",
+   "Nora"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Good morning. Let's start with the sales numbers for May.",
+    "th": "สวัสดีตอนเช้า มาเริ่มจากยอดขายเดือนพฤษภาคมกัน"
+   },
+   {
+    "speaker": 1,
+    "en": "We sold more than in April. Sales went up ten percent.",
+    "th": "เราขายได้มากกว่าเดือนเมษายน ยอดขายขึ้นสิบเปอร์เซ็นต์"
+   },
+   {
+    "speaker": 0,
+    "en": "That's great news. Which product sold best?",
+    "th": "ข่าวดีมาก สินค้าตัวไหนขายดีที่สุด"
+   },
+   {
+    "speaker": 2,
+    "en": "The small blue backpack. It's very popular with students.",
+    "th": "กระเป๋าเป้สีฟ้าใบเล็ก เป็นที่นิยมมากในหมู่นักเรียน"
+   },
+   {
+    "speaker": 1,
+    "en": "But the black jacket didn't sell well.",
+    "th": "แต่แจ็กเก็ตสีดำขายไม่ค่อยดี"
+   },
+   {
+    "speaker": 0,
+    "en": "Why not? Is it too expensive?",
+    "th": "ทำไมล่ะ แพงเกินไปหรือเปล่า"
+   },
+   {
+    "speaker": 1,
+    "en": "I think so. It's summer, too. People don't need jackets now.",
+    "th": "ผมว่าใช่ แล้วตอนนี้ก็หน้าร้อนด้วย คนยังไม่ต้องการแจ็กเก็ต"
+   },
+   {
+    "speaker": 0,
+    "en": "OK. Nora, can you order more blue backpacks?",
+    "th": "โอเค นอรา ช่วยสั่งกระเป๋าเป้สีฟ้าเพิ่มได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes. I'll order five hundred more this week.",
+    "th": "ได้ค่ะ ฉันจะสั่งเพิ่มอีกห้าร้อยใบสัปดาห์นี้"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks. Any questions? Let's meet again at the end of June.",
+    "th": "ขอบคุณ มีคำถามไหม เจอกันอีกทีปลายเดือนมิถุนายน"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ยอดขายเดือนพฤษภาคมเป็นอย่างไร",
+    "options": [
+     "เพิ่มขึ้นสิบเปอร์เซ็นต์",
+     "ลดลงสิบเปอร์เซ็นต์",
+     "เท่ากับเดือนเมษายน",
+     "เพิ่มขึ้นห้าเปอร์เซ็นต์"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "สตีฟคิดว่าทำไมแจ็กเก็ตสีดำขายไม่ดี",
+    "options": [
+     "สีไม่สวย",
+     "ไซซ์เล็กเกินไป",
+     "แพงและเป็นหน้าร้อน",
+     "ของมาส่งช้า"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "นอราจะสั่งกระเป๋าเป้เพิ่มกี่ใบ",
+    "options": [
+     "ห้าสิบใบ",
+     "หนึ่งพันใบ",
+     "สองร้อยใบ",
+     "ห้าร้อยใบ"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a2-m13",
+  "level": "A2",
+  "cat": "work",
+  "title": "วางแผนกิจกรรมทีม",
+  "speakers": [
+   "Lucy",
+   "Tony",
+   "Kim",
+   "Ethan"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Hi, everyone. Let's start. We want to plan a team event.",
+    "th": "สวัสดีทุกคน เริ่มกันเลย เราอยากวางแผนกิจกรรมทีม"
+   },
+   {
+    "speaker": 1,
+    "en": "How about a dinner on a Friday night?",
+    "th": "จัดมื้อเย็นคืนวันศุกร์ดีไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Some people have children. A lunch is better for them.",
+    "th": "บางคนมีลูก มื้อกลางวันจะสะดวกกว่าสำหรับพวกเขา"
+   },
+   {
+    "speaker": 3,
+    "en": "We could go bowling after lunch. It's fun for everyone.",
+    "th": "เราไปโบว์ลิ่งหลังมื้อกลางวันได้ สนุกสำหรับทุกคน"
+   },
+   {
+    "speaker": 0,
+    "en": "I like that. Let's do lunch and bowling on the twentieth.",
+    "th": "ฉันชอบนะ จัดมื้อกลางวันกับโบว์ลิ่งวันที่ยี่สิบกัน"
+   },
+   {
+    "speaker": 1,
+    "en": "What's our budget for the event?",
+    "th": "งบประมาณสำหรับกิจกรรมนี้เท่าไร"
+   },
+   {
+    "speaker": 0,
+    "en": "About thirty dollars for each person.",
+    "th": "ประมาณคนละสามสิบดอลลาร์"
+   },
+   {
+    "speaker": 3,
+    "en": "I can find a bowling place near the office.",
+    "th": "ผมหาที่โบว์ลิ่งใกล้ออฟฟิศได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks, Ethan. Kim, can you take care of the invitations?",
+    "th": "ขอบคุณ อีธาน คิม ช่วยดูแลเรื่องคำเชิญได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure. I'll email everyone tomorrow.",
+    "th": "ได้เลย ฉันจะส่งอีเมลหาทุกคนพรุ่งนี้"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Let's meet again next Wednesday.",
+    "th": "เยี่ยม เจอกันอีกทีวันพุธหน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทำไมจึงไม่จัดเป็นมื้อเย็น",
+    "options": [
+     "บางคนมีลูก",
+     "ร้านอาหารแพงเกินไป",
+     "คืนวันศุกร์คนไม่ว่าง",
+     "ร้านปิดตอนเย็น"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "งบประมาณต่อคนประมาณเท่าไร",
+    "options": [
+     "ยี่สิบดอลลาร์",
+     "สิบสามดอลลาร์",
+     "ห้าสิบดอลลาร์",
+     "สามสิบดอลลาร์"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะส่งคำเชิญให้ทุกคน",
+    "options": [
+     "อีธาน",
+     "โทนี่",
+     "ลูซี่",
+     "คิม"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a2-m14",
+  "level": "A2",
+  "cat": "work",
+  "title": "โปรแกรมใหม่สำหรับทีม",
+  "speakers": [
+   "Brian",
+   "Fiona",
+   "Max"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's start. From next month, we will use a new chat tool.",
+    "th": "เริ่มกันเลย ตั้งแต่เดือนหน้าเราจะใช้โปรแกรมแชตตัวใหม่"
+   },
+   {
+    "speaker": 1,
+    "en": "Why do we need a new one?",
+    "th": "ทำไมเราต้องใช้ตัวใหม่"
+   },
+   {
+    "speaker": 0,
+    "en": "The old one is slow, and we can't share big files.",
+    "th": "ตัวเก่าช้า แล้วเราก็แชร์ไฟล์ใหญ่ไม่ได้"
+   },
+   {
+    "speaker": 2,
+    "en": "Is the new tool easy to use?",
+    "th": "ตัวใหม่ใช้ง่ายไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, but we will have a short training first.",
+    "th": "ง่าย แต่เราจะมีการอบรมสั้นๆ ก่อน"
+   },
+   {
+    "speaker": 1,
+    "en": "When is the training?",
+    "th": "อบรมเมื่อไร"
+   },
+   {
+    "speaker": 0,
+    "en": "Next Monday at three. It's only one hour.",
+    "th": "วันจันทร์หน้าบ่ายสามโมง แค่หนึ่งชั่วโมง"
+   },
+   {
+    "speaker": 2,
+    "en": "I used this tool at my old job. I can help people.",
+    "th": "ผมเคยใช้โปรแกรมนี้ที่งานเก่า ผมช่วยคนอื่นได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks, Max. Can you take care of the questions after the training?",
+    "th": "ขอบคุณ แม็กซ์ ช่วยดูแลตอบคำถามหลังการอบรมได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure, no problem. I'm happy to help.",
+    "th": "ได้ครับ ไม่มีปัญหา ยินดีช่วย"
+   },
+   {
+    "speaker": 0,
+    "en": "Any questions? OK, let's meet again after the training.",
+    "th": "มีคำถามไหม โอเค เจอกันอีกทีหลังการอบรม"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทำไมต้องเปลี่ยนโปรแกรมแชต",
+    "options": [
+     "ตัวเก่าช้าและแชร์ไฟล์ใหญ่ไม่ได้",
+     "ตัวเก่าแพงเกินไป",
+     "ตัวเก่าไม่ปลอดภัย",
+     "ลูกค้าขอให้เปลี่ยน"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "การอบรมจะจัดเมื่อไร",
+    "options": [
+     "วันจันทร์หน้าสิบโมงเช้า",
+     "เดือนหน้า",
+     "พรุ่งนี้บ่ายสามโมง",
+     "วันจันทร์หน้าบ่ายสามโมง"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทำไมแม็กซ์จึงช่วยคนอื่นได้",
+    "options": [
+     "เป็นคนสอนอบรม",
+     "อยู่ทีมไอที",
+     "เคยใช้โปรแกรมนี้ที่งานเก่า",
+     "อ่านคู่มือมาแล้ว"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a2-m15",
+  "level": "A2",
+  "cat": "work",
+  "title": "เริ่มโปรเจกต์ใหม่",
+  "speakers": [
+   "Diana",
+   "Frank",
+   "Ella",
+   "Ivan"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Welcome, everyone. Let's start our new project for City Bakery.",
+    "th": "ยินดีต้อนรับทุกคน มาเริ่มโปรเจกต์ใหม่ของซิตี้เบเกอรี่กัน"
+   },
+   {
+    "speaker": 1,
+    "en": "What do they want from us?",
+    "th": "เขาต้องการอะไรจากเรา"
+   },
+   {
+    "speaker": 0,
+    "en": "They want a new app for online orders.",
+    "th": "เขาต้องการแอปใหม่สำหรับสั่งของออนไลน์"
+   },
+   {
+    "speaker": 2,
+    "en": "When do they need it?",
+    "th": "เขาต้องการเมื่อไร"
+   },
+   {
+    "speaker": 0,
+    "en": "In three months, before the end of September.",
+    "th": "ในสามเดือน ก่อนสิ้นเดือนกันยายน"
+   },
+   {
+    "speaker": 3,
+    "en": "That's not much time. We need a clear plan.",
+    "th": "เวลาไม่มากเลย เราต้องมีแผนที่ชัดเจน"
+   },
+   {
+    "speaker": 0,
+    "en": "I agree. Ella, can you take care of the design?",
+    "th": "เห็นด้วย เอลล่า ช่วยดูแลเรื่องการออกแบบได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes. I'll show you the first ideas next week.",
+    "th": "ได้ค่ะ ฉันจะให้ดูไอเดียแรกสัปดาห์หน้า"
+   },
+   {
+    "speaker": 1,
+    "en": "Ivan and I can start the back end.",
+    "th": "ผมกับไอแวนเริ่มทำระบบหลังบ้านได้"
+   },
+   {
+    "speaker": 3,
+    "en": "Yes. We'll write a plan by Friday.",
+    "th": "ใช่ เราจะเขียนแผนให้เสร็จภายในวันศุกร์"
+   },
+   {
+    "speaker": 0,
+    "en": "Perfect. Any questions? Let's meet again next Monday.",
+    "th": "เยี่ยม มีคำถามไหม เจอกันอีกทีวันจันทร์หน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ลูกค้าต้องการอะไร",
+    "options": [
+     "เว็บไซต์ใหม่",
+     "โลโก้ใหม่",
+     "แอปสำหรับสั่งของออนไลน์",
+     "ระบบบัญชี"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "โปรเจกต์ต้องเสร็จเมื่อไร",
+    "options": [
+     "ภายในหนึ่งเดือน",
+     "ก่อนสิ้นปี",
+     "สัปดาห์หน้า",
+     "ก่อนสิ้นเดือนกันยายน"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะดูแลเรื่องการออกแบบ",
+    "options": [
+     "ไอแวน",
+     "เอลล่า",
+     "แฟรงก์",
+     "ไดอาน่า"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-m16",
+  "level": "A2",
+  "cat": "work",
+  "title": "งบประมาณการตลาด",
+  "speakers": [
+   "Victor",
+   "Carol",
+   "Ruby"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "OK, let's start. We have five thousand dollars for marketing this quarter.",
+    "th": "โอเค เริ่มกันเลย ไตรมาสนี้เรามีงบการตลาดห้าพันดอลลาร์"
+   },
+   {
+    "speaker": 1,
+    "en": "I think we should spend most of it online.",
+    "th": "ฉันคิดว่าเราควรใช้ส่วนใหญ่กับช่องทางออนไลน์"
+   },
+   {
+    "speaker": 2,
+    "en": "Me too. Our customers are young. They don't read newspapers.",
+    "th": "ฉันก็คิดแบบนั้น ลูกค้าเราอายุน้อย ไม่อ่านหนังสือพิมพ์"
+   },
+   {
+    "speaker": 0,
+    "en": "OK. So no newspaper ads this time.",
+    "th": "โอเค งั้นรอบนี้ไม่ลงโฆษณาหนังสือพิมพ์"
+   },
+   {
+    "speaker": 1,
+    "en": "We can make short videos for social media.",
+    "th": "เราทำวิดีโอสั้นสำหรับโซเชียลมีเดียได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Carol, can you take care of the videos?",
+    "th": "ดี แคโรล ช่วยดูแลเรื่องวิดีโอได้ไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Sure. I'll make the first one by the end of the month.",
+    "th": "ได้ค่ะ ฉันจะทำตัวแรกให้เสร็จภายในสิ้นเดือน"
+   },
+   {
+    "speaker": 2,
+    "en": "I can check the results every week.",
+    "th": "ฉันตรวจดูผลลัพธ์ได้ทุกสัปดาห์"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Any questions? Let's meet again in two weeks.",
+    "th": "เยี่ยม มีคำถามไหม เจอกันอีกทีในสองสัปดาห์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทำไมรอบนี้จึงไม่ลงโฆษณาหนังสือพิมพ์",
+    "options": [
+     "ราคาแพงเกินไป",
+     "หนังสือพิมพ์ปิดตัว",
+     "ลูกค้าอายุน้อยไม่อ่านหนังสือพิมพ์",
+     "ไม่มีเวลาเตรียม"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "งบการตลาดไตรมาสนี้เท่าไร",
+    "options": [
+     "ห้าร้อยดอลลาร์",
+     "ห้าพันดอลลาร์",
+     "หนึ่งหมื่นดอลลาร์",
+     "สามพันดอลลาร์"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "รูบี้จะทำอะไร",
+    "options": [
+     "ตรวจดูผลลัพธ์ทุกสัปดาห์",
+     "ทำวิดีโอ",
+     "ลงโฆษณาหนังสือพิมพ์",
+     "เขียนแผนการตลาด"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a2-m17",
+  "level": "A2",
+  "cat": "work",
+  "title": "ต้อนรับพนักงานใหม่",
+  "speakers": [
+   "Wendy",
+   "Harry",
+   "Megan",
+   "Luke"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Good morning. Let's start. A new designer, Jane, joins us on Monday.",
+    "th": "สวัสดีตอนเช้า เริ่มกันเลย นักออกแบบคนใหม่ชื่อเจนจะเริ่มงานวันจันทร์"
+   },
+   {
+    "speaker": 1,
+    "en": "Does she have a computer yet?",
+    "th": "เธอมีคอมพิวเตอร์แล้วหรือยัง"
+   },
+   {
+    "speaker": 0,
+    "en": "Not yet. Harry, can you take care of that?",
+    "th": "ยังเลย แฮร์รี่ ช่วยดูแลเรื่องนั้นได้ไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Sure. I'll set it up on Friday.",
+    "th": "ได้ครับ ผมจะติดตั้งให้วันศุกร์"
+   },
+   {
+    "speaker": 2,
+    "en": "Where will she sit?",
+    "th": "เธอจะนั่งตรงไหน"
+   },
+   {
+    "speaker": 0,
+    "en": "Next to Luke, near the window.",
+    "th": "ข้างลุค ใกล้หน้าต่าง"
+   },
+   {
+    "speaker": 3,
+    "en": "Great. I can show her around the office on her first day.",
+    "th": "ดีเลย ผมพาเธอเดินดูออฟฟิศในวันแรกได้"
+   },
+   {
+    "speaker": 2,
+    "en": "And I'll take her to lunch with the team.",
+    "th": "แล้วฉันจะพาเธอไปกินข้าวกลางวันกับทีม"
+   },
+   {
+    "speaker": 0,
+    "en": "Wonderful. Any questions? No? Let's meet again on Tuesday.",
+    "th": "ยอดเยี่ยม มีคำถามไหม ไม่มีนะ เจอกันอีกทีวันอังคาร"
+   }
+  ],
+  "questions": [
+   {
+    "q": "พนักงานใหม่จะเริ่มงานวันไหน",
+    "options": [
+     "วันอังคาร",
+     "วันศุกร์",
+     "วันพุธ",
+     "วันจันทร์"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะติดตั้งคอมพิวเตอร์ให้พนักงานใหม่",
+    "options": [
+     "ลุค",
+     "แฮร์รี่",
+     "เมแกน",
+     "เวนดี้"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "เมแกนจะทำอะไรให้พนักงานใหม่",
+    "options": [
+     "พาเดินดูออฟฟิศ",
+     "สอนใช้โปรแกรม",
+     "จัดโต๊ะทำงาน",
+     "พาไปกินข้าวกลางวันกับทีม"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a2-m18",
+  "level": "A2",
+  "cat": "work",
+  "title": "ปัญหาเครื่องจักรในโรงงาน",
+  "speakers": [
+   "Robert",
+   "Angela",
+   "Kevin"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's start. Machine number two stopped again yesterday.",
+    "th": "เริ่มกันเลย เครื่องจักรหมายเลขสองหยุดทำงานอีกแล้วเมื่อวาน"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes. It stopped three times this week.",
+    "th": "ใช่ สัปดาห์นี้หยุดไปสามครั้งแล้ว"
+   },
+   {
+    "speaker": 2,
+    "en": "The machine is very old. It's more than fifteen years old.",
+    "th": "เครื่องเก่ามาก อายุมากกว่าสิบห้าปีแล้ว"
+   },
+   {
+    "speaker": 0,
+    "en": "Should we repair it or buy a new one?",
+    "th": "เราควรซ่อมหรือซื้อเครื่องใหม่"
+   },
+   {
+    "speaker": 2,
+    "en": "A new one is expensive, but repairs cost a lot, too.",
+    "th": "เครื่องใหม่แพง แต่ค่าซ่อมก็แพงเหมือนกัน"
+   },
+   {
+    "speaker": 1,
+    "en": "I think we should buy a new one.",
+    "th": "ฉันคิดว่าเราควรซื้อเครื่องใหม่"
+   },
+   {
+    "speaker": 0,
+    "en": "OK, I agree. Kevin, can you get three prices by next Friday?",
+    "th": "โอเค ผมเห็นด้วย เควิน ช่วยหาราคามาสามเจ้าภายในวันศุกร์หน้าได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes, I'll call the suppliers tomorrow.",
+    "th": "ได้ครับ ผมจะโทรหาซัพพลายเออร์พรุ่งนี้"
+   },
+   {
+    "speaker": 1,
+    "en": "Until then, I'll check the old machine every morning.",
+    "th": "ระหว่างนี้ ฉันจะตรวจเครื่องเก่าทุกเช้า"
+   },
+   {
+    "speaker": 0,
+    "en": "Thank you. Let's meet again next Friday.",
+    "th": "ขอบคุณ เจอกันอีกทีวันศุกร์หน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "เครื่องจักรหยุดทำงานกี่ครั้งในสัปดาห์นี้",
+    "options": [
+     "สองครั้ง",
+     "ห้าครั้ง",
+     "สามครั้ง",
+     "สิบห้าครั้ง"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ที่ประชุมตัดสินใจอย่างไร",
+    "options": [
+     "ซ่อมเครื่องเก่า",
+     "เช่าเครื่องจักร",
+     "ซื้อเครื่องใหม่",
+     "ยังไม่ตัดสินใจ"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครจะตรวจเครื่องเก่าทุกเช้า",
+    "options": [
+     "แองเจล่า",
+     "เควิน",
+     "โรเบิร์ต",
+     "ช่างจากภายนอก"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a2-m19",
+  "level": "A2",
+  "cat": "work",
+  "title": "เตรียมงานแสดงสินค้า",
+  "speakers": [
+   "Monica",
+   "Jason",
+   "Tina",
+   "Alex"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "OK, let's start. The trade show is in two weeks.",
+    "th": "โอเค เริ่มกันเลย งานแสดงสินค้าจะมีในอีกสองสัปดาห์"
+   },
+   {
+    "speaker": 1,
+    "en": "Is our booth ready?",
+    "th": "บูธของเราพร้อมหรือยัง"
+   },
+   {
+    "speaker": 2,
+    "en": "Almost. We still need a big banner with our logo.",
+    "th": "เกือบแล้ว เรายังต้องการป้ายใหญ่ที่มีโลโก้ของเรา"
+   },
+   {
+    "speaker": 0,
+    "en": "Tina, can you take care of the banner?",
+    "th": "ทีน่า ช่วยดูแลเรื่องป้ายได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure. I'll order it today. It takes five days.",
+    "th": "ได้ค่ะ ฉันจะสั่งวันนี้ ใช้เวลาห้าวัน"
+   },
+   {
+    "speaker": 3,
+    "en": "How many people will work at the booth?",
+    "th": "จะมีกี่คนทำงานที่บูธ"
+   },
+   {
+    "speaker": 0,
+    "en": "Three each day. Jason, Alex, and me.",
+    "th": "วันละสามคน เจสัน อเล็กซ์ และฉัน"
+   },
+   {
+    "speaker": 1,
+    "en": "Should we bring free gifts for visitors?",
+    "th": "เราควรเอาของแจกฟรีไปให้ผู้เข้าชมไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, let's bring pens and bags. Alex, please order them.",
+    "th": "ได้ เอาปากกากับกระเป๋าไป อเล็กซ์ ช่วยสั่งด้วยนะ"
+   },
+   {
+    "speaker": 3,
+    "en": "OK, I'll order three hundred of each.",
+    "th": "โอเค ผมจะสั่งอย่างละสามร้อยชิ้น"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Any questions? Let's meet again next Thursday.",
+    "th": "เยี่ยม มีคำถามไหม เจอกันอีกทีวันพฤหัสหน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "บูธยังขาดอะไร",
+    "options": [
+     "ป้ายใหญ่ที่มีโลโก้",
+     "โต๊ะและเก้าอี้",
+     "ของแจกฟรี",
+     "คนทำงานที่บูธ"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะไม่ได้ทำงานที่บูธ",
+    "options": [
+     "เจสัน",
+     "อเล็กซ์",
+     "โมนิกา",
+     "ทีน่า"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "อเล็กซ์จะสั่งของแจกอย่างละกี่ชิ้น",
+    "options": [
+     "สามสิบชิ้น",
+     "สามร้อยชิ้น",
+     "ห้าร้อยชิ้น",
+     "หนึ่งพันชิ้น"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a2-m20",
+  "level": "A2",
+  "cat": "work",
+  "title": "ปรับเวลาทำงาน",
+  "speakers": [
+   "Nancy",
+   "Owen",
+   "Bella"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's start. Some of you asked about working from home.",
+    "th": "เริ่มกันเลย บางคนถามเรื่องการทำงานจากบ้าน"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes. The traffic is very bad in the morning.",
+    "th": "ใช่ รถติดมากตอนเช้า"
+   },
+   {
+    "speaker": 2,
+    "en": "It takes me almost two hours to get here.",
+    "th": "ฉันใช้เวลาเกือบสองชั่วโมงกว่าจะมาถึงที่นี่"
+   },
+   {
+    "speaker": 0,
+    "en": "I understand. So here is my idea: two days at home each week.",
+    "th": "เข้าใจ งั้นนี่คือไอเดียของฉัน ทำงานที่บ้านสัปดาห์ละสองวัน"
+   },
+   {
+    "speaker": 1,
+    "en": "Which days can we stay at home?",
+    "th": "เราอยู่บ้านได้วันไหนบ้าง"
+   },
+   {
+    "speaker": 0,
+    "en": "Wednesday and Friday. We have our team meetings on Monday.",
+    "th": "วันพุธกับวันศุกร์ เรามีประชุมทีมวันจันทร์"
+   },
+   {
+    "speaker": 2,
+    "en": "That sounds great. When can we start?",
+    "th": "ฟังดูดีมาก เราเริ่มได้เมื่อไร"
+   },
+   {
+    "speaker": 0,
+    "en": "From the first of next month. Owen, can you tell the other teams?",
+    "th": "ตั้งแต่วันที่หนึ่งเดือนหน้า โอเวน ช่วยแจ้งทีมอื่นๆ ได้ไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Sure. I'll send an email today.",
+    "th": "ได้ครับ ผมจะส่งอีเมลวันนี้"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks. Any questions? Let's meet again on Monday.",
+    "th": "ขอบคุณ มีคำถามไหม เจอกันอีกทีวันจันทร์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทำไมพนักงานอยากทำงานจากบ้าน",
+    "options": [
+     "ออฟฟิศเล็กเกินไป",
+     "รถติดมากตอนเช้า",
+     "ต้องดูแลลูก",
+     "อินเทอร์เน็ตที่บ้านเร็วกว่า"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "จะทำงานจากบ้านวันไหนบ้าง",
+    "options": [
+     "วันจันทร์กับวันศุกร์",
+     "วันพุธกับวันศุกร์",
+     "วันอังคารกับวันพฤหัส",
+     "วันพุธกับวันพฤหัส"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ระบบใหม่จะเริ่มเมื่อไร",
+    "options": [
+     "วันที่หนึ่งเดือนหน้า",
+     "วันจันทร์หน้า",
+     "วันนี้",
+     "สัปดาห์หน้า"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+]

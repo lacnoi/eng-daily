@@ -1,0 +1,1637 @@
+[
+ {
+  "id": "a1-m01",
+  "level": "A1",
+  "cat": "work",
+  "title": "ประชุมทีมตอนเช้า",
+  "speakers": [
+   "Lisa",
+   "Tom",
+   "Ken"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Good morning, everyone. Let's start our check-in.",
+    "th": "อรุณสวัสดิ์ทุกคน มาเริ่มประชุมเช็กอินกันเลย"
+   },
+   {
+    "speaker": 1,
+    "en": "Good morning. Today I have two meetings with clients.",
+    "th": "อรุณสวัสดิ์ครับ วันนี้ผมมีประชุมกับลูกค้าสองนัด"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay, Tom. What time is the first one?",
+    "th": "โอเค ทอม นัดแรกกี่โมง"
+   },
+   {
+    "speaker": 1,
+    "en": "It's at ten o'clock.",
+    "th": "สิบโมงครับ"
+   },
+   {
+    "speaker": 2,
+    "en": "I'm working on the new report today.",
+    "th": "วันนี้ผมทำรายงานฉบับใหม่ครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Great, Ken. Can you send it to me on Friday?",
+    "th": "ดีเลย เคน ส่งให้ฉันวันศุกร์ได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes, no problem. Friday is fine.",
+    "th": "ได้ครับ ไม่มีปัญหา วันศุกร์ได้ครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Thank you both. Have a good day.",
+    "th": "ขอบคุณทั้งสองคน ขอให้เป็นวันที่ดีนะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "วันนี้ทอมมีประชุมกับลูกค้ากี่นัด",
+    "options": [
+     "สองนัด",
+     "หนึ่งนัด",
+     "สามนัด",
+     "สี่นัด"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ประชุมนัดแรกของทอมกี่โมง",
+    "options": [
+     "เก้าโมง",
+     "สิบโมง",
+     "สิบเอ็ดโมง",
+     "บ่ายโมง"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "เคนจะส่งรายงานให้ลิซ่าวันไหน",
+    "options": [
+     "วันจันทร์",
+     "วันพุธ",
+     "วันศุกร์",
+     "วันพฤหัสบดี"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a1-m02",
+  "level": "A1",
+  "cat": "work",
+  "title": "ใครเอาอะไรมางานเลี้ยงออฟฟิศ",
+  "speakers": [
+   "Anna",
+   "Mark",
+   "Sara",
+   "Ben"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Our office party is on Friday. What can you bring?",
+    "th": "งานเลี้ยงออฟฟิศเราวันศุกร์นี้ ใครเอาอะไรมาได้บ้าง"
+   },
+   {
+    "speaker": 1,
+    "en": "I can bring a big cake.",
+    "th": "ผมเอาเค้กก้อนใหญ่มาได้ครับ"
+   },
+   {
+    "speaker": 2,
+    "en": "I can bring some fruit.",
+    "th": "ฉันเอาผลไม้มาได้ค่ะ"
+   },
+   {
+    "speaker": 3,
+    "en": "And I can bring drinks. Water and juice.",
+    "th": "ผมเอาเครื่องดื่มมาครับ น้ำเปล่ากับน้ำผลไม้"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. I will bring plates and cups.",
+    "th": "เยี่ยมเลย ฉันจะเอาจานกับแก้วมา"
+   },
+   {
+    "speaker": 1,
+    "en": "What time does the party start?",
+    "th": "งานเริ่มกี่โมงครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "It starts at four thirty.",
+    "th": "เริ่มสี่โมงครึ่ง"
+   },
+   {
+    "speaker": 2,
+    "en": "Perfect. See you on Friday!",
+    "th": "เยี่ยมเลย เจอกันวันศุกร์นะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ใครจะเอาเค้กมา",
+    "options": [
+     "ซาร่า",
+     "เบ็น",
+     "แอนนา",
+     "มาร์ค"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "เบ็นจะเอาอะไรมา",
+    "options": [
+     "ผลไม้",
+     "จานกับแก้ว",
+     "เค้ก",
+     "เครื่องดื่ม"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "งานเลี้ยงเริ่มกี่โมง",
+    "options": [
+     "สี่โมง",
+     "สี่โมงครึ่ง",
+     "ห้าโมง",
+     "สามโมงครึ่ง"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a1-m03",
+  "level": "A1",
+  "cat": "work",
+  "title": "เลือกวันประชุม",
+  "speakers": [
+   "David",
+   "Emma",
+   "Ryan"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "We need a day for the team meeting.",
+    "th": "เราต้องเลือกวันประชุมทีม"
+   },
+   {
+    "speaker": 1,
+    "en": "Monday is not good for me. I'm busy.",
+    "th": "วันจันทร์ฉันไม่สะดวกค่ะ ยุ่ง"
+   },
+   {
+    "speaker": 2,
+    "en": "How about Wednesday?",
+    "th": "วันพุธดีไหมครับ"
+   },
+   {
+    "speaker": 1,
+    "en": "Wednesday is good for me.",
+    "th": "วันพุธฉันได้ค่ะ"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay. Wednesday at two in the afternoon?",
+    "th": "โอเค วันพุธบ่ายสองโมงไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes, that works. Which room?",
+    "th": "ได้ครับ ห้องไหนครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Room five. I will send an email.",
+    "th": "ห้องห้า เดี๋ยวผมส่งอีเมลให้"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ประชุมทีมวันไหน",
+    "options": [
+     "วันพุธ",
+     "วันจันทร์",
+     "วันอังคาร",
+     "วันศุกร์"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ประชุมกี่โมง",
+    "options": [
+     "สิบโมงเช้า",
+     "บ่ายสามโมง",
+     "บ่ายสองโมง",
+     "เที่ยง"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครไม่สะดวกวันจันทร์",
+    "options": [
+     "เอ็มม่า",
+     "ไรอัน",
+     "เดวิด",
+     "ไม่มีใคร"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a1-m04",
+  "level": "A1",
+  "cat": "work",
+  "title": "สมาชิกใหม่แนะนำตัว",
+  "speakers": [
+   "Paul",
+   "Maria",
+   "Jenny"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Everyone, this is Maria. She is new on our team.",
+    "th": "ทุกคน นี่คือมาเรีย เธอเป็นสมาชิกใหม่ของทีมเรา"
+   },
+   {
+    "speaker": 1,
+    "en": "Hi, everyone. Nice to meet you.",
+    "th": "สวัสดีทุกคนค่ะ ยินดีที่ได้รู้จัก"
+   },
+   {
+    "speaker": 2,
+    "en": "Hi, Maria. Where are you from?",
+    "th": "สวัสดี มาเรีย มาจากที่ไหนเหรอ"
+   },
+   {
+    "speaker": 1,
+    "en": "I'm from Spain. I live in the city now.",
+    "th": "ฉันมาจากสเปนค่ะ ตอนนี้อยู่ในเมือง"
+   },
+   {
+    "speaker": 0,
+    "en": "Maria works in sales with Jenny.",
+    "th": "มาเรียจะทำงานฝ่ายขายกับเจนนี่"
+   },
+   {
+    "speaker": 2,
+    "en": "Great! Your desk is next to my desk.",
+    "th": "เยี่ยมเลย โต๊ะเธออยู่ข้างโต๊ะฉันเลย"
+   },
+   {
+    "speaker": 1,
+    "en": "Thank you. I'm happy to be here.",
+    "th": "ขอบคุณค่ะ ดีใจที่ได้มาอยู่ที่นี่"
+   }
+  ],
+  "questions": [
+   {
+    "q": "มาเรียมาจากประเทศอะไร",
+    "options": [
+     "อิตาลี",
+     "สเปน",
+     "เม็กซิโก",
+     "ฝรั่งเศส"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "มาเรียทำงานฝ่ายไหน",
+    "options": [
+     "ฝ่ายบัญชี",
+     "ฝ่ายบุคคล",
+     "ฝ่ายขาย",
+     "ฝ่ายไอที"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "โต๊ะของมาเรียอยู่ข้างโต๊ะใคร",
+    "options": [
+     "พอล",
+     "หน้าต่าง",
+     "ห้องครัว",
+     "เจนนี่"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a1-m05",
+  "level": "A1",
+  "cat": "work",
+  "title": "ทำความสะอาดครัวออฟฟิศ",
+  "speakers": [
+   "Nina",
+   "Sam",
+   "Olivia",
+   "Jack"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "The office kitchen is very dirty.",
+    "th": "ครัวออฟฟิศสกปรกมาก"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes. There are many cups in the sink.",
+    "th": "ใช่ครับ มีแก้วเต็มอ่างล้างจานเลย"
+   },
+   {
+    "speaker": 0,
+    "en": "Let's clean it on Thursday after lunch.",
+    "th": "เรามาทำความสะอาดกันวันพฤหัสหลังกินข้าวเที่ยงนะ"
+   },
+   {
+    "speaker": 2,
+    "en": "I can wash the cups.",
+    "th": "ฉันล้างแก้วเองค่ะ"
+   },
+   {
+    "speaker": 3,
+    "en": "I will clean the fridge.",
+    "th": "ผมจะทำความสะอาดตู้เย็นครับ"
+   },
+   {
+    "speaker": 1,
+    "en": "And I will clean the table and floor.",
+    "th": "ส่วนผมจะเช็ดโต๊ะกับถูพื้นครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks. I will buy new soap.",
+    "th": "ขอบคุณนะ ฉันจะไปซื้อสบู่ใหม่"
+   }
+  ],
+  "questions": [
+   {
+    "q": "จะทำความสะอาดครัววันไหน",
+    "options": [
+     "วันอังคาร",
+     "วันศุกร์",
+     "วันจันทร์",
+     "วันพฤหัสบดี"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะทำความสะอาดตู้เย็น",
+    "options": [
+     "แซม",
+     "แจ็ค",
+     "โอลิเวีย",
+     "นีน่า"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "นีน่าจะทำอะไร",
+    "options": [
+     "ซื้อสบู่ใหม่",
+     "ล้างแก้ว",
+     "ถูพื้น",
+     "เช็ดตู้เย็น"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a1-m06",
+  "level": "A1",
+  "cat": "work",
+  "title": "สั่งอาหารกลางวันให้ทีม",
+  "speakers": [
+   "Kate",
+   "Leo",
+   "Mia"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's order lunch for the team today.",
+    "th": "วันนี้มาสั่งข้าวเที่ยงให้ทีมกันเถอะ"
+   },
+   {
+    "speaker": 1,
+    "en": "How about pizza?",
+    "th": "พิซซ่าดีไหมครับ"
+   },
+   {
+    "speaker": 2,
+    "en": "I don't eat meat. Can we get salad too?",
+    "th": "ฉันไม่กินเนื้อสัตว์ค่ะ สั่งสลัดด้วยได้ไหม"
+   },
+   {
+    "speaker": 0,
+    "en": "Sure. Three pizzas and two salads.",
+    "th": "ได้สิ พิซซ่าสามถาด สลัดสองที่"
+   },
+   {
+    "speaker": 1,
+    "en": "Who will call the restaurant?",
+    "th": "ใครจะโทรสั่งร้านครับ"
+   },
+   {
+    "speaker": 2,
+    "en": "I can call them now.",
+    "th": "ฉันโทรเลยก็ได้ค่ะ"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks, Mia. Lunch is at twelve thirty.",
+    "th": "ขอบคุณนะ มีอา กินข้าวเที่ยงครึ่งนะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "สั่งพิซซ่ากี่ถาด",
+    "options": [
+     "สองถาด",
+     "สี่ถาด",
+     "สามถาด",
+     "หนึ่งถาด"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครจะโทรสั่งร้านอาหาร",
+    "options": [
+     "มีอา",
+     "ลีโอ",
+     "เคท",
+     "ไม่มีใคร"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "กินข้าวเที่ยงกี่โมง",
+    "options": [
+     "เที่ยงตรง",
+     "เที่ยงครึ่ง",
+     "บ่ายโมง",
+     "สิบเอ็ดโมงครึ่ง"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a1-m07",
+  "level": "A1",
+  "cat": "work",
+  "title": "อัปเดตยอดขาย",
+  "speakers": [
+   "Robert",
+   "Amy",
+   "Chris"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's look at our sales this week.",
+    "th": "มาดูยอดขายสัปดาห์นี้กัน"
+   },
+   {
+    "speaker": 1,
+    "en": "We sold two hundred phones this week.",
+    "th": "สัปดาห์นี้เราขายโทรศัพท์ได้สองร้อยเครื่องค่ะ"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. And last week?",
+    "th": "ดี แล้วสัปดาห์ที่แล้วล่ะ"
+   },
+   {
+    "speaker": 1,
+    "en": "Last week we sold one hundred fifty.",
+    "th": "สัปดาห์ที่แล้วขายได้ร้อยห้าสิบเครื่องค่ะ"
+   },
+   {
+    "speaker": 2,
+    "en": "That's fifty more. Very nice!",
+    "th": "เพิ่มขึ้นห้าสิบเครื่อง ดีมากเลยครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes. Chris, please make a short report.",
+    "th": "ใช่ คริส ช่วยทำรายงานสั้น ๆ หน่อย"
+   },
+   {
+    "speaker": 2,
+    "en": "Okay. I'll finish it on Tuesday.",
+    "th": "ได้ครับ ผมจะทำเสร็จวันอังคาร"
+   }
+  ],
+  "questions": [
+   {
+    "q": "สัปดาห์นี้ขายโทรศัพท์ได้กี่เครื่อง",
+    "options": [
+     "ร้อยห้าสิบเครื่อง",
+     "ห้าสิบเครื่อง",
+     "สองร้อยเครื่อง",
+     "สามร้อยเครื่อง"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครจะทำรายงาน",
+    "options": [
+     "เอมี่",
+     "โรเบิร์ต",
+     "เอมี่กับคริส",
+     "คริส"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "รายงานจะเสร็จวันไหน",
+    "options": [
+     "วันพฤหัสบดี",
+     "วันจันทร์",
+     "วันศุกร์",
+     "วันอังคาร"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a1-m08",
+  "level": "A1",
+  "cat": "work",
+  "title": "ย้ายห้องประชุม",
+  "speakers": [
+   "Helen",
+   "Mike",
+   "Lucy"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Quick news. Our meeting room is different today.",
+    "th": "ข่าวด่วน วันนี้ห้องประชุมเราเปลี่ยนนะ"
+   },
+   {
+    "speaker": 1,
+    "en": "Oh, why? What's wrong with room two?",
+    "th": "อ้าว ทำไมครับ ห้องสองเป็นอะไรเหรอ"
+   },
+   {
+    "speaker": 0,
+    "en": "The air conditioner is broken.",
+    "th": "แอร์เสีย"
+   },
+   {
+    "speaker": 2,
+    "en": "So where do we go?",
+    "th": "แล้วเราไปห้องไหนคะ"
+   },
+   {
+    "speaker": 0,
+    "en": "Room eight, on the third floor.",
+    "th": "ห้องแปด ชั้นสาม"
+   },
+   {
+    "speaker": 1,
+    "en": "Is the time the same?",
+    "th": "เวลาเหมือนเดิมไหมครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes. Three o'clock, same time.",
+    "th": "ใช่ บ่ายสามโมง เวลาเดิม"
+   },
+   {
+    "speaker": 2,
+    "en": "Okay. I'll tell the other team.",
+    "th": "โอเคค่ะ เดี๋ยวฉันบอกทีมอื่นให้"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทำไมต้องย้ายห้องประชุม",
+    "options": [
+     "ห้องเล็กเกินไป",
+     "แอร์เสีย",
+     "ไฟดับ",
+     "มีทีมอื่นใช้"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ห้องประชุมใหม่อยู่ที่ไหน",
+    "options": [
+     "ห้องแปด ชั้นสาม",
+     "ห้องสอง ชั้นสาม",
+     "ห้องแปด ชั้นสอง",
+     "ห้องสาม ชั้นแปด"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะไปบอกทีมอื่น",
+    "options": [
+     "ไมค์",
+     "เฮเลน",
+     "ลูซี่",
+     "ไม่มีใคร"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a1-m09",
+  "level": "A1",
+  "cat": "work",
+  "title": "เวลาเปิดออฟฟิศช่วงวันหยุด",
+  "speakers": [
+   "Grace",
+   "Tony",
+   "Linda"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Next week is a holiday week.",
+    "th": "สัปดาห์หน้าเป็นช่วงวันหยุด"
+   },
+   {
+    "speaker": 1,
+    "en": "Is the office open?",
+    "th": "ออฟฟิศเปิดไหมครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "It's open Monday to Wednesday only.",
+    "th": "เปิดแค่วันจันทร์ถึงวันพุธ"
+   },
+   {
+    "speaker": 2,
+    "en": "What time does it open?",
+    "th": "เปิดกี่โมงคะ"
+   },
+   {
+    "speaker": 0,
+    "en": "From nine to three.",
+    "th": "ตั้งแต่เก้าโมงถึงบ่ายสาม"
+   },
+   {
+    "speaker": 1,
+    "en": "Can I work from home on Thursday?",
+    "th": "วันพฤหัสผมทำงานที่บ้านได้ไหมครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "No, Tony. Thursday and Friday are holidays.",
+    "th": "ไม่ต้องหรอก โทนี่ วันพฤหัสกับวันศุกร์เป็นวันหยุด"
+   },
+   {
+    "speaker": 2,
+    "en": "Great! A long weekend.",
+    "th": "เยี่ยมเลย ได้หยุดยาว"
+   }
+  ],
+  "questions": [
+   {
+    "q": "สัปดาห์หน้าออฟฟิศเปิดวันไหนบ้าง",
+    "options": [
+     "จันทร์ถึงพุธ",
+     "จันทร์ถึงศุกร์",
+     "พุธถึงศุกร์",
+     "จันทร์กับอังคาร"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ออฟฟิศปิดกี่โมง",
+    "options": [
+     "ห้าโมงเย็น",
+     "บ่ายสามโมง",
+     "เที่ยง",
+     "หกโมงเย็น"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครถามเรื่องทำงานที่บ้าน",
+    "options": [
+     "ลินดา",
+     "เกรซ",
+     "โทนี่",
+     "ไม่มีใคร"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a1-m10",
+  "level": "A1",
+  "cat": "work",
+  "title": "เลือกสีเสื้อทีม",
+  "speakers": [
+   "Jessica",
+   "Daniel",
+   "Kim",
+   "Peter"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "We need team T-shirts for the sports day.",
+    "th": "เราต้องมีเสื้อทีมสำหรับวันกีฬา"
+   },
+   {
+    "speaker": 1,
+    "en": "I like blue. It's a nice color.",
+    "th": "ผมชอบสีน้ำเงินครับ สีสวยดี"
+   },
+   {
+    "speaker": 2,
+    "en": "Red is good too.",
+    "th": "สีแดงก็ดีนะคะ"
+   },
+   {
+    "speaker": 3,
+    "en": "The other team has red shirts.",
+    "th": "อีกทีมใช้เสื้อสีแดงแล้วครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay, so blue. Is everyone happy?",
+    "th": "โอเค งั้นสีน้ำเงิน ทุกคนโอเคไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes, blue is fine.",
+    "th": "ได้ค่ะ สีน้ำเงินก็ได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Please tell me your size by Monday.",
+    "th": "ดี ช่วยบอกไซซ์เสื้อภายในวันจันทร์นะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทีมเลือกเสื้อสีอะไร",
+    "options": [
+     "สีแดง",
+     "สีเขียว",
+     "สีขาว",
+     "สีน้ำเงิน"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทำไมไม่เลือกสีแดง",
+    "options": [
+     "ไม่มีใครชอบ",
+     "ราคาแพง",
+     "ไม่มีไซซ์",
+     "อีกทีมใช้สีแดงแล้ว"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ต้องบอกไซซ์เสื้อภายในวันไหน",
+    "options": [
+     "วันศุกร์",
+     "วันจันทร์",
+     "วันพุธ",
+     "วันกีฬา"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a1-m11",
+  "level": "A1",
+  "cat": "work",
+  "title": "เครื่องพิมพ์เสีย",
+  "speakers": [
+   "Steve",
+   "Laura",
+   "Max"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "The printer on our floor is not working.",
+    "th": "เครื่องพิมพ์ชั้นเราใช้ไม่ได้"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes, it has no paper and no ink.",
+    "th": "ใช่ค่ะ กระดาษหมด หมึกก็หมด"
+   },
+   {
+    "speaker": 2,
+    "en": "I can buy ink this afternoon.",
+    "th": "บ่ายนี้ผมไปซื้อหมึกได้ครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks, Max. Laura, can you get paper?",
+    "th": "ขอบคุณ แม็กซ์ ลอร่า ช่วยเอากระดาษมาได้ไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Sure. There is paper in the big cupboard.",
+    "th": "ได้ค่ะ มีกระดาษอยู่ในตู้ใหญ่"
+   },
+   {
+    "speaker": 0,
+    "en": "Today, please use the printer on floor four.",
+    "th": "วันนี้ใช้เครื่องพิมพ์ชั้นสี่ไปก่อนนะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ใครจะไปซื้อหมึก",
+    "options": [
+     "แม็กซ์",
+     "ลอร่า",
+     "สตีฟ",
+     "ไม่มีใคร"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "กระดาษอยู่ที่ไหน",
+    "options": [
+     "บนโต๊ะสตีฟ",
+     "ที่ชั้นสี่",
+     "ในตู้ใหญ่",
+     "ในครัว"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "วันนี้ให้ใช้เครื่องพิมพ์ชั้นไหน",
+    "options": [
+     "ชั้นสี่",
+     "ชั้นสอง",
+     "ชั้นสาม",
+     "ชั้นห้า"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a1-m12",
+  "level": "A1",
+  "cat": "work",
+  "title": "วันเกิดเพื่อนร่วมงาน",
+  "speakers": [
+   "Rachel",
+   "Andy",
+   "Sophie"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "It's Bob's birthday on Thursday.",
+    "th": "วันพฤหัสนี้เป็นวันเกิดบ็อบ"
+   },
+   {
+    "speaker": 1,
+    "en": "Let's buy him a card and a gift.",
+    "th": "ซื้อการ์ดกับของขวัญให้เขากันเถอะครับ"
+   },
+   {
+    "speaker": 2,
+    "en": "Good idea. He likes coffee.",
+    "th": "ดีเลยค่ะ เขาชอบกาแฟ"
+   },
+   {
+    "speaker": 0,
+    "en": "So a nice coffee cup?",
+    "th": "งั้นแก้วกาแฟสวย ๆ ดีไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes. Everyone can give five dollars.",
+    "th": "ดีครับ ทุกคนลงคนละห้าดอลลาร์"
+   },
+   {
+    "speaker": 2,
+    "en": "I'll buy the cup after work.",
+    "th": "เลิกงานแล้วฉันจะไปซื้อแก้วให้ค่ะ"
+   },
+   {
+    "speaker": 0,
+    "en": "And I'll get the card. Thanks!",
+    "th": "ส่วนฉันจะซื้อการ์ด ขอบคุณนะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "วันเกิดบ็อบวันไหน",
+    "options": [
+     "วันอังคาร",
+     "วันพฤหัสบดี",
+     "วันศุกร์",
+     "วันพุธ"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ทุกคนลงเงินคนละเท่าไร",
+    "options": [
+     "สิบดอลลาร์",
+     "สามดอลลาร์",
+     "ห้าดอลลาร์",
+     "ยี่สิบดอลลาร์"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครจะไปซื้อแก้วกาแฟ",
+    "options": [
+     "แอนดี้",
+     "เรเชล",
+     "บ็อบ",
+     "โซฟี"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a1-m13",
+  "level": "A1",
+  "cat": "work",
+  "title": "วางแผนลูกค้ามาเยี่ยม",
+  "speakers": [
+   "James",
+   "Lily",
+   "Eric"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "A client is coming on Tuesday morning.",
+    "th": "เช้าวันอังคารจะมีลูกค้ามาเยี่ยม"
+   },
+   {
+    "speaker": 1,
+    "en": "What time do they arrive?",
+    "th": "เขามาถึงกี่โมงคะ"
+   },
+   {
+    "speaker": 0,
+    "en": "At nine thirty. There are three people.",
+    "th": "เก้าโมงครึ่ง มากันสามคน"
+   },
+   {
+    "speaker": 2,
+    "en": "I can meet them at the front door.",
+    "th": "ผมไปรับเขาที่ประตูหน้าได้ครับ"
+   },
+   {
+    "speaker": 1,
+    "en": "I'll get coffee and tea ready.",
+    "th": "ฉันจะเตรียมกาแฟกับชาไว้ค่ะ"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. We'll use the big meeting room.",
+    "th": "ดีมาก เราจะใช้ห้องประชุมใหญ่"
+   },
+   {
+    "speaker": 2,
+    "en": "Should we wear suits?",
+    "th": "เราต้องใส่สูทไหมครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Yes, please. Thanks, everyone.",
+    "th": "ใส่ด้วยนะ ขอบคุณทุกคน"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ลูกค้ามากี่คน",
+    "options": [
+     "สองคน",
+     "สี่คน",
+     "ห้าคน",
+     "สามคน"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะไปรับลูกค้าที่ประตูหน้า",
+    "options": [
+     "ลิลลี่",
+     "เอริค",
+     "เจมส์",
+     "ลิลลี่กับเอริค"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ลูกค้ามาถึงกี่โมง",
+    "options": [
+     "เก้าโมงครึ่ง",
+     "เก้าโมง",
+     "สิบโมงครึ่ง",
+     "สิบโมง"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a1-m14",
+  "level": "A1",
+  "cat": "work",
+  "title": "แบ่งงานต้อนรับลูกค้าใหม่",
+  "speakers": [
+   "Carol",
+   "Frank",
+   "Zoe",
+   "Henry"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "We have a new client this month.",
+    "th": "เดือนนี้เรามีลูกค้าใหม่"
+   },
+   {
+    "speaker": 1,
+    "en": "Who will call them first?",
+    "th": "ใครจะโทรหาเขาก่อนครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Zoe, can you call them today?",
+    "th": "โซอี้ วันนี้โทรหาเขาได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes, I'll call after lunch.",
+    "th": "ได้ค่ะ จะโทรหลังข้าวเที่ยง"
+   },
+   {
+    "speaker": 3,
+    "en": "I can write the welcome email.",
+    "th": "ผมเขียนอีเมลต้อนรับได้ครับ"
+   },
+   {
+    "speaker": 1,
+    "en": "And I'll make the price list.",
+    "th": "ส่วนผมจะทำใบราคาครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Let's meet again on Friday.",
+    "th": "ดีมาก เจอกันอีกทีวันศุกร์นะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ใครจะโทรหาลูกค้า",
+    "options": [
+     "แฟรงค์",
+     "เฮนรี่",
+     "โซอี้",
+     "แคโรล"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "เฮนรี่จะทำอะไร",
+    "options": [
+     "เขียนอีเมลต้อนรับ",
+     "ทำใบราคา",
+     "โทรหาลูกค้า",
+     "จองห้องประชุม"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "จะประชุมกันอีกครั้งวันไหน",
+    "options": [
+     "วันพรุ่งนี้",
+     "วันศุกร์",
+     "วันจันทร์",
+     "วันพุธ"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a1-m15",
+  "level": "A1",
+  "cat": "work",
+  "title": "ที่จอดรถออฟฟิศ",
+  "speakers": [
+   "Susan",
+   "Kevin",
+   "Alice"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "The parking lot is closed next week.",
+    "th": "ที่จอดรถจะปิดสัปดาห์หน้า"
+   },
+   {
+    "speaker": 1,
+    "en": "Oh no. Where can we park?",
+    "th": "แย่จัง แล้วเราจะจอดที่ไหนครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "You can park at the mall across the street.",
+    "th": "จอดที่ห้างฝั่งตรงข้ามได้"
+   },
+   {
+    "speaker": 2,
+    "en": "Is it free?",
+    "th": "ฟรีไหมคะ"
+   },
+   {
+    "speaker": 0,
+    "en": "No, it's two dollars a day.",
+    "th": "ไม่ฟรี วันละสองดอลลาร์"
+   },
+   {
+    "speaker": 1,
+    "en": "Maybe I'll take the bus.",
+    "th": "งั้นผมอาจจะนั่งรถเมล์มาครับ"
+   },
+   {
+    "speaker": 2,
+    "en": "Me too. The bus stop is very close.",
+    "th": "ฉันด้วยค่ะ ป้ายรถเมล์อยู่ใกล้มาก"
+   }
+  ],
+  "questions": [
+   {
+    "q": "สัปดาห์หน้าจอดรถได้ที่ไหน",
+    "options": [
+     "หลังออฟฟิศ",
+     "ที่ป้ายรถเมล์",
+     "ห้างฝั่งตรงข้าม",
+     "ที่จอดรถเดิม"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ค่าจอดรถวันละเท่าไร",
+    "options": [
+     "ฟรี",
+     "ห้าดอลลาร์",
+     "สิบดอลลาร์",
+     "สองดอลลาร์"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "เควินอาจจะมาทำงานอย่างไร",
+    "options": [
+     "ขับรถ",
+     "เดิน",
+     "ขี่จักรยาน",
+     "นั่งรถเมล์"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "a1-m16",
+  "level": "A1",
+  "cat": "work",
+  "title": "คอมพิวเตอร์ใหม่",
+  "speakers": [
+   "George",
+   "Hannah",
+   "Ivan"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Our new computers come on Monday.",
+    "th": "คอมพิวเตอร์ใหม่ของเราจะมาวันจันทร์"
+   },
+   {
+    "speaker": 1,
+    "en": "How many computers?",
+    "th": "กี่เครื่องคะ"
+   },
+   {
+    "speaker": 0,
+    "en": "Six. One for each person.",
+    "th": "หกเครื่อง คนละเครื่อง"
+   },
+   {
+    "speaker": 2,
+    "en": "Who will set them up?",
+    "th": "ใครจะติดตั้งครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Ivan, you know computers. Can you help?",
+    "th": "ไอแวน นายเก่งคอม ช่วยได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure. I need two hours.",
+    "th": "ได้ครับ ผมใช้เวลาสองชั่วโมง"
+   },
+   {
+    "speaker": 1,
+    "en": "Please save your files on Friday, everyone.",
+    "th": "ทุกคน อย่าลืมเซฟไฟล์ไว้วันศุกร์นะคะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "คอมพิวเตอร์ใหม่มากี่เครื่อง",
+    "options": [
+     "ห้าเครื่อง",
+     "หกเครื่อง",
+     "สองเครื่อง",
+     "แปดเครื่อง"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะติดตั้งคอมพิวเตอร์",
+    "options": [
+     "ไอแวน",
+     "ฮันนาห์",
+     "จอร์จ",
+     "ช่างจากข้างนอก"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ต้องเซฟไฟล์วันไหน",
+    "options": [
+     "วันจันทร์",
+     "วันพฤหัสบดี",
+     "วันศุกร์",
+     "วันเสาร์"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a1-m17",
+  "level": "A1",
+  "cat": "work",
+  "title": "วางแผนกินข้าวนอกออฟฟิศ",
+  "speakers": [
+   "Megan",
+   "Luke",
+   "Rosa",
+   "Adam"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's have a team dinner next week.",
+    "th": "สัปดาห์หน้ามากินข้าวเย็นด้วยกันทั้งทีมนะ"
+   },
+   {
+    "speaker": 1,
+    "en": "Great! Where do we go?",
+    "th": "เยี่ยมเลย ไปที่ไหนดีครับ"
+   },
+   {
+    "speaker": 2,
+    "en": "I know a good Thai restaurant.",
+    "th": "ฉันรู้จักร้านอาหารไทยอร่อย ๆ ค่ะ"
+   },
+   {
+    "speaker": 3,
+    "en": "I love Thai food. Is it far?",
+    "th": "ผมชอบอาหารไทยมาก ไกลไหมครับ"
+   },
+   {
+    "speaker": 2,
+    "en": "No, it's ten minutes by car.",
+    "th": "ไม่ไกลค่ะ ขับรถสิบนาที"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay. Thursday at six thirty?",
+    "th": "โอเค วันพฤหัสหกโมงครึ่งไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes, that's good for me.",
+    "th": "ได้ครับ ผมสะดวก"
+   },
+   {
+    "speaker": 0,
+    "en": "Rosa, can you book a table?",
+    "th": "โรซ่า ช่วยจองโต๊ะหน่อยได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure, a table for four.",
+    "th": "ได้ค่ะ โต๊ะสำหรับสี่คน"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ทีมจะไปกินอาหารอะไร",
+    "options": [
+     "อาหารไทย",
+     "อาหารญี่ปุ่น",
+     "พิซซ่า",
+     "อาหารจีน"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "นัดกินข้าวกี่โมง",
+    "options": [
+     "หกโมง",
+     "หกโมงครึ่ง",
+     "เจ็ดโมง",
+     "ห้าโมงครึ่ง"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะจองโต๊ะ",
+    "options": [
+     "ลุค",
+     "อดัม",
+     "โรซ่า",
+     "เมแกน"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "a1-m18",
+  "level": "A1",
+  "cat": "work",
+  "title": "ตารางวันลา",
+  "speakers": [
+   "Diana",
+   "Oscar",
+   "Julia"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's check our holiday dates for July.",
+    "th": "มาเช็กวันลาพักร้อนเดือนกรกฎาคมกัน"
+   },
+   {
+    "speaker": 1,
+    "en": "I'm on holiday the first week.",
+    "th": "ผมลาสัปดาห์แรกครับ"
+   },
+   {
+    "speaker": 2,
+    "en": "I'm on holiday the third week.",
+    "th": "ฉันลาสัปดาห์ที่สามค่ะ"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. So one person is always here.",
+    "th": "ดี งั้นจะมีคนอยู่ออฟฟิศเสมอ"
+   },
+   {
+    "speaker": 1,
+    "en": "Where are you going, Julia?",
+    "th": "จูเลียจะไปไหนเหรอ"
+   },
+   {
+    "speaker": 2,
+    "en": "I'm going to the beach with my family.",
+    "th": "ไปทะเลกับครอบครัวค่ะ"
+   },
+   {
+    "speaker": 0,
+    "en": "Nice! Please write your dates in the calendar.",
+    "th": "ดีจัง อย่าลืมใส่วันลาในปฏิทินนะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ออสการ์ลาสัปดาห์ไหน",
+    "options": [
+     "สัปดาห์ที่สอง",
+     "สัปดาห์ที่สาม",
+     "สัปดาห์สุดท้าย",
+     "สัปดาห์แรก"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "จูเลียจะไปที่ไหน",
+    "options": [
+     "ภูเขา",
+     "ต่างประเทศ",
+     "บ้านพ่อแม่",
+     "ทะเล"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ไดอาน่าขอให้ทุกคนทำอะไร",
+    "options": [
+     "ส่งอีเมล",
+     "ใส่วันลาในปฏิทิน",
+     "โทรหาเธอ",
+     "เขียนรายงาน"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "a1-m19",
+  "level": "A1",
+  "cat": "work",
+  "title": "เตรียมงานแสดงสินค้า",
+  "speakers": [
+   "Victor",
+   "Nora",
+   "Sean"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "The trade show is on Saturday.",
+    "th": "งานแสดงสินค้าวันเสาร์นี้"
+   },
+   {
+    "speaker": 1,
+    "en": "What do we need to bring?",
+    "th": "เราต้องเอาอะไรไปบ้างคะ"
+   },
+   {
+    "speaker": 0,
+    "en": "Our new products and one hundred flyers.",
+    "th": "สินค้าใหม่ของเรากับใบปลิวหนึ่งร้อยแผ่น"
+   },
+   {
+    "speaker": 2,
+    "en": "I can print the flyers tomorrow.",
+    "th": "พรุ่งนี้ผมพิมพ์ใบปลิวได้ครับ"
+   },
+   {
+    "speaker": 1,
+    "en": "I'll pack the products on Friday.",
+    "th": "ฉันจะแพ็กสินค้าวันศุกร์ค่ะ"
+   },
+   {
+    "speaker": 2,
+    "en": "What time do we start on Saturday?",
+    "th": "วันเสาร์เริ่มกี่โมงครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Eight in the morning. Don't be late!",
+    "th": "แปดโมงเช้า อย่ามาสายนะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ต้องเอาใบปลิวไปกี่แผ่น",
+    "options": [
+     "หนึ่งร้อยแผ่น",
+     "ห้าสิบแผ่น",
+     "สองร้อยแผ่น",
+     "สิบแผ่น"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะแพ็กสินค้า",
+    "options": [
+     "ฌอน",
+     "วิกเตอร์",
+     "นอร่า",
+     "ไม่มีใคร"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "วันเสาร์เริ่มงานกี่โมง",
+    "options": [
+     "แปดโมงเช้า",
+     "เก้าโมงเช้า",
+     "เจ็ดโมงเช้า",
+     "สิบโมงเช้า"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "a1-m20",
+  "level": "A1",
+  "cat": "work",
+  "title": "ต้นไม้ในออฟฟิศ",
+  "speakers": [
+   "Ella",
+   "Brian",
+   "Tina"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Our office plants look very sad.",
+    "th": "ต้นไม้ในออฟฟิศดูเหี่ยวมาก"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes. Nobody gives them water.",
+    "th": "ใช่ครับ ไม่มีใครรดน้ำเลย"
+   },
+   {
+    "speaker": 0,
+    "en": "Let's make a plan. One person each week.",
+    "th": "มาวางแผนกัน สัปดาห์ละคน"
+   },
+   {
+    "speaker": 2,
+    "en": "I can do it this week.",
+    "th": "สัปดาห์นี้ฉันรดเองค่ะ"
+   },
+   {
+    "speaker": 1,
+    "en": "Then I'll do it next week.",
+    "th": "งั้นสัปดาห์หน้าผมรดครับ"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Water them on Monday and Thursday.",
+    "th": "ดีมาก รดน้ำวันจันทร์กับวันพฤหัสนะ"
+   },
+   {
+    "speaker": 2,
+    "en": "Okay. I'll put a note on the wall.",
+    "th": "โอเคค่ะ เดี๋ยวฉันแปะโน้ตไว้ที่ผนัง"
+   }
+  ],
+  "questions": [
+   {
+    "q": "สัปดาห์นี้ใครจะรดน้ำต้นไม้",
+    "options": [
+     "ไบรอัน",
+     "ทีน่า",
+     "เอลล่า",
+     "ทุกคน"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ต้องรดน้ำต้นไม้วันไหน",
+    "options": [
+     "ทุกวัน",
+     "วันอังคารกับวันศุกร์",
+     "วันจันทร์กับวันพฤหัสบดี",
+     "วันพุธเท่านั้น"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ทีน่าจะแปะโน้ตไว้ที่ไหน",
+    "options": [
+     "ที่ประตู",
+     "ที่ตู้เย็น",
+     "บนโต๊ะ",
+     "ที่ผนัง"
+    ],
+    "answer": 3
+   }
+  ]
+ }
+]
