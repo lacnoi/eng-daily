@@ -1,0 +1,1433 @@
+[
+  {
+    "id": "a1-d49",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ที่ร้านเบเกอรี่",
+    "speakers": [
+      "Lisa",
+      "Sam"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Good morning. Can I have two bagels, please?",
+        "th": "สวัสดีตอนเช้าค่ะ ขอเบเกิลสองชิ้นค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Sure. Anything else?",
+        "th": "ได้ครับ รับอะไรเพิ่มไหมครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, one chocolate cake, please.",
+        "th": "ค่ะ ขอเค้กช็อกโกแลตหนึ่งชิ้นค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Okay. That's seven dollars.",
+        "th": "ได้ครับ ทั้งหมดเจ็ดดอลลาร์ครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Here you are. Thank you!",
+        "th": "นี่ค่ะ ขอบคุณค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ลิซ่าซื้อเบเกิลกี่ชิ้น",
+        "options": [
+          "สองชิ้น",
+          "หนึ่งชิ้น",
+          "สามชิ้น",
+          "สี่ชิ้น"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ลิซ่าจ่ายเงินทั้งหมดเท่าไร",
+        "options": [
+          "ห้าดอลลาร์",
+          "เก้าดอลลาร์",
+          "สิบดอลลาร์",
+          "เจ็ดดอลลาร์"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a1-d50",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ซื้อผลไม้ที่ตลาด",
+    "speakers": [
+      "Ken",
+      "Rosa"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "How much are the apples?",
+        "th": "แอปเปิลราคาเท่าไรครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "They're one dollar each.",
+        "th": "ลูกละหนึ่งดอลลาร์ค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "And the bananas?",
+        "th": "แล้วกล้วยล่ะครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Three dollars for six.",
+        "th": "หกลูกสามดอลลาร์ค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Okay. Four apples and six bananas, please.",
+        "th": "โอเคครับ ขอแอปเปิลสี่ลูกกับกล้วยหกลูกครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "แอปเปิลราคาลูกละเท่าไร",
+        "options": [
+          "สองดอลลาร์",
+          "สามดอลลาร์",
+          "หนึ่งดอลลาร์",
+          "ห้าสิบเซนต์"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "เคนซื้อแอปเปิลกี่ลูก",
+        "options": [
+          "หกลูก",
+          "สี่ลูก",
+          "สามลูก",
+          "สองลูก"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a1-d51",
+    "level": "A1",
+    "cat": "daily",
+    "title": "งานวันเกิด",
+    "speakers": [
+      "Amy",
+      "Jack"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Happy birthday, Jack! This is for you.",
+        "th": "สุขสันต์วันเกิดนะแจ็ค นี่ของขวัญให้เธอ"
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you, Amy! Oh, a blue hat!",
+        "th": "ขอบคุณนะเอมี่ โอ้ หมวกสีฟ้า"
+      },
+      {
+        "speaker": 0,
+        "en": "Do you like it?",
+        "th": "ชอบไหม"
+      },
+      {
+        "speaker": 1,
+        "en": "I love it. Blue is my favorite color.",
+        "th": "ชอบมาก สีฟ้าเป็นสีที่ชอบที่สุดเลย"
+      },
+      {
+        "speaker": 0,
+        "en": "How old are you today?",
+        "th": "วันนี้อายุเท่าไรแล้ว"
+      },
+      {
+        "speaker": 1,
+        "en": "I'm twenty-five years old.",
+        "th": "อายุยี่สิบห้าปีแล้ว"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เอมี่ให้ของขวัญอะไรแจ็ค",
+        "options": [
+          "เสื้อ",
+          "หมวก",
+          "กระเป๋า",
+          "หนังสือ"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "แจ็คอายุเท่าไร",
+        "options": [
+          "ยี่สิบห้าปี",
+          "ยี่สิบปี",
+          "สามสิบปี",
+          "ยี่สิบสองปี"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "a1-d52",
+    "level": "A1",
+    "cat": "daily",
+    "title": "เพื่อนบ้านคนใหม่",
+    "speakers": [
+      "Nina",
+      "Carlos"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi! Are you my new neighbor?",
+        "th": "สวัสดีค่ะ คุณเป็นเพื่อนบ้านคนใหม่ใช่ไหมคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, I'm Carlos. I live in number eight.",
+        "th": "ใช่ครับ ผมชื่อคาร์ลอส ผมอยู่บ้านเลขที่แปดครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Nice to meet you. I'm Nina, number ten.",
+        "th": "ยินดีที่ได้รู้จักค่ะ ฉันชื่อนีน่า อยู่บ้านเลขที่สิบค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Do you live alone?",
+        "th": "คุณอยู่คนเดียวเหรอครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "No, I live with my sister.",
+        "th": "เปล่าค่ะ ฉันอยู่กับพี่สาว"
+      }
+    ],
+    "questions": [
+      {
+        "q": "คาร์ลอสอยู่บ้านเลขที่เท่าไร",
+        "options": [
+          "สิบ",
+          "หก",
+          "สิบสอง",
+          "แปด"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "นีน่าอยู่กับใคร",
+        "options": [
+          "แม่",
+          "เพื่อน",
+          "พี่สาว",
+          "อยู่คนเดียว"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a1-d53",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ถามเวลา",
+    "speakers": [
+      "Ben",
+      "Kate"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Excuse me. What time is it?",
+        "th": "ขอโทษครับ ตอนนี้กี่โมงแล้วครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "It's three thirty.",
+        "th": "บ่ายสามโมงครึ่งค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Oh no! My class starts at four.",
+        "th": "แย่แล้ว ผมมีเรียนตอนสี่โมง"
+      },
+      {
+        "speaker": 1,
+        "en": "Don't worry. You have thirty minutes.",
+        "th": "ไม่ต้องห่วงค่ะ ยังมีเวลาอีกสามสิบนาที"
+      },
+      {
+        "speaker": 0,
+        "en": "Thanks. I can take the bus.",
+        "th": "ขอบคุณครับ ผมขึ้นรถเมล์ไปทัน"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ตอนนี้กี่โมง",
+        "options": [
+          "สี่โมง",
+          "สามโมง",
+          "สามโมงครึ่ง",
+          "สี่โมงครึ่ง"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "เบ็นมีเรียนกี่โมง",
+        "options": [
+          "สามโมง",
+          "สี่โมง",
+          "ห้าโมง",
+          "สามโมงครึ่ง"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a1-d54",
+    "level": "A1",
+    "cat": "daily",
+    "title": "แมวหาย",
+    "speakers": [
+      "Emma",
+      "Tom"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Tom, I can't find my cat.",
+        "th": "ทอม ฉันหาแมวไม่เจอ"
+      },
+      {
+        "speaker": 1,
+        "en": "Oh no. What color is it?",
+        "th": "แย่จัง แมวสีอะไรเหรอ"
+      },
+      {
+        "speaker": 0,
+        "en": "It's white with a black tail.",
+        "th": "สีขาว หางสีดำ"
+      },
+      {
+        "speaker": 1,
+        "en": "I see a white cat in the garden!",
+        "th": "ฉันเห็นแมวสีขาวอยู่ในสวน"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, that's Snow! Thank you!",
+        "th": "ใช่ นั่นสโนว์เอง ขอบคุณนะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "แมวของเอ็มม่าสีอะไร",
+        "options": [
+          "ขาว หางดำ",
+          "ดำ หางขาว",
+          "สีเทา",
+          "สีส้ม"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ทอมเห็นแมวที่ไหน",
+        "options": [
+          "ในครัว",
+          "บนหลังคา",
+          "ใต้รถ",
+          "ในสวน"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a1-d55",
+    "level": "A1",
+    "cat": "daily",
+    "title": "รูปครอบครัว",
+    "speakers": [
+      "Mai",
+      "Leo"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Is this your family?",
+        "th": "นี่ครอบครัวคุณเหรอคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes. This is my mom and dad.",
+        "th": "ใช่ครับ นี่แม่กับพ่อผม"
+      },
+      {
+        "speaker": 0,
+        "en": "Who is the little girl?",
+        "th": "เด็กผู้หญิงตัวเล็กคนนี้คือใครคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "That's my sister. She's six.",
+        "th": "นั่นน้องสาวผมครับ อายุหกขวบ"
+      },
+      {
+        "speaker": 0,
+        "en": "And the big dog?",
+        "th": "แล้วหมาตัวใหญ่ล่ะคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "That's Max. He's ten.",
+        "th": "นั่นแม็กซ์ครับ อายุสิบปีแล้ว"
+      }
+    ],
+    "questions": [
+      {
+        "q": "น้องสาวของลีโออายุเท่าไร",
+        "options": [
+          "สิบขวบ",
+          "สามขวบ",
+          "แปดขวบ",
+          "หกขวบ"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "แม็กซ์คือใคร",
+        "options": [
+          "น้องชาย",
+          "พ่อ",
+          "หมาของครอบครัว",
+          "แมว"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a1-d56",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ที่ยิม",
+    "speakers": [
+      "Dan",
+      "Julia"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Do you come to the gym every day?",
+        "th": "คุณมายิมทุกวันเลยเหรอครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "No, three days a week.",
+        "th": "เปล่าค่ะ สัปดาห์ละสามวัน"
+      },
+      {
+        "speaker": 0,
+        "en": "What do you do here?",
+        "th": "คุณมาทำอะไรที่นี่ครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "I swim and I run.",
+        "th": "ฉันว่ายน้ำกับวิ่งค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Me too. Let's run together!",
+        "th": "ผมด้วย ไปวิ่งด้วยกันเถอะครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "จูเลียมายิมสัปดาห์ละกี่วัน",
+        "options": [
+          "ทุกวัน",
+          "สามวัน",
+          "สองวัน",
+          "ห้าวัน"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "จูเลียทำอะไรที่ยิม",
+        "options": [
+          "ว่ายน้ำและวิ่ง",
+          "ยกน้ำหนัก",
+          "เล่นโยคะ",
+          "ปั่นจักรยาน"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "a1-d57",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ทำอาหารเย็นด้วยกัน",
+    "speakers": [
+      "Sara",
+      "Mike"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Let's cook dinner together.",
+        "th": "มาทำอาหารเย็นด้วยกันเถอะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Good idea. What do we have?",
+        "th": "ดีเลย เรามีอะไรบ้าง"
+      },
+      {
+        "speaker": 0,
+        "en": "We have chicken, rice, and tomatoes.",
+        "th": "มีไก่ ข้าว แล้วก็มะเขือเทศ"
+      },
+      {
+        "speaker": 1,
+        "en": "I can cook the chicken.",
+        "th": "ฉันทำไก่เอง"
+      },
+      {
+        "speaker": 0,
+        "en": "Great. I can make the rice.",
+        "th": "ดีเลย งั้นฉันหุงข้าวนะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ไมค์จะทำอะไร",
+        "options": [
+          "ทำไก่",
+          "หุงข้าว",
+          "ทำสลัด",
+          "ล้างจาน"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "พวกเขามีอะไรในครัว",
+        "options": [
+          "ปลา ขนมปัง ไข่",
+          "หมู เส้น ผัก",
+          "เนื้อ มันฝรั่ง นม",
+          "ไก่ ข้าว มะเขือเทศ"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a1-d58",
+    "level": "A1",
+    "cat": "daily",
+    "title": "โทรหาแม่",
+    "speakers": [
+      "Anna",
+      "Mom"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi Mom! How are you?",
+        "th": "สวัสดีค่ะแม่ แม่สบายดีไหมคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "I'm fine, honey. Are you coming on Sunday?",
+        "th": "แม่สบายดีจ้ะลูก วันอาทิตย์ลูกจะมาไหม"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes. I can come at noon.",
+        "th": "มาค่ะ หนูไปถึงตอนเที่ยงได้ค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Good. I'm making fish soup.",
+        "th": "ดีจ้ะ แม่จะทำซุปปลา"
+      },
+      {
+        "speaker": 0,
+        "en": "Yum! See you on Sunday.",
+        "th": "น่ากินจัง เจอกันวันอาทิตย์นะคะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "แอนนาจะไปหาแม่วันไหน",
+        "options": [
+          "วันเสาร์",
+          "วันศุกร์",
+          "วันอาทิตย์",
+          "วันจันทร์"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "แม่จะทำอาหารอะไร",
+        "options": [
+          "ซุปไก่",
+          "ซุปปลา",
+          "ข้าวผัด",
+          "พิซซ่า"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a1-d59",
+    "level": "A1",
+    "cat": "daily",
+    "title": "แผนสุดสัปดาห์",
+    "speakers": [
+      "Joe",
+      "Lily"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "What are you doing this weekend?",
+        "th": "สุดสัปดาห์นี้เธอจะทำอะไร"
+      },
+      {
+        "speaker": 1,
+        "en": "On Saturday, I'm visiting my grandma.",
+        "th": "วันเสาร์ฉันจะไปเยี่ยมยาย"
+      },
+      {
+        "speaker": 0,
+        "en": "And on Sunday?",
+        "th": "แล้ววันอาทิตย์ล่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "I'm free. Why?",
+        "th": "ว่าง ทำไมเหรอ"
+      },
+      {
+        "speaker": 0,
+        "en": "Let's play tennis in the park.",
+        "th": "ไปเล่นเทนนิสที่สวนกัน"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ลิลลี่จะทำอะไรวันเสาร์",
+        "options": [
+          "เล่นเทนนิส",
+          "ไปเยี่ยมยาย",
+          "ไปทำงาน",
+          "ไปดูหนัง"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "โจชวนลิลลี่ไปทำอะไร",
+        "options": [
+          "เล่นเทนนิส",
+          "ว่ายน้ำ",
+          "กินข้าว",
+          "ไปช้อปปิ้ง"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "a1-d60",
+    "level": "A1",
+    "cat": "daily",
+    "title": "วันฝนตก",
+    "speakers": [
+      "Kim",
+      "Paul"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Look, it's raining.",
+        "th": "ดูสิ ฝนตกแล้ว"
+      },
+      {
+        "speaker": 1,
+        "en": "Oh no. I don't have an umbrella.",
+        "th": "แย่จัง ผมไม่มีร่ม"
+      },
+      {
+        "speaker": 0,
+        "en": "You can use my red umbrella.",
+        "th": "ใช้ร่มสีแดงของฉันได้นะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Thanks! I can give it back tomorrow.",
+        "th": "ขอบคุณครับ พรุ่งนี้ผมจะเอามาคืน"
+      },
+      {
+        "speaker": 0,
+        "en": "No problem. See you tomorrow.",
+        "th": "ไม่เป็นไร เจอกันพรุ่งนี้นะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ร่มของคิมสีอะไร",
+        "options": [
+          "สีดำ",
+          "สีฟ้า",
+          "สีเหลือง",
+          "สีแดง"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "พอลจะคืนร่มเมื่อไร",
+        "options": [
+          "วันนี้",
+          "สัปดาห์หน้า",
+          "พรุ่งนี้",
+          "คืนนี้"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a1-d61",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ที่ร้านขายยา",
+    "speakers": [
+      "Ryan",
+      "Helen"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi. I have a headache.",
+        "th": "สวัสดีครับ ผมปวดหัวครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Take these pills two times a day.",
+        "th": "ทานยานี้วันละสองครั้งนะคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Before or after food?",
+        "th": "ก่อนหรือหลังอาหารครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "After food, with water.",
+        "th": "หลังอาหาร ทานกับน้ำค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Okay. How much is it?",
+        "th": "ได้ครับ ราคาเท่าไรครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Five dollars, please.",
+        "th": "ห้าดอลลาร์ค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ไรอันเป็นอะไร",
+        "options": [
+          "ปวดท้อง",
+          "เป็นหวัด",
+          "ปวดหัว",
+          "ปวดฟัน"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "ต้องทานยาวันละกี่ครั้ง",
+        "options": [
+          "หนึ่งครั้ง",
+          "สองครั้ง",
+          "สามครั้ง",
+          "สี่ครั้ง"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a1-d62",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ตัดผม",
+    "speakers": [
+      "Tony",
+      "Sue"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi. How do you want your hair?",
+        "th": "สวัสดีครับ อยากตัดผมแบบไหนครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Short, please. But not too short.",
+        "th": "สั้นค่ะ แต่ไม่สั้นมากนะคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Okay. Do you want a wash too?",
+        "th": "ได้ครับ สระผมด้วยไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, please. How much is that?",
+        "th": "ค่ะ ทั้งหมดเท่าไรคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "That's twenty dollars, please.",
+        "th": "ทั้งหมดยี่สิบดอลลาร์ครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ซูอยากได้ผมแบบไหน",
+        "options": [
+          "สั้น แต่ไม่สั้นมาก",
+          "ยาวเหมือนเดิม",
+          "สั้นมาก",
+          "ดัดลอน"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ค่าตัดผมและสระทั้งหมดเท่าไร",
+        "options": [
+          "สิบดอลลาร์",
+          "สิบห้าดอลลาร์",
+          "สามสิบดอลลาร์",
+          "ยี่สิบดอลลาร์"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a1-d63",
+    "level": "A1",
+    "cat": "daily",
+    "title": "สั่งพิซซ่าทางโทรศัพท์",
+    "speakers": [
+      "Rita",
+      "Mark"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hello, Pizza Place. Can I help you?",
+        "th": "สวัสดีค่ะ ร้านพิซซ่าค่ะ รับอะไรดีคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Hi. One large cheese pizza, please.",
+        "th": "สวัสดีครับ ขอพิซซ่าชีสถาดใหญ่หนึ่งถาดครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Anything to drink?",
+        "th": "รับเครื่องดื่มไหมคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Two colas, please.",
+        "th": "ขอโคล่าสองขวดครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Okay. It's ready in twenty minutes.",
+        "th": "ได้ค่ะ อีกยี่สิบนาทีเสร็จค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "มาร์คสั่งพิซซ่าอะไร",
+        "options": [
+          "พิซซ่าไก่ถาดเล็ก",
+          "พิซซ่าผักถาดกลาง",
+          "พิซซ่าแฮมถาดใหญ่",
+          "พิซซ่าชีสถาดใหญ่"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "พิซซ่าจะเสร็จในกี่นาที",
+        "options": [
+          "สิบนาที",
+          "สามสิบนาที",
+          "ยี่สิบนาที",
+          "สิบห้านาที"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a1-d64",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ทำบัตรห้องสมุด",
+    "speakers": [
+      "Omar",
+      "Librarian"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hello. I want a library card, please.",
+        "th": "สวัสดีครับ ผมอยากทำบัตรห้องสมุดครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Sure. Write your name and address here.",
+        "th": "ได้ค่ะ เขียนชื่อกับที่อยู่ตรงนี้นะคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Okay. How many books can I take?",
+        "th": "ครับ ผมยืมหนังสือได้กี่เล่มครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Five books for two weeks.",
+        "th": "ห้าเล่ม ยืมได้สองสัปดาห์ค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Great, thank you.",
+        "th": "ดีเลยครับ ขอบคุณครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "โอมาร์ยืมหนังสือได้กี่เล่ม",
+        "options": [
+          "สองเล่ม",
+          "ห้าเล่ม",
+          "สามเล่ม",
+          "สิบเล่ม"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ยืมหนังสือได้นานเท่าไร",
+        "options": [
+          "สองสัปดาห์",
+          "หนึ่งสัปดาห์",
+          "หนึ่งเดือน",
+          "สามวัน"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "a1-d65",
+    "level": "A1",
+    "cat": "daily",
+    "title": "นั่งรถเมล์กลับบ้าน",
+    "speakers": [
+      "Jenny",
+      "Driver"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi. Does this bus go to Green Street?",
+        "th": "สวัสดีค่ะ รถคันนี้ไปถนนกรีนไหมคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, it does. It's the sixth stop.",
+        "th": "ไปครับ เป็นป้ายที่หกครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "How much is it?",
+        "th": "ค่าโดยสารเท่าไรคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "It's two dollars.",
+        "th": "สองดอลลาร์ครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Here you are. Thank you.",
+        "th": "นี่ค่ะ ขอบคุณค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เจนนี่จะไปที่ไหน",
+        "options": [
+          "ถนนกรีน",
+          "สถานีรถไฟ",
+          "ตลาด",
+          "โรงเรียน"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ค่ารถเมล์เท่าไร",
+        "options": [
+          "หนึ่งดอลลาร์",
+          "สามดอลลาร์",
+          "หกดอลลาร์",
+          "สองดอลลาร์"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a1-d66",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ปิกนิก",
+    "speakers": [
+      "Alex",
+      "Mia"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "It's sunny today. Let's have a picnic!",
+        "th": "วันนี้แดดดี ไปปิกนิกกันเถอะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Good idea! Where?",
+        "th": "ความคิดดีนะ ไปที่ไหนดี"
+      },
+      {
+        "speaker": 0,
+        "en": "At the park near the lake.",
+        "th": "ที่สวนใกล้ทะเลสาบ"
+      },
+      {
+        "speaker": 1,
+        "en": "I can bring sandwiches.",
+        "th": "ฉันจะเอาแซนด์วิชไป"
+      },
+      {
+        "speaker": 0,
+        "en": "And I can bring juice and fruit.",
+        "th": "ส่วนฉันจะเอาน้ำผลไม้กับผลไม้ไป"
+      }
+    ],
+    "questions": [
+      {
+        "q": "พวกเขาจะไปปิกนิกที่ไหน",
+        "options": [
+          "ชายหาด",
+          "บนภูเขา",
+          "สวนใกล้ทะเลสาบ",
+          "ในสวนหลังบ้าน"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "มีย่าจะเอาอะไรไป",
+        "options": [
+          "น้ำผลไม้",
+          "แซนด์วิช",
+          "ผลไม้",
+          "เค้ก"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a1-d67",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ให้อาหารหมาของเพื่อน",
+    "speakers": [
+      "Chris",
+      "Nora"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Chris, can you feed my dog this weekend?",
+        "th": "คริส สุดสัปดาห์นี้ช่วยให้อาหารหมาของฉันได้ไหม"
+      },
+      {
+        "speaker": 1,
+        "en": "Sure. How many times a day?",
+        "th": "ได้สิ วันละกี่ครั้ง"
+      },
+      {
+        "speaker": 0,
+        "en": "Two times. Morning and evening.",
+        "th": "สองครั้ง เช้ากับเย็น"
+      },
+      {
+        "speaker": 1,
+        "en": "Where is the dog food?",
+        "th": "อาหารหมาอยู่ที่ไหน"
+      },
+      {
+        "speaker": 0,
+        "en": "It's in the kitchen, under the sink.",
+        "th": "อยู่ในครัว ใต้อ่างล้างจาน"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ต้องให้อาหารหมาวันละกี่ครั้ง",
+        "options": [
+          "หนึ่งครั้ง",
+          "สองครั้ง",
+          "สามครั้ง",
+          "สี่ครั้ง"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "อาหารหมาอยู่ที่ไหน",
+        "options": [
+          "ใต้อ่างล้างจาน",
+          "บนโต๊ะ",
+          "ในห้องนอน",
+          "ในโรงรถ"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "a1-d68",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ซื้อตั๋วหนัง",
+    "speakers": [
+      "Eric",
+      "Clerk"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Two tickets for the seven o'clock movie, please.",
+        "th": "ขอตั๋วหนังรอบหนึ่งทุ่มสองใบครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Sorry, seven o'clock is full.",
+        "th": "ขอโทษค่ะ รอบหนึ่งทุ่มเต็มแล้วค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Okay. What about nine o'clock?",
+        "th": "โอเคครับ แล้วรอบสามทุ่มล่ะครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, we have seats. That's eighteen dollars.",
+        "th": "มีที่นั่งค่ะ ทั้งหมดสิบแปดดอลลาร์ค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Here you go.",
+        "th": "นี่ครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เอริคได้ตั๋วรอบกี่โมง",
+        "options": [
+          "หนึ่งทุ่ม",
+          "สองทุ่ม",
+          "หกโมงเย็น",
+          "สามทุ่ม"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "ตั๋วสองใบราคาเท่าไร",
+        "options": [
+          "เก้าดอลลาร์",
+          "ยี่สิบดอลลาร์",
+          "สิบแปดดอลลาร์",
+          "สิบหกดอลลาร์"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a1-d69",
+    "level": "A1",
+    "cat": "daily",
+    "title": "อาหารเช้า",
+    "speakers": [
+      "Dad",
+      "Lucy"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Good morning, Lucy. Do you want eggs?",
+        "th": "อรุณสวัสดิ์ลูซี่ กินไข่ไหมลูก"
+      },
+      {
+        "speaker": 1,
+        "en": "No, thanks. Can I have toast?",
+        "th": "ไม่ค่ะ ขอขนมปังปิ้งได้ไหมคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Sure. Milk or orange juice?",
+        "th": "ได้สิ นมหรือน้ำส้มดี"
+      },
+      {
+        "speaker": 1,
+        "en": "Orange juice, please.",
+        "th": "น้ำส้มค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Okay. Eat fast. The school bus comes at eight.",
+        "th": "ได้ กินเร็วๆ นะ รถโรงเรียนมาแปดโมง"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ลูซี่อยากกินอะไร",
+        "options": [
+          "ไข่",
+          "ข้าวต้ม",
+          "ขนมปังปิ้ง",
+          "ซีเรียล"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "รถโรงเรียนมากี่โมง",
+        "options": [
+          "เจ็ดโมง",
+          "แปดโมง",
+          "เจ็ดโมงครึ่ง",
+          "เก้าโมง"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a1-d70",
+    "level": "A1",
+    "cat": "daily",
+    "title": "ทำความสะอาดห้อง",
+    "speakers": [
+      "Mom",
+      "Sam"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Sam, your room is very messy.",
+        "th": "แซม ห้องลูกรกมากเลยนะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Sorry, Mom. I can clean it now.",
+        "th": "ขอโทษครับแม่ ผมจะทำความสะอาดเดี๋ยวนี้ครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Please put your clothes in the closet.",
+        "th": "เอาเสื้อผ้าไปใส่ตู้ด้วยนะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Okay. And the books?",
+        "th": "ครับ แล้วหนังสือล่ะครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Put them on the shelf.",
+        "th": "เอาไปวางบนชั้นหนังสือ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "แม่ให้แซมเอาเสื้อผ้าไปไว้ที่ไหน",
+        "options": [
+          "ในตู้",
+          "บนเตียง",
+          "ในตะกร้า",
+          "ใต้โต๊ะ"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "หนังสือต้องเอาไปวางที่ไหน",
+        "options": [
+          "บนโต๊ะ",
+          "ในกระเป๋า",
+          "ในกล่อง",
+          "บนชั้นหนังสือ"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a1-d71",
+    "level": "A1",
+    "cat": "daily",
+    "title": "โทรศัพท์เครื่องใหม่",
+    "speakers": [
+      "Ella",
+      "Ben"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Look, I have a new phone!",
+        "th": "ดูสิ ฉันมีโทรศัพท์เครื่องใหม่"
+      },
+      {
+        "speaker": 1,
+        "en": "Nice! Is it a birthday gift?",
+        "th": "สวยจัง ของขวัญวันเกิดเหรอ"
+      },
+      {
+        "speaker": 0,
+        "en": "No, I bought it last week.",
+        "th": "เปล่า ฉันซื้อเองเมื่อสัปดาห์ที่แล้ว"
+      },
+      {
+        "speaker": 1,
+        "en": "I like the color. Is it green?",
+        "th": "ชอบสีนะ สีเขียวเหรอ"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes. And the camera is very good.",
+        "th": "ใช่ แล้วกล้องก็ดีมากด้วย"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เอลล่าได้โทรศัพท์มาอย่างไร",
+        "options": [
+          "ได้เป็นของขวัญวันเกิด",
+          "พ่อให้มา",
+          "ยืมเพื่อนมา",
+          "ซื้อเองเมื่อสัปดาห์ที่แล้ว"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "โทรศัพท์สีอะไร",
+        "options": [
+          "สีดำ",
+          "สีขาว",
+          "สีเขียว",
+          "สีชมพู"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a1-d72",
+    "level": "A1",
+    "cat": "daily",
+    "title": "รับลูกที่โรงเรียน",
+    "speakers": [
+      "Teacher",
+      "Mr. Lee"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hello. Are you here for Tim?",
+        "th": "สวัสดีค่ะ มารับทิมใช่ไหมคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, I'm his dad. Sorry, I'm late.",
+        "th": "ใช่ครับ ผมเป็นพ่อของเขา ขอโทษที่มาสายครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "It's okay. He's in the art room.",
+        "th": "ไม่เป็นไรค่ะ เขาอยู่ในห้องศิลปะค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you. Was he good today?",
+        "th": "ขอบคุณครับ วันนี้เขาเป็นเด็กดีไหมครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, very good. He drew a big tree.",
+        "th": "ดีมากค่ะ เขาวาดรูปต้นไม้ต้นใหญ่ค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ทิมอยู่ที่ไหน",
+        "options": [
+          "ห้องสมุด",
+          "ห้องศิลปะ",
+          "สนามเด็กเล่น",
+          "ห้องเรียน"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "วันนี้ทิมวาดรูปอะไร",
+        "options": [
+          "ต้นไม้",
+          "บ้าน",
+          "หมา",
+          "รถ"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+]

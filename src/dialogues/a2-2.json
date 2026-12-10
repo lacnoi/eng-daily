@@ -1,0 +1,1783 @@
+[
+  {
+    "id": "a2-d25",
+    "level": "A2",
+    "cat": "work",
+    "title": "สอนเพื่อนร่วมงานใหม่ใช้ระบบ",
+    "speakers": [
+      "Grace",
+      "Ben"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Ben, let me show you how to use our order system.",
+        "th": "เบน เดี๋ยวฉันสอนวิธีใช้ระบบสั่งซื้อของเราให้นะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Thanks, Grace. Do I need a password?",
+        "th": "ขอบคุณครับเกรซ ผมต้องใช้รหัสผ่านไหมครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes. The IT team will send it to you this afternoon.",
+        "th": "ใช่ ทีมไอทีจะส่งให้คุณบ่ายนี้"
+      },
+      {
+        "speaker": 1,
+        "en": "Okay. What do I do first every morning?",
+        "th": "โอเคครับ ทุกเช้าผมต้องทำอะไรเป็นอย่างแรกครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Check the new orders and answer the emails before ten.",
+        "th": "เช็กออเดอร์ใหม่ แล้วตอบอีเมลให้เสร็จก่อนสิบโมง"
+      },
+      {
+        "speaker": 1,
+        "en": "Got it. Can I ask you if I have problems?",
+        "th": "เข้าใจแล้วครับ ถ้ามีปัญหาผมถามคุณได้ไหมครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Of course. I sit right next to the window.",
+        "th": "ได้สิ ฉันนั่งอยู่ติดหน้าต่างนี่เอง"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เบนจะได้รับรหัสผ่านเมื่อไร",
+        "options": [
+          "บ่ายวันนี้",
+          "เช้าพรุ่งนี้",
+          "ตอนนี้เลย",
+          "สัปดาห์หน้า"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ทุกเช้าเบนต้องทำงานให้เสร็จก่อนกี่โมง",
+        "options": [
+          "เก้าโมง",
+          "สิบโมง",
+          "สิบเอ็ดโมง",
+          "เที่ยง"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "เกรซนั่งตรงไหน",
+        "options": [
+          "ใกล้ประตู",
+          "ห้องข้างๆ",
+          "ติดหน้าต่าง",
+          "ชั้นบน"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a2-d26",
+    "level": "A2",
+    "cat": "work",
+    "title": "จองห้องประชุม",
+    "speakers": [
+      "Victor",
+      "Ruth"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi Ruth, is the big meeting room free on Thursday?",
+        "th": "สวัสดีครับรูธ ห้องประชุมใหญ่ว่างวันพฤหัสไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Let me check. What time do you need it?",
+        "th": "ขอเช็กก่อนนะคะ คุณต้องการใช้กี่โมงคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "From two to four. We have twelve people.",
+        "th": "ตั้งแต่บ่ายสองถึงบ่ายสี่ครับ เรามีสิบสองคน"
+      },
+      {
+        "speaker": 1,
+        "en": "Sorry, it's busy then. The small room has only eight chairs.",
+        "th": "ขอโทษค่ะ ช่วงนั้นไม่ว่าง ห้องเล็กมีเก้าอี้แค่แปดตัว"
+      },
+      {
+        "speaker": 0,
+        "en": "Hmm. Is the big room free on Friday?",
+        "th": "อืม ห้องใหญ่ว่างวันศุกร์ไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, it's free all day Friday. I'll book it for you.",
+        "th": "ว่างค่ะ ว่างทั้งวันศุกร์เลย เดี๋ยวฉันจองให้นะคะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ประชุมนี้มีคนกี่คน",
+        "options": [
+          "แปดคน",
+          "สิบคน",
+          "สิบห้าคน",
+          "สิบสองคน"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "ทำไมจองห้องใหญ่วันพฤหัสไม่ได้",
+        "options": [
+          "ห้องกำลังซ่อม",
+          "มีคนใช้อยู่แล้ว",
+          "เก้าอี้ไม่พอ",
+          "ห้องปิดทั้งวัน"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "สุดท้ายรูธจองห้องให้วันไหน",
+        "options": [
+          "วันพฤหัส",
+          "วันพุธ",
+          "วันจันทร์",
+          "วันศุกร์"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d27",
+    "level": "A2",
+    "cat": "work",
+    "title": "ของส่งมาช้า",
+    "speakers": [
+      "Diane",
+      "Carlos"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hello, this is Diane from the office. Our paper didn't arrive.",
+        "th": "สวัสดีค่ะ ดิแอนจากสำนักงานนะคะ กระดาษที่สั่งไว้ยังไม่มาถึงเลยค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "I'm sorry. Can you tell me your order number?",
+        "th": "ขอโทษครับ ช่วยบอกหมายเลขคำสั่งซื้อได้ไหมครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "It's four five seven. You said it would come on Monday.",
+        "th": "สี่ห้าเจ็ดค่ะ คุณบอกว่าจะมาส่งวันจันทร์"
+      },
+      {
+        "speaker": 1,
+        "en": "I see. Our truck broke down, so all deliveries are late.",
+        "th": "เข้าใจแล้วครับ รถบรรทุกของเราเสีย ของทุกอย่างเลยส่งช้า"
+      },
+      {
+        "speaker": 0,
+        "en": "When can you bring it? We really need it.",
+        "th": "จะเอามาส่งได้เมื่อไรคะ เราต้องใช้จริงๆ"
+      },
+      {
+        "speaker": 1,
+        "en": "Tomorrow morning, and we'll give you ten percent off.",
+        "th": "พรุ่งนี้เช้าครับ และเราจะลดให้สิบเปอร์เซ็นต์"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ของที่ส่งช้าคืออะไร",
+        "options": [
+          "กระดาษ",
+          "หมึกพิมพ์",
+          "เก้าอี้",
+          "คอมพิวเตอร์"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ทำไมของส่งช้า",
+        "options": [
+          "ฝนตกหนัก",
+          "ของหมด",
+          "รถบรรทุกเสีย",
+          "คนขับป่วย"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "บริษัทจะให้อะไรเพิ่ม",
+        "options": [
+          "ส่งฟรีครั้งหน้า",
+          "ของแถมหนึ่งกล่อง",
+          "คืนเงินทั้งหมด",
+          "ส่วนลดสิบเปอร์เซ็นต์"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d28",
+    "level": "A2",
+    "cat": "work",
+    "title": "ลูกค้าโทรมาแจ้งของผิด",
+    "speakers": [
+      "Mr. Brown",
+      "Amy"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hello, I got my order today, but the color is wrong.",
+        "th": "สวัสดีครับ ผมได้รับของวันนี้ แต่สีผิดครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Oh, I'm sorry. What color did you order?",
+        "th": "อ๋อ ขอโทษด้วยค่ะ คุณสั่งสีอะไรไว้คะ"
+      },
+      {
+        "speaker": 0,
+        "en": "I ordered a blue lamp, but this one is green.",
+        "th": "ผมสั่งโคมไฟสีฟ้า แต่อันนี้เป็นสีเขียวครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "I can send you a blue one today.",
+        "th": "ฉันส่งสีฟ้าไปให้วันนี้ได้เลยค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Great. What do I do with the green one?",
+        "th": "ดีครับ แล้วอันสีเขียวผมต้องทำยังไงครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Please keep it in the box. Our driver will pick it up.",
+        "th": "เก็บไว้ในกล่องนะคะ คนขับของเราจะไปรับคืนเองค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ลูกค้าสั่งของอะไร",
+        "options": [
+          "โคมไฟ",
+          "พัดลม",
+          "เก้าอี้",
+          "นาฬิกา"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ของที่ลูกค้าได้รับเป็นสีอะไร",
+        "options": [
+          "สีฟ้า",
+          "สีดำ",
+          "สีเขียว",
+          "สีขาว"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "จะเกิดอะไรกับของสีเขียว",
+        "options": [
+          "ลูกค้าเก็บไว้ได้ฟรี",
+          "คนขับจะมารับคืน",
+          "ลูกค้าต้องส่งไปรษณีย์คืน",
+          "ลูกค้าต้องนำไปคืนที่ร้าน"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-d29",
+    "level": "A2",
+    "cat": "work",
+    "title": "ขอให้ช่วยทำรายงาน",
+    "speakers": [
+      "Kevin",
+      "Laura"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Laura, do you have a minute? I need help with my report.",
+        "th": "ลอร่า ว่างสักครู่ไหมครับ ผมอยากให้ช่วยเรื่องรายงานหน่อย"
+      },
+      {
+        "speaker": 1,
+        "en": "Sure. What's the problem?",
+        "th": "ได้สิ มีปัญหาอะไรเหรอ"
+      },
+      {
+        "speaker": 0,
+        "en": "I don't know how to make the sales chart.",
+        "th": "ผมไม่รู้วิธีทำกราฟยอดขายครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "It's easy. I can show you after lunch.",
+        "th": "ง่ายมาก เดี๋ยวสอนให้หลังกินข้าวกลางวันนะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Thanks. The boss wants it by five today.",
+        "th": "ขอบคุณครับ หัวหน้าอยากได้ภายในห้าโมงเย็นวันนี้"
+      },
+      {
+        "speaker": 1,
+        "en": "No problem. Bring your laptop to my desk at one.",
+        "th": "ไม่มีปัญหา เอาแล็ปท็อปมาที่โต๊ะฉันตอนบ่ายโมงนะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เควินทำอะไรในรายงานไม่เป็น",
+        "options": [
+          "ทำกราฟยอดขาย",
+          "เขียนบทสรุป",
+          "พิมพ์รายงาน",
+          "ส่งอีเมลรายงาน"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ต้องส่งรายงานภายในกี่โมง",
+        "options": [
+          "บ่ายโมง",
+          "ห้าโมงเย็น",
+          "สี่โมงเย็น",
+          "หกโมงเย็น"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ลอร่าบอกให้เควินเอาอะไรมา",
+        "options": [
+          "รายงานที่พิมพ์แล้ว",
+          "โทรศัพท์",
+          "แล็ปท็อป",
+          "สมุดจด"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a2-d30",
+    "level": "A2",
+    "cat": "work",
+    "title": "วางแผนเดินทางไปทำงานต่างเมือง",
+    "speakers": [
+      "Steve",
+      "Olivia"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Olivia, are you ready for our trip to Chicago?",
+        "th": "โอลิเวีย พร้อมสำหรับทริปไปชิคาโกหรือยังครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Almost. Our flight leaves at seven on Tuesday morning.",
+        "th": "เกือบแล้วค่ะ เที่ยวบินออกเจ็ดโมงเช้าวันอังคาร"
+      },
+      {
+        "speaker": 0,
+        "en": "That's early. Should we take a taxi together?",
+        "th": "เช้ามากเลย เรานั่งแท็กซี่ไปด้วยกันไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Good idea. I'll pick you up at five.",
+        "th": "ดีเลยค่ะ เดี๋ยวฉันไปรับคุณตอนตีห้านะ"
+      },
+      {
+        "speaker": 0,
+        "en": "How many nights are we staying?",
+        "th": "เราจะพักกี่คืนครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Two nights. We come back on Thursday.",
+        "th": "สองคืนค่ะ เรากลับวันพฤหัส"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เที่ยวบินออกกี่โมง",
+        "options": [
+          "ตีห้า",
+          "หกโมงเช้า",
+          "แปดโมงเช้า",
+          "เจ็ดโมงเช้า"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "ทั้งสองคนจะไปสนามบินอย่างไร",
+        "options": [
+          "ขับรถไปเอง",
+          "นั่งแท็กซี่ด้วยกัน",
+          "นั่งรถไฟ",
+          "นั่งรถบัส"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "พวกเขาจะพักที่ชิคาโกกี่คืน",
+        "options": [
+          "หนึ่งคืน",
+          "สามคืน",
+          "สี่คืน",
+          "สองคืน"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d31",
+    "level": "A2",
+    "cat": "work",
+    "title": "ขอให้ทำงานล่วงเวลา",
+    "speakers": [
+      "Helen",
+      "Tony"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Tony, can you stay late tonight? We have a big order.",
+        "th": "โทนี่ คืนนี้อยู่ทำงานดึกได้ไหม เรามีออเดอร์ใหญ่"
+      },
+      {
+        "speaker": 1,
+        "en": "How late? I have a class at eight.",
+        "th": "ดึกแค่ไหนครับ ผมมีเรียนตอนสองทุ่ม"
+      },
+      {
+        "speaker": 0,
+        "en": "Until seven is fine. Can you help pack the boxes?",
+        "th": "ถึงหนึ่งทุ่มก็พอ ช่วยแพ็กกล่องได้ไหม"
+      },
+      {
+        "speaker": 1,
+        "en": "Sure. Do I get overtime pay?",
+        "th": "ได้ครับ ผมได้ค่าล่วงเวลาไหมครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, and I'll buy pizza for everyone.",
+        "th": "ได้สิ แล้วฉันจะซื้อพิซซ่าให้ทุกคนด้วย"
+      },
+      {
+        "speaker": 1,
+        "en": "Sounds good. I'll tell my teacher I might be late.",
+        "th": "ดีครับ ผมจะบอกครูว่าอาจไปสายนิดหน่อย"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ทำไมต้องทำงานล่วงเวลา",
+        "options": [
+          "มีออเดอร์ใหญ่",
+          "มีคนลาป่วย",
+          "มีประชุมดึก",
+          "ต้องย้ายออฟฟิศ"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "เฮเลนขอให้โทนี่อยู่ถึงกี่โมง",
+        "options": [
+          "สองทุ่ม",
+          "หกโมงเย็น",
+          "หนึ่งทุ่ม",
+          "สามทุ่ม"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "เฮเลนจะซื้ออะไรให้ทุกคน",
+        "options": [
+          "กาแฟ",
+          "แซนด์วิช",
+          "ไอศกรีม",
+          "พิซซ่า"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d32",
+    "level": "A2",
+    "cat": "work",
+    "title": "จัดงานวันเกิดเพื่อนร่วมงาน",
+    "speakers": [
+      "Jenny",
+      "Paul"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Paul, it's Sam's birthday on Wednesday. Let's have a small party.",
+        "th": "พอล วันพุธเป็นวันเกิดแซม มาจัดปาร์ตี้เล็กๆ กันเถอะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Nice idea. Where should we have it?",
+        "th": "ไอเดียดีครับ จะจัดที่ไหนดีครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "In the kitchen, at three o'clock. He has a meeting before that.",
+        "th": "ที่ห้องครัว ตอนบ่ายสาม ก่อนหน้านั้นเขามีประชุม"
+      },
+      {
+        "speaker": 1,
+        "en": "I can buy the cake. What kind does he like?",
+        "th": "ผมซื้อเค้กให้ได้ครับ เขาชอบเค้กแบบไหนครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Chocolate. Everyone can give five dollars for a gift.",
+        "th": "ช็อกโกแลต ทุกคนช่วยกันคนละห้าดอลลาร์ซื้อของขวัญ"
+      },
+      {
+        "speaker": 1,
+        "en": "Okay. I'll send an email to the team, but not to Sam.",
+        "th": "โอเคครับ ผมจะส่งอีเมลบอกทีม แต่ไม่บอกแซมนะครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ปาร์ตี้จะจัดที่ไหน",
+        "options": [
+          "ห้องครัว",
+          "ห้องประชุม",
+          "ร้านอาหาร",
+          "โต๊ะของแซม"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ทุกคนจะช่วยกันจ่ายคนละเท่าไร",
+        "options": [
+          "สิบดอลลาร์",
+          "สามดอลลาร์",
+          "ห้าดอลลาร์",
+          "สิบห้าดอลลาร์"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "พอลจะทำอะไร",
+        "options": [
+          "ซื้อของขวัญ",
+          "ซื้อเค้กและส่งอีเมลบอกทีม",
+          "จองร้านอาหาร",
+          "บอกแซมเรื่องปาร์ตี้"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-d33",
+    "level": "A2",
+    "cat": "work",
+    "title": "แล็ปท็อปเปิดไม่ติด",
+    "speakers": [
+      "Rachel",
+      "Sam"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi, is this the IT desk? My laptop won't turn on.",
+        "th": "สวัสดีค่ะ ฝ่ายไอทีใช่ไหมคะ แล็ปท็อปของฉันเปิดไม่ติดค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Did you try charging it?",
+        "th": "ลองชาร์จแบตแล้วหรือยังครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, for one hour. Nothing happens.",
+        "th": "ชาร์จแล้วค่ะ ชาร์จไปหนึ่งชั่วโมง ไม่มีอะไรเกิดขึ้นเลย"
+      },
+      {
+        "speaker": 1,
+        "en": "Okay. Please bring it to room three-oh-five.",
+        "th": "โอเคครับ ช่วยเอามาที่ห้องสามศูนย์ห้านะครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "I have a meeting soon. Can I borrow another one?",
+        "th": "ฉันมีประชุมเร็วๆ นี้ ขอยืมเครื่องอื่นได้ไหมคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, you can use one of ours until Friday.",
+        "th": "ได้ครับ ใช้เครื่องของเราได้ถึงวันศุกร์ครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ราเชลชาร์จแล็ปท็อปไปนานเท่าไร",
+        "options": [
+          "หนึ่งชั่วโมง",
+          "สามสิบนาที",
+          "สองชั่วโมง",
+          "ทั้งคืน"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ราเชลต้องเอาแล็ปท็อปไปที่ห้องไหน",
+        "options": [
+          "ห้องสามศูนย์สาม",
+          "ห้องสามศูนย์ห้า",
+          "ห้องห้าศูนย์สาม",
+          "ห้องสองศูนย์ห้า"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ราเชลยืมเครื่องอื่นได้ถึงวันไหน",
+        "options": [
+          "วันพฤหัส",
+          "วันจันทร์หน้า",
+          "วันศุกร์",
+          "สิ้นวันนี้"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a2-d34",
+    "level": "A2",
+    "cat": "work",
+    "title": "ซ้อมพรีเซนต์งาน",
+    "speakers": [
+      "Mike",
+      "Julia"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Julia, can you listen to my presentation before the meeting?",
+        "th": "จูเลีย ช่วยฟังผมพรีเซนต์ก่อนประชุมหน่อยได้ไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Sure. How long is it?",
+        "th": "ได้สิ ยาวแค่ไหนล่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "About fifteen minutes. I have twenty slides.",
+        "th": "ประมาณสิบห้านาทีครับ ผมมีสไลด์ยี่สิบหน้า"
+      },
+      {
+        "speaker": 1,
+        "en": "That's a lot. Maybe you can cut five slides.",
+        "th": "เยอะไปนะ บางทีน่าจะตัดออกสักห้าหน้า"
+      },
+      {
+        "speaker": 0,
+        "en": "You're right. Did I speak too fast?",
+        "th": "จริงครับ ผมพูดเร็วไปไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "A little. Speak slowly and look at the people more.",
+        "th": "นิดหน่อย พูดช้าลง แล้วมองคนฟังให้มากขึ้นนะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "การพรีเซนต์ยาวประมาณเท่าไร",
+        "options": [
+          "ห้านาที",
+          "ยี่สิบนาที",
+          "สามสิบนาที",
+          "สิบห้านาที"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "จูเลียแนะนำให้ตัดสไลด์ออกกี่หน้า",
+        "options": [
+          "สิบหน้า",
+          "ห้าหน้า",
+          "สองหน้า",
+          "สิบห้าหน้า"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "จูเลียบอกว่าไมค์ควรแก้เรื่องอะไรอีก",
+        "options": [
+          "พูดให้ดังขึ้น",
+          "ใส่รูปเพิ่ม",
+          "ใส่ตัวเลขเพิ่ม",
+          "พูดให้ช้าลง"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d35",
+    "level": "A2",
+    "cat": "work",
+    "title": "ต้อนรับแขกที่แผนกต้อนรับ",
+    "speakers": [
+      "Mr. Lee",
+      "Emma"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Good morning. I have a meeting with Ms. Carter at ten.",
+        "th": "สวัสดีตอนเช้าครับ ผมมีนัดประชุมกับคุณคาร์เตอร์ตอนสิบโมงครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Welcome. Can I have your name, please?",
+        "th": "ยินดีต้อนรับค่ะ ขอทราบชื่อด้วยค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "David Lee. I'm a little early.",
+        "th": "เดวิด ลีครับ ผมมาเร็วไปหน่อย"
+      },
+      {
+        "speaker": 1,
+        "en": "No problem. Please write your name here and take this visitor card.",
+        "th": "ไม่เป็นไรค่ะ เขียนชื่อตรงนี้แล้วรับบัตรผู้มาติดต่อไปด้วยนะคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Thank you. Where should I wait?",
+        "th": "ขอบคุณครับ ผมควรรอตรงไหนครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Please sit over there. Would you like some water or coffee?",
+        "th": "นั่งรอตรงโน้นได้เลยค่ะ รับน้ำหรือกาแฟไหมคะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "คุณลีมีนัดกี่โมง",
+        "options": [
+          "สิบโมง",
+          "เก้าโมง",
+          "สิบเอ็ดโมง",
+          "บ่ายโมง"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "เอ็มม่าให้อะไรคุณลี",
+        "options": [
+          "แผนที่ตึก",
+          "กุญแจห้อง",
+          "บัตรผู้มาติดต่อ",
+          "นามบัตร"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "ทำไมคุณลีต้องรอ",
+        "options": [
+          "คุณคาร์เตอร์ป่วย",
+          "ห้องประชุมไม่ว่าง",
+          "เขาลืมเอกสาร",
+          "เขามาเร็วกว่านัด"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d36",
+    "level": "A2",
+    "cat": "work",
+    "title": "ลืมบัตรเข้าออฟฟิศ",
+    "speakers": [
+      "Nick",
+      "Sandra"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Sandra, I left my key card at home. Can you open the door?",
+        "th": "แซนดร้า ผมลืมบัตรเข้าออฟฟิศไว้ที่บ้าน ช่วยเปิดประตูให้หน่อยได้ไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Sure, but you need a card for the copy room too.",
+        "th": "ได้ แต่ห้องถ่ายเอกสารก็ต้องใช้บัตรนะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Oh no. Can I get a new one today?",
+        "th": "แย่แล้ว วันนี้ผมขอบัตรใหม่ได้ไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Ask the front desk. They can give you a day card.",
+        "th": "ลองถามเคาน์เตอร์ด้านหน้าดู เขาให้บัตรรายวันได้"
+      },
+      {
+        "speaker": 0,
+        "en": "Do I need to pay for it?",
+        "th": "ผมต้องจ่ายเงินไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "No, it's free, but you must return it before six.",
+        "th": "ไม่ต้อง ฟรี แต่ต้องคืนก่อนหกโมงเย็นนะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "นิคลืมบัตรไว้ที่ไหน",
+        "options": [
+          "ที่บ้าน",
+          "ในรถ",
+          "ในห้องถ่ายเอกสาร",
+          "ที่ร้านกาแฟ"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "นิคจะขอบัตรรายวันได้ที่ไหน",
+        "options": [
+          "ฝ่ายไอที",
+          "ฝ่ายบุคคล",
+          "เคาน์เตอร์ด้านหน้า",
+          "จากหัวหน้า"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "ต้องคืนบัตรรายวันก่อนกี่โมง",
+        "options": [
+          "ห้าโมงเย็น",
+          "หกโมงเย็น",
+          "เที่ยง",
+          "หนึ่งทุ่ม"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-d37",
+    "level": "A2",
+    "cat": "travel",
+    "title": "ตกรถบัส",
+    "speakers": [
+      "Leo",
+      "Maria"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Excuse me, did the bus to the beach leave already?",
+        "th": "ขอโทษครับ รถบัสไปชายหาดออกไปแล้วเหรอครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, sorry. It left five minutes ago.",
+        "th": "ใช่ค่ะ ขอโทษด้วยนะคะ ออกไปเมื่อห้านาทีที่แล้ว"
+      },
+      {
+        "speaker": 0,
+        "en": "Oh no. When is the next one?",
+        "th": "แย่จัง คันต่อไปมากี่โมงครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "The buses come every forty minutes. The next one is at eleven.",
+        "th": "รถมาทุกสี่สิบนาทีค่ะ คันต่อไปสิบเอ็ดโมง"
+      },
+      {
+        "speaker": 0,
+        "en": "Can I use the same ticket?",
+        "th": "ใช้ตั๋วใบเดิมได้ไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, your ticket is good for the whole day.",
+        "th": "ได้ค่ะ ตั๋วของคุณใช้ได้ทั้งวันค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "รถบัสออกไปเมื่อไร",
+        "options": [
+          "ห้านาทีที่แล้ว",
+          "สิบนาทีที่แล้ว",
+          "สี่สิบนาทีที่แล้ว",
+          "หนึ่งชั่วโมงที่แล้ว"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "รถบัสมาบ่อยแค่ไหน",
+        "options": [
+          "ทุกยี่สิบนาที",
+          "ทุกสี่สิบนาที",
+          "ทุกชั่วโมง",
+          "ทุกสิบห้านาที"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ลีโอต้องทำอย่างไรกับตั๋ว",
+        "options": [
+          "ซื้อใบใหม่",
+          "จ่ายเงินเพิ่ม",
+          "ใช้ใบเดิมได้",
+          "ขอเงินคืน"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a2-d38",
+    "level": "A2",
+    "cat": "travel",
+    "title": "ขอเปลี่ยนห้องพัก",
+    "speakers": [
+      "Linda",
+      "Hotel clerk"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi, I'm in room two-twelve. It's very noisy.",
+        "th": "สวัสดีค่ะ ฉันพักห้องสองหนึ่งสอง เสียงดังมากเลยค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "I'm sorry. Is it the street or the elevator?",
+        "th": "ขอโทษครับ เสียงจากถนนหรือลิฟต์ครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "The street. I couldn't sleep last night.",
+        "th": "จากถนนค่ะ เมื่อคืนฉันนอนไม่หลับเลย"
+      },
+      {
+        "speaker": 1,
+        "en": "I have a quiet room on the eighth floor.",
+        "th": "ผมมีห้องเงียบๆ อยู่ที่ชั้นแปดครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Is it the same price?",
+        "th": "ราคาเท่าเดิมไหมคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, and it has a nice view of the park.",
+        "th": "เท่าเดิมครับ แล้วยังเห็นวิวสวนสวยๆ ด้วยครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ทำไมลินดาอยากเปลี่ยนห้อง",
+        "options": [
+          "ห้องเล็กเกินไป",
+          "แอร์เสีย",
+          "ห้องไม่สะอาด",
+          "เสียงจากถนนดัง"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "ห้องใหม่อยู่ชั้นไหน",
+        "options": [
+          "ชั้นสอง",
+          "ชั้นแปด",
+          "ชั้นสิบสอง",
+          "ชั้นห้า"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ห้องใหม่มีอะไรดี",
+        "options": [
+          "มีอ่างอาบน้ำ",
+          "มีระเบียงใหญ่",
+          "ใกล้สระว่ายน้ำ",
+          "เห็นวิวสวน"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d39",
+    "level": "A2",
+    "cat": "travel",
+    "title": "จองทัวร์",
+    "speakers": [
+      "Jason",
+      "Nora"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi, I'd like to book the island tour for tomorrow.",
+        "th": "สวัสดีครับ ผมอยากจองทัวร์เกาะสำหรับพรุ่งนี้ครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Sure. How many people?",
+        "th": "ได้ค่ะ กี่ท่านคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Three adults. How much is it?",
+        "th": "ผู้ใหญ่สามคนครับ ราคาเท่าไรครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "It's forty dollars each, with lunch.",
+        "th": "คนละสี่สิบดอลลาร์ค่ะ รวมอาหารกลางวันด้วย"
+      },
+      {
+        "speaker": 0,
+        "en": "Great. What time does the boat leave?",
+        "th": "ดีครับ เรือออกกี่โมงครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "At eight thirty. Please bring a hat and sunscreen.",
+        "th": "แปดโมงครึ่งค่ะ อย่าลืมเอาหมวกกับครีมกันแดดมาด้วยนะคะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เจสันจองทัวร์ให้กี่คน",
+        "options": [
+          "สามคน",
+          "สองคน",
+          "สี่คน",
+          "ห้าคน"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ทัวร์ราคาคนละเท่าไร",
+        "options": [
+          "สามสิบดอลลาร์",
+          "สิบสี่ดอลลาร์",
+          "สี่สิบดอลลาร์",
+          "ห้าสิบดอลลาร์"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "เรือออกกี่โมง",
+        "options": [
+          "แปดโมง",
+          "เก้าโมงครึ่ง",
+          "เจ็ดโมงครึ่ง",
+          "แปดโมงครึ่ง"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d40",
+    "level": "A2",
+    "cat": "travel",
+    "title": "ด่านตรวจคนเข้าเมือง",
+    "speakers": [
+      "Officer",
+      "Mina"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Good afternoon. What's the reason for your visit?",
+        "th": "สวัสดีตอนบ่ายครับ มาเยือนด้วยเหตุผลอะไรครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "I'm here on vacation. I want to see my cousin too.",
+        "th": "มาเที่ยวพักผ่อนค่ะ แล้วก็มาหาลูกพี่ลูกน้องด้วยค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "How long are you going to stay?",
+        "th": "จะอยู่นานเท่าไรครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Ten days. I go home on the twentieth.",
+        "th": "สิบวันค่ะ ฉันกลับวันที่ยี่สิบค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Where are you staying?",
+        "th": "พักที่ไหนครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "At my cousin's apartment in the city center.",
+        "th": "ที่อพาร์ตเมนต์ของลูกพี่ลูกน้องในใจกลางเมืองค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "มินามาเพื่ออะไร",
+        "options": [
+          "มาเที่ยวและเยี่ยมญาติ",
+          "มาทำงาน",
+          "มาเรียนหนังสือ",
+          "มาประชุม"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "มินาจะอยู่กี่วัน",
+        "options": [
+          "ยี่สิบวัน",
+          "เจ็ดวัน",
+          "สิบวัน",
+          "สองสัปดาห์"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "มินาจะพักที่ไหน",
+        "options": [
+          "โรงแรมใจกลางเมือง",
+          "อพาร์ตเมนต์ของลูกพี่ลูกน้อง",
+          "โฮสเทลใกล้สนามบิน",
+          "บ้านเพื่อน"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-d41",
+    "level": "A2",
+    "cat": "travel",
+    "title": "เช่ารถ",
+    "speakers": [
+      "Peter",
+      "Agent"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi, I booked a small car for three days.",
+        "th": "สวัสดีครับ ผมจองรถคันเล็กไว้สามวันครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, Mr. Wong. Can I see your driver's license?",
+        "th": "ค่ะ คุณหว่อง ขอดูใบขับขี่หน่อยค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Here you are. Is the gas tank full?",
+        "th": "นี่ครับ น้ำมันเต็มถังไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes. Please bring it back full, or you pay extra.",
+        "th": "เต็มค่ะ กรุณาเติมให้เต็มตอนคืนรถ ไม่อย่างนั้นต้องจ่ายเพิ่มนะคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Okay. Where do I return the car?",
+        "th": "โอเคครับ ผมต้องคืนรถที่ไหนครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Here at the airport, before noon on Sunday.",
+        "th": "ที่สนามบินนี่แหละค่ะ ก่อนเที่ยงวันอาทิตย์ค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ปีเตอร์จองรถไว้กี่วัน",
+        "options": [
+          "สามวัน",
+          "สองวัน",
+          "ห้าวัน",
+          "หนึ่งสัปดาห์"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ถ้าคืนรถโดยน้ำมันไม่เต็มจะเป็นอย่างไร",
+        "options": [
+          "ไม่มีปัญหา",
+          "ต้องจ่ายเพิ่ม",
+          "ต้องเช่าเพิ่มอีกวัน",
+          "เสียมัดจำทั้งหมด"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ต้องคืนรถเมื่อไร",
+        "options": [
+          "เย็นวันอาทิตย์",
+          "ก่อนเที่ยงวันเสาร์",
+          "ก่อนเที่ยงวันอาทิตย์",
+          "เช้าวันจันทร์"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a2-d42",
+    "level": "A2",
+    "cat": "travel",
+    "title": "ตรวจความปลอดภัยที่สนามบิน",
+    "speakers": [
+      "Officer",
+      "Ken"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Please put your bag and jacket in the box.",
+        "th": "กรุณาวางกระเป๋าและเสื้อแจ็กเก็ตในกล่องค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Do I need to take off my shoes?",
+        "th": "ผมต้องถอดรองเท้าไหมครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "No, but please take your laptop out of the bag.",
+        "th": "ไม่ต้องค่ะ แต่ช่วยเอาแล็ปท็อปออกจากกระเป๋าด้วยค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Okay. I also have a bottle of water.",
+        "th": "ได้ครับ ผมมีขวดน้ำด้วยหนึ่งขวดครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Sorry, you can't take that. Please throw it away.",
+        "th": "ขอโทษค่ะ เอาขึ้นไปไม่ได้ กรุณาทิ้งด้วยค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "No problem. I'll buy one after security.",
+        "th": "ไม่เป็นไรครับ เดี๋ยวผมไปซื้อใหม่หลังผ่านจุดตรวจครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เคนต้องเอาอะไรออกจากกระเป๋า",
+        "options": [
+          "โทรศัพท์",
+          "กระเป๋าสตางค์",
+          "หนังสือ",
+          "แล็ปท็อป"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "เคนต้องถอดรองเท้าไหม",
+        "options": [
+          "ต้องถอด",
+          "ไม่ต้อง",
+          "ถอดแค่ข้างเดียว",
+          "ถอดเฉพาะถุงเท้า"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "เคนจะทำอย่างไรเรื่องน้ำ",
+        "options": [
+          "ดื่มให้หมดก่อน",
+          "ใส่ไว้ในกระเป๋าใหญ่",
+          "ฝากเจ้าหน้าที่ไว้",
+          "ซื้อใหม่หลังผ่านจุดตรวจ"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d43",
+    "level": "A2",
+    "cat": "travel",
+    "title": "ขอคำแนะนำร้านอาหาร",
+    "speakers": [
+      "Chris",
+      "Front desk"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Can you recommend a good restaurant near the hotel?",
+        "th": "ช่วยแนะนำร้านอาหารอร่อยๆ ใกล้โรงแรมหน่อยได้ไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Do you like seafood? There's a great place by the river.",
+        "th": "ชอบอาหารทะเลไหมคะ มีร้านดีๆ อยู่ริมแม่น้ำค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, I love seafood. Is it far?",
+        "th": "ชอบมากครับ ไกลไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "No, it's a ten-minute walk. Turn left outside the hotel.",
+        "th": "ไม่ไกลค่ะ เดินสิบนาที ออกจากโรงแรมแล้วเลี้ยวซ้ายค่ะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Do I need a reservation?",
+        "th": "ต้องจองโต๊ะไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, it's busy on Saturdays. I can call them for you.",
+        "th": "ต้องค่ะ วันเสาร์คนเยอะ เดี๋ยวฉันโทรจองให้นะคะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ร้านอาหารขายอาหารประเภทไหน",
+        "options": [
+          "อาหารทะเล",
+          "อาหารอิตาเลียน",
+          "อาหารไทย",
+          "สเต๊ก"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ร้านอยู่ห่างจากโรงแรมแค่ไหน",
+        "options": [
+          "เดินห้านาที",
+          "นั่งแท็กซี่สิบนาที",
+          "เดินสิบนาที",
+          "เดินยี่สิบนาที"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "พนักงานจะทำอะไรต่อ",
+        "options": [
+          "เรียกแท็กซี่ให้",
+          "ให้แผนที่",
+          "พาไปที่ร้าน",
+          "โทรจองโต๊ะให้"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d44",
+    "level": "A2",
+    "cat": "travel",
+    "title": "แอร์ในห้องพักเสีย",
+    "speakers": [
+      "Alice",
+      "Tom"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hello, this is room five-oh-one. The air conditioner isn't working.",
+        "th": "สวัสดีค่ะ ห้องห้าศูนย์หนึ่งนะคะ แอร์ไม่ทำงานค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "I'm sorry. Is it making any noise?",
+        "th": "ขอโทษครับ มีเสียงอะไรไหมครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "It's very loud, but the air is hot.",
+        "th": "เสียงดังมากค่ะ แต่ลมที่ออกมาร้อน"
+      },
+      {
+        "speaker": 1,
+        "en": "I'll send someone to fix it in fifteen minutes.",
+        "th": "ผมจะส่งช่างไปซ่อมภายในสิบห้านาทีครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Thank you. I'm going out for dinner now.",
+        "th": "ขอบคุณค่ะ ตอนนี้ฉันกำลังจะออกไปกินข้าวเย็น"
+      },
+      {
+        "speaker": 1,
+        "en": "That's fine. We can fix it while you're out.",
+        "th": "ไม่เป็นไรครับ เราซ่อมระหว่างที่คุณไม่อยู่ได้ครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "อลิซพักห้องไหน",
+        "options": [
+          "ห้าศูนย์หนึ่ง",
+          "ห้าศูนย์ห้า",
+          "หนึ่งศูนย์ห้า",
+          "ห้าหนึ่งศูนย์"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "แอร์มีปัญหาอย่างไร",
+        "options": [
+          "เปิดไม่ติด",
+          "น้ำหยด",
+          "เสียงดังและลมร้อน",
+          "รีโมตหาย"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "ช่างจะมาถึงภายในกี่นาที",
+        "options": [
+          "ห้านาที",
+          "สิบห้านาที",
+          "สามสิบนาที",
+          "หนึ่งชั่วโมง"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-d45",
+    "level": "A2",
+    "cat": "travel",
+    "title": "รถไฟเปลี่ยนชานชาลา",
+    "speakers": [
+      "Sophie",
+      "Staff"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Excuse me, the train to Denver is on platform four, right?",
+        "th": "ขอโทษค่ะ รถไฟไปเดนเวอร์อยู่ชานชาลาสี่ใช่ไหมคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Not anymore. They changed it to platform nine.",
+        "th": "ไม่ใช่แล้วครับ เขาเปลี่ยนเป็นชานชาลาเก้าครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Oh! How do I get there?",
+        "th": "อ้าว แล้วจะไปที่นั่นยังไงคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Go down the stairs and walk under the tracks.",
+        "th": "ลงบันไดไป แล้วเดินลอดใต้รางรถไฟครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Is the train still on time?",
+        "th": "รถไฟยังออกตรงเวลาไหมคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, it leaves in six minutes. You should hurry.",
+        "th": "ตรงเวลาครับ อีกหกนาทีออก ควรรีบหน่อยนะครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "รถไฟไปเดนเวอร์อยู่ชานชาลาไหนตอนนี้",
+        "options": [
+          "ชานชาลาเก้า",
+          "ชานชาลาสี่",
+          "ชานชาลาหก",
+          "ชานชาลาหนึ่ง"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "โซฟีต้องไปชานชาลาใหม่อย่างไร",
+        "options": [
+          "ขึ้นลิฟต์",
+          "ลงบันไดแล้วเดินลอดใต้ราง",
+          "เดินข้ามสะพาน",
+          "ออกไปนอกสถานี"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "รถไฟจะออกในอีกกี่นาที",
+        "options": [
+          "สี่นาที",
+          "เก้านาที",
+          "หกนาที",
+          "สิบนาที"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "a2-d46",
+    "level": "A2",
+    "cat": "travel",
+    "title": "ทำพาสปอร์ตหาย",
+    "speakers": [
+      "Adam",
+      "Police officer"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Excuse me, I think I lost my passport.",
+        "th": "ขอโทษครับ ผมคิดว่าผมทำพาสปอร์ตหายครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "When did you last see it?",
+        "th": "คุณเห็นมันครั้งสุดท้ายเมื่อไรคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "This morning at the coffee shop near the station.",
+        "th": "เมื่อเช้าที่ร้านกาแฟใกล้สถานีครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Did you call the coffee shop?",
+        "th": "โทรไปถามร้านกาแฟหรือยังคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, but they didn't find it. My flight is on Monday.",
+        "th": "โทรแล้วครับ แต่เขาหาไม่เจอ เที่ยวบินผมวันจันทร์ครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Fill out this form, then go to your embassy tomorrow.",
+        "th": "กรอกแบบฟอร์มนี้ แล้วพรุ่งนี้ไปที่สถานทูตของคุณนะคะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "อดัมเห็นพาสปอร์ตครั้งสุดท้ายที่ไหน",
+        "options": [
+          "ในโรงแรม",
+          "บนรถไฟ",
+          "ที่สนามบิน",
+          "ร้านกาแฟใกล้สถานี"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "เที่ยวบินของอดัมคือวันไหน",
+        "options": [
+          "วันอาทิตย์",
+          "วันจันทร์",
+          "วันอังคาร",
+          "วันศุกร์"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "ตำรวจบอกให้อดัมทำอะไรพรุ่งนี้",
+        "options": [
+          "กลับไปที่ร้านกาแฟ",
+          "โทรหาสายการบิน",
+          "มาที่สถานีตำรวจอีกครั้ง",
+          "ไปที่สถานทูต"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d47",
+    "level": "A2",
+    "cat": "travel",
+    "title": "ซื้อประกันการเดินทาง",
+    "speakers": [
+      "Kate",
+      "Agent"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi, I need travel insurance for my trip to Japan.",
+        "th": "สวัสดีค่ะ ฉันอยากซื้อประกันการเดินทางไปญี่ปุ่นค่ะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Sure. How long is your trip?",
+        "th": "ได้ครับ ไปกี่วันครับ"
+      },
+      {
+        "speaker": 0,
+        "en": "Two weeks. I'm going to ski there.",
+        "th": "สองสัปดาห์ค่ะ ฉันจะไปเล่นสกีที่นั่น"
+      },
+      {
+        "speaker": 1,
+        "en": "Then you need our gold plan. It covers ski accidents.",
+        "th": "ถ้าอย่างนั้นต้องใช้แผนโกลด์ครับ คุ้มครองอุบัติเหตุจากการเล่นสกีด้วย"
+      },
+      {
+        "speaker": 0,
+        "en": "How much does it cost?",
+        "th": "ราคาเท่าไรคะ"
+      },
+      {
+        "speaker": 1,
+        "en": "Sixty dollars. It also covers lost bags.",
+        "th": "หกสิบดอลลาร์ครับ คุ้มครองกระเป๋าหายด้วยครับ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "เคทจะไปเที่ยวนานเท่าไร",
+        "options": [
+          "สองสัปดาห์",
+          "หนึ่งสัปดาห์",
+          "สิบวัน",
+          "หนึ่งเดือน"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ทำไมเคทต้องใช้แผนโกลด์",
+        "options": [
+          "เพราะไปนานมาก",
+          "เพราะไปกับครอบครัว",
+          "เพราะจะไปเล่นสกี",
+          "เพราะเป็นแผนที่ถูกที่สุด"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "แผนโกลด์ราคาเท่าไร",
+        "options": [
+          "สิบหกดอลลาร์",
+          "หกร้อยดอลลาร์",
+          "สี่สิบดอลลาร์",
+          "หกสิบดอลลาร์"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "a2-d48",
+    "level": "A2",
+    "cat": "travel",
+    "title": "กระเป๋าเดินทางหาย",
+    "speakers": [
+      "Ryan",
+      "Staff"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hi, my suitcase didn't come out. I was on the flight from Miami.",
+        "th": "สวัสดีครับ กระเป๋าเดินทางผมไม่ออกมาครับ ผมมากับเที่ยวบินจากไมอามี"
+      },
+      {
+        "speaker": 1,
+        "en": "I'm sorry. What does your suitcase look like?",
+        "th": "ขอโทษด้วยค่ะ กระเป๋าของคุณหน้าตาเป็นยังไงคะ"
+      },
+      {
+        "speaker": 0,
+        "en": "It's big and red, with a yellow name tag.",
+        "th": "ใบใหญ่สีแดงครับ มีป้ายชื่อสีเหลือง"
+      },
+      {
+        "speaker": 1,
+        "en": "It's still in Miami. It will come on the next flight tonight.",
+        "th": "ยังอยู่ที่ไมอามีค่ะ จะมากับเที่ยวบินถัดไปคืนนี้"
+      },
+      {
+        "speaker": 0,
+        "en": "Can you send it to my hotel?",
+        "th": "ช่วยส่งไปที่โรงแรมผมได้ไหมครับ"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes. Write your hotel address here. We'll bring it tomorrow morning.",
+        "th": "ได้ค่ะ เขียนที่อยู่โรงแรมตรงนี้ เราจะเอาไปส่งพรุ่งนี้เช้าค่ะ"
+      }
+    ],
+    "questions": [
+      {
+        "q": "กระเป๋าของไรอันเป็นสีอะไร",
+        "options": [
+          "สีแดง",
+          "สีเหลือง",
+          "สีดำ",
+          "สีน้ำเงิน"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "ตอนนี้กระเป๋าอยู่ที่ไหน",
+        "options": [
+          "บนเครื่องบิน",
+          "ที่โรงแรม",
+          "ที่ไมอามี",
+          "ที่สายพานอื่น"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "ไรอันจะได้กระเป๋าคืนเมื่อไร",
+        "options": [
+          "คืนนี้ที่สนามบิน",
+          "พรุ่งนี้เช้าที่โรงแรม",
+          "คืนนี้ที่โรงแรม",
+          "มะรืนนี้"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+]
