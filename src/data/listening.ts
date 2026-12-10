@@ -4,20 +4,22 @@ import type { Level } from './content'
 import { db, getSettings, startOfToday } from './db'
 import { allWords } from './study'
 
-export type ListenKind = 'meaning' | 'dictation'
+export type ListenKind = 'meaning' | 'sentence' | 'dictation'
+// Which question types a set uses; 'mix' alternates meaning and sentence.
+export type ListenMode = 'meaning' | 'sentence' | 'mix'
 export type ListenItem = {
   id: string // wordId#exampleIndex
   en: string
   th: string
   kind: ListenKind
-  options?: string[] // Thai meanings, for 'meaning'
+  options?: string[] // Thai meanings ('meaning') or English sentences ('sentence')
   answer?: number
 }
 
 export const LISTEN_PER_SET = 8
 // Dictation (type what you hear) is off for now at the user's request; the screen still supports it.
 const WITH_DICTATION = false
-export const LISTEN_MODES = ['listen-meaning', 'listen-dictation']
+export const LISTEN_MODES = ['listen-meaning', 'listen-sentence', 'listen-dictation']
 
 function shuffle<T>(a: T[]): T[] {
   const b = [...a]
@@ -28,7 +30,26 @@ function shuffle<T>(a: T[]): T[] {
   return b
 }
 
-export async function buildListeningSet(n = LISTEN_PER_SET): Promise<ListenItem[]> {
+const tokens = (s: string) => s.toLowerCase().match(/[a-z']+/g) ?? []
+
+// Wrong English choices that look and sound like the answer: sentences sharing
+// words with it and of similar length, so the learner has to listen closely.
+function similarSentences(target: string, pool: string[], count: number): string[] {
+  const want = new Set(tokens(target).filter((t) => t.length > 2))
+  const len = tokens(target).length
+  const scored = shuffle(pool)
+    .slice(0, 600)
+    .filter((s) => s !== target)
+    .map((s) => {
+      const t = tokens(s)
+      const shared = t.filter((x) => want.has(x)).length
+      return { s, score: shared * 3 - Math.abs(t.length - len) }
+    })
+    .sort((a, b) => b.score - a.score)
+  return shuffle(scored.slice(0, 10)).slice(0, count).map((x) => x.s)
+}
+
+export async function buildListeningSet(mode: ListenMode = 'mix', n = LISTEN_PER_SET): Promise<ListenItem[]> {
   const s = await getSettings()
   const words = await allWords()
   const cards = await db.cards.toArray()
@@ -58,10 +79,16 @@ export async function buildListeningSet(n = LISTEN_PER_SET): Promise<ListenItem[
   const picked = [...sentences.filter((_, i) => i % 2 === 0), ...sentences.filter((_, i) => i % 2 === 1)].slice(0, n)
 
   // Wrong choices: meanings of other sentences at the same level.
-  const pool = words.filter((w) => w.level === level).flatMap((w) => w.ex.map((e) => e.th)).filter(Boolean)
+  const levelEx = words.filter((w) => w.level === level).flatMap((w) => w.ex)
+  const pool = levelEx.map((e) => e.th).filter(Boolean)
+  const enPool = [...new Set(levelEx.map((e) => e.en))]
 
   return picked.map((p, i) => {
     if (WITH_DICTATION && i % 2 === 1) return { id: p.id, en: p.en, th: p.th, kind: 'dictation' }
+    if (mode === 'sentence' || (mode === 'mix' && i % 2 === 1)) {
+      const options = shuffle([p.en, ...similarSentences(p.en, enPool, 3)])
+      return { id: p.id, en: p.en, th: p.th, kind: 'sentence', options, answer: options.indexOf(p.en) }
+    }
     const wrong = shuffle(pool.filter((t) => t !== p.th)).slice(0, 3)
     const options = shuffle([p.th, ...wrong])
     return { id: p.id, en: p.en, th: p.th, kind: 'meaning', options, answer: options.indexOf(p.th) }

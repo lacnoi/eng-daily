@@ -24,10 +24,11 @@ export default function Practice({ open }: { open: Open }) {
       </section>
       <section className="card">
         <h2>ฝึกฟัง</h2>
-        <p className="small">ฟังประโยคจากคำที่กำลังเรียน แล้วเลือกความหมายจาก 4 ตัวเลือก ชุดละ 8 ประโยค</p>
-        <button className="primary" onClick={() => open({ kind: 'listen' })}>
-          ฟังประโยค
+        <p className="small">ฟังประโยคจากคำที่กำลังเรียน ชุดละ 8 ประโยค</p>
+        <button className="primary" onClick={() => open({ kind: 'listen', mode: 'sentence' })}>
+          ฟังแล้วเลือกประโยคที่ได้ยิน
         </button>
+        <button onClick={() => open({ kind: 'listen', mode: 'meaning' })}>ฟังแล้วเลือกความหมาย</button>
         <p className="small">ฟังบทสนทนาสั้นระหว่างสองคน แล้วตอบคำถาม 2–3 ข้อ</p>
         <button onClick={() => open({ kind: 'dialogue' })}>ฟังบทสนทนา</button>
       </section>

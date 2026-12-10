@@ -1,7 +1,7 @@
 // Listening practice: hear a sentence, then pick its meaning or type what you heard.
 import { useEffect, useState } from 'react'
 import { db } from '../data/db'
-import { buildListeningSet, type ListenItem } from '../data/listening'
+import { buildListeningSet, type ListenItem, type ListenMode } from '../data/listening'
 import { compareWords } from '../speech/compare'
 import { say } from '../speech/say'
 import { ttsSupported } from '../speech/tts'
@@ -12,7 +12,7 @@ const SPEEDS = [0.75, 1, 1.25]
 
 type Result = { score: number; typed?: string; picked?: number }
 
-export default function Listen({ onClose }: { onClose: () => void }) {
+export default function Listen({ mode, onClose }: { mode: ListenMode; onClose: () => void }) {
   const [items, setItems] = useState<ListenItem[] | null>(null)
   const [i, setI] = useState(0)
   const [speed, setSpeed] = useState(1)
@@ -21,8 +21,8 @@ export default function Listen({ onClose }: { onClose: () => void }) {
   const [scores, setScores] = useState<number[]>([])
 
   useEffect(() => {
-    buildListeningSet().then(setItems)
-  }, [])
+    buildListeningSet(mode).then(setItems)
+  }, [mode])
 
   const item = items?.[i]
 
@@ -83,7 +83,7 @@ export default function Listen({ onClose }: { onClose: () => void }) {
     <div className="page">
       <TopBar onClose={onClose} progress={i / items.length} />
       <p className="small">
-        {item.kind === 'meaning' ? 'ฟังแล้วเลือกความหมาย' : 'ฟังแล้วพิมพ์ตาม'} · ข้อ {i + 1}/{items.length}
+        {item.kind === 'meaning' ? 'ฟังแล้วเลือกความหมาย' : item.kind === 'sentence' ? 'ฟังแล้วเลือกประโยคที่ได้ยิน' : 'ฟังแล้วพิมพ์ตาม'} · ข้อ {i + 1}/{items.length}
       </p>
 
       <section className="card center">
@@ -116,8 +116,8 @@ export default function Listen({ onClose }: { onClose: () => void }) {
         )}
       </section>
 
-      {item.kind === 'meaning' && (
-        <div className="options">
+      {item.kind !== 'dictation' && (
+        <div className={item.kind === 'sentence' ? 'options en' : 'options'}>
           {item.options!.map((o, n) => {
             const cls = !result ? '' : n === item.answer ? 'right' : n === result.picked ? 'wrong' : 'dim'
             return (
@@ -152,7 +152,7 @@ export default function Listen({ onClose }: { onClose: () => void }) {
       {result && (
         <>
           <p className={result.score === 100 ? 'good center-text' : 'center-text'}>
-            {item.kind === 'meaning'
+            {item.kind !== 'dictation'
               ? result.score === 100
                 ? 'ถูกต้อง'
                 : 'ยังไม่ถูก ดูคำตอบที่ถูกด้านบน'

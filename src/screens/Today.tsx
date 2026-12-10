@@ -59,7 +59,7 @@ export default function Today({ open }: { open: Open }) {
           ? `ฟังแล้ว ${data.listened} ประโยค`
           : `${LISTEN_PER_SET} ประโยคจากคำที่กำลังเรียน`,
       done: data.listened >= LISTEN_PER_SET,
-      start: () => open({ kind: 'listen' }),
+      start: () => open({ kind: 'listen', mode: 'mix' }),
     },
   ]
   const next = steps.find((s) => !s.done)

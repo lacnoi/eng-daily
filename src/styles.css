@@ -598,3 +598,9 @@ button.big-bottom {
   border-color: var(--accent);
   background: var(--accent-soft);
 }
+
+.options.en button {
+  font-size: 17px;
+  line-height: 1.35;
+  text-align: left;
+}

@@ -10,6 +10,7 @@ import Placement from './screens/Placement'
 import Welcome from './screens/Welcome'
 import SpeechTest from './screens/SpeechTest'
 import Listen from './screens/Listen'
+import type { ListenMode } from './data/listening'
 import DialogueListen from './screens/DialogueListen'
 import './styles.css'
 
@@ -19,7 +20,7 @@ export type Overlay =
   | { kind: 'placement' }
   | { kind: 'settings' }
   | { kind: 'speech' }
-  | { kind: 'listen' }
+  | { kind: 'listen'; mode: ListenMode }
   | { kind: 'dialogue' }
 
 export type Open = (o: Overlay) => void
@@ -70,7 +71,7 @@ export default function App() {
       case 'speech':
         return <SpeechTest onClose={close} />
       case 'listen':
-        return <Listen onClose={close} />
+        return <Listen mode={top.mode} onClose={close} />
       case 'dialogue':
         return <DialogueListen onClose={close} />
     }
