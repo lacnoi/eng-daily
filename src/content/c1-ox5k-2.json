@@ -1,0 +1,5778 @@
+[
+ {
+  "id": "c1-ox5k2-001",
+  "word": "custody",
+  "ipa": "/ˈkʌstədi/",
+  "pos": "noun",
+  "th": "สิทธิ์ดูแลบุตร, การควบคุมตัว",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "After the divorce, she was granted full custody of their two children.",
+    "th": "หลังหย่า เธอได้สิทธิ์ดูแลลูกทั้งสองคนแต่เพียงผู้เดียว"
+   },
+   {
+    "en": "The suspect remains in police custody while the investigation continues.",
+    "th": "ผู้ต้องสงสัยยังถูกควบคุมตัวโดยตำรวจระหว่างที่การสอบสวนดำเนินต่อไป"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-002",
+  "word": "dam",
+  "ipa": "/dæm/",
+  "pos": "noun",
+  "th": "เขื่อน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The new dam will supply electricity to thousands of homes in the region.",
+    "th": "เขื่อนใหม่จะผลิตไฟฟ้าให้บ้านหลายพันหลังในภูมิภาคนี้"
+   },
+   {
+    "en": "Heavy rain raised fears that the old dam might break.",
+    "th": "ฝนที่ตกหนักทำให้หลายคนกลัวว่าเขื่อนเก่าอาจพัง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-003",
+  "word": "damaging",
+  "ipa": "/ˈdæmɪdʒɪŋ/",
+  "pos": "adjective",
+  "th": "ที่ก่อความเสียหาย, เป็นผลเสีย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The leaked emails were extremely damaging to the senator's reputation.",
+    "th": "อีเมลที่หลุดออกมาสร้างความเสียหายต่อชื่อเสียงของวุฒิสมาชิกอย่างมาก"
+   },
+   {
+    "en": "Too much sun can have damaging effects on your skin.",
+    "th": "การโดนแดดมากเกินไปอาจส่งผลเสียต่อผิวของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-004",
+  "word": "dawn",
+  "ipa": "/dɔn/",
+  "pos": "noun",
+  "th": "รุ่งอรุณ, จุดเริ่มต้น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We set off at dawn to avoid the worst of the heat.",
+    "th": "เราออกเดินทางตอนรุ่งสางเพื่อหลีกเลี่ยงช่วงที่ร้อนที่สุด"
+   },
+   {
+    "en": "The internet marked the dawn of a new era in communication.",
+    "th": "อินเทอร์เน็ตเป็นจุดเริ่มต้นของยุคใหม่แห่งการสื่อสาร"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-005",
+  "word": "debris",
+  "ipa": "/dəˈbri/",
+  "pos": "noun",
+  "th": "เศษซาก, เศษวัสดุ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Workers spent days clearing debris from the streets after the storm.",
+    "th": "คนงานใช้เวลาหลายวันเก็บกวาดเศษซากบนถนนหลังพายุ"
+   },
+   {
+    "en": "Small pieces of space debris can damage satellites.",
+    "th": "เศษขยะอวกาศชิ้นเล็กๆ สามารถทำให้ดาวเทียมเสียหายได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-006",
+  "word": "debut",
+  "ipa": "/deɪˈbju/",
+  "pos": "noun",
+  "th": "การเปิดตัวครั้งแรก, ผลงานแรก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Her debut novel became a surprise bestseller last year.",
+    "th": "นวนิยายเรื่องแรกของเธอกลายเป็นหนังสือขายดีอย่างไม่คาดคิดเมื่อปีที่แล้ว"
+   },
+   {
+    "en": "The young player made his debut for the national team on Saturday.",
+    "th": "นักเตะหนุ่มลงเล่นให้ทีมชาติเป็นครั้งแรกเมื่อวันเสาร์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-007",
+  "word": "decision-making",
+  "ipa": "/dɪˈsɪʒən ˌmeɪkɪŋ/",
+  "pos": "noun",
+  "th": "การตัดสินใจ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Employees want to be more involved in decision-making at the company.",
+    "th": "พนักงานอยากมีส่วนร่วมในการตัดสินใจของบริษัทมากขึ้น"
+   },
+   {
+    "en": "Lack of sleep can seriously affect your decision-making.",
+    "th": "การนอนไม่พออาจส่งผลต่อการตัดสินใจของคุณอย่างมาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-008",
+  "word": "decisive",
+  "ipa": "/dɪˈsaɪsɪv/",
+  "pos": "adjective",
+  "th": "เด็ดขาด, ชี้ขาด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "A good leader needs to be decisive in a crisis.",
+    "th": "ผู้นำที่ดีต้องเด็ดขาดในยามวิกฤต"
+   },
+   {
+    "en": "The second goal proved decisive in the final match.",
+    "th": "ประตูที่สองกลายเป็นประตูชี้ขาดในนัดชิงชนะเลิศ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-009",
+  "word": "declaration",
+  "ipa": "/ˌdekləˈreɪʃən/",
+  "pos": "noun",
+  "th": "การประกาศ, คำแถลง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The two countries signed a joint declaration on climate change.",
+    "th": "ทั้งสองประเทศลงนามในคำแถลงร่วมเรื่องการเปลี่ยนแปลงสภาพภูมิอากาศ"
+   },
+   {
+    "en": "You must fill out a customs declaration before you land.",
+    "th": "คุณต้องกรอกแบบฟอร์มสำแดงศุลกากรก่อนเครื่องลงจอด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-010",
+  "word": "dedication",
+  "ipa": "/ˌdedɪˈkeɪʃən/",
+  "pos": "noun",
+  "th": "ความทุ่มเท, การอุทิศตน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Her dedication to the project impressed everyone on the team.",
+    "th": "ความทุ่มเทที่เธอมีต่อโครงการทำให้ทุกคนในทีมประทับใจ"
+   },
+   {
+    "en": "Learning a language well takes years of dedication.",
+    "th": "การเรียนภาษาให้เก่งต้องใช้ความทุ่มเทเป็นปีๆ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-011",
+  "word": "deed",
+  "ipa": "/did/",
+  "pos": "noun",
+  "th": "การกระทำ, โฉนด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Helping that lost child was a genuinely good deed.",
+    "th": "การช่วยเด็กที่หลงทางคนนั้นเป็นการทำความดีอย่างแท้จริง"
+   },
+   {
+    "en": "Keep the deed to the house somewhere safe.",
+    "th": "เก็บโฉนดบ้านไว้ในที่ปลอดภัย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-012",
+  "word": "deem",
+  "ipa": "/dim/",
+  "pos": "verb",
+  "th": "ถือว่า, พิจารณาว่า",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The building was deemed unsafe after the earthquake.",
+    "th": "อาคารนั้นถูกพิจารณาว่าไม่ปลอดภัยหลังเกิดแผ่นดินไหว"
+   },
+   {
+    "en": "You can take whatever action you deem necessary.",
+    "th": "คุณทำอะไรก็ได้ที่คุณเห็นว่าจำเป็น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-013",
+  "word": "default",
+  "ipa": "/ˈdifɔlt/",
+  "pos": "noun",
+  "th": "ค่าเริ่มต้น, การผิดนัดชำระหนี้",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The default language on the phone is English, but you can change it.",
+    "th": "ภาษาเริ่มต้นของโทรศัพท์คือภาษาอังกฤษ แต่คุณเปลี่ยนได้"
+   },
+   {
+    "en": "Rising interest rates have led to more loan defaults.",
+    "th": "ดอกเบี้ยที่สูงขึ้นทำให้มีการผิดนัดชำระเงินกู้มากขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-014",
+  "word": "defect",
+  "ipa": "/ˈdifekt/",
+  "pos": "noun",
+  "th": "ข้อบกพร่อง, ตำหนิ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The cars were recalled because of a defect in the brakes.",
+    "th": "รถถูกเรียกคืนเพราะระบบเบรกมีข้อบกพร่อง"
+   },
+   {
+    "en": "Check every item carefully for defects before you sign for it.",
+    "th": "ตรวจสินค้าทุกชิ้นอย่างละเอียดว่ามีตำหนิไหมก่อนเซ็นรับ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-015",
+  "word": "defensive",
+  "ipa": "/dɪˈfensɪv/",
+  "pos": "adjective",
+  "th": "ที่ป้องกันตัว, ที่ตั้งรับ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He gets very defensive whenever anyone criticizes his work.",
+    "th": "เขาจะตั้งการ์ดทุกครั้งที่มีคนวิจารณ์งานของเขา"
+   },
+   {
+    "en": "The team played a defensive game and held on for a draw.",
+    "th": "ทีมเล่นเกมรับและประคองผลเสมอไว้ได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-016",
+  "word": "deficiency",
+  "ipa": "/dɪˈfɪʃənsi/",
+  "pos": "noun",
+  "th": "การขาด, ความบกพร่อง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Vitamin D deficiency is common in people who rarely go outside.",
+    "th": "การขาดวิตามินดีพบได้บ่อยในคนที่ไม่ค่อยออกไปข้างนอก"
+   },
+   {
+    "en": "The report highlighted serious deficiencies in the safety system.",
+    "th": "รายงานชี้ให้เห็นข้อบกพร่องร้ายแรงในระบบความปลอดภัย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-017",
+  "word": "deficit",
+  "ipa": "/ˈdefəsɪt/",
+  "pos": "noun",
+  "th": "การขาดดุล, ยอดขาด",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The government plans to cut the budget deficit over five years.",
+    "th": "รัฐบาลวางแผนลดการขาดดุลงบประมาณภายในห้าปี"
+   },
+   {
+    "en": "The team overcame a two-goal deficit to win the game.",
+    "th": "ทีมพลิกจากที่ตามหลังสองประตูขึ้นมาชนะได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-018",
+  "word": "defy",
+  "ipa": "/dɪˈfaɪ/",
+  "pos": "verb",
+  "th": "ขัดขืน, ฝ่าฝืน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The protesters defied the ban and marched through the city.",
+    "th": "ผู้ประท้วงฝ่าฝืนคำสั่งห้ามและเดินขบวนไปทั่วเมือง"
+   },
+   {
+    "en": "Her success defies all the predictions people made about her.",
+    "th": "ความสำเร็จของเธอแหวกทุกคำทำนายที่ผู้คนเคยพูดถึงเธอ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-019",
+  "word": "delegation",
+  "ipa": "/ˌdeləˈɡeɪʃən/",
+  "pos": "noun",
+  "th": "คณะผู้แทน, การมอบหมายงาน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "A trade delegation from Japan will visit the factory next week.",
+    "th": "คณะผู้แทนการค้าจากญี่ปุ่นจะมาเยี่ยมชมโรงงานสัปดาห์หน้า"
+   },
+   {
+    "en": "Good delegation lets managers focus on the bigger picture.",
+    "th": "การมอบหมายงานที่ดีช่วยให้ผู้จัดการโฟกัสกับภาพรวมได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-020",
+  "word": "delicate",
+  "ipa": "/ˈdelɪkət/",
+  "pos": "adjective",
+  "th": "บอบบาง, ละเอียดอ่อน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Wash delicate fabrics by hand in cold water.",
+    "th": "ซักผ้าเนื้อบางด้วยมือในน้ำเย็น"
+   },
+   {
+    "en": "Salary is a delicate subject to raise with your boss.",
+    "th": "เรื่องเงินเดือนเป็นเรื่องละเอียดอ่อนที่จะยกขึ้นมาคุยกับหัวหน้า"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-021",
+  "word": "demon",
+  "ipa": "/ˈdimən/",
+  "pos": "noun",
+  "th": "ปีศาจ, สิ่งที่ตามหลอกหลอนใจ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "In the old legend, a demon guards the entrance to the cave.",
+    "th": "ในตำนานเก่า มีปีศาจเฝ้าทางเข้าถ้ำ"
+   },
+   {
+    "en": "He finally faced the demons that had troubled him for years.",
+    "th": "ในที่สุดเขาก็เผชิญหน้ากับปมในใจที่รบกวนเขามาหลายปี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-022",
+  "word": "denial",
+  "ipa": "/dɪˈnaɪəl/",
+  "pos": "noun",
+  "th": "การปฏิเสธ, การไม่ยอมรับความจริง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The minister issued a firm denial of the bribery claims.",
+    "th": "รัฐมนตรีออกมาปฏิเสธข้อกล่าวหาเรื่องรับสินบนอย่างหนักแน่น"
+   },
+   {
+    "en": "He's still in denial about how serious his illness is.",
+    "th": "เขายังไม่ยอมรับความจริงว่าอาการป่วยของตัวเองร้ายแรงแค่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-023",
+  "word": "denounce",
+  "ipa": "/dɪˈnaʊns/",
+  "pos": "verb",
+  "th": "ประณาม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "World leaders quickly denounced the attack on civilians.",
+    "th": "ผู้นำโลกออกมาประณามการโจมตีพลเรือนอย่างรวดเร็ว"
+   },
+   {
+    "en": "The article denounced the company's treatment of its workers.",
+    "th": "บทความประณามการปฏิบัติต่อคนงานของบริษัท"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-024",
+  "word": "dense",
+  "ipa": "/dens/",
+  "pos": "adjective",
+  "th": "หนาแน่น, ทึบ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We got lost in the dense fog on the mountain road.",
+    "th": "เราหลงทางท่ามกลางหมอกหนาทึบบนถนนภูเขา"
+   },
+   {
+    "en": "Bangkok is one of the most densely populated cities in the region.",
+    "th": "กรุงเทพฯ เป็นหนึ่งในเมืองที่มีประชากรหนาแน่นที่สุดในภูมิภาค"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-025",
+  "word": "density",
+  "ipa": "/ˈdensəti/",
+  "pos": "noun",
+  "th": "ความหนาแน่น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The city has a very high population density.",
+    "th": "เมืองนี้มีความหนาแน่นของประชากรสูงมาก"
+   },
+   {
+    "en": "Water has a higher density than oil, so oil floats on top.",
+    "th": "น้ำมีความหนาแน่นมากกว่าน้ำมัน น้ำมันจึงลอยอยู่ข้างบน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-026",
+  "word": "dependence",
+  "ipa": "/dɪˈpendəns/",
+  "pos": "noun",
+  "th": "การพึ่งพา, การติด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The country is trying to reduce its dependence on imported oil.",
+    "th": "ประเทศกำลังพยายามลดการพึ่งพาน้ำมันนำเข้า"
+   },
+   {
+    "en": "Long-term use of the drug can lead to dependence.",
+    "th": "การใช้ยานี้เป็นเวลานานอาจทำให้ติดยาได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-027",
+  "word": "depict",
+  "ipa": "/dɪˈpɪkt/",
+  "pos": "verb",
+  "th": "พรรณนา, แสดงภาพ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The painting depicts a busy market in the nineteenth century.",
+    "th": "ภาพวาดนี้แสดงภาพตลาดที่คึกคักในศตวรรษที่สิบเก้า"
+   },
+   {
+    "en": "The film depicts her as a cold and ambitious woman.",
+    "th": "ภาพยนตร์ถ่ายทอดให้เธอเป็นผู้หญิงที่เย็นชาและทะเยอทะยาน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-028",
+  "word": "deploy",
+  "ipa": "/dɪˈplɔɪ/",
+  "pos": "verb",
+  "th": "ส่งกำลัง, นำมาใช้",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Extra troops were deployed to the border last month.",
+    "th": "มีการส่งทหารเพิ่มไปที่ชายแดนเมื่อเดือนที่แล้ว"
+   },
+   {
+    "en": "The team will deploy the new software update on Friday night.",
+    "th": "ทีมจะปล่อยอัปเดตซอฟต์แวร์ใหม่ในคืนวันศุกร์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-029",
+  "word": "deployment",
+  "ipa": "/dɪˈplɔɪmənt/",
+  "pos": "noun",
+  "th": "การส่งกำลัง, การนำไปใช้งาน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The deployment of peacekeepers helped calm the situation.",
+    "th": "การส่งกองกำลังรักษาสันติภาพช่วยให้สถานการณ์สงบลง"
+   },
+   {
+    "en": "We delayed the deployment because of a last-minute bug.",
+    "th": "เราเลื่อนการนำระบบขึ้นใช้งานเพราะเจอบั๊กในนาทีสุดท้าย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-030",
+  "word": "deprive",
+  "ipa": "/dɪˈpraɪv/",
+  "pos": "verb",
+  "th": "ทำให้ขาด, พราก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Working nights deprived him of time with his family.",
+    "th": "การทำงานกะดึกทำให้เขาไม่มีเวลาอยู่กับครอบครัว"
+   },
+   {
+    "en": "Children who are deprived of sleep often struggle at school.",
+    "th": "เด็กที่นอนไม่พอมักมีปัญหาเรื่องการเรียน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-031",
+  "word": "deputy",
+  "ipa": "/ˈdepjəti/",
+  "pos": "noun",
+  "th": "รอง, ผู้ช่วย",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The deputy manager will run the office while she's away.",
+    "th": "รองผู้จัดการจะดูแลออฟฟิศระหว่างที่เธอไม่อยู่"
+   },
+   {
+    "en": "He was appointed deputy director of the hospital last year.",
+    "th": "เขาได้รับแต่งตั้งเป็นรองผู้อำนวยการโรงพยาบาลเมื่อปีที่แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-032",
+  "word": "descend",
+  "ipa": "/dɪˈsend/",
+  "pos": "verb",
+  "th": "ลงมา, สืบเชื้อสาย",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The plane began to descend toward the airport.",
+    "th": "เครื่องบินเริ่มลดระดับลงสู่สนามบิน"
+   },
+   {
+    "en": "She is descended from a long line of farmers.",
+    "th": "เธอสืบเชื้อสายมาจากตระกูลชาวนาหลายชั่วอายุคน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-033",
+  "word": "descent",
+  "ipa": "/dɪˈsent/",
+  "pos": "noun",
+  "th": "การลง, เชื้อสาย",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The descent from the summit took longer than the climb.",
+    "th": "การลงจากยอดเขาใช้เวลานานกว่าตอนปีนขึ้น"
+   },
+   {
+    "en": "He is an American of Thai descent.",
+    "th": "เขาเป็นคนอเมริกันเชื้อสายไทย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-034",
+  "word": "designate",
+  "ipa": "/ˈdezɪɡneɪt/",
+  "pos": "verb",
+  "th": "กำหนด, แต่งตั้ง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "This area has been designated a nature reserve.",
+    "th": "พื้นที่นี้ถูกกำหนดให้เป็นเขตอนุรักษ์ธรรมชาติ"
+   },
+   {
+    "en": "Smoking is allowed only in designated areas.",
+    "th": "อนุญาตให้สูบบุหรี่เฉพาะในพื้นที่ที่จัดไว้เท่านั้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-035",
+  "word": "desirable",
+  "ipa": "/dɪˈzaɪrəbəl/",
+  "pos": "adjective",
+  "th": "เป็นที่ต้องการ, น่าปรารถนา",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Experience with data analysis is desirable but not essential.",
+    "th": "ประสบการณ์ด้านการวิเคราะห์ข้อมูลเป็นที่ต้องการแต่ไม่จำเป็น"
+   },
+   {
+    "en": "They live in one of the most desirable neighborhoods in the city.",
+    "th": "พวกเขาอาศัยอยู่ในย่านที่เป็นที่ต้องการที่สุดแห่งหนึ่งของเมือง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-036",
+  "word": "desktop",
+  "ipa": "/ˈdesktɑp/",
+  "pos": "noun",
+  "th": "หน้าจอเดสก์ท็อป, คอมพิวเตอร์ตั้งโต๊ะ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Save the file to your desktop so you can find it easily.",
+    "th": "บันทึกไฟล์ไว้ที่หน้าจอเดสก์ท็อปจะได้หาง่าย"
+   },
+   {
+    "en": "Most of our staff still work on desktops rather than laptops.",
+    "th": "พนักงานส่วนใหญ่ของเรายังใช้คอมพิวเตอร์ตั้งโต๊ะมากกว่าโน้ตบุ๊ก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-037",
+  "word": "destructive",
+  "ipa": "/dɪˈstrʌktɪv/",
+  "pos": "adjective",
+  "th": "ที่ทำลายล้าง, เป็นการบ่อนทำลาย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The storm was one of the most destructive in the country's history.",
+    "th": "พายุลูกนี้รุนแรงที่สุดลูกหนึ่งในประวัติศาสตร์ของประเทศ"
+   },
+   {
+    "en": "Constant criticism can be destructive to a child's confidence.",
+    "th": "การวิจารณ์อยู่ตลอดอาจบั่นทอนความมั่นใจของเด็ก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-038",
+  "word": "detain",
+  "ipa": "/dɪˈteɪn/",
+  "pos": "verb",
+  "th": "กักตัว, หน่วงเหนี่ยว",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Two men were detained at the airport for questioning.",
+    "th": "ชายสองคนถูกกักตัวที่สนามบินเพื่อสอบปากคำ"
+   },
+   {
+    "en": "I won't detain you any longer; I know you're busy.",
+    "th": "ฉันจะไม่รั้งคุณไว้นานกว่านี้แล้ว รู้ว่าคุณยุ่งอยู่"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-039",
+  "word": "detection",
+  "ipa": "/dɪˈtekʃən/",
+  "pos": "noun",
+  "th": "การตรวจพบ, การค้นพบ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Early detection of cancer greatly improves the chances of survival.",
+    "th": "การตรวจพบมะเร็งในระยะแรกช่วยเพิ่มโอกาสรอดชีวิตอย่างมาก"
+   },
+   {
+    "en": "The thieves somehow managed to avoid detection for months.",
+    "th": "พวกขโมยหลบเลี่ยงการถูกจับได้มาหลายเดือน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-040",
+  "word": "detention",
+  "ipa": "/dɪˈtenʃən/",
+  "pos": "noun",
+  "th": "การกักขัง, การกักบริเวณหลังเลิกเรียน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The journalists were held in detention for three weeks.",
+    "th": "นักข่าวถูกกักขังอยู่สามสัปดาห์"
+   },
+   {
+    "en": "He got detention for talking during the exam.",
+    "th": "เขาโดนกักตัวหลังเลิกเรียนเพราะคุยกันระหว่างสอบ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-041",
+  "word": "deteriorate",
+  "ipa": "/dɪˈtɪriəreɪt/",
+  "pos": "verb",
+  "th": "เสื่อมลง, แย่ลง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Her health deteriorated rapidly over the winter.",
+    "th": "สุขภาพของเธอทรุดลงอย่างรวดเร็วในช่วงฤดูหนาว"
+   },
+   {
+    "en": "Relations between the two neighbors have deteriorated badly.",
+    "th": "ความสัมพันธ์ระหว่างเพื่อนบ้านสองคนนี้แย่ลงมาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-042",
+  "word": "devastate",
+  "ipa": "/ˈdevəsteɪt/",
+  "pos": "verb",
+  "th": "ทำลายล้าง, ทำให้เสียใจอย่างมาก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The earthquake devastated several villages in the north.",
+    "th": "แผ่นดินไหวทำลายหมู่บ้านหลายแห่งทางภาคเหนือ"
+   },
+   {
+    "en": "She was devastated when she heard the news.",
+    "th": "เธอเสียใจอย่างหนักเมื่อได้ยินข่าวนั้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-043",
+  "word": "devastating",
+  "ipa": "/ˈdevəsteɪtɪŋ/",
+  "pos": "adjective",
+  "th": "ร้ายแรงมาก, สะเทือนใจอย่างยิ่ง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The drought had a devastating effect on local farmers.",
+    "th": "ภัยแล้งส่งผลร้ายแรงต่อชาวนาในพื้นที่"
+   },
+   {
+    "en": "Losing his job was a devastating blow to the family.",
+    "th": "การตกงานของเขาเป็นความสูญเสียครั้งใหญ่ของครอบครัว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-044",
+  "word": "devil",
+  "ipa": "/ˈdevəl/",
+  "pos": "noun",
+  "th": "ปีศาจ, ซาตาน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "In the story, the man sells his soul to the devil.",
+    "th": "ในเรื่อง ชายคนนั้นขายวิญญาณให้ปีศาจ"
+   },
+   {
+    "en": "You lucky devil, you won the tickets again!",
+    "th": "เจ้าคนดวงดี ได้ตั๋วอีกแล้วเหรอ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-045",
+  "word": "devise",
+  "ipa": "/dɪˈvaɪz/",
+  "pos": "verb",
+  "th": "คิดค้น, วางแผน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need to devise a better way to track customer complaints.",
+    "th": "เราต้องคิดหาวิธีที่ดีกว่านี้ในการติดตามคำร้องเรียนของลูกค้า"
+   },
+   {
+    "en": "The scientists devised a simple test for the disease.",
+    "th": "นักวิทยาศาสตร์คิดค้นวิธีตรวจโรคนี้แบบง่ายๆ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-046",
+  "word": "diagnose",
+  "ipa": "/ˌdaɪəɡˈnoʊs/",
+  "pos": "verb",
+  "th": "วินิจฉัย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She was diagnosed with diabetes at the age of forty.",
+    "th": "เธอได้รับการวินิจฉัยว่าเป็นเบาหวานตอนอายุสี่สิบ"
+   },
+   {
+    "en": "The mechanic quickly diagnosed the problem with the engine.",
+    "th": "ช่างวินิจฉัยปัญหาของเครื่องยนต์ได้อย่างรวดเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-047",
+  "word": "diagnosis",
+  "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
+  "pos": "noun",
+  "th": "การวินิจฉัย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The doctor wants more tests before making a final diagnosis.",
+    "th": "หมอต้องการตรวจเพิ่มก่อนจะวินิจฉัยขั้นสุดท้าย"
+   },
+   {
+    "en": "An early diagnosis made treatment much easier.",
+    "th": "การวินิจฉัยตั้งแต่เนิ่นๆ ทำให้การรักษาง่ายขึ้นมาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-048",
+  "word": "dictate",
+  "ipa": "/ˈdɪkteɪt/",
+  "pos": "verb",
+  "th": "สั่งการ, บอกให้เขียน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The weather will dictate whether we can sail tomorrow.",
+    "th": "สภาพอากาศจะเป็นตัวกำหนดว่าพรุ่งนี้เราจะออกเรือได้ไหม"
+   },
+   {
+    "en": "He dictated a letter to his assistant before leaving.",
+    "th": "เขาบอกให้ผู้ช่วยพิมพ์จดหมายตามคำพูดก่อนออกไป"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-049",
+  "word": "differentiate",
+  "ipa": "/ˌdɪfəˈrenʃieɪt/",
+  "pos": "verb",
+  "th": "แยกแยะ, ทำให้แตกต่าง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Young children can't always differentiate between fantasy and reality.",
+    "th": "เด็กเล็กไม่สามารถแยกแยะจินตนาการกับความจริงได้เสมอไป"
+   },
+   {
+    "en": "Good service is what differentiates us from our competitors.",
+    "th": "บริการที่ดีคือสิ่งที่ทำให้เราแตกต่างจากคู่แข่ง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-050",
+  "word": "dignity",
+  "ipa": "/ˈdɪɡnəti/",
+  "pos": "noun",
+  "th": "ศักดิ์ศรี, ความสง่างาม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Every patient deserves to be treated with dignity.",
+    "th": "ผู้ป่วยทุกคนควรได้รับการปฏิบัติอย่างมีศักดิ์ศรี"
+   },
+   {
+    "en": "She accepted the defeat with great dignity.",
+    "th": "เธอยอมรับความพ่ายแพ้อย่างสง่างาม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-051",
+  "word": "dilemma",
+  "ipa": "/dɪˈlemə/",
+  "pos": "noun",
+  "th": "ภาวะกลืนไม่เข้าคายไม่ออก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I'm facing a dilemma: take the job or stay near my family.",
+    "th": "ฉันกำลังลำบากใจว่าจะรับงานนี้หรืออยู่ใกล้ครอบครัว"
+   },
+   {
+    "en": "The case raises a serious moral dilemma for doctors.",
+    "th": "คดีนี้ทำให้หมอต้องเผชิญกับปัญหาทางศีลธรรมที่ยากจะตัดสิน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-052",
+  "word": "dimension",
+  "ipa": "/daɪˈmenʃən/",
+  "pos": "noun",
+  "th": "มิติ, ขนาด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Please measure the dimensions of the room before buying furniture.",
+    "th": "ช่วยวัดขนาดห้องก่อนซื้อเฟอร์นิเจอร์"
+   },
+   {
+    "en": "Her research added a new dimension to the debate.",
+    "th": "งานวิจัยของเธอเพิ่มมุมมองใหม่ให้กับการถกเถียง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-053",
+  "word": "diminish",
+  "ipa": "/dɪˈmɪnɪʃ/",
+  "pos": "verb",
+  "th": "ลดลง, ทำให้น้อยลง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The pain should diminish gradually over the next few days.",
+    "th": "อาการปวดน่าจะค่อยๆ ลดลงในอีกไม่กี่วัน"
+   },
+   {
+    "en": "Nothing can diminish what she achieved for the community.",
+    "th": "ไม่มีอะไรลดคุณค่าสิ่งที่เธอทำเพื่อชุมชนได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-054",
+  "word": "dip",
+  "ipa": "/dɪp/",
+  "pos": "verb",
+  "th": "จุ่ม, ลดลงเล็กน้อย",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Dip the shrimp in the sauce before you eat it.",
+    "th": "จุ่มกุ้งในน้ำจิ้มก่อนกิน"
+   },
+   {
+    "en": "Sales dipped slightly in March but recovered in April.",
+    "th": "ยอดขายลดลงเล็กน้อยในเดือนมีนาคมแต่ฟื้นตัวในเดือนเมษายน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-055",
+  "word": "diplomat",
+  "ipa": "/ˈdɪpləmæt/",
+  "pos": "noun",
+  "th": "นักการทูต",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The diplomat was called back to his country after the dispute.",
+    "th": "นักการทูตถูกเรียกตัวกลับประเทศหลังเกิดข้อพิพาท"
+   },
+   {
+    "en": "She worked as a diplomat in Europe for over ten years.",
+    "th": "เธอทำงานเป็นนักการทูตในยุโรปมากว่าสิบปี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-056",
+  "word": "diplomatic",
+  "ipa": "/ˌdɪpləˈmætɪk/",
+  "pos": "adjective",
+  "th": "ทางการทูต, มีชั้นเชิงในการพูด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The two countries restored diplomatic relations last year.",
+    "th": "ทั้งสองประเทศฟื้นฟูความสัมพันธ์ทางการทูตเมื่อปีที่แล้ว"
+   },
+   {
+    "en": "Try to be diplomatic when you give him feedback.",
+    "th": "พยายามพูดอย่างมีชั้นเชิงตอนให้ฟีดแบ็กเขา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-057",
+  "word": "disastrous",
+  "ipa": "/dɪˈzæstrəs/",
+  "pos": "adjective",
+  "th": "หายนะ, เลวร้ายมาก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The decision to expand so quickly proved disastrous.",
+    "th": "การตัดสินใจขยายกิจการเร็วเกินไปกลายเป็นหายนะ"
+   },
+   {
+    "en": "Our first camping trip was disastrous because it rained nonstop.",
+    "th": "ทริปตั้งแคมป์ครั้งแรกของเราแย่มากเพราะฝนตกไม่หยุด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-058",
+  "word": "discard",
+  "ipa": "/dɪˈskɑrd/",
+  "pos": "verb",
+  "th": "ทิ้ง, ละทิ้ง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Discard any food that has been left out overnight.",
+    "th": "ทิ้งอาหารที่วางทิ้งไว้ข้ามคืน"
+   },
+   {
+    "en": "The idea was discarded after the first meeting.",
+    "th": "ไอเดียนั้นถูกทิ้งไปหลังการประชุมครั้งแรก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-059",
+  "word": "discharge",
+  "ipa": "/dɪsˈtʃɑrdʒ/",
+  "pos": "verb",
+  "th": "ปล่อยตัว, ปล่อยออก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She was discharged from the hospital after three days.",
+    "th": "เธอได้ออกจากโรงพยาบาลหลังจากสามวัน"
+   },
+   {
+    "en": "The factory was fined for discharging waste into the river.",
+    "th": "โรงงานถูกปรับเพราะปล่อยของเสียลงแม่น้ำ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-060",
+  "word": "disclose",
+  "ipa": "/dɪsˈkloʊz/",
+  "pos": "verb",
+  "th": "เปิดเผย",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company refused to disclose the terms of the deal.",
+    "th": "บริษัทปฏิเสธที่จะเปิดเผยเงื่อนไขของข้อตกลง"
+   },
+   {
+    "en": "You must disclose any medical conditions on the form.",
+    "th": "คุณต้องแจ้งโรคประจำตัวทุกอย่างในแบบฟอร์ม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-061",
+  "word": "disclosure",
+  "ipa": "/dɪsˈkloʊʒər/",
+  "pos": "noun",
+  "th": "การเปิดเผยข้อมูล",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The law requires full disclosure of political donations.",
+    "th": "กฎหมายกำหนดให้เปิดเผยข้อมูลเงินบริจาคทางการเมืองทั้งหมด"
+   },
+   {
+    "en": "The disclosure of his salary caused anger among the staff.",
+    "th": "การเปิดเผยเงินเดือนของเขาทำให้พนักงานไม่พอใจ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-062",
+  "word": "discourse",
+  "ipa": "/ˈdɪskɔrs/",
+  "pos": "noun",
+  "th": "วาทกรรม, การสนทนาอภิปราย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Social media has changed the nature of political discourse.",
+    "th": "โซเชียลมีเดียเปลี่ยนรูปแบบการถกเถียงทางการเมืองไป"
+   },
+   {
+    "en": "The lecture was a long discourse on modern art.",
+    "th": "การบรรยายนั้นเป็นการอภิปรายยาวเรื่องศิลปะสมัยใหม่"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-063",
+  "word": "discretion",
+  "ipa": "/dɪˈskreʃən/",
+  "pos": "noun",
+  "th": "ดุลยพินิจ, ความรอบคอบ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Bonuses are paid at the manager's discretion.",
+    "th": "โบนัสจ่ายตามดุลยพินิจของผู้จัดการ"
+   },
+   {
+    "en": "Please handle this information with discretion.",
+    "th": "ขอให้จัดการข้อมูลนี้อย่างระมัดระวัง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-064",
+  "word": "discrimination",
+  "ipa": "/dɪˌskrɪməˈneɪʃən/",
+  "pos": "noun",
+  "th": "การเลือกปฏิบัติ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The law protects workers from discrimination based on age.",
+    "th": "กฎหมายคุ้มครองคนทำงานจากการเลือกปฏิบัติเพราะอายุ"
+   },
+   {
+    "en": "Many women still face discrimination in the workplace.",
+    "th": "ผู้หญิงหลายคนยังเจอการเลือกปฏิบัติในที่ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-065",
+  "word": "dismissal",
+  "ipa": "/dɪsˈmɪsəl/",
+  "pos": "noun",
+  "th": "การไล่ออก, การปัดตก",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He is suing the company for unfair dismissal.",
+    "th": "เขากำลังฟ้องบริษัทฐานเลิกจ้างอย่างไม่เป็นธรรม"
+   },
+   {
+    "en": "Her quick dismissal of my idea was a bit hurtful.",
+    "th": "การที่เธอปัดไอเดียของฉันทิ้งอย่างรวดเร็วทำให้เจ็บนิดหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-066",
+  "word": "displace",
+  "ipa": "/dɪsˈpleɪs/",
+  "pos": "verb",
+  "th": "ทำให้ต้องย้ายถิ่น, แทนที่",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The floods displaced thousands of families from their homes.",
+    "th": "น้ำท่วมทำให้หลายพันครอบครัวต้องย้ายออกจากบ้าน"
+   },
+   {
+    "en": "Streaming has largely displaced DVDs as a way to watch films.",
+    "th": "การสตรีมเข้ามาแทนที่ดีวีดีในการดูหนังเกือบทั้งหมด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-067",
+  "word": "disposal",
+  "ipa": "/dɪˈspoʊzəl/",
+  "pos": "noun",
+  "th": "การกำจัด, การมีไว้ใช้",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The city is struggling with the safe disposal of plastic waste.",
+    "th": "เมืองกำลังประสบปัญหาเรื่องการกำจัดขยะพลาสติกอย่างปลอดภัย"
+   },
+   {
+    "en": "I'm at your disposal if you need any help this week.",
+    "th": "ถ้าต้องการความช่วยเหลืออะไรสัปดาห์นี้ เรียกใช้ฉันได้เลย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-068",
+  "word": "dispose",
+  "ipa": "/dɪˈspoʊz/",
+  "pos": "verb",
+  "th": "กำจัด, ทิ้ง",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please dispose of used batteries properly.",
+    "th": "โปรดทิ้งแบตเตอรี่ที่ใช้แล้วให้ถูกวิธี"
+   },
+   {
+    "en": "How should I dispose of this old paint?",
+    "th": "ฉันควรทิ้งสีเก่าพวกนี้ยังไงดี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-069",
+  "word": "dispute",
+  "ipa": "/dɪˈspjut/",
+  "pos": "noun",
+  "th": "ข้อพิพาท, การโต้แย้ง",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The workers have been in a pay dispute with management for weeks.",
+    "th": "คนงานมีข้อพิพาทเรื่องค่าจ้างกับฝ่ายบริหารมาหลายสัปดาห์แล้ว"
+   },
+   {
+    "en": "The two neighbors are in a dispute over the fence.",
+    "th": "เพื่อนบ้านสองคนกำลังมีเรื่องกันเรื่องรั้ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-070",
+  "word": "disrupt",
+  "ipa": "/dɪsˈrʌpt/",
+  "pos": "verb",
+  "th": "ขัดขวาง, ทำให้หยุดชะงัก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The strike disrupted train services across the country.",
+    "th": "การนัดหยุดงานทำให้บริการรถไฟทั่วประเทศหยุดชะงัก"
+   },
+   {
+    "en": "Please don't disrupt the class by using your phone.",
+    "th": "กรุณาอย่ารบกวนชั้นเรียนด้วยการเล่นโทรศัพท์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-071",
+  "word": "disruption",
+  "ipa": "/dɪsˈrʌpʃən/",
+  "pos": "noun",
+  "th": "การหยุดชะงัก, ความวุ่นวาย",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Passengers should expect some disruption due to the roadwork.",
+    "th": "ผู้โดยสารควรเตรียมใจว่าการเดินทางอาจติดขัดบ้างเพราะการซ่อมถนน"
+   },
+   {
+    "en": "The move caused very little disruption to our business.",
+    "th": "การย้ายแทบไม่ส่งผลกระทบต่อธุรกิจของเราเลย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-072",
+  "word": "dissolve",
+  "ipa": "/dɪˈzɑlv/",
+  "pos": "verb",
+  "th": "ละลาย, ยุบ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Stir the water until the sugar completely dissolves.",
+    "th": "คนน้ำจนน้ำตาลละลายหมด"
+   },
+   {
+    "en": "The partnership was dissolved after a long disagreement.",
+    "th": "ห้างหุ้นส่วนถูกยุบหลังจากขัดแย้งกันมานาน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-073",
+  "word": "distinction",
+  "ipa": "/dɪˈstɪŋkʃən/",
+  "pos": "noun",
+  "th": "ความแตกต่าง, ความโดดเด่น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There is a clear distinction between criticism and insult.",
+    "th": "การวิจารณ์กับการดูถูกนั้นแตกต่างกันอย่างชัดเจน"
+   },
+   {
+    "en": "She graduated with distinction from a top university.",
+    "th": "เธอจบการศึกษาด้วยผลการเรียนดีเยี่ยมจากมหาวิทยาลัยชั้นนำ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-074",
+  "word": "distinctive",
+  "ipa": "/dɪˈstɪŋktɪv/",
+  "pos": "adjective",
+  "th": "โดดเด่น, มีเอกลักษณ์",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The singer has a very distinctive voice.",
+    "th": "นักร้องคนนี้มีเสียงที่เป็นเอกลักษณ์มาก"
+   },
+   {
+    "en": "The building is easy to find because of its distinctive red roof.",
+    "th": "อาคารนี้หาง่ายเพราะหลังคาสีแดงที่โดดเด่น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-075",
+  "word": "distress",
+  "ipa": "/dɪˈstres/",
+  "pos": "noun",
+  "th": "ความทุกข์ใจ, ภาวะลำบาก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The news caused her great distress.",
+    "th": "ข่าวนั้นทำให้เธอทุกข์ใจมาก"
+   },
+   {
+    "en": "The coast guard rescued a ship in distress last night.",
+    "th": "หน่วยยามฝั่งช่วยเรือที่ประสบภัยเมื่อคืนนี้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-076",
+  "word": "disturbing",
+  "ipa": "/dɪˈstɜrbɪŋ/",
+  "pos": "adjective",
+  "th": "น่ากังวล, น่าตกใจ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Some viewers may find the following images disturbing.",
+    "th": "ผู้ชมบางท่านอาจรู้สึกไม่สบายใจกับภาพต่อไปนี้"
+   },
+   {
+    "en": "There has been a disturbing rise in online scams.",
+    "th": "การหลอกลวงออนไลน์เพิ่มขึ้นอย่างน่าเป็นห่วง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-077",
+  "word": "divert",
+  "ipa": "/daɪˈvɜrt/",
+  "pos": "verb",
+  "th": "เบี่ยงเบน, เปลี่ยนเส้นทาง",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our flight was diverted to another airport because of fog.",
+    "th": "เที่ยวบินของเราถูกเปลี่ยนไปลงอีกสนามบินเพราะหมอก"
+   },
+   {
+    "en": "He tried to divert attention away from his mistake.",
+    "th": "เขาพยายามเบี่ยงเบนความสนใจจากความผิดพลาดของตัวเอง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-078",
+  "word": "dividend",
+  "ipa": "/ˈdɪvɪdend/",
+  "pos": "noun",
+  "th": "เงินปันผล, ผลตอบแทน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company will pay a dividend to shareholders this quarter.",
+    "th": "บริษัทจะจ่ายเงินปันผลให้ผู้ถือหุ้นในไตรมาสนี้"
+   },
+   {
+    "en": "All that hard training is finally paying dividends.",
+    "th": "การฝึกหนักทั้งหมดเริ่มให้ผลตอบแทนในที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-079",
+  "word": "doctrine",
+  "ipa": "/ˈdɑktrɪn/",
+  "pos": "noun",
+  "th": "หลักคำสอน, หลักการ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The doctrine teaches that all life is sacred.",
+    "th": "หลักคำสอนนี้สอนว่าทุกชีวิตล้วนศักดิ์สิทธิ์"
+   },
+   {
+    "en": "The new military doctrine focuses on defense rather than attack.",
+    "th": "หลักนิยมทางทหารใหม่เน้นการป้องกันมากกว่าการโจมตี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-080",
+  "word": "documentation",
+  "ipa": "/ˌdɑkjəmenˈteɪʃən/",
+  "pos": "noun",
+  "th": "เอกสาร, เอกสารประกอบ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "You'll need proper documentation to apply for a visa.",
+    "th": "คุณต้องมีเอกสารให้ครบเพื่อยื่นขอวีซ่า"
+   },
+   {
+    "en": "The software documentation explains every feature in detail.",
+    "th": "เอกสารประกอบซอฟต์แวร์อธิบายทุกฟีเจอร์อย่างละเอียด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-081",
+  "word": "domain",
+  "ipa": "/doʊˈmeɪn/",
+  "pos": "noun",
+  "th": "ขอบเขต, โดเมน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Finance is outside my domain, so ask someone else.",
+    "th": "เรื่องการเงินอยู่นอกขอบเขตความรู้ของฉัน ไปถามคนอื่นดีกว่า"
+   },
+   {
+    "en": "We bought a domain name for the new website.",
+    "th": "เราซื้อชื่อโดเมนสำหรับเว็บไซต์ใหม่แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-082",
+  "word": "dominance",
+  "ipa": "/ˈdɑmɪnəns/",
+  "pos": "noun",
+  "th": "การครอบงำ, ความเหนือกว่า",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The team's dominance in the league lasted for a decade.",
+    "th": "ความเหนือชั้นของทีมในลีกยาวนานถึงสิบปี"
+   },
+   {
+    "en": "Smaller firms are challenging the dominance of the big banks.",
+    "th": "บริษัทเล็กๆ กำลังท้าทายการครองตลาดของธนาคารใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-083",
+  "word": "donor",
+  "ipa": "/ˈdoʊnər/",
+  "pos": "noun",
+  "th": "ผู้บริจาค",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The hospital urgently needs more blood donors.",
+    "th": "โรงพยาบาลต้องการผู้บริจาคโลหิตเพิ่มอย่างเร่งด่วน"
+   },
+   {
+    "en": "An anonymous donor gave a million dollars to the school.",
+    "th": "ผู้บริจาคนิรนามคนหนึ่งให้เงินโรงเรียนหนึ่งล้านดอลลาร์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-084",
+  "word": "dose",
+  "ipa": "/doʊs/",
+  "pos": "noun",
+  "th": "ปริมาณยา, ขนาดยา",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Take one dose of the medicine every eight hours.",
+    "th": "กินยาหนึ่งครั้งทุกแปดชั่วโมง"
+   },
+   {
+    "en": "A small dose of humor can make a meeting more pleasant.",
+    "th": "อารมณ์ขันนิดหน่อยทำให้การประชุมน่าอภิรมย์ขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-085",
+  "word": "drift",
+  "ipa": "/drɪft/",
+  "pos": "verb",
+  "th": "ลอยไปตามกระแส, ล่องลอย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The boat drifted slowly toward the shore.",
+    "th": "เรือลอยไปช้าๆ เข้าหาฝั่ง"
+   },
+   {
+    "en": "After college, the old friends gradually drifted apart.",
+    "th": "หลังเรียนจบ เพื่อนเก่าก็ค่อยๆ ห่างเหินกันไป"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-086",
+  "word": "drone",
+  "ipa": "/droʊn/",
+  "pos": "noun",
+  "th": "โดรน, เสียงหึ่งๆ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "They used a drone to film the wedding from above.",
+    "th": "พวกเขาใช้โดรนถ่ายงานแต่งงานจากมุมสูง"
+   },
+   {
+    "en": "I could hear the low drone of traffic all night.",
+    "th": "ฉันได้ยินเสียงรถวิ่งหึ่งๆ ทั้งคืน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-087",
+  "word": "drown",
+  "ipa": "/draʊn/",
+  "pos": "verb",
+  "th": "จมน้ำ, กลบเสียง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He nearly drowned while swimming in the river as a boy.",
+    "th": "ตอนเด็กเขาเกือบจมน้ำขณะว่ายน้ำในแม่น้ำ"
+   },
+   {
+    "en": "The music was so loud it drowned out our conversation.",
+    "th": "เพลงดังมากจนกลบเสียงคุยของเรา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-088",
+  "word": "dual",
+  "ipa": "/ˈduəl/",
+  "pos": "adjective",
+  "th": "คู่, สองอย่าง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She has dual citizenship, Thai and Canadian.",
+    "th": "เธอถือสองสัญชาติ คือไทยและแคนาดา"
+   },
+   {
+    "en": "The room serves a dual purpose as an office and guest room.",
+    "th": "ห้องนี้ใช้ได้สองแบบ ทั้งเป็นออฟฟิศและห้องรับแขก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-089",
+  "word": "dub",
+  "ipa": "/dʌb/",
+  "pos": "verb",
+  "th": "ตั้งฉายา, พากย์เสียง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The press dubbed him \"the king of comedy.\"",
+    "th": "สื่อตั้งฉายาให้เขาว่า \"ราชาแห่งความตลก\""
+   },
+   {
+    "en": "The cartoon was dubbed into Thai for local audiences.",
+    "th": "การ์ตูนเรื่องนี้ถูกพากย์เป็นภาษาไทยสำหรับผู้ชมในประเทศ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-090",
+  "word": "duo",
+  "ipa": "/ˈduoʊ/",
+  "pos": "noun",
+  "th": "คู่, ดูโอ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The comedy duo have been performing together for twenty years.",
+    "th": "คู่ตลกคู่นี้แสดงด้วยกันมายี่สิบปีแล้ว"
+   },
+   {
+    "en": "A jazz duo played softly in the corner of the restaurant.",
+    "th": "วงดนตรีแจ๊สคู่หนึ่งเล่นเบาๆ อยู่มุมร้านอาหาร"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-091",
+  "word": "eager",
+  "ipa": "/ˈiɡər/",
+  "pos": "adjective",
+  "th": "กระตือรือร้น, อยากมาก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The new interns are eager to learn as much as possible.",
+    "th": "เด็กฝึกงานใหม่กระตือรือร้นอยากเรียนรู้ให้มากที่สุด"
+   },
+   {
+    "en": "Fans were eager for news about the band's next album.",
+    "th": "แฟนๆ อยากรู้ข่าวอัลบั้มถัดไปของวงมาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-092",
+  "word": "earnings",
+  "ipa": "/ˈɜrnɪŋz/",
+  "pos": "noun",
+  "th": "รายได้, ผลกำไร",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company reported strong earnings for the third quarter.",
+    "th": "บริษัทรายงานผลกำไรไตรมาสสามที่แข็งแกร่ง"
+   },
+   {
+    "en": "Her annual earnings have doubled since she changed jobs.",
+    "th": "รายได้ต่อปีของเธอเพิ่มเป็นสองเท่าตั้งแต่เปลี่ยนงาน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-093",
+  "word": "ease",
+  "ipa": "/iz/",
+  "pos": "noun",
+  "th": "ความง่าย, ความสบาย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He passed the exam with ease.",
+    "th": "เขาสอบผ่านอย่างง่ายดาย"
+   },
+   {
+    "en": "She always puts her guests at ease with her warm smile.",
+    "th": "เธอทำให้แขกรู้สึกสบายใจด้วยรอยยิ้มอบอุ่นเสมอ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-094",
+  "word": "echo",
+  "ipa": "/ˈekoʊ/",
+  "pos": "noun",
+  "th": "เสียงสะท้อน, การสะท้อน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We shouted into the cave and heard our echo.",
+    "th": "เราตะโกนเข้าไปในถ้ำแล้วได้ยินเสียงสะท้อนกลับมา"
+   },
+   {
+    "en": "His speech contained echoes of his father's famous words.",
+    "th": "สุนทรพจน์ของเขามีกลิ่นอายคำพูดอันโด่งดังของพ่อ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-095",
+  "word": "ecological",
+  "ipa": "/ˌikəˈlɑdʒɪkəl/",
+  "pos": "adjective",
+  "th": "ทางนิเวศวิทยา",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The oil spill caused serious ecological damage to the coast.",
+    "th": "น้ำมันรั่วสร้างความเสียหายทางระบบนิเวศอย่างร้ายแรงต่อชายฝั่ง"
+   },
+   {
+    "en": "We need to consider the ecological impact of the new road.",
+    "th": "เราต้องพิจารณาผลกระทบต่อระบบนิเวศของถนนสายใหม่"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-096",
+  "word": "e-commerce",
+  "ipa": "/ˈiˌkɑmɜrs/",
+  "pos": "noun",
+  "th": "การค้าออนไลน์, อีคอมเมิร์ซ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "E-commerce has grown rapidly since the pandemic.",
+    "th": "อีคอมเมิร์ซเติบโตอย่างรวดเร็วตั้งแต่ช่วงโรคระบาด"
+   },
+   {
+    "en": "She runs a small e-commerce business selling handmade soap.",
+    "th": "เธอทำธุรกิจขายสบู่ทำมือทางออนไลน์เล็กๆ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-097",
+  "word": "educator",
+  "ipa": "/ˈedʒəkeɪtər/",
+  "pos": "noun",
+  "th": "นักการศึกษา, ครู",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Educators are worried about the effect of phones on learning.",
+    "th": "นักการศึกษากังวลเรื่องผลกระทบของโทรศัพท์ต่อการเรียน"
+   },
+   {
+    "en": "She is a respected educator with thirty years of experience.",
+    "th": "เธอเป็นนักการศึกษาที่ได้รับความนับถือ มีประสบการณ์สามสิบปี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-098",
+  "word": "effectiveness",
+  "ipa": "/ɪˈfektɪvnəs/",
+  "pos": "noun",
+  "th": "ประสิทธิผล",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We are still measuring the effectiveness of the new campaign.",
+    "th": "เรายังคงวัดประสิทธิผลของแคมเปญใหม่อยู่"
+   },
+   {
+    "en": "Doctors questioned the effectiveness of the treatment.",
+    "th": "หมอตั้งคำถามถึงประสิทธิผลของการรักษานี้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-099",
+  "word": "efficiency",
+  "ipa": "/ɪˈfɪʃənsi/",
+  "pos": "noun",
+  "th": "ประสิทธิภาพ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new system has greatly improved the efficiency of the office.",
+    "th": "ระบบใหม่ช่วยเพิ่มประสิทธิภาพของออฟฟิศอย่างมาก"
+   },
+   {
+    "en": "Look for appliances with high energy efficiency.",
+    "th": "เลือกเครื่องใช้ไฟฟ้าที่ประหยัดพลังงานสูง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-100",
+  "word": "ego",
+  "ipa": "/ˈiɡoʊ/",
+  "pos": "noun",
+  "th": "อัตตา, ความถือตัว",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "His ego was hurt when he wasn't chosen for the team.",
+    "th": "เขาเสียหน้าเมื่อไม่ได้รับเลือกเข้าทีม"
+   },
+   {
+    "en": "You need to put your ego aside and ask for help.",
+    "th": "คุณต้องวางทิฐิลงแล้วขอความช่วยเหลือ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-101",
+  "word": "elaborate",
+  "ipa": "/ɪˈlæbərət/",
+  "pos": "adjective",
+  "th": "ประณีต, ซับซ้อน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "They planned an elaborate surprise party for her birthday.",
+    "th": "พวกเขาวางแผนจัดปาร์ตี้เซอร์ไพรส์วันเกิดให้เธออย่างพิถีพิถัน"
+   },
+   {
+    "en": "The thief came up with an elaborate excuse.",
+    "th": "ขโมยแต่งข้ออ้างที่ซับซ้อนขึ้นมา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-102",
+  "word": "electoral",
+  "ipa": "/ɪˈlektərəl/",
+  "pos": "adjective",
+  "th": "เกี่ยวกับการเลือกตั้ง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The party suffered a heavy electoral defeat.",
+    "th": "พรรคพ่ายแพ้การเลือกตั้งอย่างหนัก"
+   },
+   {
+    "en": "Many people want to reform the electoral system.",
+    "th": "หลายคนอยากปฏิรูประบบการเลือกตั้ง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-103",
+  "word": "elevate",
+  "ipa": "/ˈeləveɪt/",
+  "pos": "verb",
+  "th": "ยกระดับ, ยกขึ้น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Keep your leg elevated to reduce the swelling.",
+    "th": "ยกขาให้สูงไว้เพื่อลดอาการบวม"
+   },
+   {
+    "en": "The award elevated her to national fame.",
+    "th": "รางวัลนี้ทำให้เธอโด่งดังไปทั่วประเทศ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-104",
+  "word": "eligible",
+  "ipa": "/ˈelɪdʒəbəl/",
+  "pos": "adjective",
+  "th": "มีสิทธิ์, มีคุณสมบัติ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "You are eligible to vote once you turn eighteen.",
+    "th": "คุณมีสิทธิ์เลือกตั้งเมื่ออายุครบสิบแปดปี"
+   },
+   {
+    "en": "Only full-time staff are eligible for the bonus.",
+    "th": "เฉพาะพนักงานประจำเท่านั้นที่มีสิทธิ์ได้โบนัส"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-105",
+  "word": "elite",
+  "ipa": "/eɪˈlit/",
+  "pos": "noun",
+  "th": "ชนชั้นนำ, หัวกะทิ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The country is run by a small political elite.",
+    "th": "ประเทศถูกปกครองโดยชนชั้นนำทางการเมืองกลุ่มเล็กๆ"
+   },
+   {
+    "en": "Only the elite of the sport compete in this tournament.",
+    "th": "มีแต่นักกีฬาระดับหัวกะทิเท่านั้นที่ได้แข่งในรายการนี้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-106",
+  "word": "embark",
+  "ipa": "/ɪmˈbɑrk/",
+  "pos": "verb",
+  "th": "เริ่มต้น, ลงเรือ",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "She is about to embark on a new career in teaching.",
+    "th": "เธอกำลังจะเริ่มต้นอาชีพใหม่ในฐานะครู"
+   },
+   {
+    "en": "Passengers may embark from ten o'clock this morning.",
+    "th": "ผู้โดยสารขึ้นเรือได้ตั้งแต่สิบโมงเช้าวันนี้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-107",
+  "word": "embarrassment",
+  "ipa": "/ɪmˈbærəsmənt/",
+  "pos": "noun",
+  "th": "ความอับอาย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "His face turned red with embarrassment.",
+    "th": "หน้าเขาแดงด้วยความอาย"
+   },
+   {
+    "en": "The scandal was a huge embarrassment to the government.",
+    "th": "เรื่องอื้อฉาวนี้ทำให้รัฐบาลเสียหน้าอย่างมาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-108",
+  "word": "embed",
+  "ipa": "/ɪmˈbed/",
+  "pos": "verb",
+  "th": "ฝัง, ฝังแน่น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "You can embed the video directly into your website.",
+    "th": "คุณสามารถฝังวิดีโอลงในเว็บไซต์ได้โดยตรง"
+   },
+   {
+    "en": "These beliefs are deeply embedded in the local culture.",
+    "th": "ความเชื่อเหล่านี้ฝังรากลึกอยู่ในวัฒนธรรมท้องถิ่น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-109",
+  "word": "embody",
+  "ipa": "/ɪmˈbɑdi/",
+  "pos": "verb",
+  "th": "เป็นตัวแทน, เป็นตัวอย่างของ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She embodies everything that's good about public service.",
+    "th": "เธอเป็นตัวอย่างของทุกสิ่งที่ดีงามในงานบริการสาธารณะ"
+   },
+   {
+    "en": "The new building embodies the city's modern spirit.",
+    "th": "อาคารใหม่สะท้อนจิตวิญญาณความทันสมัยของเมือง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-110",
+  "word": "emergence",
+  "ipa": "/ɪˈmɜrdʒəns/",
+  "pos": "noun",
+  "th": "การเกิดขึ้น, การปรากฏ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The emergence of smartphones changed how we shop.",
+    "th": "การมาถึงของสมาร์ตโฟนเปลี่ยนวิธีที่เราซื้อของ"
+   },
+   {
+    "en": "Scientists are tracking the emergence of a new virus.",
+    "th": "นักวิทยาศาสตร์กำลังติดตามการเกิดขึ้นของไวรัสชนิดใหม่"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-111",
+  "word": "empower",
+  "ipa": "/ɪmˈpaʊər/",
+  "pos": "verb",
+  "th": "ให้อำนาจ, เสริมพลัง",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Good managers empower their teams to make decisions.",
+    "th": "ผู้จัดการที่ดีให้อำนาจทีมในการตัดสินใจ"
+   },
+   {
+    "en": "Education empowers young women to build better lives.",
+    "th": "การศึกษาช่วยให้หญิงสาวมีพลังสร้างชีวิตที่ดีขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-112",
+  "word": "enact",
+  "ipa": "/ɪˈnækt/",
+  "pos": "verb",
+  "th": "ออกกฎหมาย, แสดงบท",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Congress enacted the new law last spring.",
+    "th": "รัฐสภาออกกฎหมายใหม่เมื่อฤดูใบไม้ผลิที่แล้ว"
+   },
+   {
+    "en": "The students enacted a famous scene from the play.",
+    "th": "นักเรียนแสดงฉากที่มีชื่อเสียงจากละครเรื่องนั้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-113",
+  "word": "encompass",
+  "ipa": "/ɪnˈkʌmpəs/",
+  "pos": "verb",
+  "th": "ครอบคลุม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The course encompasses both history and modern politics.",
+    "th": "หลักสูตรนี้ครอบคลุมทั้งประวัติศาสตร์และการเมืองสมัยใหม่"
+   },
+   {
+    "en": "The national park encompasses several mountains and lakes.",
+    "th": "อุทยานแห่งชาติครอบคลุมภูเขาและทะเลสาบหลายแห่ง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-114",
+  "word": "encouragement",
+  "ipa": "/ɪnˈkɜrɪdʒmənt/",
+  "pos": "noun",
+  "th": "กำลังใจ, การสนับสนุน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Thanks for all your encouragement during my exams.",
+    "th": "ขอบคุณสำหรับกำลังใจทั้งหมดในช่วงสอบของฉัน"
+   },
+   {
+    "en": "With a little encouragement, he started painting again.",
+    "th": "พอได้กำลังใจนิดหน่อย เขาก็กลับมาวาดรูปอีกครั้ง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-115",
+  "word": "encouraging",
+  "ipa": "/ɪnˈkɜrɪdʒɪŋ/",
+  "pos": "adjective",
+  "th": "น่ายินดี, ให้กำลังใจ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The early test results are very encouraging.",
+    "th": "ผลการทดสอบเบื้องต้นน่าพอใจมาก"
+   },
+   {
+    "en": "My teacher was always encouraging, even when I failed.",
+    "th": "ครูของฉันให้กำลังใจเสมอ แม้ตอนที่ฉันสอบตก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-116",
+  "word": "endeavor",
+  "ipa": "/ɪnˈdevər/",
+  "pos": "noun",
+  "th": "ความพยายาม, ความมุ่งมั่น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We wish you success in all your future endeavors.",
+    "th": "ขอให้คุณประสบความสำเร็จในทุกสิ่งที่ทำต่อไป"
+   },
+   {
+    "en": "Climbing the mountain was a dangerous endeavor.",
+    "th": "การปีนเขาลูกนั้นเป็นความพยายามที่อันตราย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-117",
+  "word": "endless",
+  "ipa": "/ˈendləs/",
+  "pos": "adjective",
+  "th": "ไม่สิ้นสุด, ไม่รู้จบ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The meeting felt endless, but it lasted only an hour.",
+    "th": "การประชุมรู้สึกเหมือนไม่มีวันจบ แต่จริงๆ แค่ชั่วโมงเดียว"
+   },
+   {
+    "en": "There are endless possibilities for what you can cook with rice.",
+    "th": "มีเมนูมากมายนับไม่ถ้วนที่ทำจากข้าวได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-118",
+  "word": "endorse",
+  "ipa": "/ɪnˈdɔrs/",
+  "pos": "verb",
+  "th": "สนับสนุน, รับรอง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The committee endorsed the plan unanimously.",
+    "th": "คณะกรรมการรับรองแผนนี้อย่างเป็นเอกฉันท์"
+   },
+   {
+    "en": "Several famous athletes endorse this brand of shoes.",
+    "th": "นักกีฬาชื่อดังหลายคนเป็นพรีเซนเตอร์รองเท้ายี่ห้อนี้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-119",
+  "word": "endorsement",
+  "ipa": "/ɪnˈdɔrsmənt/",
+  "pos": "noun",
+  "th": "การสนับสนุน, การรับรอง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The candidate received an endorsement from the former president.",
+    "th": "ผู้สมัครได้รับการสนับสนุนจากอดีตประธานาธิบดี"
+   },
+   {
+    "en": "He earns millions from product endorsements.",
+    "th": "เขาได้เงินหลายล้านจากการเป็นพรีเซนเตอร์สินค้า"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-120",
+  "word": "endure",
+  "ipa": "/ɪnˈdʊr/",
+  "pos": "verb",
+  "th": "อดทน, คงอยู่",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "They had to endure hours of waiting at the border.",
+    "th": "พวกเขาต้องทนรอหลายชั่วโมงที่ชายแดน"
+   },
+   {
+    "en": "Their friendship has endured for over fifty years.",
+    "th": "มิตรภาพของพวกเขายืนยาวมากว่าห้าสิบปี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-121",
+  "word": "enforce",
+  "ipa": "/ɪnˈfɔrs/",
+  "pos": "verb",
+  "th": "บังคับใช้",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The police are strictly enforcing the new speed limit.",
+    "th": "ตำรวจกำลังบังคับใช้ขีดจำกัดความเร็วใหม่อย่างเข้มงวด"
+   },
+   {
+    "en": "Rules are useless if nobody enforces them.",
+    "th": "กฎไม่มีประโยชน์ถ้าไม่มีใครบังคับใช้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-122",
+  "word": "enforcement",
+  "ipa": "/ɪnˈfɔrsmənt/",
+  "pos": "noun",
+  "th": "การบังคับใช้",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Stricter enforcement of the law reduced drunk driving.",
+    "th": "การบังคับใช้กฎหมายที่เข้มงวดขึ้นช่วยลดการเมาแล้วขับ"
+   },
+   {
+    "en": "Law enforcement officers arrived within minutes.",
+    "th": "เจ้าหน้าที่บังคับใช้กฎหมายมาถึงภายในไม่กี่นาที"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-123",
+  "word": "engagement",
+  "ipa": "/ɪnˈɡeɪdʒmənt/",
+  "pos": "noun",
+  "th": "การหมั้น, การมีส่วนร่วม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "They announced their engagement at a family dinner.",
+    "th": "พวกเขาประกาศหมั้นกันในงานเลี้ยงอาหารค่ำของครอบครัว"
+   },
+   {
+    "en": "We want to increase employee engagement this year.",
+    "th": "ปีนี้เราอยากเพิ่มการมีส่วนร่วมของพนักงาน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-124",
+  "word": "engaging",
+  "ipa": "/ɪnˈɡeɪdʒɪŋ/",
+  "pos": "adjective",
+  "th": "น่าสนใจ, ดึงดูดใจ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She is an engaging speaker who keeps everyone's attention.",
+    "th": "เธอเป็นผู้บรรยายที่น่าสนใจ ดึงความสนใจของทุกคนไว้ได้"
+   },
+   {
+    "en": "The book is engaging from the very first page.",
+    "th": "หนังสือเล่มนี้น่าติดตามตั้งแต่หน้าแรก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-125",
+  "word": "inquire",
+  "ipa": "/ɪnˈkwaɪər/",
+  "pos": "verb",
+  "th": "สอบถาม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I'm calling to inquire about the apartment for rent.",
+    "th": "ฉันโทรมาสอบถามเรื่องอพาร์ตเมนต์ที่ให้เช่า"
+   },
+   {
+    "en": "She inquired whether there were any seats left.",
+    "th": "เธอถามว่ายังมีที่นั่งเหลืออยู่ไหม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-126",
+  "word": "enrich",
+  "ipa": "/ɪnˈrɪtʃ/",
+  "pos": "verb",
+  "th": "เพิ่มคุณค่า, ทำให้ร่ำรวย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Traveling abroad really enriched my understanding of other cultures.",
+    "th": "การไปต่างประเทศช่วยเพิ่มความเข้าใจวัฒนธรรมอื่นของฉันอย่างมาก"
+   },
+   {
+    "en": "The soil is enriched with natural fertilizer.",
+    "th": "ดินถูกบำรุงด้วยปุ๋ยธรรมชาติ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-127",
+  "word": "enroll",
+  "ipa": "/ɪnˈroʊl/",
+  "pos": "verb",
+  "th": "ลงทะเบียน, สมัครเรียน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I enrolled in an evening Spanish class.",
+    "th": "ฉันสมัครเรียนภาษาสเปนรอบค่ำ"
+   },
+   {
+    "en": "Over two thousand students are enrolled at the school.",
+    "th": "มีนักเรียนลงทะเบียนเรียนที่โรงเรียนนี้กว่าสองพันคน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-128",
+  "word": "ensue",
+  "ipa": "/ɪnˈsu/",
+  "pos": "verb",
+  "th": "ตามมา, เกิดขึ้นตามมา",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "A long argument ensued after he made the comment.",
+    "th": "หลังเขาพูดประโยคนั้นก็มีการโต้เถียงกันยาวตามมา"
+   },
+   {
+    "en": "In the ensuing panic, several people were injured.",
+    "th": "ในความตื่นตระหนกที่ตามมา มีผู้ได้รับบาดเจ็บหลายคน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-129",
+  "word": "enterprise",
+  "ipa": "/ˈentərpraɪz/",
+  "pos": "noun",
+  "th": "กิจการ, ความกล้าริเริ่ม",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The government supports small and medium enterprises.",
+    "th": "รัฐบาลสนับสนุนวิสาหกิจขนาดกลางและขนาดย่อม"
+   },
+   {
+    "en": "Starting the café was a risky enterprise, but it paid off.",
+    "th": "การเปิดคาเฟ่เป็นกิจการที่เสี่ยง แต่ก็คุ้มค่า"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-130",
+  "word": "enthusiast",
+  "ipa": "/ɪnˈθuziæst/",
+  "pos": "noun",
+  "th": "ผู้ที่ชื่นชอบ, ผู้คลั่งไคล้",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The museum is popular with railway enthusiasts.",
+    "th": "พิพิธภัณฑ์นี้เป็นที่นิยมในหมู่คนที่ชื่นชอบรถไฟ"
+   },
+   {
+    "en": "He's a fitness enthusiast who runs every morning.",
+    "th": "เขาเป็นคนรักการออกกำลังกายที่วิ่งทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-131",
+  "word": "entitle",
+  "ipa": "/ɪnˈtaɪtəl/",
+  "pos": "verb",
+  "th": "ให้สิทธิ์, ตั้งชื่อ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Full-time employees are entitled to fifteen days of paid leave.",
+    "th": "พนักงานประจำมีสิทธิ์ลาพักร้อนโดยได้รับค่าจ้างสิบห้าวัน"
+   },
+   {
+    "en": "Her first book was entitled \"A Quiet Life.\"",
+    "th": "หนังสือเล่มแรกของเธอชื่อว่า \"ชีวิตอันเงียบสงบ\""
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-132",
+  "word": "entity",
+  "ipa": "/ˈentəti/",
+  "pos": "noun",
+  "th": "หน่วยงาน, สิ่งที่มีตัวตน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The two companies will merge into a single entity.",
+    "th": "สองบริษัทจะควบรวมเป็นนิติบุคคลเดียว"
+   },
+   {
+    "en": "Each department operates as a separate legal entity.",
+    "th": "แต่ละแผนกดำเนินงานเป็นนิติบุคคลแยกกัน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-133",
+  "word": "epidemic",
+  "ipa": "/ˌepɪˈdemɪk/",
+  "pos": "noun",
+  "th": "โรคระบาด, การแพร่ระบาด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The country is facing a flu epidemic this winter.",
+    "th": "ประเทศกำลังเผชิญการระบาดของไข้หวัดใหญ่ในฤดูหนาวนี้"
+   },
+   {
+    "en": "Experts describe obesity as a growing epidemic.",
+    "th": "ผู้เชี่ยวชาญเรียกโรคอ้วนว่าเป็นปัญหาที่แพร่ระบาดมากขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-134",
+  "word": "equality",
+  "ipa": "/ɪˈkwɑləti/",
+  "pos": "noun",
+  "th": "ความเท่าเทียม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "They campaigned for equality between men and women.",
+    "th": "พวกเขารณรงค์เพื่อความเท่าเทียมระหว่างชายและหญิง"
+   },
+   {
+    "en": "The law guarantees equality before the courts.",
+    "th": "กฎหมายรับประกันความเท่าเทียมกันในชั้นศาล"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-135",
+  "word": "equation",
+  "ipa": "/ɪˈkweɪʒən/",
+  "pos": "noun",
+  "th": "สมการ, ปัจจัยที่ต้องพิจารณา",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Students had to solve ten equations in an hour.",
+    "th": "นักเรียนต้องแก้สมการสิบข้อในหนึ่งชั่วโมง"
+   },
+   {
+    "en": "Cost is only one part of the equation when choosing a school.",
+    "th": "ค่าใช้จ่ายเป็นเพียงปัจจัยหนึ่งในการเลือกโรงเรียน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-136",
+  "word": "equity",
+  "ipa": "/ˈekwəti/",
+  "pos": "noun",
+  "th": "ความเป็นธรรม, ส่วนของผู้ถือหุ้น",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The policy aims to improve equity in health care.",
+    "th": "นโยบายนี้มุ่งเพิ่มความเป็นธรรมในระบบสาธารณสุข"
+   },
+   {
+    "en": "The founders still own most of the company's equity.",
+    "th": "ผู้ก่อตั้งยังถือหุ้นส่วนใหญ่ของบริษัทอยู่"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-137",
+  "word": "erect",
+  "ipa": "/ɪˈrekt/",
+  "pos": "verb",
+  "th": "สร้าง, ตั้งขึ้น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "A statue was erected in the square to honor the poet.",
+    "th": "มีการตั้งรูปปั้นในจัตุรัสเพื่อเป็นเกียรติแก่กวี"
+   },
+   {
+    "en": "Workers erected a temporary fence around the site.",
+    "th": "คนงานตั้งรั้วชั่วคราวรอบพื้นที่ก่อสร้าง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-138",
+  "word": "escalate",
+  "ipa": "/ˈeskəleɪt/",
+  "pos": "verb",
+  "th": "บานปลาย, เพิ่มระดับ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The argument quickly escalated into a fight.",
+    "th": "การโต้เถียงบานปลายกลายเป็นการชกต่อยอย่างรวดเร็ว"
+   },
+   {
+    "en": "If the problem isn't fixed, I'll escalate it to my manager.",
+    "th": "ถ้าปัญหายังไม่ได้รับการแก้ ฉันจะส่งเรื่องต่อให้ผู้จัดการ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-139",
+  "word": "essence",
+  "ipa": "/ˈesəns/",
+  "pos": "noun",
+  "th": "แก่นแท้, สาระสำคัญ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The essence of good teaching is patience.",
+    "th": "แก่นแท้ของการสอนที่ดีคือความอดทน"
+   },
+   {
+    "en": "Time is of the essence, so let's start right away.",
+    "th": "เวลาเป็นสิ่งสำคัญ เรามาเริ่มกันเลยดีกว่า"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-140",
+  "word": "establishment",
+  "ipa": "/ɪˈstæblɪʃmənt/",
+  "pos": "noun",
+  "th": "สถานประกอบการ, การก่อตั้ง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The restaurant is a family-run establishment near the river.",
+    "th": "ร้านอาหารนี้เป็นกิจการครอบครัวใกล้แม่น้ำ"
+   },
+   {
+    "en": "The establishment of the new hospital took five years.",
+    "th": "การก่อตั้งโรงพยาบาลแห่งใหม่ใช้เวลาห้าปี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-141",
+  "word": "evacuate",
+  "ipa": "/ɪˈvækjueɪt/",
+  "pos": "verb",
+  "th": "อพยพ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Residents were told to evacuate before the hurricane arrived.",
+    "th": "ชาวบ้านได้รับแจ้งให้อพยพก่อนที่พายุเฮอริเคนจะมาถึง"
+   },
+   {
+    "en": "The building was evacuated after the fire alarm went off.",
+    "th": "มีการอพยพคนออกจากอาคารหลังสัญญาณเตือนไฟไหม้ดังขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-142",
+  "word": "evoke",
+  "ipa": "/ɪˈvoʊk/",
+  "pos": "verb",
+  "th": "ปลุกให้นึกถึง, กระตุ้น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The smell of fresh bread evokes memories of my grandmother.",
+    "th": "กลิ่นขนมปังอบใหม่ทำให้ฉันนึกถึงคุณยาย"
+   },
+   {
+    "en": "The film evoked strong emotions in the audience.",
+    "th": "ภาพยนตร์ปลุกอารมณ์ความรู้สึกของผู้ชมอย่างรุนแรง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-143",
+  "word": "evolutionary",
+  "ipa": "/ˌevəˈluʃəneri/",
+  "pos": "adjective",
+  "th": "เกี่ยวกับวิวัฒนาการ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Scientists study the evolutionary history of birds.",
+    "th": "นักวิทยาศาสตร์ศึกษาประวัติวิวัฒนาการของนก"
+   },
+   {
+    "en": "The change was evolutionary rather than revolutionary.",
+    "th": "การเปลี่ยนแปลงนี้เป็นไปอย่างค่อยเป็นค่อยไปมากกว่าพลิกโฉม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-144",
+  "word": "exaggerate",
+  "ipa": "/ɪɡˈzædʒəreɪt/",
+  "pos": "verb",
+  "th": "พูดเกินจริง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He tends to exaggerate how much money he makes.",
+    "th": "เขามักพูดเกินจริงว่าตัวเองหาเงินได้เท่าไหร่"
+   },
+   {
+    "en": "I'm not exaggerating; the line was two hours long.",
+    "th": "ฉันไม่ได้พูดเกินจริงนะ คิวยาวสองชั่วโมงจริงๆ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-145",
+  "word": "excellence",
+  "ipa": "/ˈeksələns/",
+  "pos": "noun",
+  "th": "ความเป็นเลิศ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The school is known for its academic excellence.",
+    "th": "โรงเรียนนี้มีชื่อเสียงด้านความเป็นเลิศทางวิชาการ"
+   },
+   {
+    "en": "She received an award for excellence in customer service.",
+    "th": "เธอได้รับรางวัลความเป็นเลิศด้านการบริการลูกค้า"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-146",
+  "word": "exceptional",
+  "ipa": "/ɪkˈsepʃənəl/",
+  "pos": "adjective",
+  "th": "ยอดเยี่ยม, เป็นกรณีพิเศษ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She is an exceptional student with a talent for math.",
+    "th": "เธอเป็นนักเรียนที่โดดเด่นและมีพรสวรรค์ด้านคณิตศาสตร์"
+   },
+   {
+    "en": "Refunds are only given in exceptional circumstances.",
+    "th": "จะคืนเงินให้เฉพาะในกรณีพิเศษเท่านั้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-147",
+  "word": "excess",
+  "ipa": "/ˈekses/",
+  "pos": "adjective",
+  "th": "ส่วนเกิน, ที่เกินขนาด",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "You'll have to pay for excess baggage at the counter.",
+    "th": "คุณต้องจ่ายค่าสัมภาระส่วนเกินที่เคาน์เตอร์"
+   },
+   {
+    "en": "Wipe off any excess oil with a paper towel.",
+    "th": "เช็ดน้ำมันส่วนเกินออกด้วยกระดาษทิชชู"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-148",
+  "word": "exclusion",
+  "ipa": "/ɪkˈskluʒən/",
+  "pos": "noun",
+  "th": "การกีดกัน, การยกเว้น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Poverty often leads to social exclusion.",
+    "th": "ความยากจนมักนำไปสู่การถูกกีดกันทางสังคม"
+   },
+   {
+    "en": "He focused on work to the exclusion of everything else.",
+    "th": "เขาจดจ่อกับงานจนละเลยทุกอย่าง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-149",
+  "word": "exclusive",
+  "ipa": "/ɪkˈsklusɪv/",
+  "pos": "adjective",
+  "th": "พิเศษเฉพาะ, หรูหราเฉพาะกลุ่ม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "They stayed at an exclusive resort on a private island.",
+    "th": "พวกเขาพักที่รีสอร์ตหรูบนเกาะส่วนตัว"
+   },
+   {
+    "en": "The magazine published an exclusive interview with the singer.",
+    "th": "นิตยสารตีพิมพ์บทสัมภาษณ์พิเศษเฉพาะกับนักร้องคนนั้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-150",
+  "word": "exclusively",
+  "ipa": "/ɪkˈsklusɪvli/",
+  "pos": "adverb",
+  "th": "เฉพาะ, อย่างเดียว",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "This parking area is exclusively for hotel guests.",
+    "th": "ที่จอดรถนี้สำหรับแขกของโรงแรมเท่านั้น"
+   },
+   {
+    "en": "The products are sold exclusively online.",
+    "th": "สินค้าจำหน่ายทางออนไลน์เท่านั้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-151",
+  "word": "execute",
+  "ipa": "/ˈeksɪkjut/",
+  "pos": "verb",
+  "th": "ดำเนินการ, ประหารชีวิต",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The team executed the plan perfectly.",
+    "th": "ทีมดำเนินการตามแผนได้อย่างสมบูรณ์แบบ"
+   },
+   {
+    "en": "The prisoner was executed despite international protests.",
+    "th": "นักโทษถูกประหารชีวิตแม้จะมีการประท้วงจากนานาชาติ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-152",
+  "word": "execution",
+  "ipa": "/ˌeksɪˈkjuʃən/",
+  "pos": "noun",
+  "th": "การดำเนินการ, การประหาร",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The idea was good, but the execution was poor.",
+    "th": "ไอเดียดี แต่การลงมือทำไม่ดี"
+   },
+   {
+    "en": "Many countries have stopped public executions.",
+    "th": "หลายประเทศยกเลิกการประหารชีวิตในที่สาธารณะแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-153",
+  "word": "exile",
+  "ipa": "/ˈeɡzaɪl/",
+  "pos": "noun",
+  "th": "การเนรเทศ, ผู้ลี้ภัย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The former leader lived in exile for twenty years.",
+    "th": "อดีตผู้นำใช้ชีวิตลี้ภัยอยู่ต่างแดนยี่สิบปี"
+   },
+   {
+    "en": "He was sent into exile after the revolution.",
+    "th": "เขาถูกเนรเทศหลังการปฏิวัติ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-154",
+  "word": "expenditure",
+  "ipa": "/ɪkˈspendɪtʃər/",
+  "pos": "noun",
+  "th": "รายจ่าย, การใช้จ่าย",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Government expenditure on education has risen this year.",
+    "th": "รายจ่ายของรัฐบาลด้านการศึกษาเพิ่มขึ้นในปีนี้"
+   },
+   {
+    "en": "We need to reduce our monthly expenditure.",
+    "th": "เราต้องลดรายจ่ายต่อเดือนลง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-155",
+  "word": "experimental",
+  "ipa": "/ɪkˌsperɪˈmentəl/",
+  "pos": "adjective",
+  "th": "ทดลอง, เชิงทดลอง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The drug is still at an experimental stage.",
+    "th": "ยานี้ยังอยู่ในขั้นทดลอง"
+   },
+   {
+    "en": "The band is known for its experimental music.",
+    "th": "วงนี้มีชื่อเสียงเรื่องดนตรีแนวทดลอง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-156",
+  "word": "explicit",
+  "ipa": "/ɪkˈsplɪsɪt/",
+  "pos": "adjective",
+  "th": "ชัดเจน, โจ่งแจ้ง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She gave us explicit instructions not to open the box.",
+    "th": "เธอสั่งเราอย่างชัดเจนว่าห้ามเปิดกล่อง"
+   },
+   {
+    "en": "The film contains explicit violence and is not for children.",
+    "th": "ภาพยนตร์มีฉากความรุนแรงโจ่งแจ้งและไม่เหมาะกับเด็ก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-157",
+  "word": "exploitation",
+  "ipa": "/ˌeksplɔɪˈteɪʃən/",
+  "pos": "noun",
+  "th": "การเอารัดเอาเปรียบ, การใช้ประโยชน์",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The report exposed the exploitation of migrant workers.",
+    "th": "รายงานเปิดโปงการเอารัดเอาเปรียบแรงงานข้ามชาติ"
+   },
+   {
+    "en": "The exploitation of natural resources must be carefully controlled.",
+    "th": "การใช้ทรัพยากรธรรมชาติต้องได้รับการควบคุมอย่างรอบคอบ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-158",
+  "word": "explosive",
+  "ipa": "/ɪkˈsploʊsɪv/",
+  "pos": "adjective",
+  "th": "ระเบิดได้, รุนแรง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Police found explosive material in the abandoned car.",
+    "th": "ตำรวจพบวัตถุระเบิดในรถที่ถูกทิ้งไว้"
+   },
+   {
+    "en": "The city has seen explosive growth over the past decade.",
+    "th": "เมืองนี้เติบโตอย่างก้าวกระโดดในช่วงสิบปีที่ผ่านมา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-159",
+  "word": "extremist",
+  "ipa": "/ɪkˈstrimɪst/",
+  "pos": "noun",
+  "th": "ผู้นิยมลัทธิสุดโต่ง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The group was banned for supporting extremists.",
+    "th": "กลุ่มนี้ถูกสั่งห้ามเพราะสนับสนุนพวกหัวรุนแรง"
+   },
+   {
+    "en": "Most people reject the views of a few extremists.",
+    "th": "คนส่วนใหญ่ปฏิเสธแนวคิดของพวกหัวรุนแรงไม่กี่คน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-160",
+  "word": "facilitate",
+  "ipa": "/fəˈsɪlɪteɪt/",
+  "pos": "verb",
+  "th": "อำนวยความสะดวก, ทำให้ง่ายขึ้น",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new software will facilitate communication between teams.",
+    "th": "ซอฟต์แวร์ใหม่จะช่วยให้การสื่อสารระหว่างทีมง่ายขึ้น"
+   },
+   {
+    "en": "She was hired to facilitate the workshop.",
+    "th": "เธอได้รับการว่าจ้างให้เป็นผู้ดำเนินเวิร์กช็อป"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-161",
+  "word": "faction",
+  "ipa": "/ˈfækʃən/",
+  "pos": "noun",
+  "th": "กลุ่ม, ฝ่าย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The party is split into two rival factions.",
+    "th": "พรรคแตกออกเป็นสองฝ่ายที่เป็นคู่แข่งกัน"
+   },
+   {
+    "en": "Fighting broke out between different factions in the army.",
+    "th": "เกิดการต่อสู้ระหว่างกลุ่มต่างๆ ภายในกองทัพ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-162",
+  "word": "faculty",
+  "ipa": "/ˈfækəlti/",
+  "pos": "noun",
+  "th": "คณะ, ความสามารถ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She joined the faculty of medicine last year.",
+    "th": "เธอเข้าร่วมคณะแพทยศาสตร์เมื่อปีที่แล้ว"
+   },
+   {
+    "en": "At ninety, he still has all his mental faculties.",
+    "th": "ตอนอายุเก้าสิบ เขายังมีสติสัมปชัญญะครบถ้วน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-163",
+  "word": "fade",
+  "ipa": "/feɪd/",
+  "pos": "verb",
+  "th": "จางหาย, ซีดลง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The colors of the curtains have faded in the sun.",
+    "th": "สีผ้าม่านซีดเพราะโดนแดด"
+   },
+   {
+    "en": "Her smile slowly faded as she read the letter.",
+    "th": "รอยยิ้มของเธอค่อยๆ จางหายไปขณะอ่านจดหมาย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-164",
+  "word": "fairness",
+  "ipa": "/ˈfernəs/",
+  "pos": "noun",
+  "th": "ความยุติธรรม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "People are questioning the fairness of the new tax.",
+    "th": "ผู้คนตั้งคำถามถึงความเป็นธรรมของภาษีใหม่"
+   },
+   {
+    "en": "In fairness to him, he did try to warn us.",
+    "th": "ถ้าจะพูดให้แฟร์กับเขา เขาก็พยายามเตือนเราแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-165",
+  "word": "fatal",
+  "ipa": "/ˈfeɪtəl/",
+  "pos": "adjective",
+  "th": "ถึงแก่ชีวิต, ร้ายแรง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The accident on the highway was fatal.",
+    "th": "อุบัติเหตุบนทางหลวงครั้งนั้นมีผู้เสียชีวิต"
+   },
+   {
+    "en": "Trusting him was a fatal mistake.",
+    "th": "การไว้ใจเขาคือความผิดพลาดร้ายแรง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-166",
+  "word": "fate",
+  "ipa": "/feɪt/",
+  "pos": "noun",
+  "th": "โชคชะตา, ชะตากรรม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The fate of the old factory is still undecided.",
+    "th": "ชะตากรรมของโรงงานเก่ายังไม่ได้ข้อสรุป"
+   },
+   {
+    "en": "By a twist of fate, they met again years later.",
+    "th": "ด้วยโชคชะตาที่พลิกผัน พวกเขาได้พบกันอีกครั้งหลายปีต่อมา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-167",
+  "word": "favorable",
+  "ipa": "/ˈfeɪvərəbəl/",
+  "pos": "adjective",
+  "th": "เป็นผลดี, ที่เป็นใจ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The weather was favorable for sailing.",
+    "th": "อากาศเป็นใจสำหรับการล่องเรือ"
+   },
+   {
+    "en": "The new film has received favorable reviews.",
+    "th": "ภาพยนตร์ใหม่ได้รับคำวิจารณ์ในแง่ดี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-168",
+  "word": "feminist",
+  "ipa": "/ˈfemənɪst/",
+  "pos": "adjective",
+  "th": "เกี่ยวกับสตรีนิยม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She has written several books on feminist theory.",
+    "th": "เธอเขียนหนังสือเกี่ยวกับทฤษฎีสตรีนิยมไว้หลายเล่ม"
+   },
+   {
+    "en": "The novel is often read as a feminist classic.",
+    "th": "นวนิยายเรื่องนี้มักถูกมองว่าเป็นผลงานคลาสสิกแนวสตรีนิยม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-169",
+  "word": "festive",
+  "ipa": "/ˈfestɪv/",
+  "pos": "adjective",
+  "th": "รื่นเริง, เทศกาล",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The streets had a festive atmosphere during the New Year.",
+    "th": "ถนนมีบรรยากาศรื่นเริงในช่วงปีใหม่"
+   },
+   {
+    "en": "Shops get very busy during the festive season.",
+    "th": "ร้านค้าคึกคักมากในช่วงเทศกาล"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-170",
+  "word": "fiber",
+  "ipa": "/ˈfaɪbər/",
+  "pos": "noun",
+  "th": "เส้นใย, ใยอาหาร",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Eat more vegetables to get enough fiber in your diet.",
+    "th": "กินผักให้มากขึ้นเพื่อให้ได้ใยอาหารเพียงพอ"
+   },
+   {
+    "en": "The shirt is made from natural fibers like cotton.",
+    "th": "เสื้อตัวนี้ทำจากเส้นใยธรรมชาติอย่างผ้าฝ้าย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-171",
+  "word": "fierce",
+  "ipa": "/fɪrs/",
+  "pos": "adjective",
+  "th": "ดุเดือด, ดุร้าย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There is fierce competition for jobs in the city.",
+    "th": "การแข่งขันหางานในเมืองดุเดือดมาก"
+   },
+   {
+    "en": "The dog looks fierce, but it's actually very friendly.",
+    "th": "หมาตัวนี้ดูดุ แต่จริงๆ แล้วเป็นมิตรมาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-172",
+  "word": "filmmaker",
+  "ipa": "/ˈfɪlmˌmeɪkər/",
+  "pos": "noun",
+  "th": "ผู้สร้างภาพยนตร์",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The young filmmaker won an award at the festival.",
+    "th": "ผู้สร้างภาพยนตร์หนุ่มได้รับรางวัลในเทศกาล"
+   },
+   {
+    "en": "She hopes to become a documentary filmmaker.",
+    "th": "เธอหวังจะเป็นผู้สร้างภาพยนตร์สารคดี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-173",
+  "word": "filter",
+  "ipa": "/ˈfɪltər/",
+  "pos": "noun",
+  "th": "ตัวกรอง, ไส้กรอง",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Change the water filter every three months.",
+    "th": "เปลี่ยนไส้กรองน้ำทุกสามเดือน"
+   },
+   {
+    "en": "She added a filter to make the photo look warmer.",
+    "th": "เธอใส่ฟิลเตอร์ให้รูปดูอบอุ่นขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-174",
+  "word": "firearm",
+  "ipa": "/ˈfaɪərɑrm/",
+  "pos": "noun",
+  "th": "อาวุธปืน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "It is illegal to carry a firearm without a license.",
+    "th": "การพกอาวุธปืนโดยไม่มีใบอนุญาตผิดกฎหมาย"
+   },
+   {
+    "en": "Police seized several firearms during the raid.",
+    "th": "ตำรวจยึดอาวุธปืนได้หลายกระบอกระหว่างการบุกค้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-175",
+  "word": "fixture",
+  "ipa": "/ˈfɪkstʃər/",
+  "pos": "noun",
+  "th": "อุปกรณ์ติดตั้งถาวร, สิ่งที่มีอยู่ประจำ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The price of the house includes all light fixtures.",
+    "th": "ราคาบ้านรวมโคมไฟติดตั้งทั้งหมดแล้ว"
+   },
+   {
+    "en": "The old man was a fixture at the café every morning.",
+    "th": "ชายชราคนนั้นมานั่งที่คาเฟ่เป็นประจำทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-176",
+  "word": "flaw",
+  "ipa": "/flɔ/",
+  "pos": "noun",
+  "th": "ข้อบกพร่อง, จุดอ่อน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There's a serious flaw in your argument.",
+    "th": "ข้อโต้แย้งของคุณมีจุดอ่อนร้ายแรง"
+   },
+   {
+    "en": "Everyone has flaws, and that's what makes us human.",
+    "th": "ทุกคนมีข้อบกพร่อง และนั่นคือสิ่งที่ทำให้เราเป็นมนุษย์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-177",
+  "word": "flawed",
+  "ipa": "/flɔd/",
+  "pos": "adjective",
+  "th": "มีข้อบกพร่อง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The study was flawed because the sample was too small.",
+    "th": "การศึกษานี้มีข้อบกพร่องเพราะกลุ่มตัวอย่างเล็กเกินไป"
+   },
+   {
+    "en": "He is a deeply flawed but likable character.",
+    "th": "เขาเป็นตัวละครที่มีข้อเสียมากแต่ก็น่ารัก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-178",
+  "word": "flee",
+  "ipa": "/fli/",
+  "pos": "verb",
+  "th": "หนี, หลบหนี",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Thousands of people fled the city before the fighting began.",
+    "th": "ผู้คนหลายพันคนหนีออกจากเมืองก่อนการสู้รบจะเริ่ม"
+   },
+   {
+    "en": "The driver fled the scene after the accident.",
+    "th": "คนขับหลบหนีจากที่เกิดเหตุหลังอุบัติเหตุ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-179",
+  "word": "fleet",
+  "ipa": "/flit/",
+  "pos": "noun",
+  "th": "กองเรือ, ฝูงยานพาหนะ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company has a fleet of fifty delivery trucks.",
+    "th": "บริษัทมีรถบรรทุกส่งของห้าสิบคัน"
+   },
+   {
+    "en": "A fishing fleet left the harbor before sunrise.",
+    "th": "กองเรือประมงออกจากท่าก่อนพระอาทิตย์ขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-180",
+  "word": "flesh",
+  "ipa": "/fleʃ/",
+  "pos": "noun",
+  "th": "เนื้อ, เนื้อหนัง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The flesh of the mango was sweet and soft.",
+    "th": "เนื้อมะม่วงหวานและนุ่ม"
+   },
+   {
+    "en": "It was exciting to finally meet the author in the flesh.",
+    "th": "ตื่นเต้นมากที่ได้เจอตัวจริงของนักเขียนในที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-181",
+  "word": "flexibility",
+  "ipa": "/ˌfleksəˈbɪləti/",
+  "pos": "noun",
+  "th": "ความยืดหยุ่น",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The job offers a lot of flexibility in working hours.",
+    "th": "งานนี้มีความยืดหยุ่นเรื่องเวลาทำงานมาก"
+   },
+   {
+    "en": "Yoga can improve your flexibility and balance.",
+    "th": "โยคะช่วยเพิ่มความยืดหยุ่นและการทรงตัวของร่างกาย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-182",
+  "word": "flourish",
+  "ipa": "/ˈflɜrɪʃ/",
+  "pos": "verb",
+  "th": "เจริญรุ่งเรือง, เติบโตงอกงาม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Small businesses flourished after the new road was built.",
+    "th": "ธุรกิจเล็กๆ เฟื่องฟูหลังสร้างถนนสายใหม่"
+   },
+   {
+    "en": "These plants flourish in warm, wet conditions.",
+    "th": "พืชเหล่านี้เติบโตได้ดีในสภาพอากาศอุ่นและชื้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-183",
+  "word": "fluid",
+  "ipa": "/ˈfluɪd/",
+  "pos": "noun",
+  "th": "ของเหลว",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Drink plenty of fluids when you have a fever.",
+    "th": "ดื่มน้ำมากๆ ตอนมีไข้"
+   },
+   {
+    "en": "Check the brake fluid before a long drive.",
+    "th": "ตรวจน้ำมันเบรกก่อนขับรถทางไกล"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-184",
+  "word": "follow-up",
+  "ipa": "/ˈfɑloʊ ˌʌp/",
+  "pos": "adjective",
+  "th": "ที่ติดตามผล, ต่อเนื่อง",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'll send a follow-up email after the meeting.",
+    "th": "ฉันจะส่งอีเมลติดตามผลหลังการประชุม"
+   },
+   {
+    "en": "The doctor scheduled a follow-up appointment for next month.",
+    "th": "หมอนัดตรวจติดตามอาการเดือนหน้า"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-185",
+  "word": "footage",
+  "ipa": "/ˈfʊtɪdʒ/",
+  "pos": "noun",
+  "th": "ภาพฟุตเทจ, ภาพวิดีโอ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Security camera footage showed the man leaving the store.",
+    "th": "ภาพจากกล้องวงจรปิดแสดงให้เห็นชายคนนั้นออกจากร้าน"
+   },
+   {
+    "en": "The documentary uses rare footage from the 1960s.",
+    "th": "สารคดีใช้ภาพฟุตเทจหายากจากยุค 1960"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-186",
+  "word": "forge",
+  "ipa": "/fɔrdʒ/",
+  "pos": "verb",
+  "th": "ปลอมแปลง, สร้างความสัมพันธ์",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He was arrested for forging his boss's signature.",
+    "th": "เขาถูกจับเพราะปลอมลายเซ็นหัวหน้า"
+   },
+   {
+    "en": "The two schools have forged strong links over the years.",
+    "th": "สองโรงเรียนสร้างความสัมพันธ์ที่แน่นแฟ้นมาหลายปี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-187",
+  "word": "formula",
+  "ipa": "/ˈfɔrmjələ/",
+  "pos": "noun",
+  "th": "สูตร, หลักวิธี",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There's no magic formula for a happy marriage.",
+    "th": "ไม่มีสูตรวิเศษสำหรับชีวิตแต่งงานที่มีความสุข"
+   },
+   {
+    "en": "Use this formula to calculate the total cost.",
+    "th": "ใช้สูตรนี้คำนวณค่าใช้จ่ายทั้งหมด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-188",
+  "word": "formulate",
+  "ipa": "/ˈfɔrmjəleɪt/",
+  "pos": "verb",
+  "th": "กำหนด, คิดวางแผน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The committee is formulating a new policy on remote work.",
+    "th": "คณะกรรมการกำลังร่างนโยบายใหม่เรื่องการทำงานทางไกล"
+   },
+   {
+    "en": "It took me a while to formulate a clear answer.",
+    "th": "ฉันใช้เวลาสักพักกว่าจะเรียบเรียงคำตอบให้ชัดเจน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-189",
+  "word": "forth",
+  "ipa": "/fɔrθ/",
+  "pos": "adverb",
+  "th": "ไปข้างหน้า, ออกไป",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He paced back and forth while waiting for the results.",
+    "th": "เขาเดินไปเดินมาระหว่างรอผล"
+   },
+   {
+    "en": "The report sets forth several ideas for reducing costs.",
+    "th": "รายงานเสนอแนวคิดหลายข้อในการลดต้นทุน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-190",
+  "word": "forthcoming",
+  "ipa": "/ˌfɔrθˈkʌmɪŋ/",
+  "pos": "adjective",
+  "th": "ที่กำลังจะมาถึง, ที่เต็มใจให้ข้อมูล",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Details of the forthcoming concert will be announced soon.",
+    "th": "รายละเอียดของคอนเสิร์ตที่กำลังจะมาถึงจะประกาศเร็วๆ นี้"
+   },
+   {
+    "en": "She wasn't very forthcoming about her plans.",
+    "th": "เธอไม่ค่อยเปิดเผยเรื่องแผนของตัวเอง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-191",
+  "word": "foster",
+  "ipa": "/ˈfɔstər/",
+  "pos": "verb",
+  "th": "ส่งเสริม, รับเลี้ยงดูชั่วคราว",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The program aims to foster creativity in young children.",
+    "th": "โครงการนี้มุ่งส่งเสริมความคิดสร้างสรรค์ในเด็กเล็ก"
+   },
+   {
+    "en": "They have fostered over twenty children in ten years.",
+    "th": "พวกเขารับเลี้ยงดูเด็กชั่วคราวมาแล้วกว่ายี่สิบคนในสิบปี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-192",
+  "word": "franchise",
+  "ipa": "/ˈfræntʃaɪz/",
+  "pos": "noun",
+  "th": "แฟรนไชส์, สิทธิ์ในการดำเนินกิจการ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He bought a coffee shop franchise with his savings.",
+    "th": "เขาซื้อแฟรนไชส์ร้านกาแฟด้วยเงินเก็บของตัวเอง"
+   },
+   {
+    "en": "The movie franchise has made billions worldwide.",
+    "th": "แฟรนไชส์ภาพยนตร์ชุดนี้ทำเงินหลายพันล้านทั่วโลก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-193",
+  "word": "frankly",
+  "ipa": "/ˈfræŋkli/",
+  "pos": "adverb",
+  "th": "ตรงๆ, พูดตามตรง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Frankly, I don't think the plan will work.",
+    "th": "พูดตรงๆ ฉันไม่คิดว่าแผนนี้จะได้ผล"
+   },
+   {
+    "en": "She spoke frankly about her struggles with stress.",
+    "th": "เธอพูดอย่างเปิดเผยเกี่ยวกับปัญหาความเครียดของตัวเอง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-194",
+  "word": "freely",
+  "ipa": "/ˈfrili/",
+  "pos": "adverb",
+  "th": "อย่างอิสระ, อย่างเปิดเผย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Information about the project is freely available online.",
+    "th": "ข้อมูลเกี่ยวกับโครงการหาได้อย่างเสรีทางออนไลน์"
+   },
+   {
+    "en": "I freely admit that I made a mistake.",
+    "th": "ฉันยอมรับอย่างเปิดเผยว่าฉันทำผิด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-195",
+  "word": "frustrating",
+  "ipa": "/ˈfrʌstreɪtɪŋ/",
+  "pos": "adjective",
+  "th": "น่าหงุดหงิด",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It's frustrating when the internet keeps cutting out.",
+    "th": "มันน่าหงุดหงิดเวลาเน็ตหลุดอยู่เรื่อยๆ"
+   },
+   {
+    "en": "Waiting on hold for an hour was incredibly frustrating.",
+    "th": "การรอสายเป็นชั่วโมงน่าหงุดหงิดมาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-196",
+  "word": "frustration",
+  "ipa": "/frʌˈstreɪʃən/",
+  "pos": "noun",
+  "th": "ความหงุดหงิด, ความผิดหวัง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He threw down his pen in frustration.",
+    "th": "เขาโยนปากกาลงด้วยความหงุดหงิด"
+   },
+   {
+    "en": "Customers expressed frustration over the long delays.",
+    "th": "ลูกค้าแสดงความไม่พอใจเรื่องความล่าช้าที่ยาวนาน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-197",
+  "word": "functional",
+  "ipa": "/ˈfʌŋkʃənəl/",
+  "pos": "adjective",
+  "th": "ใช้งานได้, เน้นประโยชน์ใช้สอย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The kitchen is small but very functional.",
+    "th": "ห้องครัวเล็กแต่ใช้งานได้ดีมาก"
+   },
+   {
+    "en": "Is the elevator fully functional again?",
+    "th": "ลิฟต์กลับมาใช้งานได้เต็มที่แล้วหรือยัง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-198",
+  "word": "fundraising",
+  "ipa": "/ˈfʌndˌreɪzɪŋ/",
+  "pos": "noun",
+  "th": "การระดมทุน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The school is organizing a fundraising event for new computers.",
+    "th": "โรงเรียนกำลังจัดงานระดมทุนเพื่อซื้อคอมพิวเตอร์ใหม่"
+   },
+   {
+    "en": "She is in charge of fundraising for the charity.",
+    "th": "เธอรับผิดชอบงานระดมทุนให้องค์กรการกุศล"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-199",
+  "word": "funeral",
+  "ipa": "/ˈfjunərəl/",
+  "pos": "noun",
+  "th": "งานศพ",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Many friends came to his grandfather's funeral.",
+    "th": "เพื่อนหลายคนมางานศพคุณปู่ของเขา"
+   },
+   {
+    "en": "The funeral will be held at the temple on Sunday.",
+    "th": "งานศพจะจัดที่วัดในวันอาทิตย์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-200",
+  "word": "gallon",
+  "ipa": "/ˈɡælən/",
+  "pos": "noun",
+  "th": "แกลลอน",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The car uses about one gallon of gas every thirty miles.",
+    "th": "รถคันนี้ใช้น้ำมันประมาณหนึ่งแกลลอนทุกสามสิบไมล์"
+   },
+   {
+    "en": "We bought a gallon of milk for the week.",
+    "th": "เราซื้อนมหนึ่งแกลลอนไว้สำหรับทั้งสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-201",
+  "word": "gambling",
+  "ipa": "/ˈɡæmblɪŋ/",
+  "pos": "noun",
+  "th": "การพนัน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Gambling is illegal in many parts of the country.",
+    "th": "การพนันผิดกฎหมายในหลายพื้นที่ของประเทศ"
+   },
+   {
+    "en": "He lost all his savings because of his gambling problem.",
+    "th": "เขาเสียเงินเก็บทั้งหมดเพราะติดการพนัน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-202",
+  "word": "gathering",
+  "ipa": "/ˈɡæðərɪŋ/",
+  "pos": "noun",
+  "th": "การรวมตัว, งานชุมนุม",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We're having a small family gathering this weekend.",
+    "th": "สุดสัปดาห์นี้เราจะมีงานรวมญาติเล็กๆ"
+   },
+   {
+    "en": "Large gatherings were banned during the outbreak.",
+    "th": "ห้ามการรวมตัวขนาดใหญ่ในช่วงที่โรคระบาด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-203",
+  "word": "gaze",
+  "ipa": "/ɡeɪz/",
+  "pos": "noun",
+  "th": "การจ้องมอง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She held his gaze for a long moment.",
+    "th": "เธอสบตาเขาอยู่นานพักหนึ่ง"
+   },
+   {
+    "en": "He turned his gaze toward the sea.",
+    "th": "เขาหันไปมองทางทะเล"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-204",
+  "word": "gear",
+  "ipa": "/ɡɪr/",
+  "pos": "noun",
+  "th": "อุปกรณ์, เกียร์",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Pack your camping gear the night before.",
+    "th": "เก็บอุปกรณ์ตั้งแคมป์ให้เรียบร้อยตั้งแต่คืนก่อน"
+   },
+   {
+    "en": "Shift into a lower gear when going downhill.",
+    "th": "เปลี่ยนเป็นเกียร์ต่ำตอนขับลงเขา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-205",
+  "word": "generic",
+  "ipa": "/dʒəˈnerɪk/",
+  "pos": "adjective",
+  "th": "ทั่วไป, ไม่มียี่ห้อ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Generic medicines are much cheaper than brand-name ones.",
+    "th": "ยาสามัญถูกกว่ายาที่มีแบรนด์มาก"
+   },
+   {
+    "en": "The cover letter sounded too generic to impress anyone.",
+    "th": "จดหมายสมัครงานฟังดูกว้างๆ เกินไปจนไม่น่าประทับใจ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-206",
+  "word": "genocide",
+  "ipa": "/ˈdʒenəsaɪd/",
+  "pos": "noun",
+  "th": "การฆ่าล้างเผ่าพันธุ์",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The museum is dedicated to the victims of genocide.",
+    "th": "พิพิธภัณฑ์แห่งนี้อุทิศให้แก่เหยื่อของการฆ่าล้างเผ่าพันธุ์"
+   },
+   {
+    "en": "The leaders were later tried for genocide.",
+    "th": "ผู้นำเหล่านั้นถูกพิจารณาคดีฐานฆ่าล้างเผ่าพันธุ์ในเวลาต่อมา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-207",
+  "word": "gig",
+  "ipa": "/ɡɪɡ/",
+  "pos": "noun",
+  "th": "การแสดงดนตรี, งานชั่วคราว",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The band has a gig at a small bar on Friday.",
+    "th": "วงมีงานเล่นที่บาร์เล็กๆ วันศุกร์"
+   },
+   {
+    "en": "He does freelance gigs while looking for a full-time job.",
+    "th": "เขารับงานฟรีแลนซ์ระหว่างหางานประจำ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-208",
+  "word": "glance",
+  "ipa": "/ɡlæns/",
+  "pos": "noun",
+  "th": "การชำเลืองมอง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She took a quick glance at her watch.",
+    "th": "เธอชำเลืองดูนาฬิกาแวบหนึ่ง"
+   },
+   {
+    "en": "At first glance, the problem seemed easy to solve.",
+    "th": "เมื่อมองแวบแรก ปัญหานี้ดูแก้ได้ง่าย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-209",
+  "word": "glimpse",
+  "ipa": "/ɡlɪmps/",
+  "pos": "noun",
+  "th": "การเห็นแวบๆ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We caught a glimpse of the singer as she left the hotel.",
+    "th": "เราเห็นนักร้องแวบหนึ่งตอนเธอออกจากโรงแรม"
+   },
+   {
+    "en": "The exhibition offers a glimpse into life a century ago.",
+    "th": "นิทรรศการนี้ให้เห็นภาพชีวิตเมื่อร้อยปีก่อน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-210",
+  "word": "glorious",
+  "ipa": "/ˈɡlɔriəs/",
+  "pos": "adjective",
+  "th": "รุ่งโรจน์, งดงามมาก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We had a week of glorious sunshine at the beach.",
+    "th": "เราได้เจอแดดสวยงามตลอดสัปดาห์ที่ชายหาด"
+   },
+   {
+    "en": "The city remembers its glorious past with pride.",
+    "th": "เมืองนี้ระลึกถึงอดีตอันรุ่งโรจน์ด้วยความภาคภูมิใจ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-211",
+  "word": "glory",
+  "ipa": "/ˈɡlɔri/",
+  "pos": "noun",
+  "th": "เกียรติยศ, ความรุ่งโรจน์",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The team returned home in glory after winning the cup.",
+    "th": "ทีมกลับบ้านอย่างสง่างามหลังคว้าแชมป์"
+   },
+   {
+    "en": "The old palace has been restored to its former glory.",
+    "th": "พระราชวังเก่าได้รับการบูรณะให้กลับมางดงามเหมือนเดิม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-212",
+  "word": "governance",
+  "ipa": "/ˈɡʌvərnəns/",
+  "pos": "noun",
+  "th": "ธรรมาภิบาล, การบริหารจัดการ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Investors are concerned about the firm's poor governance.",
+    "th": "นักลงทุนกังวลเรื่องธรรมาภิบาลที่ย่ำแย่ของบริษัท"
+   },
+   {
+    "en": "Good governance requires transparency and accountability.",
+    "th": "การบริหารจัดการที่ดีต้องมีความโปร่งใสและตรวจสอบได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-213",
+  "word": "grace",
+  "ipa": "/ɡreɪs/",
+  "pos": "noun",
+  "th": "ความสง่างาม, ความเมตตา",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She moved across the stage with remarkable grace.",
+    "th": "เธอเคลื่อนไหวบนเวทีอย่างสง่างามเป็นพิเศษ"
+   },
+   {
+    "en": "The bank gave us a week's grace to pay the bill.",
+    "th": "ธนาคารผ่อนผันให้เราจ่ายบิลภายในหนึ่งสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-214",
+  "word": "grasp",
+  "ipa": "/ɡræsp/",
+  "pos": "noun",
+  "th": "ความเข้าใจ, การจับแน่น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She has a good grasp of English grammar.",
+    "th": "เธอเข้าใจไวยากรณ์ภาษาอังกฤษดี"
+   },
+   {
+    "en": "The rope slipped from his grasp.",
+    "th": "เชือกหลุดจากมือเขา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-215",
+  "word": "grave",
+  "ipa": "/ɡreɪv/",
+  "pos": "adjective",
+  "th": "ร้ายแรง, เคร่งขรึม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The situation is grave and needs immediate action.",
+    "th": "สถานการณ์ร้ายแรงและต้องดำเนินการทันที"
+   },
+   {
+    "en": "The doctor's face looked grave when he came out.",
+    "th": "หน้าหมอดูเคร่งเครียดตอนเดินออกมา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-216",
+  "word": "gravity",
+  "ipa": "/ˈɡrævəti/",
+  "pos": "noun",
+  "th": "แรงโน้มถ่วง, ความร้ายแรง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Objects fall to the ground because of gravity.",
+    "th": "วัตถุตกลงพื้นเพราะแรงโน้มถ่วง"
+   },
+   {
+    "en": "I don't think he understands the gravity of the situation.",
+    "th": "ฉันไม่คิดว่าเขาเข้าใจว่าสถานการณ์ร้ายแรงแค่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-217",
+  "word": "grid",
+  "ipa": "/ɡrɪd/",
+  "pos": "noun",
+  "th": "ตาราง, โครงข่ายไฟฟ้า",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The streets in the city center are laid out in a grid.",
+    "th": "ถนนในใจกลางเมืองวางผังเป็นตาราง"
+   },
+   {
+    "en": "Solar panels can feed extra power back into the grid.",
+    "th": "แผงโซลาร์ส่งไฟส่วนเกินกลับเข้าระบบสายส่งได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-218",
+  "word": "grief",
+  "ipa": "/ɡrif/",
+  "pos": "noun",
+  "th": "ความโศกเศร้า",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She was overcome with grief after her mother died.",
+    "th": "เธอโศกเศร้าอย่างหนักหลังแม่เสียชีวิต"
+   },
+   {
+    "en": "Everyone deals with grief in their own way.",
+    "th": "ทุกคนรับมือกับความเศร้าในแบบของตัวเอง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-219",
+  "word": "grind",
+  "ipa": "/ɡraɪnd/",
+  "pos": "verb",
+  "th": "บด, ป่น",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I grind fresh coffee beans every morning.",
+    "th": "ฉันบดเมล็ดกาแฟสดทุกเช้า"
+   },
+   {
+    "en": "Grind the spices into a fine powder.",
+    "th": "บดเครื่องเทศให้เป็นผงละเอียด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-220",
+  "word": "grip",
+  "ipa": "/ɡrɪp/",
+  "pos": "noun",
+  "th": "การจับ, การควบคุม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Keep a firm grip on the handrail.",
+    "th": "จับราวบันไดไว้ให้แน่น"
+   },
+   {
+    "en": "The country is in the grip of a severe drought.",
+    "th": "ประเทศกำลังตกอยู่ในภาวะภัยแล้งรุนแรง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-221",
+  "word": "gross",
+  "ipa": "/ɡroʊs/",
+  "pos": "adjective",
+  "th": "รวมทั้งหมด, น่าขยะแขยง",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Her gross salary is higher than it looks after tax.",
+    "th": "เงินเดือนรวมก่อนหักภาษีของเธอสูงกว่าที่เห็น"
+   },
+   {
+    "en": "Ugh, that's gross; don't eat food off the floor.",
+    "th": "อี๋ น่าขยะแขยง อย่ากินอาหารที่ตกพื้นสิ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-222",
+  "word": "guilt",
+  "ipa": "/ɡɪlt/",
+  "pos": "noun",
+  "th": "ความรู้สึกผิด, ความผิด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He felt a lot of guilt for missing her birthday.",
+    "th": "เขารู้สึกผิดมากที่พลาดวันเกิดของเธอ"
+   },
+   {
+    "en": "The evidence clearly proved his guilt.",
+    "th": "หลักฐานพิสูจน์ความผิดของเขาได้ชัดเจน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-223",
+  "word": "gut",
+  "ipa": "/ɡʌt/",
+  "pos": "noun",
+  "th": "ลำไส้, สัญชาตญาณ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "My gut tells me something is wrong.",
+    "th": "สัญชาตญาณบอกฉันว่ามีบางอย่างผิดปกติ"
+   },
+   {
+    "en": "A healthy diet is important for your gut.",
+    "th": "อาหารที่ดีต่อสุขภาพสำคัญต่อลำไส้ของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-224",
+  "word": "hack",
+  "ipa": "/hæk/",
+  "pos": "noun",
+  "th": "การเจาะระบบ, เคล็ดลับ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The hack exposed the personal data of millions of users.",
+    "th": "การเจาะระบบทำให้ข้อมูลส่วนตัวของผู้ใช้หลายล้านคนรั่วไหล"
+   },
+   {
+    "en": "Here's a simple kitchen hack for peeling garlic quickly.",
+    "th": "นี่คือเคล็ดลับในครัวง่ายๆ สำหรับปอกกระเทียมให้เร็ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-225",
+  "word": "hail",
+  "ipa": "/heɪl/",
+  "pos": "verb",
+  "th": "ยกย่อง, เรียก (รถ)",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We hailed a taxi outside the station.",
+    "th": "เราโบกแท็กซี่หน้าสถานี"
+   },
+   {
+    "en": "The new drug has been hailed as a major breakthrough.",
+    "th": "ยาใหม่ได้รับการยกย่องว่าเป็นความก้าวหน้าครั้งสำคัญ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-226",
+  "word": "halfway",
+  "ipa": "/ˌhæfˈweɪ/",
+  "pos": "adverb",
+  "th": "ครึ่งทาง",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We stopped for lunch halfway to the coast.",
+    "th": "เราแวะกินข้าวกลางวันครึ่งทางไปทะเล"
+   },
+   {
+    "en": "I'm only halfway through the book so far.",
+    "th": "ตอนนี้ฉันอ่านหนังสือไปได้แค่ครึ่งเล่ม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-227",
+  "word": "halt",
+  "ipa": "/hɔlt/",
+  "pos": "noun",
+  "th": "การหยุด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The train came to a sudden halt.",
+    "th": "รถไฟหยุดกะทันหัน"
+   },
+   {
+    "en": "Production was brought to a halt by the strike.",
+    "th": "การผลิตต้องหยุดชะงักเพราะการนัดหยุดงาน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-228",
+  "word": "handful",
+  "ipa": "/ˈhændfʊl/",
+  "pos": "noun",
+  "th": "จำนวนเล็กน้อย, หนึ่งกำมือ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Only a handful of people came to the meeting.",
+    "th": "มีคนมาประชุมแค่ไม่กี่คน"
+   },
+   {
+    "en": "Add a handful of fresh basil at the end.",
+    "th": "ใส่ใบโหระพาสดหนึ่งกำมือตอนท้าย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-229",
+  "word": "handling",
+  "ipa": "/ˈhændlɪŋ/",
+  "pos": "noun",
+  "th": "การจัดการ, การดูแล",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The manager was praised for her handling of the crisis.",
+    "th": "ผู้จัดการได้รับคำชมเรื่องการรับมือวิกฤต"
+   },
+   {
+    "en": "There is a small handling fee for each order.",
+    "th": "มีค่าดำเนินการเล็กน้อยสำหรับแต่ละคำสั่งซื้อ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-230",
+  "word": "handy",
+  "ipa": "/ˈhændi/",
+  "pos": "adjective",
+  "th": "สะดวก, มีประโยชน์",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Keep a flashlight handy in case the power goes out.",
+    "th": "เก็บไฟฉายไว้ใกล้มือเผื่อไฟดับ"
+   },
+   {
+    "en": "This app is really handy for splitting restaurant bills.",
+    "th": "แอปนี้มีประโยชน์มากสำหรับหารค่าอาหาร"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-231",
+  "word": "harassment",
+  "ipa": "/həˈræsmənt/",
+  "pos": "noun",
+  "th": "การคุกคาม, การล่วงละเมิด",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company has a strict policy against sexual harassment.",
+    "th": "บริษัทมีนโยบายเข้มงวดต่อต้านการคุกคามทางเพศ"
+   },
+   {
+    "en": "She reported the online harassment to the police.",
+    "th": "เธอแจ้งความเรื่องการถูกคุกคามทางออนไลน์กับตำรวจ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-232",
+  "word": "hardware",
+  "ipa": "/ˈhɑrdwer/",
+  "pos": "noun",
+  "th": "ฮาร์ดแวร์, เครื่องมือช่าง",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The software runs on older hardware without any problems.",
+    "th": "ซอฟต์แวร์ทำงานบนฮาร์ดแวร์รุ่นเก่าได้โดยไม่มีปัญหา"
+   },
+   {
+    "en": "I bought some nails at the hardware store.",
+    "th": "ฉันซื้อตะปูที่ร้านเครื่องมือช่าง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-233",
+  "word": "harmony",
+  "ipa": "/ˈhɑrməni/",
+  "pos": "noun",
+  "th": "ความกลมกลืน, ความสามัคคี",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The different groups live together in harmony.",
+    "th": "กลุ่มต่างๆ อาศัยอยู่ร่วมกันอย่างสงบสุข"
+   },
+   {
+    "en": "The choir sang in perfect harmony.",
+    "th": "คณะนักร้องประสานเสียงร้องได้กลมกลืนอย่างสมบูรณ์แบบ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-234",
+  "word": "harsh",
+  "ipa": "/hɑrʃ/",
+  "pos": "adjective",
+  "th": "รุนแรง, โหดร้าย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The plants can survive the harsh desert climate.",
+    "th": "พืชเหล่านี้อยู่รอดในสภาพอากาศทะเลทรายที่โหดร้ายได้"
+   },
+   {
+    "en": "His comments were harsh but fair.",
+    "th": "คำวิจารณ์ของเขาแรงแต่ยุติธรรม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-235",
+  "word": "harvest",
+  "ipa": "/ˈhɑrvɪst/",
+  "pos": "noun",
+  "th": "การเก็บเกี่ยว, ผลผลิต",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Farmers are hoping for a good rice harvest this year.",
+    "th": "ชาวนาหวังว่าปีนี้จะได้ผลผลิตข้าวดี"
+   },
+   {
+    "en": "The whole village helps during the harvest.",
+    "th": "ทั้งหมู่บ้านช่วยกันในช่วงเก็บเกี่ยว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-236",
+  "word": "hatred",
+  "ipa": "/ˈheɪtrɪd/",
+  "pos": "noun",
+  "th": "ความเกลียดชัง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The film shows how hatred can destroy a community.",
+    "th": "ภาพยนตร์แสดงให้เห็นว่าความเกลียดชังทำลายชุมชนได้อย่างไร"
+   },
+   {
+    "en": "He spoke without any hatred toward his former enemies.",
+    "th": "เขาพูดโดยไม่มีความเกลียดชังต่อศัตรูเก่าเลย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-237",
+  "word": "haunt",
+  "ipa": "/hɔnt/",
+  "pos": "verb",
+  "th": "หลอกหลอน, วนเวียนอยู่ในใจ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "People say the old house is haunted by a ghost.",
+    "th": "ผู้คนบอกว่าบ้านเก่าหลังนั้นมีผีสิง"
+   },
+   {
+    "en": "That bad decision came back to haunt him years later.",
+    "th": "การตัดสินใจผิดครั้งนั้นกลับมาเล่นงานเขาในหลายปีต่อมา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-238",
+  "word": "hazard",
+  "ipa": "/ˈhæzərd/",
+  "pos": "noun",
+  "th": "อันตราย, ความเสี่ยง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Wet floors are a common hazard in restaurants.",
+    "th": "พื้นเปียกเป็นอันตรายที่พบบ่อยในร้านอาหาร"
+   },
+   {
+    "en": "Smoking is a serious health hazard.",
+    "th": "การสูบบุหรี่เป็นความเสี่ยงร้ายแรงต่อสุขภาพ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-239",
+  "word": "heighten",
+  "ipa": "/ˈhaɪtən/",
+  "pos": "verb",
+  "th": "เพิ่มขึ้น, ทำให้รุนแรงขึ้น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The attack has heightened fears of further violence.",
+    "th": "การโจมตีทำให้ความกลัวว่าจะเกิดความรุนแรงอีกเพิ่มขึ้น"
+   },
+   {
+    "en": "Music can heighten the emotion of a film scene.",
+    "th": "ดนตรีช่วยเพิ่มอารมณ์ให้ฉากในภาพยนตร์ได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-240",
+  "word": "hierarchy",
+  "ipa": "/ˈhaɪərɑrki/",
+  "pos": "noun",
+  "th": "ลำดับชั้น, สายการบังคับบัญชา",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company has a very flat hierarchy.",
+    "th": "บริษัทมีลำดับชั้นการบังคับบัญชาที่แบนมาก"
+   },
+   {
+    "en": "She quickly moved up the hierarchy to become a director.",
+    "th": "เธอไต่เต้าในสายงานขึ้นเป็นผู้อำนวยการอย่างรวดเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-241",
+  "word": "high-profile",
+  "ipa": "/ˌhaɪ ˈproʊfaɪl/",
+  "pos": "adjective",
+  "th": "เป็นที่จับตามอง, มีชื่อเสียง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The lawyer has worked on several high-profile cases.",
+    "th": "ทนายคนนี้เคยทำคดีที่เป็นข่าวดังหลายคดี"
+   },
+   {
+    "en": "The event attracted many high-profile guests.",
+    "th": "งานนี้ดึงดูดแขกคนดังมากมาย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-242",
+  "word": "hint",
+  "ipa": "/hɪnt/",
+  "pos": "noun",
+  "th": "คำใบ้, ร่องรอยเล็กน้อย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Can you give me a hint about the answer?",
+    "th": "ช่วยใบ้คำตอบให้หน่อยได้ไหม"
+   },
+   {
+    "en": "The soup has a hint of lemongrass.",
+    "th": "ซุปมีกลิ่นตะไคร้อ่อนๆ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-243",
+  "word": "homeland",
+  "ipa": "/ˈhoʊmlænd/",
+  "pos": "noun",
+  "th": "บ้านเกิด, มาตุภูมิ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "After thirty years abroad, he finally returned to his homeland.",
+    "th": "หลังอยู่ต่างประเทศสามสิบปี ในที่สุดเขาก็กลับบ้านเกิด"
+   },
+   {
+    "en": "Many refugees dream of going back to their homeland.",
+    "th": "ผู้ลี้ภัยหลายคนฝันว่าจะได้กลับมาตุภูมิ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-244",
+  "word": "hopeful",
+  "ipa": "/ˈhoʊpfəl/",
+  "pos": "adjective",
+  "th": "มีความหวัง, น่ามีหวัง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We're hopeful that the weather will improve by the weekend.",
+    "th": "เราหวังว่าอากาศจะดีขึ้นภายในสุดสัปดาห์"
+   },
+   {
+    "en": "The latest figures are a hopeful sign for the economy.",
+    "th": "ตัวเลขล่าสุดเป็นสัญญาณที่น่ามีความหวังสำหรับเศรษฐกิจ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-245",
+  "word": "horizon",
+  "ipa": "/həˈraɪzən/",
+  "pos": "noun",
+  "th": "เส้นขอบฟ้า, ขอบเขตความรู้",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We watched the sun disappear below the horizon.",
+    "th": "เราดูพระอาทิตย์ลับขอบฟ้าไป"
+   },
+   {
+    "en": "Living abroad really broadened my horizons.",
+    "th": "การไปอยู่ต่างประเทศช่วยเปิดโลกทัศน์ของฉันอย่างมาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-246",
+  "word": "horn",
+  "ipa": "/hɔrn/",
+  "pos": "noun",
+  "th": "แตร, เขาสัตว์",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The driver behind us kept honking his horn.",
+    "th": "คนขับรถข้างหลังเราบีบแตรไม่หยุด"
+   },
+   {
+    "en": "The goat has two short, curved horns.",
+    "th": "แพะตัวนี้มีเขาสั้นโค้งสองข้าง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-247",
+  "word": "hostage",
+  "ipa": "/ˈhɑstɪdʒ/",
+  "pos": "noun",
+  "th": "ตัวประกัน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The gunmen held ten people hostage for six hours.",
+    "th": "คนร้ายจับคนสิบคนเป็นตัวประกันนานหกชั่วโมง"
+   },
+   {
+    "en": "All the hostages were released unharmed.",
+    "th": "ตัวประกันทุกคนได้รับการปล่อยตัวโดยไม่ได้รับบาดเจ็บ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-248",
+  "word": "hostile",
+  "ipa": "/ˈhɑstəl/",
+  "pos": "adjective",
+  "th": "ไม่เป็นมิตร, เป็นศัตรู",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The crowd became hostile when the concert was canceled.",
+    "th": "ฝูงชนเริ่มแสดงท่าทีไม่พอใจเมื่อคอนเสิร์ตถูกยกเลิก"
+   },
+   {
+    "en": "Plants struggle to grow in such a hostile environment.",
+    "th": "พืชเติบโตได้ยากในสภาพแวดล้อมที่โหดร้ายเช่นนี้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-249",
+  "word": "hub",
+  "ipa": "/hʌb/",
+  "pos": "noun",
+  "th": "ศูนย์กลาง",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The city is a major transportation hub for the region.",
+    "th": "เมืองนี้เป็นศูนย์กลางการคมนาคมสำคัญของภูมิภาค"
+   },
+   {
+    "en": "The airline uses Singapore as its main hub.",
+    "th": "สายการบินใช้สิงคโปร์เป็นศูนย์กลางหลัก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-250",
+  "word": "humanitarian",
+  "ipa": "/hjuˌmænɪˈteriən/",
+  "pos": "adjective",
+  "th": "เพื่อมนุษยธรรม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Aid groups are warning of a humanitarian crisis.",
+    "th": "องค์กรช่วยเหลือเตือนว่าอาจเกิดวิกฤตด้านมนุษยธรรม"
+   },
+   {
+    "en": "The ship is carrying humanitarian supplies to the island.",
+    "th": "เรือลำนี้บรรทุกสิ่งของช่วยเหลือด้านมนุษยธรรมไปยังเกาะ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-251",
+  "word": "humanity",
+  "ipa": "/hjuˈmænəti/",
+  "pos": "noun",
+  "th": "มนุษยชาติ, ความมีมนุษยธรรม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Climate change is one of the greatest threats to humanity.",
+    "th": "การเปลี่ยนแปลงสภาพภูมิอากาศเป็นภัยคุกคามใหญ่ที่สุดอย่างหนึ่งต่อมนุษยชาติ"
+   },
+   {
+    "en": "The nurses treated every patient with kindness and humanity.",
+    "th": "พยาบาลดูแลผู้ป่วยทุกคนด้วยความใจดีและมีมนุษยธรรม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-252",
+  "word": "humble",
+  "ipa": "/ˈhʌmbəl/",
+  "pos": "adjective",
+  "th": "ถ่อมตัว, ต่ำต้อย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Despite his success, he remained humble and friendly.",
+    "th": "แม้จะประสบความสำเร็จ เขาก็ยังถ่อมตัวและเป็นมิตร"
+   },
+   {
+    "en": "She grew up in a humble home in the countryside.",
+    "th": "เธอเติบโตในบ้านเรียบง่ายในชนบท"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-253",
+  "word": "hybrid",
+  "ipa": "/ˈhaɪbrɪd/",
+  "pos": "adjective",
+  "th": "ไฮบริด, ผสม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We're thinking of buying a hybrid car to save on fuel.",
+    "th": "เรากำลังคิดจะซื้อรถไฮบริดเพื่อประหยัดน้ำมัน"
+   },
+   {
+    "en": "Many companies now use a hybrid model of office and remote work.",
+    "th": "หลายบริษัทตอนนี้ใช้รูปแบบผสมระหว่างทำงานที่ออฟฟิศและทำงานทางไกล"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-254",
+  "word": "hydrogen",
+  "ipa": "/ˈhaɪdrədʒən/",
+  "pos": "noun",
+  "th": "ไฮโดรเจน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Water is made of hydrogen and oxygen.",
+    "th": "น้ำประกอบด้วยไฮโดรเจนและออกซิเจน"
+   },
+   {
+    "en": "Some buses in the city now run on hydrogen.",
+    "th": "ตอนนี้รถเมล์บางคันในเมืองใช้ไฮโดรเจนเป็นเชื้อเพลิง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-255",
+  "word": "identification",
+  "ipa": "/aɪˌdentɪfɪˈkeɪʃən/",
+  "pos": "noun",
+  "th": "บัตรแสดงตัว, การระบุตัวตน",
+  "level": "C1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Please bring some form of identification to the bank.",
+    "th": "กรุณานำเอกสารแสดงตัวตนมาที่ธนาคาร"
+   },
+   {
+    "en": "The identification of the victims took several days.",
+    "th": "การระบุตัวผู้เสียชีวิตใช้เวลาหลายวัน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-256",
+  "word": "ideology",
+  "ipa": "/ˌaɪdiˈɑlədʒi/",
+  "pos": "noun",
+  "th": "อุดมการณ์",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The two parties have very different political ideologies.",
+    "th": "สองพรรคมีอุดมการณ์ทางการเมืองแตกต่างกันมาก"
+   },
+   {
+    "en": "He was drawn to the ideology as a young student.",
+    "th": "เขาถูกดึงดูดโดยอุดมการณ์นั้นตั้งแต่สมัยเป็นนักศึกษา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-257",
+  "word": "ignorance",
+  "ipa": "/ˈɪɡnərəns/",
+  "pos": "noun",
+  "th": "ความไม่รู้",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Ignorance of the law is no excuse.",
+    "th": "การไม่รู้กฎหมายไม่ใช่ข้ออ้าง"
+   },
+   {
+    "en": "Many fears about the disease come from ignorance.",
+    "th": "ความกลัวโรคนี้หลายอย่างมาจากความไม่รู้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-258",
+  "word": "imagery",
+  "ipa": "/ˈɪmɪdʒri/",
+  "pos": "noun",
+  "th": "ภาพพจน์, ภาพถ่าย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The poem is full of vivid imagery of the sea.",
+    "th": "บทกวีนี้เต็มไปด้วยภาพพจน์ของทะเลที่ชัดเจน"
+   },
+   {
+    "en": "Satellite imagery shows the extent of the flooding.",
+    "th": "ภาพถ่ายดาวเทียมแสดงให้เห็นขอบเขตของน้ำท่วม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-259",
+  "word": "immense",
+  "ipa": "/ɪˈmens/",
+  "pos": "adjective",
+  "th": "มหาศาล, ใหญ่โต",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The project requires an immense amount of work.",
+    "th": "โครงการนี้ต้องใช้งานมหาศาล"
+   },
+   {
+    "en": "She felt immense relief when the results came back clear.",
+    "th": "เธอรู้สึกโล่งใจอย่างมากเมื่อผลตรวจออกมาปกติ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-260",
+  "word": "imminent",
+  "ipa": "/ˈɪmɪnənt/",
+  "pos": "adjective",
+  "th": "ใกล้จะเกิดขึ้น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Forecasters warned that a storm was imminent.",
+    "th": "นักพยากรณ์อากาศเตือนว่าพายุใกล้จะมาถึง"
+   },
+   {
+    "en": "Sources say an official announcement about the merger is imminent.",
+    "th": "แหล่งข่าวบอกว่าใกล้จะมีการประกาศเรื่องการควบรวมอย่างเป็นทางการแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-261",
+  "word": "immunity",
+  "ipa": "/ɪˈmjunəti/",
+  "pos": "noun",
+  "th": "ภูมิคุ้มกัน, ความคุ้มกัน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Vaccines help the body build immunity against disease.",
+    "th": "วัคซีนช่วยให้ร่างกายสร้างภูมิคุ้มกันต่อโรค"
+   },
+   {
+    "en": "The witness was given immunity in exchange for testimony.",
+    "th": "พยานได้รับความคุ้มกันจากการถูกฟ้องเพื่อแลกกับคำให้การ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-262",
+  "word": "implementation",
+  "ipa": "/ˌɪmpləmenˈteɪʃən/",
+  "pos": "noun",
+  "th": "การนำไปปฏิบัติ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The implementation of the new system will take six months.",
+    "th": "การนำระบบใหม่มาใช้จะใช้เวลาหกเดือน"
+   },
+   {
+    "en": "Good ideas often fail because of poor implementation.",
+    "th": "ไอเดียดีๆ มักล้มเหลวเพราะการนำไปปฏิบัติไม่ดี"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-263",
+  "word": "imprisonment",
+  "ipa": "/ɪmˈprɪzənmənt/",
+  "pos": "noun",
+  "th": "การจำคุก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He was sentenced to five years' imprisonment.",
+    "th": "เขาถูกตัดสินจำคุกห้าปี"
+   },
+   {
+    "en": "The crime is punishable by a fine or imprisonment.",
+    "th": "ความผิดนี้มีโทษปรับหรือจำคุก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-264",
+  "word": "inability",
+  "ipa": "/ˌɪnəˈbɪləti/",
+  "pos": "noun",
+  "th": "การไม่สามารถ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "His inability to focus is hurting his grades.",
+    "th": "การที่เขาไม่มีสมาธิทำให้ผลการเรียนแย่ลง"
+   },
+   {
+    "en": "The team's inability to score cost them the match.",
+    "th": "การที่ทีมทำประตูไม่ได้ทำให้แพ้การแข่งขัน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-265",
+  "word": "inadequate",
+  "ipa": "/ɪnˈædɪkwət/",
+  "pos": "adjective",
+  "th": "ไม่เพียงพอ, ไม่ดีพอ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The hospital has inadequate staff for the number of patients.",
+    "th": "โรงพยาบาลมีบุคลากรไม่เพียงพอต่อจำนวนผู้ป่วย"
+   },
+   {
+    "en": "I felt completely inadequate during my first week at work.",
+    "th": "ฉันรู้สึกว่าตัวเองไม่เก่งพอเลยในสัปดาห์แรกที่ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-266",
+  "word": "inappropriate",
+  "ipa": "/ˌɪnəˈproʊpriət/",
+  "pos": "adjective",
+  "th": "ไม่เหมาะสม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Jeans are inappropriate for a formal dinner.",
+    "th": "กางเกงยีนส์ไม่เหมาะกับงานเลี้ยงอาหารค่ำแบบทางการ"
+   },
+   {
+    "en": "He apologized for his inappropriate comments.",
+    "th": "เขาขอโทษสำหรับความคิดเห็นที่ไม่เหมาะสม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-267",
+  "word": "incidence",
+  "ipa": "/ˈɪnsɪdəns/",
+  "pos": "noun",
+  "th": "อัตราการเกิด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There is a high incidence of malaria in the region.",
+    "th": "ภูมิภาคนี้มีอัตราการเกิดมาลาเรียสูง"
+   },
+   {
+    "en": "The incidence of heart disease has fallen in recent years.",
+    "th": "อัตราการเกิดโรคหัวใจลดลงในช่วงไม่กี่ปีที่ผ่านมา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-268",
+  "word": "inclined",
+  "ipa": "/ɪnˈklaɪnd/",
+  "pos": "adjective",
+  "th": "มีแนวโน้ม, โน้มเอียง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I'm inclined to agree with you on this point.",
+    "th": "ฉันค่อนข้างเห็นด้วยกับคุณในประเด็นนี้"
+   },
+   {
+    "en": "She's not very musically inclined, but she loves to sing.",
+    "th": "เธอไม่ค่อยมีหัวทางดนตรี แต่ชอบร้องเพลงมาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-269",
+  "word": "inclusion",
+  "ipa": "/ɪnˈkluʒən/",
+  "pos": "noun",
+  "th": "การรวมเข้า, การมีส่วนร่วม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The company promotes diversity and inclusion at work.",
+    "th": "บริษัทส่งเสริมความหลากหลายและการมีส่วนร่วมในที่ทำงาน"
+   },
+   {
+    "en": "His inclusion in the team surprised many fans.",
+    "th": "การที่เขาถูกเลือกเข้าทีมทำให้แฟนๆ หลายคนแปลกใจ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-270",
+  "word": "inclusive",
+  "ipa": "/ɪnˈklusɪv/",
+  "pos": "adjective",
+  "th": "ครอบคลุม, รวมทุกคน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The price is inclusive of breakfast and taxes.",
+    "th": "ราคานี้รวมอาหารเช้าและภาษีแล้ว"
+   },
+   {
+    "en": "We want to build a more inclusive school community.",
+    "th": "เราอยากสร้างชุมชนโรงเรียนที่เปิดรับทุกคนมากขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-271",
+  "word": "incur",
+  "ipa": "/ɪnˈkɜr/",
+  "pos": "verb",
+  "th": "ก่อให้เกิด (ค่าใช้จ่าย), ประสบ",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "You may incur a fee if you cancel late.",
+    "th": "คุณอาจต้องเสียค่าธรรมเนียมถ้ายกเลิกช้า"
+   },
+   {
+    "en": "The company incurred heavy losses last year.",
+    "th": "บริษัทขาดทุนอย่างหนักเมื่อปีที่แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-272",
+  "word": "indicator",
+  "ipa": "/ˈɪndɪkeɪtər/",
+  "pos": "noun",
+  "th": "ตัวบ่งชี้",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Unemployment is a key indicator of economic health.",
+    "th": "อัตราการว่างงานเป็นตัวชี้วัดสำคัญของสุขภาพเศรษฐกิจ"
+   },
+   {
+    "en": "A red indicator light means the battery is low.",
+    "th": "ไฟสีแดงแสดงว่าแบตเตอรี่ใกล้หมด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-273",
+  "word": "indictment",
+  "ipa": "/ɪnˈdaɪtmənt/",
+  "pos": "noun",
+  "th": "คำฟ้อง, ข้อพิสูจน์ความล้มเหลว",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The former mayor faces an indictment for fraud.",
+    "th": "อดีตนายกเทศมนตรีถูกฟ้องข้อหาฉ้อโกง"
+   },
+   {
+    "en": "The high dropout rate is an indictment of the school system.",
+    "th": "อัตราการออกกลางคันที่สูงแสดงถึงความล้มเหลวของระบบโรงเรียน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-274",
+  "word": "indigenous",
+  "ipa": "/ɪnˈdɪdʒənəs/",
+  "pos": "adjective",
+  "th": "พื้นเมือง, ดั้งเดิม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The museum celebrates the culture of indigenous peoples.",
+    "th": "พิพิธภัณฑ์เฉลิมฉลองวัฒนธรรมของชนพื้นเมือง"
+   },
+   {
+    "en": "These trees are indigenous to Southeast Asia.",
+    "th": "ต้นไม้เหล่านี้เป็นพืชพื้นเมืองของเอเชียตะวันออกเฉียงใต้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-275",
+  "word": "induce",
+  "ipa": "/ɪnˈdus/",
+  "pos": "verb",
+  "th": "ชักนำ, กระตุ้น",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Nothing could induce me to work there again.",
+    "th": "ไม่มีอะไรจะชักจูงให้ฉันกลับไปทำงานที่นั่นอีก"
+   },
+   {
+    "en": "This medicine may induce sleepiness, so don't drive.",
+    "th": "ยานี้อาจทำให้ง่วงนอน จึงไม่ควรขับรถ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-276",
+  "word": "indulge",
+  "ipa": "/ɪnˈdʌldʒ/",
+  "pos": "verb",
+  "th": "ตามใจ, ปล่อยตัวเพลิดเพลิน",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I indulged in a big slice of chocolate cake.",
+    "th": "ฉันตามใจตัวเองกินเค้กช็อกโกแลตชิ้นใหญ่"
+   },
+   {
+    "en": "Grandparents often indulge their grandchildren with sweets and toys.",
+    "th": "ปู่ย่าตายายมักตามใจหลานด้วยขนมและของเล่น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-277",
+  "word": "inequality",
+  "ipa": "/ˌɪnɪˈkwɑləti/",
+  "pos": "noun",
+  "th": "ความไม่เท่าเทียม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Income inequality has grown over the past twenty years.",
+    "th": "ความเหลื่อมล้ำทางรายได้เพิ่มขึ้นในช่วงยี่สิบปีที่ผ่านมา"
+   },
+   {
+    "en": "The report examines gender inequality in education.",
+    "th": "รายงานนี้ศึกษาความไม่เท่าเทียมทางเพศในการศึกษา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-278",
+  "word": "infamous",
+  "ipa": "/ˈɪnfəməs/",
+  "pos": "adjective",
+  "th": "อื้อฉาว, มีชื่อเสียงในทางไม่ดี",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The prison was infamous for its harsh conditions.",
+    "th": "เรือนจำแห่งนั้นขึ้นชื่อในทางไม่ดีเรื่องสภาพที่โหดร้าย"
+   },
+   {
+    "en": "The road is infamous for its terrible traffic jams.",
+    "th": "ถนนสายนี้ขึ้นชื่อเรื่องรถติดหนัก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-279",
+  "word": "infant",
+  "ipa": "/ˈɪnfənt/",
+  "pos": "noun",
+  "th": "ทารก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The nurse showed the parents how to bathe an infant.",
+    "th": "พยาบาลสอนพ่อแม่วิธีอาบน้ำทารก"
+   },
+   {
+    "en": "Infants need to be fed every few hours.",
+    "th": "ทารกต้องกินนมทุกๆ ไม่กี่ชั่วโมง"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-280",
+  "word": "infect",
+  "ipa": "/ɪnˈfekt/",
+  "pos": "verb",
+  "th": "ติดเชื้อ, แพร่เชื้อ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The virus has infected thousands of people this month.",
+    "th": "ไวรัสแพร่เชื้อไปสู่คนหลายพันคนในเดือนนี้"
+   },
+   {
+    "en": "Clean the cut so it doesn't get infected.",
+    "th": "ทำความสะอาดแผลจะได้ไม่ติดเชื้อ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-281",
+  "word": "infectious",
+  "ipa": "/ɪnˈfekʃəs/",
+  "pos": "adjective",
+  "th": "ติดต่อได้, แพร่กระจายง่าย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Measles is a highly infectious disease.",
+    "th": "โรคหัดเป็นโรคที่ติดต่อได้ง่ายมาก"
+   },
+   {
+    "en": "Her laughter was so infectious that everyone joined in.",
+    "th": "เสียงหัวเราะของเธอติดต่อกันได้จนทุกคนหัวเราะตาม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-282",
+  "word": "inflict",
+  "ipa": "/ɪnˈflɪkt/",
+  "pos": "verb",
+  "th": "ทำให้ได้รับ (ความเสียหาย, ความเจ็บปวด)",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The storm inflicted serious damage on the coastal towns.",
+    "th": "พายุสร้างความเสียหายร้ายแรงแก่เมืองชายฝั่ง"
+   },
+   {
+    "en": "Please don't inflict your bad mood on the rest of us.",
+    "th": "อย่าเอาอารมณ์เสียของคุณมาลงที่พวกเราเลย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-283",
+  "word": "influential",
+  "ipa": "/ˌɪnfluˈenʃəl/",
+  "pos": "adjective",
+  "th": "มีอิทธิพล",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She is one of the most influential writers of her generation.",
+    "th": "เธอเป็นนักเขียนที่มีอิทธิพลที่สุดคนหนึ่งในรุ่นของเธอ"
+   },
+   {
+    "en": "His father was an influential figure in local politics.",
+    "th": "พ่อของเขาเป็นบุคคลที่มีอิทธิพลในการเมืองท้องถิ่น"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-284",
+  "word": "inherent",
+  "ipa": "/ɪnˈhɪrənt/",
+  "pos": "adjective",
+  "th": "มีอยู่ในตัว, โดยธรรมชาติ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There are risks inherent in any new business.",
+    "th": "ธุรกิจใหม่ทุกอย่างมีความเสี่ยงอยู่ในตัว"
+   },
+   {
+    "en": "The design has an inherent weakness that is hard to fix.",
+    "th": "การออกแบบนี้มีจุดอ่อนในตัวที่แก้ไขได้ยาก"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-285",
+  "word": "inhibit",
+  "ipa": "/ɪnˈhɪbɪt/",
+  "pos": "verb",
+  "th": "ยับยั้ง, ขัดขวาง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Cold weather can inhibit the growth of plants.",
+    "th": "อากาศหนาวอาจยับยั้งการเติบโตของพืช"
+   },
+   {
+    "en": "Fear of failure often inhibits people from trying new things.",
+    "th": "ความกลัวล้มเหลวมักขัดขวางไม่ให้คนลองสิ่งใหม่"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-286",
+  "word": "initiate",
+  "ipa": "/ɪˈnɪʃieɪt/",
+  "pos": "verb",
+  "th": "ริเริ่ม, เริ่มต้น",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The manager initiated a review of all safety procedures.",
+    "th": "ผู้จัดการริเริ่มการทบทวนขั้นตอนความปลอดภัยทั้งหมด"
+   },
+   {
+    "en": "She's usually the one who initiates conversations.",
+    "th": "ปกติเธอเป็นคนเริ่มบทสนทนาก่อน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-287",
+  "word": "inject",
+  "ipa": "/ɪnˈdʒekt/",
+  "pos": "verb",
+  "th": "ฉีด, เติม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The nurse injected the vaccine into my arm.",
+    "th": "พยาบาลฉีดวัคซีนที่แขนฉัน"
+   },
+   {
+    "en": "The new coach injected fresh energy into the team.",
+    "th": "โค้ชคนใหม่เติมพลังใหม่ให้กับทีม"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-288",
+  "word": "injection",
+  "ipa": "/ɪnˈdʒekʃən/",
+  "pos": "noun",
+  "th": "การฉีดยา, การอัดฉีด",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The doctor gave her an injection to ease the pain.",
+    "th": "หมอฉีดยาให้เธอเพื่อบรรเทาอาการปวด"
+   },
+   {
+    "en": "The business needs an injection of cash to survive.",
+    "th": "ธุรกิจต้องการเงินอัดฉีดเพื่อให้อยู่รอด"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-289",
+  "word": "injustice",
+  "ipa": "/ɪnˈdʒʌstɪs/",
+  "pos": "noun",
+  "th": "ความอยุติธรรม",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She has spent her life fighting injustice.",
+    "th": "เธอใช้ชีวิตต่อสู้กับความอยุติธรรม"
+   },
+   {
+    "en": "It would be an injustice to blame him for the accident.",
+    "th": "มันไม่ยุติธรรมเลยที่จะโทษเขาเรื่องอุบัติเหตุ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-290",
+  "word": "inmate",
+  "ipa": "/ˈɪnmeɪt/",
+  "pos": "noun",
+  "th": "ผู้ต้องขัง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The prison holds more than two thousand inmates.",
+    "th": "เรือนจำนี้มีผู้ต้องขังกว่าสองพันคน"
+   },
+   {
+    "en": "Inmates can take classes to earn a degree.",
+    "th": "ผู้ต้องขังสามารถเรียนเพื่อรับปริญญาได้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-291",
+  "word": "insider",
+  "ipa": "/ɪnˈsaɪdər/",
+  "pos": "noun",
+  "th": "คนใน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "According to an insider, the deal will be announced next week.",
+    "th": "คนในเผยว่าข้อตกลงจะประกาศสัปดาห์หน้า"
+   },
+   {
+    "en": "He was accused of insider trading.",
+    "th": "เขาถูกกล่าวหาว่าซื้อขายหุ้นโดยใช้ข้อมูลภายใน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-292",
+  "word": "inspection",
+  "ipa": "/ɪnˈspekʃən/",
+  "pos": "noun",
+  "th": "การตรวจสอบ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The restaurant failed its health inspection.",
+    "th": "ร้านอาหารไม่ผ่านการตรวจสุขอนามัย"
+   },
+   {
+    "en": "On closer inspection, the painting turned out to be a copy.",
+    "th": "เมื่อตรวจดูใกล้ๆ ภาพวาดนั้นกลับเป็นของทำเลียนแบบ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-293",
+  "word": "inspiration",
+  "ipa": "/ˌɪnspəˈreɪʃən/",
+  "pos": "noun",
+  "th": "แรงบันดาลใจ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Her grandmother was her greatest inspiration.",
+    "th": "คุณยายคือแรงบันดาลใจที่ยิ่งใหญ่ที่สุดของเธอ"
+   },
+   {
+    "en": "I'm looking for inspiration for my next painting.",
+    "th": "ฉันกำลังหาแรงบันดาลใจสำหรับภาพวาดชิ้นต่อไป"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-294",
+  "word": "instinct",
+  "ipa": "/ˈɪnstɪŋkt/",
+  "pos": "noun",
+  "th": "สัญชาตญาณ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "My first instinct was to run away.",
+    "th": "สัญชาตญาณแรกของฉันคือวิ่งหนี"
+   },
+   {
+    "en": "Trust your instincts when you make a big decision.",
+    "th": "เชื่อสัญชาตญาณของตัวเองเวลาตัดสินใจเรื่องใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-295",
+  "word": "institutional",
+  "ipa": "/ˌɪnstɪˈtuʃənəl/",
+  "pos": "adjective",
+  "th": "เกี่ยวกับสถาบัน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Institutional investors own most of the company's shares.",
+    "th": "นักลงทุนสถาบันถือหุ้นส่วนใหญ่ของบริษัท"
+   },
+   {
+    "en": "The report found evidence of institutional racism.",
+    "th": "รายงานพบหลักฐานของการเหยียดเชื้อชาติในระดับสถาบัน"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-296",
+  "word": "instruct",
+  "ipa": "/ɪnˈstrʌkt/",
+  "pos": "verb",
+  "th": "สั่ง, สอน",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Passengers were instructed to stay in their seats.",
+    "th": "ผู้โดยสารได้รับคำสั่งให้นั่งอยู่กับที่"
+   },
+   {
+    "en": "She instructs beginners in swimming every weekend.",
+    "th": "เธอสอนว่ายน้ำให้มือใหม่ทุกสุดสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-297",
+  "word": "instrumental",
+  "ipa": "/ˌɪnstrəˈmentəl/",
+  "pos": "adjective",
+  "th": "มีส่วนสำคัญ, เป็นดนตรีบรรเลง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She was instrumental in getting the project approved.",
+    "th": "เธอมีส่วนสำคัญในการทำให้โครงการได้รับอนุมัติ"
+   },
+   {
+    "en": "I prefer instrumental music when I'm studying.",
+    "th": "ฉันชอบเพลงบรรเลงตอนอ่านหนังสือ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-298",
+  "word": "insufficient",
+  "ipa": "/ˌɪnsəˈfɪʃənt/",
+  "pos": "adjective",
+  "th": "ไม่เพียงพอ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The case was dropped due to insufficient evidence.",
+    "th": "คดีถูกยกฟ้องเพราะหลักฐานไม่เพียงพอ"
+   },
+   {
+    "en": "Your payment failed because of insufficient funds.",
+    "th": "การชำระเงินของคุณไม่สำเร็จเพราะเงินในบัญชีไม่พอ"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-299",
+  "word": "insult",
+  "ipa": "/ˈɪnsʌlt/",
+  "pos": "noun",
+  "th": "คำดูถูก",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He took her comment as a personal insult.",
+    "th": "เขามองว่าความเห็นของเธอเป็นการดูถูกเขาโดยตรง"
+   },
+   {
+    "en": "Offering such a low price is an insult to the seller.",
+    "th": "การเสนอราคาต่ำขนาดนั้นเป็นการดูถูกคนขาย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-300",
+  "word": "intact",
+  "ipa": "/ɪnˈtækt/",
+  "pos": "adjective",
+  "th": "สมบูรณ์, ไม่เสียหาย",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The vase arrived intact despite the long journey.",
+    "th": "แจกันมาถึงโดยไม่เสียหายแม้จะเดินทางไกล"
+   },
+   {
+    "en": "Despite the scandal, her reputation remained intact.",
+    "th": "แม้จะเกิดเรื่องอื้อฉาว ชื่อเสียงของเธอยังคงไม่เสื่อมเสีย"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-301",
+  "word": "intake",
+  "ipa": "/ˈɪnteɪk/",
+  "pos": "noun",
+  "th": "ปริมาณที่รับเข้า",
+  "level": "C1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Try to reduce your daily intake of sugar.",
+    "th": "พยายามลดปริมาณน้ำตาลที่กินในแต่ละวัน"
+   },
+   {
+    "en": "The university's student intake has grown this year.",
+    "th": "จำนวนนักศึกษาใหม่ที่มหาวิทยาลัยรับเพิ่มขึ้นในปีนี้"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-302",
+  "word": "integral",
+  "ipa": "/ˈɪntɪɡrəl/",
+  "pos": "adjective",
+  "th": "สำคัญ, เป็นส่วนสำคัญ",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Music is an integral part of the festival.",
+    "th": "ดนตรีเป็นส่วนสำคัญของเทศกาลนี้"
+   },
+   {
+    "en": "She has become an integral member of our team.",
+    "th": "เธอกลายเป็นสมาชิกสำคัญของทีมเรา"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-303",
+  "word": "integrated",
+  "ipa": "/ˈɪntɪɡreɪtɪd/",
+  "pos": "adjective",
+  "th": "ที่บูรณาการ, ที่รวมเป็นหนึ่ง",
+  "level": "C1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The phone has an integrated camera and fingerprint scanner.",
+    "th": "โทรศัพท์มีกล้องและเครื่องสแกนลายนิ้วมือในตัว"
+   },
+   {
+    "en": "The city wants a fully integrated public transportation system.",
+    "th": "เมืองต้องการระบบขนส่งสาธารณะที่เชื่อมโยงกันอย่างสมบูรณ์"
+   }
+  ]
+ },
+ {
+  "id": "c1-ox5k2-304",
+  "word": "integration",
+  "ipa": "/ˌɪntɪˈɡreɪʃən/",
+  "pos": "noun",
+  "th": "การผสมผสาน, การรวมเข้าด้วยกัน",
+  "level": "C1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The integration of the two systems took longer than expected.",
+    "th": "การรวมสองระบบเข้าด้วยกันใช้เวลานานกว่าที่คาด"
+   },
+   {
+    "en": "Language classes help with the integration of immigrants.",
+    "th": "ชั้นเรียนภาษาช่วยให้ผู้อพยพปรับตัวเข้ากับสังคมได้"
+   }
+  ]
+ }
+]
