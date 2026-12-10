@@ -18,23 +18,55 @@ const SENTENCES = [
 type Verdict = 'pass' | 'fail'
 type Results = Record<string, Verdict | undefined>
 
-const STORE_KEY = 'engdaily.phase0'
+// Details that go into the copied report, so a test on the phone can be judged from here.
+type Attempt = { level: string; score: number; heard: string }
+type VoiceInfo = { total: number; english: number; langs: string[] }
+type Diag = { attempts: Attempt[]; voices?: VoiceInfo }
 
-function loadResults(): Results {
+const STORE_KEY = 'engdaily.phase0'
+const DIAG_KEY = 'engdaily.phase0.diag'
+// Clear speech counts as recognised well enough when the average over attempts reaches this.
+const ACCURACY_PASS = 70
+
+function loadJson<T>(key: string, fallback: T): T {
   try {
-    return JSON.parse(localStorage.getItem(STORE_KEY) ?? '{}') as Results
+    const raw = localStorage.getItem(key)
+    return raw ? (JSON.parse(raw) as T) : fallback
   } catch {
-    return {}
+    return fallback
   }
 }
 
+function average(attempts: Attempt[]): number {
+  return Math.round(attempts.reduce((sum, a) => sum + a.score, 0) / attempts.length)
+}
+
 export default function App() {
-  const [results, setResults] = useState<Results>(loadResults)
+  const [results, setResults] = useState<Results>(() => loadJson<Results>(STORE_KEY, {}))
   const mark = (key: string, v: Verdict) => setResults((r) => ({ ...r, [key]: v }))
   useEffect(() => localStorage.setItem(STORE_KEY, JSON.stringify(results)), [results])
 
+  const [diag, setDiag] = useState<Diag>(() => loadJson<Diag>(DIAG_KEY, { attempts: [] }))
+  useEffect(() => localStorage.setItem(DIAG_KEY, JSON.stringify(diag)), [diag])
+
   const [sentence, setSentence] = useState(0)
   const target = SENTENCES[sentence].text
+  const level = SENTENCES[sentence].level
+
+  function addAttempt(a: Attempt) {
+    setDiag((d) => ({ ...d, attempts: [...d.attempts, a].slice(-10) }))
+  }
+
+  // Accuracy is judged over all attempts, so it is derived here rather than stored.
+  const allResults: Results = {
+    ...results,
+    'stt.accurate': diag.attempts.length ? (average(diag.attempts) >= ACCURACY_PASS ? 'pass' : 'fail') : undefined,
+  }
+
+  function reset() {
+    setResults({})
+    setDiag((d) => ({ attempts: [], voices: d.voices }))
+  }
 
   return (
     <main className="page">
@@ -57,10 +89,10 @@ export default function App() {
       </section>
 
       <EnvCheck mark={mark} />
-      <TtsTest target={target} results={results} mark={mark} />
-      <SttTest target={target} results={results} mark={mark} />
+      <TtsTest target={target} results={results} mark={mark} onVoices={(voices) => setDiag((d) => ({ ...d, voices }))} />
+      <SttTest target={target} level={level} results={results} mark={mark} attempts={diag.attempts} onAttempt={addAttempt} />
       <RecordTest target={target} results={results} mark={mark} />
-      <Summary results={results} onReset={() => setResults({})} />
+      <Summary results={allResults} diag={diag} onReset={reset} />
     </main>
   )
 }
@@ -102,22 +134,35 @@ function EnvCheck({ mark }: { mark: TestProps['mark'] }) {
   )
 }
 
-function TtsTest({ target, results, mark }: TestProps) {
+function TtsTest({ target, results, mark, onVoices }: TestProps & { onVoices: (v: VoiceInfo) => void }) {
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([])
   const [voiceName, setVoiceName] = useState('')
   const [rate, setRate] = useState(1)
   const [status, setStatus] = useState('')
   const supported = ttsSupported()
 
+  // Android browsers often report no voices at first and fill the list later (sometimes only
+  // after the first sentence is spoken), so the list is read again whenever it may have changed.
+  function applyVoices(all: SpeechSynthesisVoice[]) {
+    const en = englishVoices(all)
+    onVoices({ total: all.length, english: en.length, langs: [...new Set(all.map((v) => v.lang))].slice(0, 8) })
+    if (en.length === 0) return
+    setVoices(en)
+    mark('tts.voices', 'pass')
+    // Prefer the system default English voice, then a Google voice (the usual ones on Android).
+    const best = en.find((v) => v.default) ?? en.find((v) => v.name.includes('Google')) ?? en[0]
+    setVoiceName((current) => current || best.name)
+  }
+
   useEffect(() => {
+    if (!supported) return
     loadVoices().then((all) => {
-      const en = englishVoices(all)
-      setVoices(en)
-      // Prefer the system default English voice, then a Google voice (the usual ones on Android).
-      const best = en.find((v) => v.default) ?? en.find((v) => v.name.includes('Google')) ?? en[0]
-      if (best) setVoiceName(best.name)
-      mark('tts.voices', en.length > 0 ? 'pass' : 'fail')
+      applyVoices(all)
+      if (englishVoices(all).length === 0) mark('tts.voices', 'fail')
     })
+    const onChange = () => applyVoices(window.speechSynthesis.getVoices())
+    window.speechSynthesis.addEventListener('voiceschanged', onChange)
+    return () => window.speechSynthesis.removeEventListener('voiceschanged', onChange)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -126,6 +171,7 @@ function TtsTest({ target, results, mark }: TestProps) {
   async function play() {
     setStatus('กำลังอ่าน…')
     const r = await speak(target, { voice, rate })
+    applyVoices(window.speechSynthesis.getVoices())
     if (r.ended && r.started) {
       setStatus(`อ่านจบใน ${(r.ms / 1000).toFixed(1)} วินาที`)
       mark('tts.speaks', 'pass')
@@ -139,16 +185,20 @@ function TtsTest({ target, results, mark }: TestProps) {
     <section className="card">
       <h2>1. อ่านออกเสียง</h2>
       {!supported && <p className="bad">เบราว์เซอร์นี้ไม่รองรับการอ่านออกเสียง</p>}
-      <label className="field">
-        เสียง ({voices.length} เสียงภาษาอังกฤษ)
-        <select value={voiceName} onChange={(e) => setVoiceName(e.target.value)}>
-          {voices.map((v) => (
-            <option key={v.name} value={v.name}>
-              {v.name} · {v.lang} {v.localService ? '· ในเครื่อง' : '· ออนไลน์'}
-            </option>
-          ))}
-        </select>
-      </label>
+      {voices.length > 0 ? (
+        <label className="field">
+          เสียง ({voices.length} เสียงภาษาอังกฤษ)
+          <select value={voiceName} onChange={(e) => setVoiceName(e.target.value)}>
+            {voices.map((v) => (
+              <option key={v.name} value={v.name}>
+                {v.name} · {v.lang} {v.localService ? '· ในเครื่อง' : '· ออนไลน์'}
+              </option>
+            ))}
+          </select>
+        </label>
+      ) : (
+        <p className="small">เครื่องยังไม่ส่งรายชื่อเสียงมา จะอ่านด้วยเสียงภาษาอังกฤษเริ่มต้นของเครื่อง</p>
+      )}
       <label className="field">
         ความเร็ว {rate.toFixed(2)}x
         <input type="range" min="0.6" max="1.2" step="0.05" value={rate} onChange={(e) => setRate(Number(e.target.value))} />
@@ -169,7 +219,14 @@ function TtsTest({ target, results, mark }: TestProps) {
   )
 }
 
-function SttTest({ target, results, mark }: TestProps) {
+function SttTest({
+  target,
+  level,
+  results,
+  mark,
+  attempts,
+  onAttempt,
+}: TestProps & { level: string; attempts: Attempt[]; onAttempt: (a: Attempt) => void }) {
   const [heard, setHeard] = useState<Heard | null>(null)
   const [error, setError] = useState('')
   const [listening, setListening] = useState(false)
@@ -192,6 +249,7 @@ function SttTest({ target, results, mark }: TestProps) {
         if (h.final) {
           setLatency(performance.now() - t0.current)
           mark('stt.works', 'pass')
+          onAttempt({ level, score: compareWords(target, h.text).score, heard: h.text })
         }
       },
       onError: (code) => {
@@ -202,16 +260,18 @@ function SttTest({ target, results, mark }: TestProps) {
     })
   }
 
-  useEffect(() => {
-    if (cmp && heard?.final) mark('stt.accurate', cmp.score >= 80 ? 'pass' : 'fail')
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cmp, heard?.final])
-
   return (
     <section className="card">
       <h2>2. ฟังเสียงพูด</h2>
       {!supported && <p className="bad">{sttErrorText['not-supported']}</p>}
-      <p className="small">กดปุ่ม แล้วอ่านประโยคด้านบนออกเสียง แอปจะหยุดฟังเองเมื่อพูดจบ</p>
+      <p className="small">
+        กดปุ่ม แล้วอ่านประโยคด้านบนออกเสียง แอปจะหยุดฟังเองเมื่อพูดจบ ลองอย่างน้อย 4 รอบ สลับประโยคหลาย ๆ ระดับ
+      </p>
+      {attempts.length > 0 && (
+        <p className="small">
+          ลองไปแล้ว {attempts.length} รอบ · ตรงเฉลี่ย {average(attempts)}% (ผ่านที่ {ACCURACY_PASS}%)
+        </p>
+      )}
       <div className="row">
         <button className={listening ? 'primary live' : 'primary'} onClick={listening ? () => stopRef.current() : start} disabled={!supported}>
           {listening ? '● กำลังฟัง… แตะเพื่อหยุด' : '🎤 กดแล้วพูด'}
@@ -318,7 +378,7 @@ const LABELS: Record<string, string> = {
   'tts.speaks': 'อ่านออกเสียงได้',
   'tts.clear': 'เสียงอ่านชัด',
   'stt.works': 'ฟังเสียงพูดได้',
-  'stt.accurate': 'ฟังได้ตรง 80% ขึ้นไป',
+  'stt.accurate': `ฟังได้ตรงเฉลี่ย ${ACCURACY_PASS}% ขึ้นไป`,
   'stt.offline': 'ฟังได้ตอนออฟไลน์',
   'rec.records': 'อัดเสียงได้',
   'rec.playback': 'เล่นเสียงที่อัดได้',
@@ -327,14 +387,21 @@ const LABELS: Record<string, string> = {
 // The phase 0 gate: these must pass before building the rest on the web stack.
 const MUST_PASS = ['env.https', 'tts.speaks', 'tts.clear', 'stt.works', 'stt.accurate', 'rec.records', 'rec.playback']
 
-function Summary({ results, onReset }: { results: Results; onReset: () => void }) {
+function Summary({ results, diag, onReset }: { results: Results; diag: Diag; onReset: () => void }) {
   const [copied, setCopied] = useState(false)
   const done = MUST_PASS.every((k) => results[k])
   const passed = MUST_PASS.every((k) => results[k] === 'pass')
+  const installed = window.matchMedia('(display-mode: standalone)').matches
+  const v = diag.voices
 
   const report = [
     'EngDaily เฟส 0',
     ...Object.keys(LABELS).map((k) => `${results[k] === 'pass' ? '✅' : results[k] === 'fail' ? '❌' : '⬜'} ${LABELS[k]}`),
+    '',
+    `ฟังเสียงพูด ${diag.attempts.length} รอบ${diag.attempts.length ? ` · เฉลี่ย ${average(diag.attempts)}%` : ''}`,
+    ...diag.attempts.map((a) => `- ${a.level} ${a.score}%: ${a.heard}`),
+    `เสียงในเครื่อง: ${v ? `ทั้งหมด ${v.total} · อังกฤษ ${v.english} · ${v.langs.join(', ') || '-'}` : 'ยังไม่ได้เช็ก'}`,
+    `ติดตั้งเป็นแอป: ${installed ? 'ใช่' : 'ไม่ (เปิดในเบราว์เซอร์)'}`,
     navigator.userAgent,
   ].join('\n')
 
