@@ -38,7 +38,7 @@ export default function Session({ mode, onClose }: { mode: SessionMode; onClose:
   const shownAt = useRef(0)
   const spare = useRef<Word[]>([])
   const [skipped, setSkipped] = useState(0)
-  const [shownNow, setShownNow] = useState(0)
+  const [shownNow, setShownNow] = useState(() => Date.now())
 
   useEffect(() => {
     buildPlan().then((p) => {

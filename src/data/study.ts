@@ -27,6 +27,8 @@ function toFsrs(row: CardRow | undefined, now: Date): FsrsCard {
 
 // When each of the four answers would bring the card back.
 export function previewDue(row: CardRow | undefined, now = new Date()): Record<Grade, number> {
+  // FSRS rejects a time before the last review, so never preview from the past.
+  if (row?.last_review && now.getTime() < row.last_review) now = new Date(row.last_review)
   const preview = scheduler.repeat(toFsrs(row, now), now)
   const out = {} as Record<Grade, number>
   for (const g of [Rating.Again, Rating.Hard, Rating.Good, Rating.Easy] as Grade[]) out[g] = preview[g].card.due.getTime()
