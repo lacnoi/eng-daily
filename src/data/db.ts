@@ -12,6 +12,8 @@ export type CardRow = Omit<FsrsCard, 'due' | 'last_review'> & {
   last_review?: number
   addedAt: number
   suspended?: boolean
+  // Marked "already known" when first shown: not counted as a word learned that day.
+  alreadyKnown?: boolean
 }
 
 export type ReviewRow = { id?: number; wordId: string; rating: number; time: number; durationMs: number; direction: string }

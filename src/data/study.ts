@@ -15,6 +15,8 @@ export type WordStatus = 'new' | 'learning' | 'known'
 
 export function statusOf(card: CardRow | undefined): WordStatus {
   if (!card) return 'new'
+  // A word marked "already known" stays known until it is forgotten in a review.
+  if (card.alreadyKnown && card.lapses === 0) return 'known'
   return card.state === State.Review && card.stability >= KNOWN_STABILITY_DAYS ? 'known' : 'learning'
 }
 
@@ -55,6 +57,7 @@ export async function rate(word: Word, row: CardRow | undefined, grade: Grade, d
     last_review: next.last_review?.getTime(),
     addedAt: row?.addedAt ?? now.getTime(),
     suspended: row?.suspended,
+    alreadyKnown: row?.alreadyKnown,
   }
   await db.transaction('rw', db.cards, db.reviewLog, db.days, async () => {
     await db.cards.put(saved)
@@ -62,6 +65,22 @@ export async function rate(word: Word, row: CardRow | undefined, grade: Grade, d
   })
   await recordProgress()
   return saved
+}
+
+// "I already know this word": skip it as a new word. It is scheduled as if answered "easy",
+// so it comes back once for a check about a week later, and stays in the normal review cycle after that.
+export async function markAlreadyKnown(word: Word) {
+  const now = new Date()
+  const next = scheduler.next(createEmptyCard(now), now, Rating.Easy).card
+  await db.cards.put({
+    ...next,
+    wordId: word.id,
+    due: next.due.getTime(),
+    last_review: next.last_review?.getTime(),
+    addedAt: now.getTime(),
+    alreadyKnown: true,
+  })
+  await recordProgress()
 }
 
 export async function allWords(): Promise<Word[]> {
@@ -77,6 +96,7 @@ function scale(s: Settings) {
 export type Plan = {
   due: { word: Word; card: CardRow }[] // reviews left for today, oldest first
   fresh: Word[] // new words left for today
+  spare: Word[] // further unseen words, to replace ones marked "already known"
   reviewsDone: number
   learnedToday: number
   dueTotal: number // everything due, before today's cap
@@ -95,7 +115,7 @@ export async function buildPlan(): Promise<Plan> {
 
   const todayLog = await db.reviewLog.where('time').aboveOrEqual(start).toArray()
   const addedToday = new Set(cards.filter((c) => c.addedAt >= start).map((c) => c.wordId))
-  const learnedToday = addedToday.size
+  const learnedToday = cards.filter((c) => c.addedAt >= start && !c.alreadyKnown).length
   // Answers on words first met today are part of learning them, not reviews.
   const reviewsDone = new Set(todayLog.filter((r) => !addedToday.has(r.wordId)).map((r) => r.wordId)).size
 
@@ -111,9 +131,12 @@ export async function buildPlan(): Promise<Plan> {
   const newTarget = dueAll.length > 50 ? Math.min(5, Math.round(s.newPerDay * k)) : Math.round(s.newPerDay * k)
 
   const due = dueAll.slice(0, Math.max(0, reviewCap - reviewsDone)).map((card) => ({ word: byId.get(card.wordId)!, card }))
-  const fresh = newWordQueue(words, known, s).slice(0, Math.max(0, newTarget - learnedToday))
+  const queue = newWordQueue(words, known, s)
+  const freshCount = Math.max(0, newTarget - learnedToday)
+  const fresh = queue.slice(0, freshCount)
+  const spare = queue.slice(freshCount)
 
-  return { due, fresh, reviewsDone, learnedToday, dueTotal: dueAll.length, newTarget }
+  return { due, fresh, spare, reviewsDone, learnedToday, dueTotal: dueAll.length, newTarget }
 }
 
 // Words never studied: the user's own words first, then the current level, taking the categories in turn.

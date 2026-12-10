@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { POS_TH, type Word } from '../data/content'
 import type { CardRow } from '../data/db'
-import { buildPlan, intervalLabel, previewDue, rate, Rating, State, type Grade } from '../data/study'
+import { buildPlan, intervalLabel, markAlreadyKnown, previewDue, rate, Rating, State, type Grade } from '../data/study'
 import { say } from '../speech/say'
 import { ttsSupported } from '../speech/tts'
 import { TopBar } from './Placement'
@@ -36,6 +36,8 @@ export default function Session({ mode, onClose }: { mode: SessionMode; onClose:
   const [doneCount, setDoneCount] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const shownAt = useRef(0)
+  const spare = useRef<Word[]>([])
+  const [skipped, setSkipped] = useState(0)
   const [shownNow, setShownNow] = useState(0)
 
   useEffect(() => {
@@ -45,6 +47,7 @@ export default function Session({ mode, onClose }: { mode: SessionMode; onClose:
       const items = [...reviews, ...fresh]
       setQueue(items)
       setTotal(items.length)
+      spare.current = p.spare
     })
   }, [mode])
 
@@ -57,6 +60,19 @@ export default function Session({ mode, onClose }: { mode: SessionMode; onClose:
     setShownNow(shownAt.current)
     if (item.direction !== 'th-en') say(item.word.word)
   }, [item])
+
+  // "Already know it": not counted as a new word; a random unseen word takes its place.
+  async function alreadyKnown() {
+    if (!item || item.card || !queue) return
+    await markAlreadyKnown(item.word)
+    const rest = queue.slice(1)
+    const pool = spare.current
+    const replacement = pool.length ? pool.splice(Math.floor(Math.random() * pool.length), 1)[0] : undefined
+    setQueue(replacement ? [...rest, { word: replacement, direction: 'en-th' }] : rest)
+    if (!replacement) setTotal((t) => t - 1)
+    setSkipped((n) => n + 1)
+    setFlipped(false)
+  }
 
   async function answer(grade: Grade) {
     if (!item || !queue) return
@@ -88,7 +104,7 @@ export default function Session({ mode, onClose }: { mode: SessionMode; onClose:
           <p className="done-mark">✓</p>
           <h2>{total === 0 ? 'ไม่มีบัตรที่ต้องทำตอนนี้' : 'เสร็จชุดนี้แล้ว'}</h2>
           <p className="small">
-            {total === 0 ? 'กลับมาใหม่เมื่อถึงรอบทบทวน หรือเรียนคำใหม่จากหน้าวันนี้' : `ทำไป ${total} คำ คำที่ตอบ "ลืม" จะกลับมาเร็วขึ้น`}
+            {total === 0 ? 'กลับมาใหม่เมื่อถึงรอบทบทวน หรือเรียนคำใหม่จากหน้าวันนี้' : `ทำไป ${total} คำ${skipped ? ` และข้ามคำที่รู้จักแล้ว ${skipped} คำ` : ''} คำที่ตอบ "ลืม" จะกลับมาเร็วขึ้น`}
           </p>
           <button className="primary" onClick={onClose}>
             กลับหน้าวันนี้
@@ -131,6 +147,11 @@ export default function Session({ mode, onClose }: { mode: SessionMode; onClose:
       ) : (
         <button className="primary big-bottom" onClick={() => setFlipped(true)}>
           ดูคำตอบ
+        </button>
+      )}
+      {isNew && (
+        <button className="ghost" onClick={alreadyKnown}>
+          รู้จักคำนี้แล้ว ข้ามไปคำอื่น
         </button>
       )}
     </div>
