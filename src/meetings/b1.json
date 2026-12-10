@@ -1,0 +1,2337 @@
+[
+ {
+  "id": "b1-m01",
+  "level": "B1",
+  "cat": "work",
+  "title": "อัปเดตโปรเจกต์และความเสี่ยง",
+  "speakers": [
+   "Grace",
+   "Daniel",
+   "Mei",
+   "Omar"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Good morning, everyone. Today we have two things: the project status and one big risk.",
+    "th": "สวัสดีตอนเช้าทุกคน วันนี้เรามีสองเรื่อง คือสถานะโปรเจกต์และความเสี่ยงใหญ่หนึ่งเรื่อง"
+   },
+   {
+    "speaker": 1,
+    "en": "The app is about seventy percent done, and testing starts next Monday.",
+    "th": "แอปเสร็จไปประมาณเจ็ดสิบเปอร์เซ็นต์แล้ว และจะเริ่มทดสอบวันจันทร์หน้า"
+   },
+   {
+    "speaker": 0,
+    "en": "That's good news. What's the risk you mentioned in your email, Mei?",
+    "th": "เป็นข่าวดีนะ แล้วความเสี่ยงที่คุณพูดถึงในอีเมลคืออะไรคะ เหมย"
+   },
+   {
+    "speaker": 2,
+    "en": "Our payment partner might change their system next month, and we don't know the details yet.",
+    "th": "พาร์ตเนอร์ด้านการชำระเงินอาจเปลี่ยนระบบเดือนหน้า และเรายังไม่รู้รายละเอียด"
+   },
+   {
+    "speaker": 3,
+    "en": "If they change it, we may need two extra weeks to update our code.",
+    "th": "ถ้าเขาเปลี่ยน เราอาจต้องใช้เวลาเพิ่มอีกสองสัปดาห์เพื่ออัปเดตโค้ด"
+   },
+   {
+    "speaker": 1,
+    "en": "I think we should delay the launch now, just to be safe.",
+    "th": "ผมคิดว่าเราควรเลื่อนการเปิดตัวตั้งแต่ตอนนี้เลย เพื่อความปลอดภัย"
+   },
+   {
+    "speaker": 2,
+    "en": "I don't agree. We don't even know if they will change anything.",
+    "th": "ฉันไม่เห็นด้วยนะ เรายังไม่รู้เลยว่าเขาจะเปลี่ยนอะไรหรือเปล่า"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay, how about this: we keep the date, but we ask the partner for details this week.",
+    "th": "โอเค งั้นแบบนี้ไหม เรายังคงวันเดิมไว้ แต่ขอรายละเอียดจากพาร์ตเนอร์ภายในสัปดาห์นี้"
+   },
+   {
+    "speaker": 3,
+    "en": "That works for me. I can call their technical team tomorrow.",
+    "th": "ผมโอเคครับ พรุ่งนี้ผมโทรหาทีมเทคนิคของเขาได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Omar calls them tomorrow, and Mei writes a backup plan by Friday.",
+    "th": "ดีมาก โอมาร์โทรหาเขาพรุ่งนี้ ส่วนเหมยเขียนแผนสำรองภายในวันศุกร์"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure, I'll share the backup plan with everyone on Friday afternoon.",
+    "th": "ได้ค่ะ ฉันจะแชร์แผนสำรองให้ทุกคนบ่ายวันศุกร์"
+   },
+   {
+    "speaker": 0,
+    "en": "Then we'll decide about the launch date at next Tuesday's meeting. Thanks, all.",
+    "th": "แล้วเราจะตัดสินใจเรื่องวันเปิดตัวในประชุมวันอังคารหน้า ขอบคุณทุกคน"
+   }
+  ],
+  "questions": [
+   {
+    "q": "สุดท้ายที่ประชุมตัดสินใจอย่างไรเรื่องวันเปิดตัว",
+    "options": [
+     "คงวันเดิมไว้ก่อนแล้วค่อยตัดสินใจวันอังคารหน้า",
+     "เลื่อนการเปิดตัวทันที",
+     "ยกเลิกโปรเจกต์",
+     "เปิดตัวเร็วขึ้นสองสัปดาห์"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะโทรหาทีมเทคนิคของพาร์ตเนอร์",
+    "options": [
+     "เหมย",
+     "โอมาร์",
+     "แดเนียล",
+     "เกรซ"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ถ้าพาร์ตเนอร์เปลี่ยนระบบ ทีมอาจต้องใช้เวลาเพิ่มเท่าไร",
+    "options": [
+     "สองวัน",
+     "หนึ่งเดือน",
+     "สองสัปดาห์",
+     "หนึ่งสัปดาห์"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ทำไมเหมยไม่เห็นด้วยกับการเลื่อนวันเปิดตัว",
+    "options": [
+     "การทดสอบเสร็จแล้ว",
+     "ลูกค้าไม่ยอม",
+     "งบประมาณไม่พอ",
+     "ยังไม่รู้ว่าพาร์ตเนอร์จะเปลี่ยนอะไรจริงไหม"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "b1-m02",
+  "level": "B1",
+  "cat": "work",
+  "title": "การตัดงบประมาณ",
+  "speakers": [
+   "Robert",
+   "Linda",
+   "Kevin"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Thanks for coming. I have some bad news: our budget for next year is fifteen percent lower.",
+    "th": "ขอบคุณที่มากันนะครับ ผมมีข่าวไม่ดี งบปีหน้าของเราลดลงสิบห้าเปอร์เซ็นต์"
+   },
+   {
+    "speaker": 1,
+    "en": "Fifteen percent? That's a lot. Where do we need to cut?",
+    "th": "สิบห้าเปอร์เซ็นต์เลยเหรอ เยอะมากนะ เราต้องตัดตรงไหนบ้าง"
+   },
+   {
+    "speaker": 0,
+    "en": "That's what we need to decide today. Let's look at travel, training, and software first.",
+    "th": "นั่นคือสิ่งที่เราต้องตัดสินใจวันนี้ มาดูเรื่องการเดินทาง การอบรม และซอฟต์แวร์ก่อน"
+   },
+   {
+    "speaker": 2,
+    "en": "We could stop most travel and have more video calls with clients.",
+    "th": "เราหยุดการเดินทางส่วนใหญ่แล้วประชุมวิดีโอกับลูกค้าแทนได้"
+   },
+   {
+    "speaker": 1,
+    "en": "Some clients really want to meet in person, though. We might lose them.",
+    "th": "แต่ลูกค้าบางรายอยากเจอตัวจริงจริง ๆ นะ เราอาจเสียลูกค้าไป"
+   },
+   {
+    "speaker": 2,
+    "en": "Then let's keep travel only for our five biggest clients.",
+    "th": "งั้นเก็บงบเดินทางไว้เฉพาะลูกค้ารายใหญ่ห้ารายก็พอ"
+   },
+   {
+    "speaker": 1,
+    "en": "Okay, I can accept that. What about training?",
+    "th": "โอเค แบบนั้นฉันรับได้ แล้วเรื่องการอบรมล่ะ"
+   },
+   {
+    "speaker": 0,
+    "en": "I'd like to keep training. Our people need new skills for next year.",
+    "th": "ผมอยากเก็บการอบรมไว้ เพราะคนของเราต้องมีทักษะใหม่สำหรับปีหน้า"
+   },
+   {
+    "speaker": 2,
+    "en": "Then we should cancel the two software tools that nobody uses anymore.",
+    "th": "งั้นเราควรยกเลิกซอฟต์แวร์สองตัวที่ไม่มีใครใช้แล้ว"
+   },
+   {
+    "speaker": 0,
+    "en": "Good idea. So: less travel, same training, and two tools canceled.",
+    "th": "ความคิดดี สรุปคือ ลดการเดินทาง การอบรมเท่าเดิม และยกเลิกซอฟต์แวร์สองตัว"
+   },
+   {
+    "speaker": 1,
+    "en": "I'll make a list of our biggest clients by Wednesday.",
+    "th": "ฉันจะทำรายชื่อลูกค้ารายใหญ่ภายในวันพุธ"
+   },
+   {
+    "speaker": 2,
+    "en": "And I'll cancel the software before the end of the month.",
+    "th": "ส่วนผมจะยกเลิกซอฟต์แวร์ก่อนสิ้นเดือน"
+   },
+   {
+    "speaker": 0,
+    "en": "Perfect. I'll send the new budget to finance next Monday.",
+    "th": "เยี่ยม ผมจะส่งงบใหม่ให้ฝ่ายการเงินวันจันทร์หน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตัดสินใจเรื่องการอบรมอย่างไร",
+    "options": [
+     "ยกเลิกทั้งหมด",
+     "ลดลงครึ่งหนึ่ง",
+     "ย้ายไปออนไลน์",
+     "เก็บไว้เท่าเดิม"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะทำรายชื่อลูกค้ารายใหญ่",
+    "options": [
+     "ลินดา",
+     "เควิน",
+     "โรเบิร์ต",
+     "ฝ่ายการเงิน"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "งบประมาณปีหน้าลดลงกี่เปอร์เซ็นต์",
+    "options": [
+     "ห้าเปอร์เซ็นต์",
+     "สิบห้าเปอร์เซ็นต์",
+     "ห้าสิบเปอร์เซ็นต์",
+     "สิบเปอร์เซ็นต์"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ทำไมลินดากังวลเรื่องการหยุดเดินทาง",
+    "options": [
+     "ตั๋วเครื่องบินแพงขึ้น",
+     "พนักงานอยากเที่ยว",
+     "อาจเสียลูกค้าที่อยากเจอตัวจริง",
+     "ประชุมวิดีโอไม่ปลอดภัย"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "b1-m03",
+  "level": "B1",
+  "cat": "work",
+  "title": "กำหนดวันเปิดตัวสินค้า",
+  "speakers": [
+   "Sarah",
+   "Tom",
+   "Aisha",
+   "Ben"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Hi, everyone. The goal today is simple: we need to choose a launch date.",
+    "th": "สวัสดีทุกคน เป้าหมายวันนี้ง่าย ๆ คือเราต้องเลือกวันเปิดตัว"
+   },
+   {
+    "speaker": 1,
+    "en": "Marketing would like March first. That gives us time for ads.",
+    "th": "ฝ่ายการตลาดอยากได้วันที่หนึ่งมีนาคม จะได้มีเวลาทำโฆษณา"
+   },
+   {
+    "speaker": 2,
+    "en": "That's too early for us. We still have twenty bugs to fix.",
+    "th": "เร็วเกินไปสำหรับเรา เรายังมีบั๊กต้องแก้อีกยี่สิบตัว"
+   },
+   {
+    "speaker": 3,
+    "en": "How long do you need to fix them all?",
+    "th": "คุณต้องใช้เวลาเท่าไรถึงจะแก้ได้หมด"
+   },
+   {
+    "speaker": 2,
+    "en": "About three weeks, if nothing else goes wrong.",
+    "th": "ประมาณสามสัปดาห์ ถ้าไม่มีอะไรผิดพลาดเพิ่ม"
+   },
+   {
+    "speaker": 1,
+    "en": "But if we wait too long, our competitor may launch first.",
+    "th": "แต่ถ้าเรารอนานเกินไป คู่แข่งอาจเปิดตัวก่อน"
+   },
+   {
+    "speaker": 0,
+    "en": "I understand both sides. What about March fifteenth as a middle point?",
+    "th": "ฉันเข้าใจทั้งสองฝ่ายนะ แล้ววันที่สิบห้ามีนาคมเป็นจุดกึ่งกลางล่ะ"
+   },
+   {
+    "speaker": 3,
+    "en": "That should work. Support needs one week to train the team anyway.",
+    "th": "น่าจะได้ ฝ่ายซัพพอร์ตต้องใช้หนึ่งสัปดาห์ฝึกทีมอยู่แล้ว"
+   },
+   {
+    "speaker": 2,
+    "en": "Okay, March fifteenth is possible if we stop adding new features.",
+    "th": "โอเค สิบห้ามีนาคมเป็นไปได้ ถ้าเราหยุดเพิ่มฟีเจอร์ใหม่"
+   },
+   {
+    "speaker": 1,
+    "en": "Fine. I'll move the ad campaign to start on March tenth.",
+    "th": "ได้ ผมจะเลื่อนแคมเปญโฆษณาไปเริ่มวันที่สิบมีนาคม"
+   },
+   {
+    "speaker": 0,
+    "en": "So the launch is March fifteenth, and no new features from today.",
+    "th": "สรุปเปิดตัววันที่สิบห้ามีนาคม และไม่มีฟีเจอร์ใหม่ตั้งแต่วันนี้"
+   },
+   {
+    "speaker": 3,
+    "en": "I'll prepare the support training for the first week of March.",
+    "th": "ผมจะเตรียมการอบรมซัพพอร์ตสำหรับสัปดาห์แรกของเดือนมีนาคม"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks. Aisha, please send me a bug update every Friday.",
+    "th": "ขอบคุณ ไอชา ช่วยส่งอัปเดตเรื่องบั๊กให้ฉันทุกวันศุกร์นะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "สุดท้ายเลือกวันเปิดตัววันไหน",
+    "options": [
+     "หนึ่งมีนาคม",
+     "สิบมีนาคม",
+     "สิบห้ามีนาคม",
+     "ปลายเดือนเมษายน"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครต้องส่งอัปเดตเรื่องบั๊กทุกวันศุกร์",
+    "options": [
+     "ทอม",
+     "เบน",
+     "ซาร่าห์",
+     "ไอชา"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ตอนนี้ยังมีบั๊กเหลืออยู่กี่ตัว",
+    "options": [
+     "ยี่สิบตัว",
+     "สิบสองตัว",
+     "สามตัว",
+     "สิบห้าตัว"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ทำไมทอมไม่อยากรอนานเกินไป",
+    "options": [
+     "งบโฆษณาจะหมด",
+     "กลัวคู่แข่งเปิดตัวก่อน",
+     "ลูกค้าบ่น",
+     "ทีมจะลาพักร้อน"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "b1-m04",
+  "level": "B1",
+  "cat": "work",
+  "title": "รับมือลูกค้าที่ไม่พอใจ",
+  "speakers": [
+   "Michael",
+   "Hannah",
+   "Jun"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's talk about the client who called yesterday. Hannah, what happened?",
+    "th": "มาคุยเรื่องลูกค้าที่โทรมาเมื่อวานกันครับ ฮันนาห์ เกิดอะไรขึ้น"
+   },
+   {
+    "speaker": 1,
+    "en": "He was very angry. His order arrived one week late, and two boxes were damaged.",
+    "th": "เขาโกรธมาก ของมาช้าหนึ่งสัปดาห์ แล้วกล่องเสียหายสองกล่อง"
+   },
+   {
+    "speaker": 2,
+    "en": "The delay was our warehouse's fault. They sent it to the wrong city.",
+    "th": "ที่ช้าเป็นความผิดของคลังสินค้าเรา เขาส่งไปผิดเมือง"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay. What does the client want from us now?",
+    "th": "โอเค ตอนนี้ลูกค้าต้องการอะไรจากเรา"
+   },
+   {
+    "speaker": 1,
+    "en": "He wants a full refund, or he'll move to another supplier.",
+    "th": "เขาอยากได้เงินคืนเต็มจำนวน ไม่อย่างนั้นจะเปลี่ยนไปใช้ซัพพลายเออร์อื่น"
+   },
+   {
+    "speaker": 2,
+    "en": "A full refund is too much. He still received most of the products.",
+    "th": "คืนเงินเต็มจำนวนมันมากเกินไป เขายังได้รับสินค้าส่วนใหญ่อยู่"
+   },
+   {
+    "speaker": 1,
+    "en": "True, but he's one of our oldest clients. We can't lose him.",
+    "th": "จริง แต่เขาเป็นลูกค้าเก่าแก่ที่สุดรายหนึ่ง เราเสียเขาไม่ได้"
+   },
+   {
+    "speaker": 0,
+    "en": "How about we replace the damaged boxes for free and give twenty percent off?",
+    "th": "ถ้าเราเปลี่ยนกล่องที่เสียหายให้ฟรี แล้วลดราคายี่สิบเปอร์เซ็นต์ล่ะ"
+   },
+   {
+    "speaker": 2,
+    "en": "I can accept that. It's fair for both sides.",
+    "th": "ผมรับได้ครับ ยุติธรรมกับทั้งสองฝ่าย"
+   },
+   {
+    "speaker": 1,
+    "en": "I think he'll accept it too. I'll call him this afternoon.",
+    "th": "ฉันคิดว่าเขาก็น่าจะรับ ฉันจะโทรหาเขาบ่ายนี้"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Jun, please find out why the warehouse made this mistake.",
+    "th": "ดีมาก จุน ช่วยหาสาเหตุว่าทำไมคลังสินค้าถึงพลาดแบบนี้"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure. I'll send you a short report by Thursday.",
+    "th": "ได้ครับ ผมจะส่งรายงานสั้น ๆ ให้ภายในวันพฤหัส"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตัดสินใจเสนออะไรให้ลูกค้า",
+    "options": [
+     "คืนเงินเต็มจำนวน",
+     "เปลี่ยนกล่องที่เสียหายฟรีและลดยี่สิบเปอร์เซ็นต์",
+     "ส่งของใหม่ทั้งหมด",
+     "ไม่เสนออะไรเลย"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะโทรหาลูกค้าบ่ายนี้",
+    "options": [
+     "จุน",
+     "ไมเคิล",
+     "ฮันนาห์",
+     "คลังสินค้า"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "สินค้ามาถึงช้าไปเท่าไร",
+    "options": [
+     "สองวัน",
+     "สองสัปดาห์",
+     "หนึ่งเดือน",
+     "หนึ่งสัปดาห์"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทำไมฮันนาห์ไม่อยากเสียลูกค้ารายนี้",
+    "options": [
+     "เป็นลูกค้าเก่าแก่ที่สุดรายหนึ่ง",
+     "เขาสั่งของเยอะที่สุด",
+     "เขาเป็นเพื่อนของหัวหน้า",
+     "เขาจ่ายเงินล่วงหน้า"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "b1-m05",
+  "level": "B1",
+  "cat": "work",
+  "title": "รับสมาชิกทีมใหม่",
+  "speakers": [
+   "Laura",
+   "Chris",
+   "Priya",
+   "Sam"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "We interviewed three people for the designer job. Let's choose one today.",
+    "th": "เราสัมภาษณ์คนสามคนสำหรับตำแหน่งนักออกแบบ วันนี้มาเลือกกันหนึ่งคน"
+   },
+   {
+    "speaker": 1,
+    "en": "I liked Nina the most. Her portfolio was really strong.",
+    "th": "ผมชอบนีน่าที่สุด พอร์ตโฟลิโอของเธอแข็งมาก"
+   },
+   {
+    "speaker": 2,
+    "en": "She's good, but she has no experience with mobile apps.",
+    "th": "เธอเก่งนะ แต่ไม่มีประสบการณ์กับแอปมือถือเลย"
+   },
+   {
+    "speaker": 3,
+    "en": "Alex has five years of mobile experience. I think he's safer.",
+    "th": "อเล็กซ์มีประสบการณ์มือถือห้าปี ผมว่าเขาปลอดภัยกว่า"
+   },
+   {
+    "speaker": 1,
+    "en": "But Alex asked for a much higher salary than our budget.",
+    "th": "แต่อเล็กซ์ขอเงินเดือนสูงกว่างบเรามาก"
+   },
+   {
+    "speaker": 0,
+    "en": "That's true. How much higher was it, Sam?",
+    "th": "จริง สูงกว่าเท่าไรนะ แซม"
+   },
+   {
+    "speaker": 3,
+    "en": "About ten thousand dollars a year more than we planned.",
+    "th": "ประมาณหนึ่งหมื่นดอลลาร์ต่อปีมากกว่าที่เราวางแผนไว้"
+   },
+   {
+    "speaker": 2,
+    "en": "What if we hire Nina and give her a mobile design course?",
+    "th": "ถ้าเราจ้างนีน่าแล้วส่งเธอไปเรียนคอร์สออกแบบมือถือล่ะ"
+   },
+   {
+    "speaker": 1,
+    "en": "I like that. The course is much cheaper than the salary difference.",
+    "th": "ผมชอบนะ ค่าคอร์สถูกกว่าส่วนต่างเงินเดือนเยอะเลย"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay, we'll offer the job to Nina. Sam, can you call her tomorrow?",
+    "th": "โอเค เราจะเสนองานให้นีน่า แซม คุณโทรหาเธอพรุ่งนี้ได้ไหม"
+   },
+   {
+    "speaker": 3,
+    "en": "Yes, I'll call her tomorrow morning and send the offer letter.",
+    "th": "ได้ครับ ผมจะโทรหาเธอพรุ่งนี้เช้าแล้วส่งจดหมายเสนองาน"
+   },
+   {
+    "speaker": 2,
+    "en": "And I'll find a good mobile course for her by next week.",
+    "th": "ส่วนฉันจะหาคอร์สมือถือดี ๆ ให้เธอภายในสัปดาห์หน้า"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. If she says yes, she can start on the first of next month.",
+    "th": "เยี่ยม ถ้าเธอตอบตกลง ก็เริ่มงานได้วันที่หนึ่งเดือนหน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตัดสินใจจ้างใคร",
+    "options": [
+     "นีน่า",
+     "อเล็กซ์",
+     "ยังไม่ได้ตัดสินใจ",
+     "จ้างทั้งสองคน"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะหาคอร์สออกแบบมือถือ",
+    "options": [
+     "แซม",
+     "ปรียา",
+     "คริส",
+     "ลอร่า"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "อเล็กซ์ขอเงินเดือนสูงกว่างบประมาณเท่าไรต่อปี",
+    "options": [
+     "ประมาณหนึ่งพันดอลลาร์",
+     "ประมาณห้าหมื่นดอลลาร์",
+     "ประมาณหนึ่งหมื่นดอลลาร์",
+     "ประมาณห้าพันดอลลาร์"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ทำไมปรียากังวลเรื่องนีน่า",
+    "options": [
+     "พอร์ตโฟลิโอไม่ดี",
+     "ขอเงินเดือนสูง",
+     "เริ่มงานไม่ได้",
+     "ไม่มีประสบการณ์แอปมือถือ"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "b1-m06",
+  "level": "B1",
+  "cat": "work",
+  "title": "ทบทวนงานที่ส่งไม่ทันกำหนด",
+  "speakers": [
+   "David",
+   "Emma",
+   "Raj"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "This is not about blame. We just want to learn why we missed the deadline.",
+    "th": "การประชุมนี้ไม่ได้มาหาคนผิดนะ เราแค่อยากรู้ว่าทำไมถึงส่งงานไม่ทัน"
+   },
+   {
+    "speaker": 1,
+    "en": "I think the main problem was that the client changed the design twice.",
+    "th": "ฉันคิดว่าปัญหาหลักคือลูกค้าเปลี่ยนดีไซน์สองครั้ง"
+   },
+   {
+    "speaker": 2,
+    "en": "That's part of it, but we also started testing too late.",
+    "th": "นั่นก็ส่วนหนึ่ง แต่เราก็เริ่มทดสอบช้าเกินไปด้วย"
+   },
+   {
+    "speaker": 0,
+    "en": "How late were we in the end?",
+    "th": "สุดท้ายแล้วเราช้าไปเท่าไร"
+   },
+   {
+    "speaker": 1,
+    "en": "Nine days. The client was not happy, but they didn't cancel.",
+    "th": "เก้าวัน ลูกค้าไม่ค่อยพอใจ แต่เขาก็ไม่ได้ยกเลิก"
+   },
+   {
+    "speaker": 2,
+    "en": "Next time we should test every week, not only at the end.",
+    "th": "คราวหน้าเราควรทดสอบทุกสัปดาห์ ไม่ใช่แค่ตอนท้าย"
+   },
+   {
+    "speaker": 1,
+    "en": "Weekly testing takes time, though. Our team is already very busy.",
+    "th": "แต่การทดสอบทุกสัปดาห์ใช้เวลานะ ทีมเรายุ่งมากอยู่แล้ว"
+   },
+   {
+    "speaker": 0,
+    "en": "What if we test every two weeks and limit client changes after the first month?",
+    "th": "ถ้าเราทดสอบทุกสองสัปดาห์ และจำกัดการเปลี่ยนแปลงของลูกค้าหลังเดือนแรกล่ะ"
+   },
+   {
+    "speaker": 2,
+    "en": "Every two weeks is fine with me. It's much better than before.",
+    "th": "ทุกสองสัปดาห์ผมโอเค ดีกว่าเดิมเยอะ"
+   },
+   {
+    "speaker": 1,
+    "en": "Agreed. I can add a rule about changes to our next contract.",
+    "th": "เห็นด้วย ฉันเพิ่มกฎเรื่องการเปลี่ยนแปลงลงในสัญญาฉบับหน้าได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Emma updates the contract, and Raj makes a testing schedule.",
+    "th": "ดี เอ็มม่าแก้สัญญา ส่วนราชทำตารางการทดสอบ"
+   },
+   {
+    "speaker": 2,
+    "en": "I'll have the testing schedule ready by the end of next week.",
+    "th": "ผมจะทำตารางทดสอบให้เสร็จภายในสิ้นสัปดาห์หน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตกลงจะทดสอบบ่อยแค่ไหน",
+    "options": [
+     "ทุกสัปดาห์",
+     "ทุกเดือน",
+     "เฉพาะตอนท้ายโปรเจกต์",
+     "ทุกสองสัปดาห์"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะแก้ไขสัญญา",
+    "options": [
+     "เอ็มม่า",
+     "ราช",
+     "เดวิด",
+     "ลูกค้า"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ครั้งนี้ทีมส่งงานช้าไปกี่วัน",
+    "options": [
+     "ห้าวัน",
+     "เก้าวัน",
+     "สิบเก้าวัน",
+     "สองวัน"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ทำไมเอ็มม่าไม่อยากทดสอบทุกสัปดาห์",
+    "options": [
+     "ไม่มีเครื่องมือทดสอบ",
+     "ลูกค้าไม่อนุญาต",
+     "ทีมยุ่งมากอยู่แล้ว",
+     "ค่าใช้จ่ายสูง"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "b1-m07",
+  "level": "B1",
+  "cat": "work",
+  "title": "ทำงานจากบ้านสัปดาห์ละสองวัน",
+  "speakers": [
+   "Karen",
+   "Leo",
+   "Yuki",
+   "Marcus"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "The company now allows two remote days a week. We need to plan how it works for us.",
+    "th": "ตอนนี้บริษัทอนุญาตให้ทำงานจากที่อื่นได้สัปดาห์ละสองวัน เราต้องวางแผนว่าจะทำยังไง"
+   },
+   {
+    "speaker": 1,
+    "en": "Can everyone choose their own days? That would be the easiest.",
+    "th": "ทุกคนเลือกวันเองได้ไหม แบบนั้นง่ายที่สุด"
+   },
+   {
+    "speaker": 2,
+    "en": "I'm worried that we'll never be in the office at the same time.",
+    "th": "ฉันกังวลว่าเราจะไม่ได้อยู่ออฟฟิศพร้อมกันเลย"
+   },
+   {
+    "speaker": 3,
+    "en": "Me too. Our planning meetings work much better in person.",
+    "th": "ผมก็เหมือนกัน การประชุมวางแผนของเราได้ผลดีกว่าเมื่อเจอกันตัวจริง"
+   },
+   {
+    "speaker": 1,
+    "en": "Then maybe we choose one team day when everybody comes in.",
+    "th": "งั้นอาจเลือกวันทีมหนึ่งวันที่ทุกคนต้องเข้ามา"
+   },
+   {
+    "speaker": 0,
+    "en": "I like that. Which day would be best for the team day?",
+    "th": "ฉันชอบนะ วันไหนดีที่สุดสำหรับเป็นวันทีม"
+   },
+   {
+    "speaker": 2,
+    "en": "Tuesday, because we already have the planning meeting that morning.",
+    "th": "วันอังคาร เพราะเรามีประชุมวางแผนเช้าวันนั้นอยู่แล้ว"
+   },
+   {
+    "speaker": 3,
+    "en": "Tuesday is fine. Then people can choose their two remote days freely.",
+    "th": "วันอังคารโอเค แล้วทุกคนเลือกวันทำงานนอกออฟฟิศสองวันได้อิสระ"
+   },
+   {
+    "speaker": 1,
+    "en": "Except Tuesday, of course. I'm happy with that.",
+    "th": "ยกเว้นวันอังคารแน่นอน ผมพอใจแบบนั้น"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay. Team day is Tuesday. Please put your remote days in the shared calendar.",
+    "th": "โอเค วันทีมคือวันอังคาร กรุณาใส่วันทำงานนอกออฟฟิศในปฏิทินกลาง"
+   },
+   {
+    "speaker": 2,
+    "en": "I can set up the shared calendar today.",
+    "th": "ฉันตั้งค่าปฏิทินกลางให้วันนี้ได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks, Yuki. Everyone, add your days before Friday. We start the first week of next month.",
+    "th": "ขอบคุณ ยูกิ ทุกคนใส่วันของตัวเองก่อนวันศุกร์นะ เราเริ่มสัปดาห์แรกของเดือนหน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมเลือกวันไหนเป็นวันทีม",
+    "options": [
+     "วันจันทร์",
+     "วันศุกร์",
+     "วันอังคาร",
+     "วันพุธ"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครจะตั้งค่าปฏิทินกลาง",
+    "options": [
+     "ลีโอ",
+     "มาร์คัส",
+     "คาเรน",
+     "ยูกิ"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทุกคนต้องใส่วันทำงานนอกออฟฟิศในปฏิทินก่อนวันไหน",
+    "options": [
+     "วันศุกร์",
+     "วันอังคาร",
+     "สิ้นเดือน",
+     "วันจันทร์หน้า"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ทำไมยูกิกังวลถ้าทุกคนเลือกวันเอง",
+    "options": [
+     "อินเทอร์เน็ตที่บ้านช้า",
+     "ทีมอาจไม่ได้อยู่ออฟฟิศพร้อมกันเลย",
+     "หัวหน้าไม่อนุญาต",
+     "ออฟฟิศไม่มีที่นั่งพอ"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "b1-m08",
+  "level": "B1",
+  "cat": "work",
+  "title": "เลือกระหว่างผู้ขายสองราย",
+  "speakers": [
+   "Paul",
+   "Olivia",
+   "Hiro"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "We need a new cleaning company for the office. We have two offers.",
+    "th": "เราต้องการบริษัททำความสะอาดใหม่สำหรับออฟฟิศ ตอนนี้มีข้อเสนอสองเจ้า"
+   },
+   {
+    "speaker": 1,
+    "en": "The first company is cheaper, about two thousand dollars a month.",
+    "th": "บริษัทแรกถูกกว่า ประมาณสองพันดอลลาร์ต่อเดือน"
+   },
+   {
+    "speaker": 2,
+    "en": "But they only clean three days a week. The second one cleans every day.",
+    "th": "แต่เขาทำความสะอาดแค่สามวันต่อสัปดาห์ บริษัทที่สองทำทุกวัน"
+   },
+   {
+    "speaker": 0,
+    "en": "And how much does the second company cost?",
+    "th": "แล้วบริษัทที่สองราคาเท่าไร"
+   },
+   {
+    "speaker": 2,
+    "en": "Two thousand eight hundred a month. So eight hundred dollars more.",
+    "th": "สองพันแปดร้อยต่อเดือน แพงกว่าแปดร้อยดอลลาร์"
+   },
+   {
+    "speaker": 1,
+    "en": "That's too expensive. Three days is enough for a small office like ours.",
+    "th": "แพงเกินไป สามวันก็พอแล้วสำหรับออฟฟิศเล็ก ๆ แบบเรา"
+   },
+   {
+    "speaker": 2,
+    "en": "I'm not sure. The kitchen gets really dirty after two days.",
+    "th": "ผมไม่แน่ใจนะ ครัวสกปรกมากหลังผ่านไปสองวัน"
+   },
+   {
+    "speaker": 0,
+    "en": "Could we ask the first company to add the kitchen on the other days?",
+    "th": "เราขอให้บริษัทแรกมาทำครัวในวันที่เหลือเพิ่มได้ไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Good idea. I'll ask them for a price for that today.",
+    "th": "ความคิดดี ฉันจะขอราคาสำหรับเรื่องนี้วันนี้เลย"
+   },
+   {
+    "speaker": 2,
+    "en": "If the total is under twenty-four hundred, I'm happy with the first company.",
+    "th": "ถ้ารวมแล้วไม่ถึงสองพันสี่ร้อย ผมโอเคกับบริษัทแรก"
+   },
+   {
+    "speaker": 0,
+    "en": "Agreed. Olivia gets the price, and I'll sign the contract by the twentieth.",
+    "th": "ตกลง โอลิเวียไปขอราคา แล้วผมจะเซ็นสัญญาภายในวันที่ยี่สิบ"
+   },
+   {
+    "speaker": 1,
+    "en": "I'll email you both as soon as they reply.",
+    "th": "ฉันจะอีเมลหาทั้งสองคนทันทีที่เขาตอบ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตกลงอย่างไรในตอนท้าย",
+    "options": [
+     "เลือกบริษัทที่สองทันที",
+     "เลือกบริษัทแรกถ้ารวมราคาครัวแล้วไม่ถึงสองพันสี่ร้อย",
+     "ทำความสะอาดกันเอง",
+     "หาบริษัทที่สามเพิ่ม"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะไปขอราคาจากบริษัทแรก",
+    "options": [
+     "ฮิโระ",
+     "พอล",
+     "โอลิเวีย",
+     "บริษัทที่สอง"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "บริษัทที่สองคิดราคาต่อเดือนเท่าไร",
+    "options": [
+     "สองพันดอลลาร์",
+     "แปดร้อยดอลลาร์",
+     "สองพันสี่ร้อยดอลลาร์",
+     "สองพันแปดร้อยดอลลาร์"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทำไมฮิโระไม่แน่ใจเรื่องทำความสะอาดแค่สามวัน",
+    "options": [
+     "ครัวสกปรกมากหลังสองวัน",
+     "ออฟฟิศใหญ่เกินไป",
+     "พนักงานบ่นเรื่องห้องน้ำ",
+     "บริษัทแรกมาสายบ่อย"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "b1-m09",
+  "level": "B1",
+  "cat": "work",
+  "title": "เป้าหมายรายไตรมาส",
+  "speakers": [
+   "Jessica",
+   "Mark",
+   "Fatima",
+   "Ryan"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's review our sales targets for next quarter. Mark, can you start?",
+    "th": "มาทบทวนเป้ายอดขายไตรมาสหน้ากัน มาร์ก เริ่มก่อนได้ไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Sure. Management wants us to grow sales by twenty percent.",
+    "th": "ได้ครับ ผู้บริหารอยากให้เราเพิ่มยอดขายยี่สิบเปอร์เซ็นต์"
+   },
+   {
+    "speaker": 2,
+    "en": "Twenty percent is not realistic. Last quarter we only grew by eight.",
+    "th": "ยี่สิบเปอร์เซ็นต์ไม่สมจริงเลย ไตรมาสที่แล้วเราโตแค่แปด"
+   },
+   {
+    "speaker": 3,
+    "en": "But we have two new products now. That should help a lot.",
+    "th": "แต่ตอนนี้เรามีสินค้าใหม่สองตัว น่าจะช่วยได้เยอะ"
+   },
+   {
+    "speaker": 2,
+    "en": "Maybe, but customers need time to learn about new products.",
+    "th": "อาจจะ แต่ลูกค้าต้องใช้เวลาทำความรู้จักสินค้าใหม่"
+   },
+   {
+    "speaker": 0,
+    "en": "So what number do you think is realistic, Fatima?",
+    "th": "แล้วคุณคิดว่าตัวเลขเท่าไรถึงจะสมจริง ฟาติมา"
+   },
+   {
+    "speaker": 2,
+    "en": "Around twelve percent, maybe fifteen if the new products sell well.",
+    "th": "ประมาณสิบสองเปอร์เซ็นต์ อาจถึงสิบห้าถ้าสินค้าใหม่ขายดี"
+   },
+   {
+    "speaker": 1,
+    "en": "Management won't like twelve. Can we say fifteen?",
+    "th": "ผู้บริหารคงไม่ชอบสิบสอง เราบอกสิบห้าได้ไหม"
+   },
+   {
+    "speaker": 3,
+    "en": "Fifteen is possible if we hire one more salesperson.",
+    "th": "สิบห้าเป็นไปได้ ถ้าเราจ้างเซลส์เพิ่มอีกหนึ่งคน"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay. Our target is fifteen percent, and we'll ask for one new salesperson.",
+    "th": "โอเค เป้าของเราคือสิบห้าเปอร์เซ็นต์ และเราจะขอเซลส์เพิ่มหนึ่งคน"
+   },
+   {
+    "speaker": 1,
+    "en": "I'll present the number to management on Thursday.",
+    "th": "ผมจะนำเสนอตัวเลขนี้ต่อผู้บริหารวันพฤหัส"
+   },
+   {
+    "speaker": 3,
+    "en": "And I'll write the job description for the new salesperson.",
+    "th": "ส่วนผมจะเขียนรายละเอียดงานสำหรับเซลส์คนใหม่"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks. Ryan, please send it to me before Wednesday.",
+    "th": "ขอบคุณ ไรอัน ช่วยส่งให้ฉันก่อนวันพุธนะ"
+   }
+  ],
+  "questions": [
+   {
+    "q": "เป้ายอดขายสุดท้ายที่ตกลงกันคือเท่าไร",
+    "options": [
+     "สิบห้าเปอร์เซ็นต์",
+     "ยี่สิบเปอร์เซ็นต์",
+     "สิบสองเปอร์เซ็นต์",
+     "แปดเปอร์เซ็นต์"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะนำเสนอตัวเลขต่อผู้บริหาร",
+    "options": [
+     "ไรอัน",
+     "มาร์ก",
+     "ฟาติมา",
+     "เจสสิก้า"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ไตรมาสที่แล้วยอดขายโตขึ้นกี่เปอร์เซ็นต์",
+    "options": [
+     "สิบห้าเปอร์เซ็นต์",
+     "สิบสองเปอร์เซ็นต์",
+     "แปดเปอร์เซ็นต์",
+     "ยี่สิบเปอร์เซ็นต์"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ทำไมฟาติมาคิดว่าสินค้าใหม่อาจไม่ช่วยมากนัก",
+    "options": [
+     "สินค้าใหม่ราคาแพงเกินไป",
+     "สินค้าใหม่ยังผลิตไม่เสร็จ",
+     "คู่แข่งมีสินค้าเหมือนกัน",
+     "ลูกค้าต้องใช้เวลาทำความรู้จักสินค้าใหม่"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "b1-m10",
+  "level": "B1",
+  "cat": "work",
+  "title": "ติดตามเหตุการณ์ด้านความปลอดภัย",
+  "speakers": [
+   "Steven",
+   "Julia",
+   "Arjun"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "This is a follow-up on last week's security problem. Arjun, can you explain what happened?",
+    "th": "นี่คือการติดตามปัญหาความปลอดภัยเมื่อสัปดาห์ที่แล้ว อาร์จุน อธิบายหน่อยได้ไหมว่าเกิดอะไรขึ้น"
+   },
+   {
+    "speaker": 2,
+    "en": "An employee clicked a link in a fake email and entered their password.",
+    "th": "พนักงานคนหนึ่งคลิกลิงก์ในอีเมลปลอมแล้วใส่รหัสผ่าน"
+   },
+   {
+    "speaker": 1,
+    "en": "Did anyone get into our customer data?",
+    "th": "มีใครเข้าถึงข้อมูลลูกค้าของเราได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "No. We noticed it after forty minutes and locked the account.",
+    "th": "ไม่มี เราเห็นภายในสี่สิบนาทีแล้วล็อกบัญชีไว้"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. How do we stop this from happening again?",
+    "th": "ดี แล้วเราจะป้องกันไม่ให้เกิดอีกได้ยังไง"
+   },
+   {
+    "speaker": 1,
+    "en": "I think everyone should take security training every month.",
+    "th": "ฉันคิดว่าทุกคนควรอบรมเรื่องความปลอดภัยทุกเดือน"
+   },
+   {
+    "speaker": 2,
+    "en": "Every month is too much. People will stop paying attention.",
+    "th": "ทุกเดือนมากเกินไป คนจะเลิกสนใจ"
+   },
+   {
+    "speaker": 1,
+    "en": "Then what about short training every three months, plus fake test emails?",
+    "th": "งั้นอบรมสั้น ๆ ทุกสามเดือน บวกกับอีเมลทดสอบปลอมล่ะ"
+   },
+   {
+    "speaker": 2,
+    "en": "That's better. And we should turn on two-step login for everyone.",
+    "th": "แบบนั้นดีกว่า และเราควรเปิดการล็อกอินสองขั้นตอนให้ทุกคน"
+   },
+   {
+    "speaker": 0,
+    "en": "Okay, let's do both. Arjun, when can two-step login be ready?",
+    "th": "โอเค ทำทั้งสองอย่างเลย อาร์จุน การล็อกอินสองขั้นตอนพร้อมเมื่อไร"
+   },
+   {
+    "speaker": 2,
+    "en": "I can turn it on for the whole company by the end of this month.",
+    "th": "ผมเปิดให้ทั้งบริษัทได้ภายในสิ้นเดือนนี้"
+   },
+   {
+    "speaker": 1,
+    "en": "And I'll plan the first training session for next month.",
+    "th": "ส่วนฉันจะวางแผนการอบรมครั้งแรกในเดือนหน้า"
+   },
+   {
+    "speaker": 0,
+    "en": "Perfect. I'll write a short email to all staff about what happened.",
+    "th": "เยี่ยม ผมจะเขียนอีเมลสั้น ๆ ถึงพนักงานทุกคนเรื่องที่เกิดขึ้น"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตกลงอบรมเรื่องความปลอดภัยบ่อยแค่ไหน",
+    "options": [
+     "ทุกเดือน",
+     "ปีละครั้ง",
+     "ทุกสัปดาห์",
+     "ทุกสามเดือน"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะเปิดการล็อกอินสองขั้นตอน",
+    "options": [
+     "อาร์จุน",
+     "จูเลีย",
+     "สตีเวน",
+     "พนักงานแต่ละคน"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ทีมพบปัญหาและล็อกบัญชีได้ภายในกี่นาที",
+    "options": [
+     "สี่นาที",
+     "สี่สิบนาที",
+     "สิบสี่นาที",
+     "สี่ชั่วโมง"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ทำไมอาร์จุนไม่อยากให้อบรมทุกเดือน",
+    "options": [
+     "ค่าใช้จ่ายสูง",
+     "ไม่มีผู้สอน",
+     "คนจะเลิกสนใจ",
+     "พนักงานไม่มีเวลาเลย"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "b1-m11",
+  "level": "B1",
+  "cat": "work",
+  "title": "ปรับบทบาทในทีม",
+  "speakers": [
+   "Nancy",
+   "Victor",
+   "Lily",
+   "Ahmed"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Our team is growing, so we need to change some roles. Let's discuss it openly.",
+    "th": "ทีมเรากำลังโต เลยต้องปรับบางบทบาท มาคุยกันแบบเปิดใจนะ"
+   },
+   {
+    "speaker": 1,
+    "en": "Right now I lead the project and also do all the reporting. It's too much.",
+    "th": "ตอนนี้ผมดูแลโปรเจกต์และทำรายงานทั้งหมดด้วย มันเยอะเกินไป"
+   },
+   {
+    "speaker": 2,
+    "en": "I could take over the weekly reports. I enjoy working with numbers.",
+    "th": "ฉันรับทำรายงานรายสัปดาห์แทนได้ ฉันชอบทำงานกับตัวเลข"
+   },
+   {
+    "speaker": 3,
+    "en": "But Lily already handles customer support. Won't that be too much for her?",
+    "th": "แต่ลิลลี่ดูแลซัพพอร์ตลูกค้าอยู่แล้ว จะไม่หนักเกินไปเหรอ"
+   },
+   {
+    "speaker": 2,
+    "en": "Maybe. Ahmed, could you help with support on Mondays and Fridays?",
+    "th": "อาจจะ อาเหม็ด คุณช่วยซัพพอร์ตวันจันทร์กับวันศุกร์ได้ไหม"
+   },
+   {
+    "speaker": 3,
+    "en": "I can do Mondays, but Fridays I have the client calls.",
+    "th": "วันจันทร์ผมได้ แต่วันศุกร์ผมมีโทรคุยกับลูกค้า"
+   },
+   {
+    "speaker": 0,
+    "en": "What about Mondays and Wednesdays instead?",
+    "th": "งั้นเปลี่ยนเป็นวันจันทร์กับวันพุธแทนล่ะ"
+   },
+   {
+    "speaker": 3,
+    "en": "Wednesdays are fine. Okay, Mondays and Wednesdays.",
+    "th": "วันพุธได้ครับ โอเค วันจันทร์กับวันพุธ"
+   },
+   {
+    "speaker": 1,
+    "en": "Great. Then I can focus on leading the project.",
+    "th": "ดีมาก แบบนี้ผมจะได้โฟกัสกับการดูแลโปรเจกต์"
+   },
+   {
+    "speaker": 0,
+    "en": "So to summarize: Lily does reports, and Ahmed helps with support two days a week.",
+    "th": "สรุปนะ ลิลลี่ทำรายงาน ส่วนอาเหม็ดช่วยซัพพอร์ตสัปดาห์ละสองวัน"
+   },
+   {
+    "speaker": 1,
+    "en": "I'll show Lily how I do the reports on Thursday.",
+    "th": "ผมจะสอนลิลลี่วิธีทำรายงานวันพฤหัส"
+   },
+   {
+    "speaker": 0,
+    "en": "Thanks. The new roles start on the first of next month. Let's check again after six weeks.",
+    "th": "ขอบคุณ บทบาทใหม่เริ่มวันที่หนึ่งเดือนหน้า แล้วมาทบทวนกันอีกครั้งหลังหกสัปดาห์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ใครจะรับทำรายงานรายสัปดาห์แทนวิกเตอร์",
+    "options": [
+     "อาเหม็ด",
+     "แนนซี่",
+     "ลิลลี่",
+     "วิกเตอร์ทำต่อเอง"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "สุดท้ายอาเหม็ดจะช่วยซัพพอร์ตวันไหน",
+    "options": [
+     "วันจันทร์และวันศุกร์",
+     "วันพุธและวันศุกร์",
+     "ทุกวัน",
+     "วันจันทร์และวันพุธ"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทีมจะทบทวนบทบาทใหม่อีกครั้งหลังกี่สัปดาห์",
+    "options": [
+     "หกสัปดาห์",
+     "สองสัปดาห์",
+     "สี่สัปดาห์",
+     "สิบสัปดาห์"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ทำไมอาเหม็ดช่วยวันศุกร์ไม่ได้",
+    "options": [
+     "ทำงานจากบ้าน",
+     "มีโทรคุยกับลูกค้า",
+     "ต้องทำรายงาน",
+     "ลาพักร้อน"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "b1-m12",
+  "level": "B1",
+  "cat": "work",
+  "title": "เตรียมรับการตรวจสอบบัญชี",
+  "speakers": [
+   "Diana",
+   "George",
+   "Mina"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "The auditors arrive in three weeks. Let's check that we're ready.",
+    "th": "ผู้ตรวจสอบจะมาในอีกสามสัปดาห์ มาเช็กกันว่าเราพร้อมหรือยัง"
+   },
+   {
+    "speaker": 1,
+    "en": "Most of our files are ready, but some receipts from March are missing.",
+    "th": "ไฟล์ส่วนใหญ่พร้อมแล้ว แต่ใบเสร็จบางใบจากเดือนมีนาคมหายไป"
+   },
+   {
+    "speaker": 2,
+    "en": "How many receipts are we talking about?",
+    "th": "เราพูดถึงใบเสร็จกี่ใบ"
+   },
+   {
+    "speaker": 1,
+    "en": "About thirty. Most are small travel costs.",
+    "th": "ประมาณสามสิบใบ ส่วนใหญ่เป็นค่าเดินทางเล็ก ๆ น้อย ๆ"
+   },
+   {
+    "speaker": 0,
+    "en": "Can we get copies from the people who traveled?",
+    "th": "เราขอสำเนาจากคนที่เดินทางได้ไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes, but that will take a lot of time. Maybe we just explain it to the auditors.",
+    "th": "ได้ แต่จะใช้เวลาเยอะมาก บางทีเราอธิบายกับผู้ตรวจสอบไปเลยก็ได้"
+   },
+   {
+    "speaker": 1,
+    "en": "I don't think that's a good idea. Missing receipts can cause a bad report.",
+    "th": "ผมว่าไม่ค่อยดีนะ ใบเสร็จที่หายไปอาจทำให้ผลรายงานออกมาไม่ดี"
+   },
+   {
+    "speaker": 0,
+    "en": "Let's try to get as many copies as possible and explain the rest.",
+    "th": "เราพยายามขอสำเนาให้ได้มากที่สุด แล้วอธิบายส่วนที่เหลือ"
+   },
+   {
+    "speaker": 2,
+    "en": "Okay. I'll email everyone who traveled in March today.",
+    "th": "โอเค ฉันจะอีเมลหาทุกคนที่เดินทางในเดือนมีนาคมวันนี้"
+   },
+   {
+    "speaker": 1,
+    "en": "And I'll write a short note for the auditors about the rest.",
+    "th": "ส่วนผมจะเขียนบันทึกสั้น ๆ ถึงผู้ตรวจสอบเรื่องที่เหลือ"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Please finish everything one week before they arrive.",
+    "th": "ดี ช่วยทำทุกอย่างให้เสร็จหนึ่งสัปดาห์ก่อนเขามานะ"
+   },
+   {
+    "speaker": 2,
+    "en": "No problem. I'll give you an update next Monday.",
+    "th": "ไม่มีปัญหา ฉันจะอัปเดตให้วันจันทร์หน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตัดสินใจจัดการใบเสร็จที่หายอย่างไร",
+    "options": [
+     "ไม่บอกผู้ตรวจสอบ",
+     "ขอสำเนาให้มากที่สุดแล้วอธิบายส่วนที่เหลือ",
+     "อธิบายอย่างเดียวโดยไม่ขอสำเนา",
+     "เลื่อนการตรวจสอบ"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะอีเมลหาคนที่เดินทางในเดือนมีนาคม",
+    "options": [
+     "จอร์จ",
+     "ไดอาน่า",
+     "มีนา",
+     "ผู้ตรวจสอบ"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "มีใบเสร็จหายไปประมาณกี่ใบ",
+    "options": [
+     "ประมาณสามใบ",
+     "ประมาณสามร้อยใบ",
+     "ประมาณสิบสามใบ",
+     "ประมาณสามสิบใบ"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทำไมจอร์จไม่อยากแค่อธิบายกับผู้ตรวจสอบ",
+    "options": [
+     "อาจทำให้ผลรายงานออกมาไม่ดี",
+     "ผู้ตรวจสอบไม่ฟัง",
+     "ใช้เวลานานเกินไป",
+     "ไม่มีใครรู้รายละเอียด"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "b1-m13",
+  "level": "B1",
+  "cat": "work",
+  "title": "ทบทวนแคมเปญการตลาด",
+  "speakers": [
+   "Rachel",
+   "Ethan",
+   "Sofia",
+   "Ken"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's look at the results of our summer campaign. Sofia, what do the numbers say?",
+    "th": "มาดูผลแคมเปญหน้าร้อนกัน โซเฟีย ตัวเลขบอกอะไรบ้าง"
+   },
+   {
+    "speaker": 2,
+    "en": "Social media ads worked well. We got about four thousand new visitors.",
+    "th": "โฆษณาโซเชียลมีเดียได้ผลดี เราได้ผู้เข้าชมใหม่ประมาณสี่พันคน"
+   },
+   {
+    "speaker": 1,
+    "en": "And the radio ads? We spent a lot of money on them.",
+    "th": "แล้วโฆษณาวิทยุล่ะ เราจ่ายไปเยอะเลย"
+   },
+   {
+    "speaker": 2,
+    "en": "Not so good. Only a few people said they heard about us on the radio.",
+    "th": "ไม่ค่อยดี มีคนแค่ไม่กี่คนบอกว่ารู้จักเราจากวิทยุ"
+   },
+   {
+    "speaker": 3,
+    "en": "Then I think we should stop radio completely next time.",
+    "th": "งั้นผมว่าคราวหน้าเราควรเลิกวิทยุไปเลย"
+   },
+   {
+    "speaker": 1,
+    "en": "Radio is good for older customers, though. Social media doesn't reach them.",
+    "th": "แต่วิทยุดีสำหรับลูกค้าสูงอายุนะ โซเชียลมีเดียเข้าไม่ถึงพวกเขา"
+   },
+   {
+    "speaker": 0,
+    "en": "Maybe we cut radio by half and move that money to social media.",
+    "th": "บางทีเราลดวิทยุลงครึ่งหนึ่ง แล้วย้ายเงินไปโซเชียลมีเดีย"
+   },
+   {
+    "speaker": 3,
+    "en": "Half is okay. Let's test it for one more campaign.",
+    "th": "ครึ่งหนึ่งก็ได้ ลองทดสอบอีกหนึ่งแคมเปญ"
+   },
+   {
+    "speaker": 1,
+    "en": "Fine with me. Can we also ask customers how they found us?",
+    "th": "ผมโอเค เราถามลูกค้าด้วยได้ไหมว่ารู้จักเราจากไหน"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes. I'll add that question to our website form this week.",
+    "th": "ได้ ฉันจะเพิ่มคำถามนั้นในฟอร์มบนเว็บไซต์สัปดาห์นี้"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Ken, please prepare the new budget split by next Friday.",
+    "th": "เยี่ยม เคน ช่วยเตรียมการแบ่งงบใหม่ภายในวันศุกร์หน้า"
+   },
+   {
+    "speaker": 3,
+    "en": "Will do. I'll send it to everyone before the weekend.",
+    "th": "ได้ครับ ผมจะส่งให้ทุกคนก่อนวันหยุดสุดสัปดาห์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตัดสินใจเรื่องโฆษณาวิทยุอย่างไร",
+    "options": [
+     "ลดลงครึ่งหนึ่ง",
+     "เลิกทั้งหมด",
+     "เพิ่มงบเป็นสองเท่า",
+     "ใช้เท่าเดิม"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะเพิ่มคำถามในฟอร์มบนเว็บไซต์",
+    "options": [
+     "เคน",
+     "โซเฟีย",
+     "อีธาน",
+     "เรเชล"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "โฆษณาโซเชียลมีเดียนำผู้เข้าชมใหม่มาประมาณกี่คน",
+    "options": [
+     "สี่ร้อยคน",
+     "สี่หมื่นคน",
+     "สี่พันคน",
+     "หนึ่งพันคน"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ทำไมอีธานไม่อยากเลิกโฆษณาวิทยุทั้งหมด",
+    "options": [
+     "ราคาโฆษณาวิทยุถูก",
+     "สัญญายังไม่หมด",
+     "วิทยุได้ผลดีที่สุด",
+     "วิทยุเข้าถึงลูกค้าสูงอายุ"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "b1-m14",
+  "level": "B1",
+  "cat": "work",
+  "title": "ผลสำรวจความพึงพอใจลูกค้า",
+  "speakers": [
+   "Monica",
+   "Andrew",
+   "Chloe"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "The customer survey results are in. Chloe, can you give us the main points?",
+    "th": "ผลสำรวจลูกค้าออกมาแล้ว โคลอี้ ช่วยสรุปประเด็นหลักให้หน่อย"
+   },
+   {
+    "speaker": 2,
+    "en": "Sure. Seventy-five percent of customers are happy with our product.",
+    "th": "ได้ค่ะ ลูกค้าเจ็ดสิบห้าเปอร์เซ็นต์พอใจกับสินค้าของเรา"
+   },
+   {
+    "speaker": 1,
+    "en": "That sounds good. What are the other twenty-five percent unhappy about?",
+    "th": "ฟังดูดีนะ แล้วอีกยี่สิบห้าเปอร์เซ็นต์ไม่พอใจเรื่องอะไร"
+   },
+   {
+    "speaker": 2,
+    "en": "Mostly slow replies from support. Some waited three days for an answer.",
+    "th": "ส่วนใหญ่เรื่องซัพพอร์ตตอบช้า บางคนรอคำตอบถึงสามวัน"
+   },
+   {
+    "speaker": 0,
+    "en": "Three days is too long. What can we do quickly?",
+    "th": "สามวันนานเกินไป เราทำอะไรได้เร็ว ๆ บ้าง"
+   },
+   {
+    "speaker": 1,
+    "en": "We could hire two more support people.",
+    "th": "เราจ้างคนซัพพอร์ตเพิ่มอีกสองคนได้"
+   },
+   {
+    "speaker": 2,
+    "en": "That takes months. A chat bot for simple questions would be faster.",
+    "th": "แบบนั้นใช้เวลาหลายเดือน แชตบอตสำหรับคำถามง่าย ๆ จะเร็วกว่า"
+   },
+   {
+    "speaker": 1,
+    "en": "Customers often hate bots. They want to talk to a real person.",
+    "th": "ลูกค้ามักเกลียดบอตนะ เขาอยากคุยกับคนจริง ๆ"
+   },
+   {
+    "speaker": 0,
+    "en": "Then let's add a simple help page now and hire one person this quarter.",
+    "th": "งั้นทำหน้าช่วยเหลือง่าย ๆ ตอนนี้ แล้วจ้างคนเพิ่มหนึ่งคนในไตรมาสนี้"
+   },
+   {
+    "speaker": 2,
+    "en": "I can write the help page. I know the common questions well.",
+    "th": "ฉันเขียนหน้าช่วยเหลือได้ ฉันรู้คำถามที่เจอบ่อยดี"
+   },
+   {
+    "speaker": 1,
+    "en": "And I'll start looking for the new support person.",
+    "th": "ส่วนผมจะเริ่มหาคนซัพพอร์ตคนใหม่"
+   },
+   {
+    "speaker": 0,
+    "en": "Good. Chloe, please have the help page online in two weeks.",
+    "th": "ดี โคลอี้ ช่วยทำหน้าช่วยเหลือให้ขึ้นออนไลน์ภายในสองสัปดาห์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตัดสินใจทำอะไร",
+    "options": [
+     "ใช้แชตบอตตอบลูกค้า",
+     "จ้างคนซัพพอร์ตเพิ่มสองคน",
+     "ไม่เปลี่ยนแปลงอะไร",
+     "ทำหน้าช่วยเหลือและจ้างคนซัพพอร์ตเพิ่มหนึ่งคน"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะเขียนหน้าช่วยเหลือ",
+    "options": [
+     "โคลอี้",
+     "แอนดรูว์",
+     "โมนิก้า",
+     "คนซัพพอร์ตคนใหม่"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ลูกค้ากี่เปอร์เซ็นต์ที่พอใจกับสินค้า",
+    "options": [
+     "ยี่สิบห้าเปอร์เซ็นต์",
+     "เจ็ดสิบห้าเปอร์เซ็นต์",
+     "ห้าสิบเปอร์เซ็นต์",
+     "เก้าสิบเปอร์เซ็นต์"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ทำไมแอนดรูว์ไม่ชอบความคิดเรื่องแชตบอต",
+    "options": [
+     "แชตบอตแพงเกินไป",
+     "ทำแชตบอตไม่เป็น",
+     "ลูกค้าอยากคุยกับคนจริง",
+     "แชตบอตใช้เวลาหลายเดือน"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "b1-m15",
+  "level": "B1",
+  "cat": "work",
+  "title": "แผนย้ายระบบ",
+  "speakers": [
+   "Brian",
+   "Tina",
+   "Carlos",
+   "Ella"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Today we plan the move from our old system to the new one. Carlos, what's the timeline?",
+    "th": "วันนี้เราวางแผนย้ายจากระบบเก่าไประบบใหม่ คาร์ลอส ไทม์ไลน์เป็นยังไง"
+   },
+   {
+    "speaker": 2,
+    "en": "We need about six weeks in total, including two weeks of testing.",
+    "th": "เราต้องใช้ประมาณหกสัปดาห์ทั้งหมด รวมทดสอบสองสัปดาห์"
+   },
+   {
+    "speaker": 1,
+    "en": "When do we turn off the old system?",
+    "th": "แล้วเราจะปิดระบบเก่าเมื่อไร"
+   },
+   {
+    "speaker": 2,
+    "en": "I'd like to turn it off right after we move the data.",
+    "th": "ผมอยากปิดทันทีหลังย้ายข้อมูลเสร็จ"
+   },
+   {
+    "speaker": 3,
+    "en": "That's risky. If something goes wrong, we have nothing to go back to.",
+    "th": "มันเสี่ยงนะ ถ้ามีอะไรผิดพลาด เราจะไม่มีอะไรให้ย้อนกลับไปใช้"
+   },
+   {
+    "speaker": 1,
+    "en": "I agree with Ella. Our customers can't wait if the system is down.",
+    "th": "ฉันเห็นด้วยกับเอลล่า ลูกค้าเรารอไม่ได้ถ้าระบบล่ม"
+   },
+   {
+    "speaker": 2,
+    "en": "Keeping both systems costs money, though. Maybe a few thousand a month.",
+    "th": "แต่การเก็บทั้งสองระบบไว้มีค่าใช้จ่ายนะ อาจหลายพันต่อเดือน"
+   },
+   {
+    "speaker": 0,
+    "en": "How about we keep the old system for one month after the move, then turn it off?",
+    "th": "ถ้าเราเก็บระบบเก่าไว้หนึ่งเดือนหลังย้าย แล้วค่อยปิดล่ะ"
+   },
+   {
+    "speaker": 3,
+    "en": "One month sounds fair. It gives us time to find problems.",
+    "th": "หนึ่งเดือนฟังดูสมเหตุสมผล มีเวลาหาปัญหา"
+   },
+   {
+    "speaker": 2,
+    "en": "Okay, I can live with that. I'll update the plan.",
+    "th": "โอเค ผมรับได้ ผมจะแก้แผน"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Tina, please tell customers about the change two weeks before.",
+    "th": "ดีมาก ทีน่า ช่วยแจ้งลูกค้าเรื่องการเปลี่ยนแปลงล่วงหน้าสองสัปดาห์"
+   },
+   {
+    "speaker": 1,
+    "en": "Sure. I'll write the customer email and show it to you first.",
+    "th": "ได้ค่ะ ฉันจะเขียนอีเมลถึงลูกค้าแล้วให้คุณดูก่อน"
+   },
+   {
+    "speaker": 3,
+    "en": "I'll prepare a backup of all data before the move starts.",
+    "th": "ฉันจะเตรียมสำรองข้อมูลทั้งหมดก่อนเริ่มย้าย"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตัดสินใจเรื่องระบบเก่าอย่างไร",
+    "options": [
+     "ปิดทันทีหลังย้ายข้อมูล",
+     "เก็บไว้ตลอดไป",
+     "เก็บไว้หนึ่งเดือนหลังย้ายแล้วค่อยปิด",
+     "ปิดก่อนย้ายข้อมูล"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครจะแจ้งลูกค้าเรื่องการเปลี่ยนแปลง",
+    "options": [
+     "เอลล่า",
+     "คาร์ลอส",
+     "ไบรอัน",
+     "ทีน่า"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "การย้ายระบบใช้เวลาทั้งหมดประมาณกี่สัปดาห์",
+    "options": [
+     "หกสัปดาห์",
+     "สองสัปดาห์",
+     "สี่สัปดาห์",
+     "สิบสัปดาห์"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ทำไมเอลล่าไม่อยากปิดระบบเก่าทันที",
+    "options": [
+     "ระบบใหม่แพงเกินไป",
+     "ถ้ามีปัญหาจะไม่มีระบบให้ย้อนกลับ",
+     "ลูกค้าชอบระบบเก่า",
+     "ข้อมูลยังย้ายไม่ได้"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "b1-m16",
+  "level": "B1",
+  "cat": "work",
+  "title": "วางแผนงานสัมมนาประจำปี",
+  "speakers": [
+   "Helen",
+   "Jack",
+   "Nora"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's plan this year's team event. We have a budget of five thousand dollars.",
+    "th": "มาวางแผนงานสัมมนาทีมปีนี้กัน เรามีงบห้าพันดอลลาร์"
+   },
+   {
+    "speaker": 1,
+    "en": "Last year we went to the beach. Everyone loved it.",
+    "th": "ปีที่แล้วเราไปทะเล ทุกคนชอบมาก"
+   },
+   {
+    "speaker": 2,
+    "en": "Yes, but the hotel was very expensive, and the bus took five hours.",
+    "th": "ใช่ แต่โรงแรมแพงมาก แล้วรถบัสใช้เวลาห้าชั่วโมง"
+   },
+   {
+    "speaker": 1,
+    "en": "What about a place closer to the city this time?",
+    "th": "คราวนี้เป็นที่ใกล้เมืองกว่านี้ล่ะ"
+   },
+   {
+    "speaker": 2,
+    "en": "There's a nice lake resort only two hours away.",
+    "th": "มีรีสอร์ตริมทะเลสาบสวย ๆ ห่างไปแค่สองชั่วโมง"
+   },
+   {
+    "speaker": 0,
+    "en": "Sounds good. Can we fit everyone in the budget there?",
+    "th": "ฟังดูดี งบเราพอสำหรับทุกคนที่นั่นไหม"
+   },
+   {
+    "speaker": 2,
+    "en": "For one night, yes. For two nights, we'd need more money.",
+    "th": "ถ้าหนึ่งคืนพอ ถ้าสองคืนเราต้องใช้เงินเพิ่ม"
+   },
+   {
+    "speaker": 1,
+    "en": "One night is too short. People want time to relax.",
+    "th": "หนึ่งคืนสั้นเกินไป ทุกคนอยากมีเวลาพักผ่อน"
+   },
+   {
+    "speaker": 0,
+    "en": "Let's do one night, but start early on Friday morning so we get two full days.",
+    "th": "เอาหนึ่งคืน แต่ออกเดินทางเช้าวันศุกร์ จะได้มีสองวันเต็ม"
+   },
+   {
+    "speaker": 1,
+    "en": "Okay, that's a good compromise. I'm in.",
+    "th": "โอเค เป็นการประนีประนอมที่ดี ผมเอาด้วย"
+   },
+   {
+    "speaker": 0,
+    "en": "Nora, can you book the resort? Jack, please plan the activities.",
+    "th": "โนร่า คุณจองรีสอร์ตได้ไหม แจ็ก ช่วยวางแผนกิจกรรมนะ"
+   },
+   {
+    "speaker": 2,
+    "en": "I'll book it by the end of this week before prices go up.",
+    "th": "ฉันจะจองภายในสิ้นสัปดาห์นี้ก่อนราคาขึ้น"
+   }
+  ],
+  "questions": [
+   {
+    "q": "สุดท้ายตกลงพักที่รีสอร์ตกี่คืน",
+    "options": [
+     "สองคืน",
+     "หนึ่งคืน",
+     "สามคืน",
+     "ไม่ค้างคืน"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะวางแผนกิจกรรม",
+    "options": [
+     "โนร่า",
+     "เฮเลน",
+     "แจ็ก",
+     "รีสอร์ต"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "รีสอร์ตริมทะเลสาบอยู่ห่างกี่ชั่วโมง",
+    "options": [
+     "ห้าชั่วโมง",
+     "หนึ่งชั่วโมง",
+     "สามชั่วโมง",
+     "สองชั่วโมง"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทำไมโนร่าไม่อยากไปที่เดิมเหมือนปีที่แล้ว",
+    "options": [
+     "โรงแรมแพงและเดินทางนาน",
+     "ทุกคนไม่ชอบทะเล",
+     "อากาศไม่ดี",
+     "ทะเลปิด"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "b1-m17",
+  "level": "B1",
+  "cat": "work",
+  "title": "ปัญหาคุณภาพสินค้าจากโรงงาน",
+  "speakers": [
+   "Frank",
+   "Irene",
+   "Ali",
+   "Wendy"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "We have a quality problem with the last shipment. Irene, please explain.",
+    "th": "เรามีปัญหาคุณภาพกับสินค้าล็อตล่าสุด ไอรีน ช่วยอธิบายหน่อย"
+   },
+   {
+    "speaker": 1,
+    "en": "About ten percent of the chairs have broken legs. Customers are returning them.",
+    "th": "เก้าอี้ประมาณสิบเปอร์เซ็นต์ขาหัก ลูกค้ากำลังส่งคืน"
+   },
+   {
+    "speaker": 2,
+    "en": "The factory says the damage happened during shipping, not production.",
+    "th": "โรงงานบอกว่าเสียหายตอนขนส่ง ไม่ใช่ตอนผลิต"
+   },
+   {
+    "speaker": 3,
+    "en": "I'm not sure. The boxes looked fine when they arrived.",
+    "th": "ฉันไม่แน่ใจนะ กล่องดูปกติดีตอนมาถึง"
+   },
+   {
+    "speaker": 0,
+    "en": "So we don't know who is responsible yet. What should we do first?",
+    "th": "งั้นเรายังไม่รู้ว่าใครต้องรับผิดชอบ เราควรทำอะไรก่อน"
+   },
+   {
+    "speaker": 2,
+    "en": "I think we should stop ordering from this factory right now.",
+    "th": "ผมคิดว่าเราควรหยุดสั่งจากโรงงานนี้ทันที"
+   },
+   {
+    "speaker": 1,
+    "en": "That's too fast. They've been a good partner for six years.",
+    "th": "เร็วเกินไป เขาเป็นพาร์ตเนอร์ที่ดีมาหกปีแล้ว"
+   },
+   {
+    "speaker": 0,
+    "en": "Let's send someone to check the factory before we decide anything.",
+    "th": "ส่งคนไปตรวจโรงงานก่อนที่เราจะตัดสินใจอะไรดีกว่า"
+   },
+   {
+    "speaker": 3,
+    "en": "I can go next week. I know their quality manager.",
+    "th": "ฉันไปได้สัปดาห์หน้า ฉันรู้จักผู้จัดการฝ่ายคุณภาพของเขา"
+   },
+   {
+    "speaker": 2,
+    "en": "Okay, but let's pause new orders until Wendy comes back.",
+    "th": "โอเค แต่หยุดสั่งของใหม่ไว้ก่อนจนกว่าเวนดี้จะกลับมา"
+   },
+   {
+    "speaker": 0,
+    "en": "Fair enough. We pause orders, and Wendy visits the factory next week.",
+    "th": "ยุติธรรมดี เราหยุดสั่งของไว้ก่อน และเวนดี้ไปเยี่ยมโรงงานสัปดาห์หน้า"
+   },
+   {
+    "speaker": 1,
+    "en": "I'll send replacement chairs to the unhappy customers by Friday.",
+    "th": "ฉันจะส่งเก้าอี้ทดแทนให้ลูกค้าที่ไม่พอใจภายในวันศุกร์"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตัดสินใจอย่างไรเรื่องการสั่งของจากโรงงาน",
+    "options": [
+     "หยุดสั่งไว้ก่อนจนกว่าจะตรวจโรงงาน",
+     "เลิกใช้โรงงานนี้ถาวร",
+     "สั่งเพิ่มเป็นสองเท่า",
+     "สั่งตามปกติ"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ใครจะไปตรวจโรงงาน",
+    "options": [
+     "ไอรีน",
+     "เวนดี้",
+     "อาลี",
+     "แฟรงก์"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "เก้าอี้ที่เสียหายมีประมาณกี่เปอร์เซ็นต์",
+    "options": [
+     "หนึ่งเปอร์เซ็นต์",
+     "ห้าสิบเปอร์เซ็นต์",
+     "สิบเปอร์เซ็นต์",
+     "หกเปอร์เซ็นต์"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ทำไมไอรีนคิดว่าการเลิกใช้โรงงานทันทีเร็วเกินไป",
+    "options": [
+     "โรงงานใหม่แพงกว่า",
+     "ลูกค้าชอบเก้าอี้แบบนี้",
+     "สัญญายังไม่หมด",
+     "เป็นพาร์ตเนอร์ที่ดีมาหกปี"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "b1-m18",
+  "level": "B1",
+  "cat": "work",
+  "title": "ปรับปรุงขั้นตอนรับพนักงานใหม่",
+  "speakers": [
+   "Susan",
+   "Peter",
+   "Amara"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "New employees say their first week is confusing. Let's improve our onboarding.",
+    "th": "พนักงานใหม่บอกว่าสัปดาห์แรกสับสนมาก มาปรับปรุงการรับพนักงานใหม่กัน"
+   },
+   {
+    "speaker": 1,
+    "en": "The main problem is that their laptops are often not ready on day one.",
+    "th": "ปัญหาหลักคือแล็ปท็อปมักไม่พร้อมในวันแรก"
+   },
+   {
+    "speaker": 2,
+    "en": "Also, nobody tells them who to ask for help.",
+    "th": "แล้วก็ไม่มีใครบอกเขาว่าต้องถามใครเวลาต้องการความช่วยเหลือ"
+   },
+   {
+    "speaker": 0,
+    "en": "What if every new person gets a buddy for the first month?",
+    "th": "ถ้าพนักงานใหม่ทุกคนมีบัดดี้ในเดือนแรกล่ะ"
+   },
+   {
+    "speaker": 1,
+    "en": "Good idea, but our senior staff are already very busy.",
+    "th": "ความคิดดี แต่พนักงานอาวุโสก็ยุ่งมากอยู่แล้ว"
+   },
+   {
+    "speaker": 2,
+    "en": "The buddy doesn't have to be senior. Anyone with one year of experience is fine.",
+    "th": "บัดดี้ไม่จำเป็นต้องเป็นคนอาวุโส ใครมีประสบการณ์หนึ่งปีก็ได้"
+   },
+   {
+    "speaker": 1,
+    "en": "Okay, that makes it easier. And the laptops?",
+    "th": "โอเค แบบนั้นง่ายขึ้น แล้วเรื่องแล็ปท็อปล่ะ"
+   },
+   {
+    "speaker": 0,
+    "en": "IT should get the start date at least ten days before.",
+    "th": "ฝ่ายไอทีควรได้รับวันเริ่มงานล่วงหน้าอย่างน้อยสิบวัน"
+   },
+   {
+    "speaker": 1,
+    "en": "I'll talk to IT and set up that rule this week.",
+    "th": "ผมจะคุยกับไอทีแล้วตั้งกฎนั้นสัปดาห์นี้"
+   },
+   {
+    "speaker": 2,
+    "en": "And I'll make a list of people who can be buddies.",
+    "th": "ส่วนฉันจะทำรายชื่อคนที่เป็นบัดดี้ได้"
+   },
+   {
+    "speaker": 0,
+    "en": "Great. Let's try this with the three people starting next month.",
+    "th": "เยี่ยม ลองใช้กับสามคนที่จะเริ่มงานเดือนหน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตกลงให้พนักงานใหม่ได้รับอะไร",
+    "options": [
+     "แล็ปท็อปใหม่ราคาแพง",
+     "วันหยุดเพิ่ม",
+     "คอร์สอบรมออนไลน์",
+     "บัดดี้ในเดือนแรก"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ใครจะคุยกับฝ่ายไอที",
+    "options": [
+     "ปีเตอร์",
+     "อมารา",
+     "ซูซาน",
+     "พนักงานใหม่"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ฝ่ายไอทีควรได้รับวันเริ่มงานล่วงหน้าอย่างน้อยกี่วัน",
+    "options": [
+     "สามวัน",
+     "สิบวัน",
+     "หนึ่งเดือน",
+     "หนึ่งวัน"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ทำไมปีเตอร์กังวลเรื่องระบบบัดดี้",
+    "options": [
+     "ไม่มีงบ",
+     "พนักงานใหม่ไม่ชอบ",
+     "พนักงานอาวุโสยุ่งมากอยู่แล้ว",
+     "ไอทีไม่เห็นด้วย"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "b1-m19",
+  "level": "B1",
+  "cat": "work",
+  "title": "ลดค่าใช้จ่ายสำนักงาน",
+  "speakers": [
+   "Victoria",
+   "Sam",
+   "Joy",
+   "Martin"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Our office rent goes up twenty percent next year. We need to talk about options.",
+    "th": "ค่าเช่าออฟฟิศจะขึ้นยี่สิบเปอร์เซ็นต์ปีหน้า เราต้องคุยกันเรื่องทางเลือก"
+   },
+   {
+    "speaker": 1,
+    "en": "Since people work from home two days a week, we could rent a smaller office.",
+    "th": "เพราะคนทำงานจากบ้านสัปดาห์ละสองวัน เราเช่าออฟฟิศเล็กลงได้"
+   },
+   {
+    "speaker": 2,
+    "en": "A smaller office means no meeting rooms. That's a real problem.",
+    "th": "ออฟฟิศเล็กลงหมายถึงไม่มีห้องประชุม นั่นเป็นปัญหาจริง ๆ"
+   },
+   {
+    "speaker": 3,
+    "en": "We could rent meeting rooms by the hour when we need them.",
+    "th": "เราเช่าห้องประชุมรายชั่วโมงเวลาที่ต้องใช้ได้"
+   },
+   {
+    "speaker": 2,
+    "en": "That gets expensive if we use them every day.",
+    "th": "แบบนั้นจะแพงถ้าเราใช้ทุกวัน"
+   },
+   {
+    "speaker": 0,
+    "en": "How many hours a week do we actually use meeting rooms, Martin?",
+    "th": "จริง ๆ แล้วเราใช้ห้องประชุมกี่ชั่วโมงต่อสัปดาห์ มาร์ติน"
+   },
+   {
+    "speaker": 3,
+    "en": "About twelve hours a week, based on last month's booking data.",
+    "th": "ประมาณสิบสองชั่วโมงต่อสัปดาห์ จากข้อมูลการจองเดือนที่แล้ว"
+   },
+   {
+    "speaker": 1,
+    "en": "That's not much. Renting by the hour would still save money.",
+    "th": "ไม่เยอะเลย เช่ารายชั่วโมงก็ยังประหยัดเงินได้"
+   },
+   {
+    "speaker": 2,
+    "en": "Okay, if the numbers show savings, I'll agree. But we need one small room.",
+    "th": "โอเค ถ้าตัวเลขแสดงว่าประหยัดจริง ฉันเห็นด้วย แต่เราต้องมีห้องเล็กหนึ่งห้อง"
+   },
+   {
+    "speaker": 0,
+    "en": "Fair. Let's look for a smaller office with one small meeting room.",
+    "th": "ยุติธรรม มาหาออฟฟิศที่เล็กลงแต่มีห้องประชุมเล็กหนึ่งห้อง"
+   },
+   {
+    "speaker": 3,
+    "en": "I'll compare costs for three offices and share them by the fifteenth.",
+    "th": "ผมจะเปรียบเทียบค่าใช้จ่ายของออฟฟิศสามแห่งแล้วแชร์ภายในวันที่สิบห้า"
+   },
+   {
+    "speaker": 1,
+    "en": "I'll ask our team which days they plan to come in.",
+    "th": "ผมจะถามทีมว่าวางแผนเข้าออฟฟิศวันไหนบ้าง"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ที่ประชุมตัดสินใจหาออฟฟิศแบบไหน",
+    "options": [
+     "ออฟฟิศใหญ่ขึ้น",
+     "ทำงานจากบ้านทั้งหมด",
+     "ออฟฟิศเล็กลงที่มีห้องประชุมเล็กหนึ่งห้อง",
+     "อยู่ออฟฟิศเดิมต่อ"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "ใครจะเปรียบเทียบค่าใช้จ่ายของออฟฟิศสามแห่ง",
+    "options": [
+     "จอย",
+     "แซม",
+     "วิกตอเรีย",
+     "มาร์ติน"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทีมใช้ห้องประชุมประมาณกี่ชั่วโมงต่อสัปดาห์",
+    "options": [
+     "สิบสองชั่วโมง",
+     "ยี่สิบชั่วโมง",
+     "สองชั่วโมง",
+     "สี่สิบชั่วโมง"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ทำไมต้องคุยเรื่องนี้ตั้งแต่แรก",
+    "options": [
+     "ออฟฟิศเก่าเกินไป",
+     "ค่าเช่าจะขึ้นยี่สิบเปอร์เซ็นต์",
+     "ทีมจะเพิ่มคน",
+     "เจ้าของขายตึก"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "b1-m20",
+  "level": "B1",
+  "cat": "work",
+  "title": "อัปเดตแอปเวอร์ชันใหม่",
+  "speakers": [
+   "Kate",
+   "Owen",
+   "Lina"
+  ],
+  "lines": [
+   {
+    "speaker": 0,
+    "en": "Let's decide what goes into the next app update. We have room for two features.",
+    "th": "มาตัดสินใจว่าอัปเดตแอปครั้งหน้าจะมีอะไร เรามีที่สำหรับสองฟีเจอร์"
+   },
+   {
+    "speaker": 1,
+    "en": "Customers ask for dark mode the most. It's easy to build, too.",
+    "th": "ลูกค้าขอโหมดมืดมากที่สุด แถมทำง่ายด้วย"
+   },
+   {
+    "speaker": 2,
+    "en": "I think offline mode is more important. Many users have weak internet.",
+    "th": "ฉันว่าโหมดออฟไลน์สำคัญกว่า ผู้ใช้หลายคนอินเทอร์เน็ตไม่ดี"
+   },
+   {
+    "speaker": 1,
+    "en": "Offline mode takes about six weeks. Dark mode takes only one.",
+    "th": "โหมดออฟไลน์ใช้เวลาประมาณหกสัปดาห์ โหมดมืดใช้แค่หนึ่ง"
+   },
+   {
+    "speaker": 0,
+    "en": "And the update is planned for when?",
+    "th": "แล้วอัปเดตวางแผนไว้เมื่อไร"
+   },
+   {
+    "speaker": 2,
+    "en": "In eight weeks. So we can do both, but nothing else.",
+    "th": "อีกแปดสัปดาห์ เราทำได้ทั้งสองอย่าง แต่อย่างอื่นไม่ได้"
+   },
+   {
+    "speaker": 1,
+    "en": "That leaves no time for testing. I'm worried about bugs.",
+    "th": "แบบนั้นไม่มีเวลาทดสอบเลย ผมกังวลเรื่องบั๊ก"
+   },
+   {
+    "speaker": 0,
+    "en": "Let's do dark mode in this update and offline mode in the next one.",
+    "th": "ทำโหมดมืดในอัปเดตนี้ แล้วโหมดออฟไลน์ในอัปเดตถัดไป"
+   },
+   {
+    "speaker": 2,
+    "en": "Okay, but please promise offline mode comes next. It really matters.",
+    "th": "โอเค แต่สัญญานะว่าโหมดออฟไลน์มาครั้งหน้า มันสำคัญจริง ๆ"
+   },
+   {
+    "speaker": 0,
+    "en": "Promised. Owen, can you start dark mode on Monday?",
+    "th": "สัญญา โอเว่น เริ่มทำโหมดมืดวันจันทร์ได้ไหม"
+   },
+   {
+    "speaker": 1,
+    "en": "Yes. I'll finish it in one week and then help with testing.",
+    "th": "ได้ครับ ผมจะทำให้เสร็จในหนึ่งสัปดาห์แล้วไปช่วยทดสอบ"
+   },
+   {
+    "speaker": 2,
+    "en": "And I'll start planning offline mode so we're ready next time.",
+    "th": "ส่วนฉันจะเริ่มวางแผนโหมดออฟไลน์ไว้ให้พร้อมสำหรับครั้งหน้า"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ฟีเจอร์ไหนจะอยู่ในอัปเดตครั้งนี้",
+    "options": [
+     "โหมดออฟไลน์",
+     "โหมดมืด",
+     "ทั้งสองฟีเจอร์",
+     "ไม่มีฟีเจอร์ใหม่"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "ใครจะเริ่มวางแผนโหมดออฟไลน์",
+    "options": [
+     "โอเว่น",
+     "เคท",
+     "ลีน่า",
+     "ลูกค้า"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "การทำโหมดออฟไลน์ใช้เวลาประมาณกี่สัปดาห์",
+    "options": [
+     "หนึ่งสัปดาห์",
+     "แปดสัปดาห์",
+     "สองสัปดาห์",
+     "หกสัปดาห์"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "ทำไมลีน่าคิดว่าโหมดออฟไลน์สำคัญ",
+    "options": [
+     "ผู้ใช้หลายคนอินเทอร์เน็ตไม่ดี",
+     "ลูกค้าขอมากที่สุด",
+     "ทำง่ายที่สุด",
+     "คู่แข่งมีแล้ว"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+]
