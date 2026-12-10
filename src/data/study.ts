@@ -1,0 +1,153 @@
+// Spaced review (FSRS) and the daily plan: what is due, which new words come next, the streak.
+import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card as FsrsCard, type Grade } from 'ts-fsrs'
+import { BUILTIN_WORDS, CATEGORIES, type Word } from './content'
+import { db, getSettings, startOfToday, today, type CardRow, type DayRow, type Settings } from './db'
+
+export { Rating, State }
+export type { Grade }
+
+const scheduler = fsrs(generatorParameters({ enable_fuzz: true, enable_short_term: true }))
+
+// A card counts as remembered once FSRS expects it to stay in memory for three weeks.
+const KNOWN_STABILITY_DAYS = 21
+
+export type WordStatus = 'new' | 'learning' | 'known'
+
+export function statusOf(card: CardRow | undefined): WordStatus {
+  if (!card) return 'new'
+  return card.state === State.Review && card.stability >= KNOWN_STABILITY_DAYS ? 'known' : 'learning'
+}
+
+function toFsrs(row: CardRow | undefined, now: Date): FsrsCard {
+  if (!row) return createEmptyCard(now)
+  return { ...row, due: new Date(row.due), last_review: row.last_review ? new Date(row.last_review) : undefined }
+}
+
+// When each of the four answers would bring the card back.
+export function previewDue(row: CardRow | undefined, now = new Date()): Record<Grade, number> {
+  const preview = scheduler.repeat(toFsrs(row, now), now)
+  const out = {} as Record<Grade, number>
+  for (const g of [Rating.Again, Rating.Hard, Rating.Good, Rating.Easy] as Grade[]) out[g] = preview[g].card.due.getTime()
+  return out
+}
+
+export function intervalLabel(ms: number): string {
+  const min = Math.round(ms / 60000)
+  if (min < 1) return '< 1 นาที'
+  if (min < 60) return `${min} นาที`
+  const hours = Math.round(min / 60)
+  if (hours < 24) return `${hours} ชม.`
+  const days = Math.round(hours / 24)
+  if (days < 31) return `${days} วัน`
+  const months = Math.round(days / 30)
+  if (months < 12) return `${months} เดือน`
+  return `${(days / 365).toFixed(1)} ปี`
+}
+
+// Saves one answer: the card's next review, the log entry and today's tally.
+export async function rate(word: Word, row: CardRow | undefined, grade: Grade, durationMs: number, direction: string) {
+  const now = new Date()
+  const next = scheduler.next(toFsrs(row, now), now, grade).card
+  const saved: CardRow = {
+    ...next,
+    wordId: word.id,
+    due: next.due.getTime(),
+    last_review: next.last_review?.getTime(),
+    addedAt: row?.addedAt ?? now.getTime(),
+    suspended: row?.suspended,
+  }
+  await db.transaction('rw', db.cards, db.reviewLog, db.days, async () => {
+    await db.cards.put(saved)
+    await db.reviewLog.add({ wordId: word.id, rating: grade, time: now.getTime(), durationMs, direction })
+  })
+  await recordProgress()
+  return saved
+}
+
+export async function allWords(): Promise<Word[]> {
+  const custom = await db.customWords.toArray()
+  return [...custom.map((w) => ({ ...w, custom: true })), ...BUILTIN_WORDS]
+}
+
+// Scales the daily amounts to the chosen practice time (the full amounts are for 30 minutes).
+function scale(s: Settings) {
+  return s.dailyMinutes === 30 ? 1 : s.dailyMinutes === 20 ? 2 / 3 : 1 / 3
+}
+
+export type Plan = {
+  due: { word: Word; card: CardRow }[] // reviews left for today, oldest first
+  fresh: Word[] // new words left for today
+  reviewsDone: number
+  learnedToday: number
+  dueTotal: number // everything due, before today's cap
+  newTarget: number
+}
+
+export async function buildPlan(): Promise<Plan> {
+  const s = await getSettings()
+  const words = await allWords()
+  const byId = new Map(words.map((w) => [w.id, w]))
+  const cards = await db.cards.toArray()
+  const known = new Set(cards.map((c) => c.wordId))
+  const start = startOfToday()
+  const endOfDay = start + 86400000
+  const now = Date.now()
+
+  const todayLog = await db.reviewLog.where('time').aboveOrEqual(start).toArray()
+  const addedToday = new Set(cards.filter((c) => c.addedAt >= start).map((c) => c.wordId))
+  const learnedToday = addedToday.size
+  // Answers on words first met today are part of learning them, not reviews.
+  const reviewsDone = new Set(todayLog.filter((r) => !addedToday.has(r.wordId)).map((r) => r.wordId)).size
+
+  // Review cards due any time today; cards still in short learning steps only once their minutes are up.
+  const dueAll = cards
+    .filter((c) => !c.suspended && byId.has(c.wordId))
+    .filter((c) => (c.state === State.Review ? c.due < endOfDay : c.due <= now))
+    .sort((a, b) => a.due - b.due)
+
+  const k = scale(s)
+  const reviewCap = Math.round(s.maxReviews * k)
+  // A big backlog means fewer new words, so the work does not pile up.
+  const newTarget = dueAll.length > 50 ? Math.min(5, Math.round(s.newPerDay * k)) : Math.round(s.newPerDay * k)
+
+  const due = dueAll.slice(0, Math.max(0, reviewCap - reviewsDone)).map((card) => ({ word: byId.get(card.wordId)!, card }))
+  const fresh = newWordQueue(words, known, s).slice(0, Math.max(0, newTarget - learnedToday))
+
+  return { due, fresh, reviewsDone, learnedToday, dueTotal: dueAll.length, newTarget }
+}
+
+// Words never studied: the user's own words first, then the current level, taking the categories in turn.
+export function newWordQueue(words: Word[], known: Set<string>, s: Settings): Word[] {
+  const unseen = words.filter((w) => !known.has(w.id) && s.categories.includes(w.cat))
+  const custom = unseen.filter((w) => w.custom)
+  const level = unseen.filter((w) => !w.custom && w.level === s.level)
+  const lanes = CATEGORIES.map((c) => level.filter((w) => w.cat === c))
+  const mixed: Word[] = []
+  for (let i = 0; mixed.length < level.length; i++) for (const lane of lanes) if (lane[i]) mixed.push(lane[i])
+  return [...custom, ...mixed]
+}
+
+// Keeps today's row up to date: what was done and how much the plan held in total.
+export async function recordProgress() {
+  const p = await buildPlan()
+  const done = p.reviewsDone + p.learnedToday
+  const row: DayRow = { date: today(), done, planned: done + p.due.length + p.fresh.length }
+  await db.days.put(row)
+}
+
+// A day counts towards the streak when at least 60% of its plan was done.
+export function dayMet(d: DayRow) {
+  return d.done > 0 && d.done >= 0.6 * d.planned
+}
+
+export function streak(days: DayRow[]): number {
+  const met = new Set(days.filter(dayMet).map((d) => d.date))
+  const d = new Date()
+  if (!met.has(today(d))) d.setDate(d.getDate() - 1)
+  let n = 0
+  while (met.has(today(d))) {
+    n++
+    d.setDate(d.getDate() - 1)
+  }
+  return n
+}

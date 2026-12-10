@@ -11,8 +11,10 @@
     "phone": "PHONE=1 vite"
   },
   "dependencies": {
+    "dexie": "^4.4.7",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "ts-fsrs": "^6.0.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

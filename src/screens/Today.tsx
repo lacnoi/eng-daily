@@ -1,0 +1,136 @@
+import type { Open } from '../App'
+import { LEVEL_TH } from '../data/content'
+import { db, getSettings, saveSettings, useLive } from '../data/db'
+import { buildPlan, statusOf, streak } from '../data/study'
+
+const BACKUP_EVERY_DAYS = 7
+
+export default function Today({ open }: { open: Open }) {
+  const data = useLive(async () => {
+    const [plan, settings, cards, days] = await Promise.all([
+      buildPlan(),
+      getSettings(),
+      db.cards.toArray(),
+      db.days.toArray(),
+    ])
+    return {
+      plan,
+      settings,
+      known: cards.filter((c) => statusOf(c) === 'known').length,
+      studied: cards.length,
+      firstStudied: Math.min(...cards.map((c) => c.addedAt)),
+      streak: streak(days),
+      now: Date.now(),
+    }
+  })
+  if (!data) return null
+  const { plan, settings, known, studied } = data
+
+  const reviewLeft = plan.due.length
+  const newLeft = plan.fresh.length
+  const steps = [
+    {
+      key: 'review',
+      title: 'ทบทวนคำที่ถึงรอบ',
+      detail: reviewLeft ? `${reviewLeft} คำ` : plan.reviewsDone ? `ทำแล้ว ${plan.reviewsDone} คำ` : 'วันนี้ไม่มีคำถึงรอบ',
+      done: reviewLeft === 0,
+      start: () => open({ kind: 'session', mode: 'review' }),
+    },
+    {
+      key: 'new',
+      title: 'เรียนคำใหม่',
+      detail: newLeft
+        ? `${newLeft} คำ ระดับ ${settings.level}`
+        : plan.learnedToday
+          ? `เรียนแล้ว ${plan.learnedToday} คำ`
+          : 'คำระดับนี้ครบแล้ว',
+      done: newLeft === 0,
+      start: () => open({ kind: 'session', mode: 'new' }),
+    },
+  ]
+  const next = steps.find((s) => !s.done)
+  // Remind once the oldest unsaved study is a week old.
+  const backupDue =
+    studied > 0 && data.now - Math.max(settings.lastBackup, data.firstStudied) > BACKUP_EVERY_DAYS * 86400000
+
+  return (
+    <div className="page">
+      <header className="today-head">
+        <div>
+          <p className="eyebrow">
+            {new Date(data.now).toLocaleDateString('th-TH', { weekday: 'long', day: 'numeric', month: 'long' })}
+          </p>
+          <h1>วันนี้</h1>
+        </div>
+        <button className="icon" aria-label="ตั้งค่า" onClick={() => open({ kind: 'settings' })}>
+          ⚙️
+        </button>
+      </header>
+
+      <div className="stat-row">
+        <div className="stat">
+          <b>{data.streak}</b>
+          <span>วันติดต่อกัน</span>
+        </div>
+        <div className="stat">
+          <b>{known}</b>
+          <span>คำที่จำได้</span>
+        </div>
+        <div className="stat">
+          <b>{settings.level}</b>
+          <span>{LEVEL_TH[settings.level!]}</span>
+        </div>
+      </div>
+
+      {backupDue && (
+        <div className="notice">
+          ไม่ได้สำรองข้อมูลมาเกิน {BACKUP_EVERY_DAYS} วัน{' '}
+          <button className="link" onClick={() => open({ kind: 'settings' })}>
+            ไปสำรองข้อมูล
+          </button>
+        </div>
+      )}
+
+      <section className="card">
+        <div className="plan-head">
+          <h2>แผนวันนี้</h2>
+          <select
+            value={settings.dailyMinutes}
+            onChange={(e) => saveSettings({ dailyMinutes: Number(e.target.value) as 10 | 20 | 30 })}
+          >
+            <option value={30}>30 นาที</option>
+            <option value={20}>20 นาที</option>
+            <option value={10}>10 นาที</option>
+          </select>
+        </div>
+        <ol className="plan">
+          {steps.map((s) => (
+            <li key={s.key} className={s.done ? 'step done' : 'step'}>
+              <button onClick={s.start} disabled={s.done}>
+                <span className="step-title">
+                  {s.done ? '✓ ' : ''}
+                  {s.title}
+                </span>
+                <span className="small">{s.detail}</span>
+              </button>
+            </li>
+          ))}
+          <li className="step later">
+            <span className="step-title">ฟัง พูดตาม อ่าน แต่งประโยค</span>
+            <span className="small">จะเพิ่มเข้าแผนในเวอร์ชันถัดไป</span>
+          </li>
+        </ol>
+      </section>
+
+      <div className="bottom-action">
+        {next ? (
+          <button className="primary" onClick={next.start}>
+            เริ่ม: {next.title}
+          </button>
+        ) : (
+          <p className="good center-text">เสร็จแผนวันนี้แล้ว เก่งมาก 🎉</p>
+        )}
+      </div>
+    </div>
+  )
+}

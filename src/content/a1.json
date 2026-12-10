@@ -1,0 +1,2282 @@
+[
+ {
+  "id": "a1-001",
+  "word": "work",
+  "ipa": "/wɝk/",
+  "pos": "verb",
+  "th": "ทำงาน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I work in an office.",
+    "th": "ฉันทำงานในออฟฟิศ"
+   },
+   {
+    "en": "She works from nine to five.",
+    "th": "เธอทำงานตั้งแต่เก้าโมงถึงห้าโมงเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a1-002",
+  "word": "job",
+  "ipa": "/dʒɑb/",
+  "pos": "noun",
+  "th": "งาน, อาชีพ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I like my new job.",
+    "th": "ฉันชอบงานใหม่ของฉัน"
+   },
+   {
+    "en": "What is your job?",
+    "th": "คุณทำงานอะไร"
+   }
+  ]
+ },
+ {
+  "id": "a1-003",
+  "word": "office",
+  "ipa": "/ˈɑfɪs/",
+  "pos": "noun",
+  "th": "สำนักงาน, ออฟฟิศ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our office is on the third floor.",
+    "th": "ออฟฟิศของเราอยู่ชั้นสาม"
+   },
+   {
+    "en": "I go to the office by bus.",
+    "th": "ฉันไปออฟฟิศโดยรถเมล์"
+   }
+  ]
+ },
+ {
+  "id": "a1-004",
+  "word": "boss",
+  "ipa": "/bɔs/",
+  "pos": "noun",
+  "th": "หัวหน้า, เจ้านาย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My boss is very nice.",
+    "th": "หัวหน้าของฉันใจดีมาก"
+   },
+   {
+    "en": "The boss is in a meeting.",
+    "th": "หัวหน้าอยู่ในที่ประชุม"
+   }
+  ]
+ },
+ {
+  "id": "a1-005",
+  "word": "meeting",
+  "ipa": "/ˈmitɪŋ/",
+  "pos": "noun",
+  "th": "การประชุม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have a meeting at ten.",
+    "th": "เรามีประชุมตอนสิบโมง"
+   },
+   {
+    "en": "The meeting room is very small.",
+    "th": "ห้องประชุมเล็กมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-006",
+  "word": "email",
+  "ipa": "/ˈimeɪl/",
+  "pos": "noun",
+  "th": "อีเมล",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I write emails every morning.",
+    "th": "ฉันเขียนอีเมลทุกเช้า"
+   },
+   {
+    "en": "Please read my email today.",
+    "th": "วันนี้ช่วยอ่านอีเมลของฉันด้วยนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-007",
+  "word": "computer",
+  "ipa": "/kəmˈpjutɚ/",
+  "pos": "noun",
+  "th": "คอมพิวเตอร์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My computer is very old.",
+    "th": "คอมพิวเตอร์ของฉันเก่ามาก"
+   },
+   {
+    "en": "I work on the computer all day.",
+    "th": "ฉันทำงานกับคอมพิวเตอร์ทั้งวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-008",
+  "word": "desk",
+  "ipa": "/dɛsk/",
+  "pos": "noun",
+  "th": "โต๊ะทำงาน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Your pen is on my desk.",
+    "th": "ปากกาของคุณอยู่บนโต๊ะฉัน"
+   },
+   {
+    "en": "My desk is next to the window.",
+    "th": "โต๊ะทำงานของฉันอยู่ข้างหน้าต่าง"
+   }
+  ]
+ },
+ {
+  "id": "a1-009",
+  "word": "phone",
+  "ipa": "/foʊn/",
+  "pos": "noun",
+  "th": "โทรศัพท์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My phone is on the desk.",
+    "th": "โทรศัพท์ของฉันอยู่บนโต๊ะ"
+   },
+   {
+    "en": "Can I use your phone, please?",
+    "th": "ขอใช้โทรศัพท์ของคุณหน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-010",
+  "word": "team",
+  "ipa": "/tim/",
+  "pos": "noun",
+  "th": "ทีม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our team has five people.",
+    "th": "ทีมของเรามีห้าคน"
+   },
+   {
+    "en": "I like working with my team.",
+    "th": "ฉันชอบทำงานกับทีมของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-011",
+  "word": "manager",
+  "ipa": "/ˈmænɪdʒɚ/",
+  "pos": "noun",
+  "th": "ผู้จัดการ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The manager is not here today.",
+    "th": "วันนี้ผู้จัดการไม่อยู่"
+   },
+   {
+    "en": "Please talk to the manager.",
+    "th": "กรุณาคุยกับผู้จัดการ"
+   }
+  ]
+ },
+ {
+  "id": "a1-012",
+  "word": "report",
+  "ipa": "/rɪˈpɔrt/",
+  "pos": "noun",
+  "th": "รายงาน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I need to write a report.",
+    "th": "ฉันต้องเขียนรายงาน"
+   },
+   {
+    "en": "The report is on your desk.",
+    "th": "รายงานอยู่บนโต๊ะของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "a1-013",
+  "word": "pen",
+  "ipa": "/pɛn/",
+  "pos": "noun",
+  "th": "ปากกา",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can I have a pen, please?",
+    "th": "ขอปากกาหน่อยได้ไหม"
+   },
+   {
+    "en": "This pen does not work.",
+    "th": "ปากกาด้ามนี้เขียนไม่ออก"
+   }
+  ]
+ },
+ {
+  "id": "a1-014",
+  "word": "paper",
+  "ipa": "/ˈpeɪpɚ/",
+  "pos": "noun",
+  "th": "กระดาษ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The printer has no paper.",
+    "th": "เครื่องพิมพ์ไม่มีกระดาษ"
+   },
+   {
+    "en": "Please write your name on this paper.",
+    "th": "กรุณาเขียนชื่อของคุณบนกระดาษแผ่นนี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-015",
+  "word": "call",
+  "ipa": "/kɔl/",
+  "pos": "verb",
+  "th": "โทร, เรียก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please call me after lunch.",
+    "th": "โทรหาฉันหลังมื้อเที่ยงนะ"
+   },
+   {
+    "en": "I call my boss every morning.",
+    "th": "ฉันโทรหาหัวหน้าทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-016",
+  "word": "write",
+  "ipa": "/raɪt/",
+  "pos": "verb",
+  "th": "เขียน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please write your phone number here.",
+    "th": "กรุณาเขียนเบอร์โทรศัพท์ของคุณตรงนี้"
+   },
+   {
+    "en": "I write a short report every day.",
+    "th": "ฉันเขียนรายงานสั้นๆ ทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-017",
+  "word": "read",
+  "ipa": "/rid/",
+  "pos": "verb",
+  "th": "อ่าน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I read my emails in the morning.",
+    "th": "ฉันอ่านอีเมลตอนเช้า"
+   },
+   {
+    "en": "Can you read this, please?",
+    "th": "ช่วยอ่านอันนี้หน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-018",
+  "word": "send",
+  "ipa": "/sɛnd/",
+  "pos": "verb",
+  "th": "ส่ง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please send me the report.",
+    "th": "ช่วยส่งรายงานให้ฉันหน่อย"
+   },
+   {
+    "en": "I send ten emails every day.",
+    "th": "ฉันส่งอีเมลวันละสิบฉบับ"
+   }
+  ]
+ },
+ {
+  "id": "a1-019",
+  "word": "start",
+  "ipa": "/stɑrt/",
+  "pos": "verb",
+  "th": "เริ่ม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I start work at nine.",
+    "th": "ฉันเริ่มงานตอนเก้าโมง"
+   },
+   {
+    "en": "The meeting starts at two o'clock.",
+    "th": "การประชุมเริ่มตอนบ่ายสองโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-020",
+  "word": "finish",
+  "ipa": "/ˈfɪnɪʃ/",
+  "pos": "verb",
+  "th": "เสร็จ, ทำให้เสร็จ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I finish work at five.",
+    "th": "ฉันเลิกงานตอนห้าโมงเย็น"
+   },
+   {
+    "en": "Can you finish this today?",
+    "th": "คุณทำอันนี้ให้เสร็จวันนี้ได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-021",
+  "word": "busy",
+  "ipa": "/ˈbɪzi/",
+  "pos": "adjective",
+  "th": "ยุ่ง, ไม่ว่าง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I am very busy today.",
+    "th": "วันนี้ฉันยุ่งมาก"
+   },
+   {
+    "en": "Is the manager busy now?",
+    "th": "ตอนนี้ผู้จัดการไม่ว่างหรือเปล่า"
+   }
+  ]
+ },
+ {
+  "id": "a1-022",
+  "word": "late",
+  "ipa": "/leɪt/",
+  "pos": "adjective",
+  "th": "สาย, ช้า",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sorry, I am late for work.",
+    "th": "ขอโทษครับ ผมมาทำงานสาย"
+   },
+   {
+    "en": "Don't be late for the meeting.",
+    "th": "อย่ามาประชุมสายนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-023",
+  "word": "early",
+  "ipa": "/ˈɝli/",
+  "pos": "adverb",
+  "th": "เช้า, แต่เนิ่นๆ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I come to work early.",
+    "th": "ฉันมาทำงานแต่เช้า"
+   },
+   {
+    "en": "She leaves the office early on Friday.",
+    "th": "วันศุกร์เธอออกจากออฟฟิศเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "a1-024",
+  "word": "worker",
+  "ipa": "/ˈwɝkɚ/",
+  "pos": "noun",
+  "th": "คนงาน, พนักงาน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company has fifty workers.",
+    "th": "บริษัทมีพนักงานห้าสิบคน"
+   },
+   {
+    "en": "He is a good worker.",
+    "th": "เขาเป็นพนักงานที่ดี"
+   }
+  ]
+ },
+ {
+  "id": "a1-025",
+  "word": "problem",
+  "ipa": "/ˈprɑbləm/",
+  "pos": "noun",
+  "th": "ปัญหา",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have a problem with the computer.",
+    "th": "คอมพิวเตอร์ของเรามีปัญหา"
+   },
+   {
+    "en": "No problem, I can help.",
+    "th": "ไม่มีปัญหา ฉันช่วยได้"
+   }
+  ]
+ },
+ {
+  "id": "a1-026",
+  "word": "question",
+  "ipa": "/ˈkwɛstʃən/",
+  "pos": "noun",
+  "th": "คำถาม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can I ask a question?",
+    "th": "ขอถามหน่อยได้ไหม"
+   },
+   {
+    "en": "I have a question about the report.",
+    "th": "ฉันมีคำถามเกี่ยวกับรายงาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-027",
+  "word": "answer",
+  "ipa": "/ˈænsɚ/",
+  "pos": "verb",
+  "th": "ตอบ, รับ (โทรศัพท์)",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please answer the phone.",
+    "th": "ช่วยรับโทรศัพท์หน่อย"
+   },
+   {
+    "en": "I answer emails in the morning.",
+    "th": "ฉันตอบอีเมลตอนเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-028",
+  "word": "help",
+  "ipa": "/hɛlp/",
+  "pos": "verb",
+  "th": "ช่วย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you help me, please?",
+    "th": "ช่วยฉันหน่อยได้ไหม"
+   },
+   {
+    "en": "I help new workers every week.",
+    "th": "ฉันช่วยพนักงานใหม่ทุกสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "a1-029",
+  "word": "meet",
+  "ipa": "/mit/",
+  "pos": "verb",
+  "th": "พบ, เจอ, รู้จัก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Nice to meet you.",
+    "th": "ยินดีที่ได้รู้จัก"
+   },
+   {
+    "en": "We meet the manager on Monday.",
+    "th": "เราจะพบผู้จัดการวันจันทร์"
+   }
+  ]
+ },
+ {
+  "id": "a1-030",
+  "word": "message",
+  "ipa": "/ˈmɛsɪdʒ/",
+  "pos": "noun",
+  "th": "ข้อความ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I have a message for you.",
+    "th": "มีข้อความฝากถึงคุณ"
+   },
+   {
+    "en": "Please send me a message.",
+    "th": "ส่งข้อความหาฉันนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-031",
+  "word": "printer",
+  "ipa": "/ˈprɪntɚ/",
+  "pos": "noun",
+  "th": "เครื่องพิมพ์, ปรินเตอร์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The printer is not working.",
+    "th": "เครื่องพิมพ์เสีย"
+   },
+   {
+    "en": "Where is the printer, please?",
+    "th": "ปรินเตอร์อยู่ตรงไหน"
+   }
+  ]
+ },
+ {
+  "id": "a1-032",
+  "word": "plan",
+  "ipa": "/plæn/",
+  "pos": "noun",
+  "th": "แผน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What is the plan for today?",
+    "th": "วันนี้มีแผนอะไรบ้าง"
+   },
+   {
+    "en": "The boss likes our new plan.",
+    "th": "หัวหน้าชอบแผนใหม่ของเรา"
+   }
+  ]
+ },
+ {
+  "id": "a1-033",
+  "word": "break",
+  "ipa": "/breɪk/",
+  "pos": "noun",
+  "th": "ช่วงพัก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Let's take a short break.",
+    "th": "พักกันสักครู่เถอะ"
+   },
+   {
+    "en": "We have a break at eleven.",
+    "th": "เราพักตอนสิบเอ็ดโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-034",
+  "word": "week",
+  "ipa": "/wik/",
+  "pos": "noun",
+  "th": "สัปดาห์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I work five days a week.",
+    "th": "ฉันทำงานสัปดาห์ละห้าวัน"
+   },
+   {
+    "en": "We have a meeting next week.",
+    "th": "เรามีประชุมสัปดาห์หน้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-035",
+  "word": "important",
+  "ipa": "/ɪmˈpɔrtənt/",
+  "pos": "adjective",
+  "th": "สำคัญ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This email is very important.",
+    "th": "อีเมลฉบับนี้สำคัญมาก"
+   },
+   {
+    "en": "We have an important meeting today.",
+    "th": "วันนี้เรามีประชุมสำคัญ"
+   }
+  ]
+ },
+ {
+  "id": "a1-036",
+  "word": "easy",
+  "ipa": "/ˈizi/",
+  "pos": "adjective",
+  "th": "ง่าย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This job is not easy.",
+    "th": "งานนี้ไม่ง่าย"
+   },
+   {
+    "en": "The new computer is easy to use.",
+    "th": "คอมพิวเตอร์เครื่องใหม่ใช้ง่าย"
+   }
+  ]
+ },
+ {
+  "id": "a1-037",
+  "word": "difficult",
+  "ipa": "/ˈdɪfɪkəlt/",
+  "pos": "adjective",
+  "th": "ยาก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This report is very difficult.",
+    "th": "รายงานนี้ยากมาก"
+   },
+   {
+    "en": "My first week was difficult.",
+    "th": "สัปดาห์แรกของฉันค่อนข้างยาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-038",
+  "word": "understand",
+  "ipa": "/ˌʌndɚˈstænd/",
+  "pos": "verb",
+  "th": "เข้าใจ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sorry, I don't understand.",
+    "th": "ขอโทษ ฉันไม่เข้าใจ"
+   },
+   {
+    "en": "Do you understand the plan?",
+    "th": "คุณเข้าใจแผนไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-039",
+  "word": "learn",
+  "ipa": "/lɝn/",
+  "pos": "verb",
+  "th": "เรียนรู้, เรียน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I learn English after work.",
+    "th": "ฉันเรียนภาษาอังกฤษหลังเลิกงาน"
+   },
+   {
+    "en": "New workers learn a lot here.",
+    "th": "พนักงานใหม่ได้เรียนรู้หลายอย่างที่นี่"
+   }
+  ]
+ },
+ {
+  "id": "a1-040",
+  "word": "company",
+  "ipa": "/ˈkʌmpəni/",
+  "pos": "noun",
+  "th": "บริษัท",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I work for a small company.",
+    "th": "ฉันทำงานที่บริษัทเล็กๆ แห่งหนึ่ง"
+   },
+   {
+    "en": "The company is in Bangkok.",
+    "th": "บริษัทอยู่ที่กรุงเทพฯ"
+   }
+  ]
+ },
+ {
+  "id": "a1-041",
+  "word": "ticket",
+  "ipa": "/ˈtɪkɪt/",
+  "pos": "noun",
+  "th": "ตั๋ว",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I need a ticket to Bangkok.",
+    "th": "ฉันต้องการตั๋วไปกรุงเทพฯ"
+   },
+   {
+    "en": "How much is the ticket?",
+    "th": "ตั๋วราคาเท่าไหร่"
+   }
+  ]
+ },
+ {
+  "id": "a1-042",
+  "word": "bus",
+  "ipa": "/bʌs/",
+  "pos": "noun",
+  "th": "รถเมล์, รถบัส",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Where is the bus stop?",
+    "th": "ป้ายรถเมล์อยู่ที่ไหน"
+   },
+   {
+    "en": "The bus to the airport is here.",
+    "th": "รถบัสไปสนามบินมาแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a1-043",
+  "word": "train",
+  "ipa": "/treɪn/",
+  "pos": "noun",
+  "th": "รถไฟ",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The train leaves at six.",
+    "th": "รถไฟออกตอนหกโมง"
+   },
+   {
+    "en": "I go to Chiang Mai by train.",
+    "th": "ฉันไปเชียงใหม่โดยรถไฟ"
+   }
+  ]
+ },
+ {
+  "id": "a1-044",
+  "word": "taxi",
+  "ipa": "/ˈtæksi/",
+  "pos": "noun",
+  "th": "แท็กซี่",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can you call a taxi, please?",
+    "th": "ช่วยเรียกแท็กซี่ให้หน่อยได้ไหม"
+   },
+   {
+    "en": "The taxi to the hotel is cheap.",
+    "th": "แท็กซี่ไปโรงแรมราคาถูก"
+   }
+  ]
+ },
+ {
+  "id": "a1-045",
+  "word": "airport",
+  "ipa": "/ˈɛrpɔrt/",
+  "pos": "noun",
+  "th": "สนามบิน",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "How do I get to the airport?",
+    "th": "ไปสนามบินยังไง"
+   },
+   {
+    "en": "The airport is very big.",
+    "th": "สนามบินใหญ่มาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-046",
+  "word": "plane",
+  "ipa": "/pleɪn/",
+  "pos": "noun",
+  "th": "เครื่องบิน",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our plane leaves at nine.",
+    "th": "เครื่องบินของเราออกตอนเก้าโมง"
+   },
+   {
+    "en": "I sleep on the plane.",
+    "th": "ฉันนอนบนเครื่องบิน"
+   }
+  ]
+ },
+ {
+  "id": "a1-047",
+  "word": "hotel",
+  "ipa": "/hoʊˈtɛl/",
+  "pos": "noun",
+  "th": "โรงแรม",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our hotel is near the beach.",
+    "th": "โรงแรมของเราอยู่ใกล้ชายหาด"
+   },
+   {
+    "en": "Is there a hotel near here?",
+    "th": "แถวนี้มีโรงแรมไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-048",
+  "word": "room",
+  "ipa": "/rum/",
+  "pos": "noun",
+  "th": "ห้อง, ห้องพัก",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I want a room for two nights.",
+    "th": "ฉันต้องการห้องพักสองคืน"
+   },
+   {
+    "en": "My room is on the fifth floor.",
+    "th": "ห้องของฉันอยู่ชั้นห้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-049",
+  "word": "passport",
+  "ipa": "/ˈpæspɔrt/",
+  "pos": "noun",
+  "th": "หนังสือเดินทาง, พาสปอร์ต",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can I see your passport, please?",
+    "th": "ขอดูหนังสือเดินทางหน่อย"
+   },
+   {
+    "en": "My passport is in my bag.",
+    "th": "พาสปอร์ตของฉันอยู่ในกระเป๋า"
+   }
+  ]
+ },
+ {
+  "id": "a1-050",
+  "word": "bag",
+  "ipa": "/bæɡ/",
+  "pos": "noun",
+  "th": "กระเป๋า",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "This bag is very heavy.",
+    "th": "กระเป๋าใบนี้หนักมาก"
+   },
+   {
+    "en": "Where is my bag?",
+    "th": "กระเป๋าของฉันอยู่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "a1-051",
+  "word": "map",
+  "ipa": "/mæp/",
+  "pos": "noun",
+  "th": "แผนที่",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Do you have a map of the city?",
+    "th": "คุณมีแผนที่เมืองไหม"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "th": "ช่วยชี้ให้ดูบนแผนที่หน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-052",
+  "word": "station",
+  "ipa": "/ˈsteɪʃən/",
+  "pos": "noun",
+  "th": "สถานี",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Where is the train station?",
+    "th": "สถานีรถไฟอยู่ที่ไหน"
+   },
+   {
+    "en": "The station is near the hotel.",
+    "th": "สถานีอยู่ใกล้โรงแรม"
+   }
+  ]
+ },
+ {
+  "id": "a1-053",
+  "word": "left",
+  "ipa": "/lɛft/",
+  "pos": "adverb",
+  "th": "ซ้าย, ทางซ้าย",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Turn left at the hotel.",
+    "th": "เลี้ยวซ้ายตรงโรงแรม"
+   },
+   {
+    "en": "The bank is on the left.",
+    "th": "ธนาคารอยู่ทางซ้าย"
+   }
+  ]
+ },
+ {
+  "id": "a1-054",
+  "word": "right",
+  "ipa": "/raɪt/",
+  "pos": "adverb",
+  "th": "ขวา, ทางขวา",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Turn right at the station.",
+    "th": "เลี้ยวขวาตรงสถานี"
+   },
+   {
+    "en": "The toilet is on the right.",
+    "th": "ห้องน้ำอยู่ทางขวา"
+   }
+  ]
+ },
+ {
+  "id": "a1-055",
+  "word": "straight",
+  "ipa": "/streɪt/",
+  "pos": "adverb",
+  "th": "ตรงไป",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Go straight for five minutes.",
+    "th": "ตรงไปประมาณห้านาที"
+   },
+   {
+    "en": "Go straight and turn left.",
+    "th": "ตรงไปแล้วเลี้ยวซ้าย"
+   }
+  ]
+ },
+ {
+  "id": "a1-056",
+  "word": "street",
+  "ipa": "/strit/",
+  "pos": "noun",
+  "th": "ถนน",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The hotel is on this street.",
+    "th": "โรงแรมอยู่บนถนนเส้นนี้"
+   },
+   {
+    "en": "This street is very busy.",
+    "th": "ถนนเส้นนี้คนพลุกพล่านมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-057",
+  "word": "restaurant",
+  "ipa": "/ˈrɛstərɑnt/",
+  "pos": "noun",
+  "th": "ร้านอาหาร",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Is there a good restaurant near here?",
+    "th": "แถวนี้มีร้านอาหารดีๆ ไหม"
+   },
+   {
+    "en": "The hotel restaurant opens at seven.",
+    "th": "ร้านอาหารของโรงแรมเปิดเจ็ดโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-058",
+  "word": "menu",
+  "ipa": "/ˈmɛnju/",
+  "pos": "noun",
+  "th": "เมนู, รายการอาหาร",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can I see the menu, please?",
+    "th": "ขอดูเมนูหน่อย"
+   },
+   {
+    "en": "Is there an English menu?",
+    "th": "มีเมนูภาษาอังกฤษไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-059",
+  "word": "water",
+  "ipa": "/ˈwɔtɚ/",
+  "pos": "noun",
+  "th": "น้ำ",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "A bottle of water, please.",
+    "th": "ขอน้ำเปล่าหนึ่งขวด"
+   },
+   {
+    "en": "Is the water free here?",
+    "th": "ที่นี่น้ำดื่มฟรีไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-060",
+  "word": "bill",
+  "ipa": "/bɪl/",
+  "pos": "noun",
+  "th": "บิล, ใบเสร็จค่าอาหาร",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can I have the bill, please?",
+    "th": "เช็กบิลด้วย"
+   },
+   {
+    "en": "The bill is fifty dollars.",
+    "th": "ค่าอาหารทั้งหมดห้าสิบดอลลาร์"
+   }
+  ]
+ },
+ {
+  "id": "a1-061",
+  "word": "how much",
+  "ipa": "/haʊ ˈmʌtʃ/",
+  "pos": "phrase",
+  "th": "เท่าไหร่, ราคาเท่าไหร่",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "How much is a taxi to the airport?",
+    "th": "แท็กซี่ไปสนามบินราคาเท่าไหร่"
+   },
+   {
+    "en": "How much is the room for one night?",
+    "th": "ห้องพักคืนละเท่าไหร่"
+   }
+  ]
+ },
+ {
+  "id": "a1-062",
+  "word": "where",
+  "ipa": "/wɛr/",
+  "pos": "adverb",
+  "th": "ที่ไหน",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Where is the toilet, please?",
+    "th": "ห้องน้ำอยู่ที่ไหน"
+   },
+   {
+    "en": "Where can I buy a ticket?",
+    "th": "ซื้อตั๋วได้ที่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "a1-063",
+  "word": "near",
+  "ipa": "/nɪr/",
+  "pos": "preposition",
+  "th": "ใกล้",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Is the hotel near the station?",
+    "th": "โรงแรมอยู่ใกล้สถานีไหม"
+   },
+   {
+    "en": "There is a bank near here.",
+    "th": "แถวนี้มีธนาคาร"
+   }
+  ]
+ },
+ {
+  "id": "a1-064",
+  "word": "far",
+  "ipa": "/fɑr/",
+  "pos": "adjective",
+  "th": "ไกล",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Is the airport far from here?",
+    "th": "สนามบินอยู่ไกลจากที่นี่ไหม"
+   },
+   {
+    "en": "The beach is not far.",
+    "th": "ชายหาดไม่ไกล"
+   }
+  ]
+ },
+ {
+  "id": "a1-065",
+  "word": "beach",
+  "ipa": "/bitʃ/",
+  "pos": "noun",
+  "th": "ชายหาด",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We go to the beach every day.",
+    "th": "เราไปชายหาดทุกวัน"
+   },
+   {
+    "en": "The beach is very beautiful.",
+    "th": "ชายหาดสวยมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-066",
+  "word": "city",
+  "ipa": "/ˈsɪti/",
+  "pos": "noun",
+  "th": "เมือง",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "This city is very big.",
+    "th": "เมืองนี้ใหญ่มาก"
+   },
+   {
+    "en": "I like walking in the city.",
+    "th": "ฉันชอบเดินเล่นในเมือง"
+   }
+  ]
+ },
+ {
+  "id": "a1-067",
+  "word": "country",
+  "ipa": "/ˈkʌntri/",
+  "pos": "noun",
+  "th": "ประเทศ",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Which country are you from?",
+    "th": "คุณมาจากประเทศอะไร"
+   },
+   {
+    "en": "Japan is a beautiful country.",
+    "th": "ญี่ปุ่นเป็นประเทศที่สวย"
+   }
+  ]
+ },
+ {
+  "id": "a1-068",
+  "word": "visit",
+  "ipa": "/ˈvɪzɪt/",
+  "pos": "verb",
+  "th": "ไปเที่ยว, ไปเยี่ยม",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I want to visit London.",
+    "th": "ฉันอยากไปเที่ยวลอนดอน"
+   },
+   {
+    "en": "We visit a new city every year.",
+    "th": "เราไปเที่ยวเมืองใหม่ทุกปี"
+   }
+  ]
+ },
+ {
+  "id": "a1-069",
+  "word": "go",
+  "ipa": "/ɡoʊ/",
+  "pos": "verb",
+  "th": "ไป",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Let's go to the beach.",
+    "th": "ไปชายหาดกันเถอะ"
+   },
+   {
+    "en": "Does this bus go to the airport?",
+    "th": "รถเมล์คันนี้ไปสนามบินไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-070",
+  "word": "arrive",
+  "ipa": "/əˈraɪv/",
+  "pos": "verb",
+  "th": "มาถึง, ไปถึง",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The train arrives at ten.",
+    "th": "รถไฟมาถึงตอนสิบโมง"
+   },
+   {
+    "en": "What time do we arrive?",
+    "th": "เราจะถึงกี่โมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-071",
+  "word": "leave",
+  "ipa": "/liv/",
+  "pos": "verb",
+  "th": "ออกจาก, ออกเดินทาง",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The bus leaves in five minutes.",
+    "th": "รถบัสจะออกในอีกห้านาที"
+   },
+   {
+    "en": "I leave the hotel at noon.",
+    "th": "ฉันออกจากโรงแรมตอนเที่ยง"
+   }
+  ]
+ },
+ {
+  "id": "a1-072",
+  "word": "stop",
+  "ipa": "/stɑp/",
+  "pos": "verb",
+  "th": "หยุด, จอด",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Please stop here, thank you.",
+    "th": "จอดตรงนี้ครับ ขอบคุณ"
+   },
+   {
+    "en": "Does this train stop at the airport?",
+    "th": "รถไฟขบวนนี้จอดที่สนามบินไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-073",
+  "word": "car",
+  "ipa": "/kɑr/",
+  "pos": "noun",
+  "th": "รถยนต์, รถ",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We go there by car.",
+    "th": "เราไปที่นั่นด้วยรถยนต์"
+   },
+   {
+    "en": "Our car is at the hotel.",
+    "th": "รถของเราอยู่ที่โรงแรม"
+   }
+  ]
+ },
+ {
+  "id": "a1-074",
+  "word": "key",
+  "ipa": "/ki/",
+  "pos": "noun",
+  "th": "กุญแจ",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Here is your room key.",
+    "th": "นี่คือกุญแจห้องของคุณ"
+   },
+   {
+    "en": "I can't find my key.",
+    "th": "ฉันหากุญแจไม่เจอ"
+   }
+  ]
+ },
+ {
+  "id": "a1-075",
+  "word": "bed",
+  "ipa": "/bɛd/",
+  "pos": "noun",
+  "th": "เตียง",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The bed in my room is big.",
+    "th": "เตียงในห้องฉันใหญ่"
+   },
+   {
+    "en": "I want a room with two beds.",
+    "th": "ฉันต้องการห้องที่มีสองเตียง"
+   }
+  ]
+ },
+ {
+  "id": "a1-076",
+  "word": "holiday",
+  "ipa": "/ˈhɑlədeɪ/",
+  "pos": "noun",
+  "th": "วันหยุด, การไปเที่ยวพักผ่อน",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We are on holiday in Japan.",
+    "th": "เรากำลังเที่ยวพักผ่อนที่ญี่ปุ่น"
+   },
+   {
+    "en": "Have a nice holiday!",
+    "th": "เที่ยวให้สนุกนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-077",
+  "word": "photo",
+  "ipa": "/ˈfoʊtoʊ/",
+  "pos": "noun",
+  "th": "รูปถ่าย, ภาพถ่าย",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can you take a photo of us?",
+    "th": "ช่วยถ่ายรูปให้เราหน่อยได้ไหม"
+   },
+   {
+    "en": "I take many photos on holiday.",
+    "th": "ฉันถ่ายรูปเยอะตอนไปเที่ยว"
+   }
+  ]
+ },
+ {
+  "id": "a1-078",
+  "word": "welcome",
+  "ipa": "/ˈwɛlkəm/",
+  "pos": "interjection",
+  "th": "ยินดีต้อนรับ",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Welcome to our hotel!",
+    "th": "ยินดีต้อนรับสู่โรงแรมของเรา"
+   },
+   {
+    "en": "Welcome to Bangkok, have a nice day.",
+    "th": "ยินดีต้อนรับสู่กรุงเทพฯ ขอให้เป็นวันที่ดีนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-079",
+  "word": "excuse me",
+  "ipa": "/ɪkˈskjuz mi/",
+  "pos": "phrase",
+  "th": "ขอโทษ (ใช้เรียกหรือขอทาง)",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Excuse me, where is the station?",
+    "th": "ขอโทษครับ สถานีอยู่ที่ไหน"
+   },
+   {
+    "en": "Excuse me, is this seat free?",
+    "th": "ขอโทษค่ะ ที่นั่งนี้ว่างไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-080",
+  "word": "thank you",
+  "ipa": "/ˈθæŋk ju/",
+  "pos": "phrase",
+  "th": "ขอบคุณ",
+  "level": "A1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Thank you for your help.",
+    "th": "ขอบคุณที่ช่วยนะ"
+   },
+   {
+    "en": "Thank you, the room is very nice.",
+    "th": "ขอบคุณครับ ห้องดีมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-081",
+  "word": "hello",
+  "ipa": "/həˈloʊ/",
+  "pos": "interjection",
+  "th": "สวัสดี",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Hello, how are you?",
+    "th": "สวัสดี สบายดีไหม"
+   },
+   {
+    "en": "Say hello to your mother.",
+    "th": "ฝากสวัสดีคุณแม่ด้วยนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-082",
+  "word": "goodbye",
+  "ipa": "/ɡʊdˈbaɪ/",
+  "pos": "interjection",
+  "th": "ลาก่อน, บ๊ายบาย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Goodbye, see you tomorrow.",
+    "th": "บ๊ายบาย แล้วเจอกันพรุ่งนี้"
+   },
+   {
+    "en": "Say goodbye to your father.",
+    "th": "บอกลาคุณพ่อสิ"
+   }
+  ]
+ },
+ {
+  "id": "a1-083",
+  "word": "family",
+  "ipa": "/ˈfæməli/",
+  "pos": "noun",
+  "th": "ครอบครัว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a big family.",
+    "th": "ฉันมีครอบครัวใหญ่"
+   },
+   {
+    "en": "My family eats dinner at seven.",
+    "th": "ครอบครัวฉันกินข้าวเย็นตอนหนึ่งทุ่ม"
+   }
+  ]
+ },
+ {
+  "id": "a1-084",
+  "word": "mother",
+  "ipa": "/ˈmʌðɚ/",
+  "pos": "noun",
+  "th": "แม่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My mother is a teacher.",
+    "th": "แม่ของฉันเป็นครู"
+   },
+   {
+    "en": "I call my mother every day.",
+    "th": "ฉันโทรหาแม่ทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-085",
+  "word": "father",
+  "ipa": "/ˈfɑðɚ/",
+  "pos": "noun",
+  "th": "พ่อ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My father cooks on Sunday.",
+    "th": "พ่อของฉันทำอาหารทุกวันอาทิตย์"
+   },
+   {
+    "en": "My father is fifty years old.",
+    "th": "พ่อของฉันอายุห้าสิบปี"
+   }
+  ]
+ },
+ {
+  "id": "a1-086",
+  "word": "brother",
+  "ipa": "/ˈbrʌðɚ/",
+  "pos": "noun",
+  "th": "พี่ชาย, น้องชาย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My little brother is ten.",
+    "th": "น้องชายของฉันอายุสิบขวบ"
+   },
+   {
+    "en": "My brother lives with us.",
+    "th": "พี่ชายของฉันอยู่กับเรา"
+   }
+  ]
+ },
+ {
+  "id": "a1-087",
+  "word": "sister",
+  "ipa": "/ˈsɪstɚ/",
+  "pos": "noun",
+  "th": "พี่สาว, น้องสาว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My big sister has two children.",
+    "th": "พี่สาวของฉันมีลูกสองคน"
+   },
+   {
+    "en": "My sister likes cooking.",
+    "th": "น้องสาวของฉันชอบทำอาหาร"
+   }
+  ]
+ },
+ {
+  "id": "a1-088",
+  "word": "baby",
+  "ipa": "/ˈbeɪbi/",
+  "pos": "noun",
+  "th": "ทารก, เด็กเล็ก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The baby is sleeping now.",
+    "th": "ตอนนี้เด็กกำลังหลับอยู่"
+   },
+   {
+    "en": "We have a new baby.",
+    "th": "เราเพิ่งมีลูกคนใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a1-089",
+  "word": "house",
+  "ipa": "/haʊs/",
+  "pos": "noun",
+  "th": "บ้าน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Our house has three bedrooms.",
+    "th": "บ้านของเรามีสามห้องนอน"
+   },
+   {
+    "en": "My house is near the market.",
+    "th": "บ้านของฉันอยู่ใกล้ตลาด"
+   }
+  ]
+ },
+ {
+  "id": "a1-090",
+  "word": "home",
+  "ipa": "/hoʊm/",
+  "pos": "noun",
+  "th": "บ้าน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I go home at six.",
+    "th": "ฉันกลับบ้านตอนหกโมง"
+   },
+   {
+    "en": "My mother is at home today.",
+    "th": "วันนี้แม่อยู่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "a1-091",
+  "word": "kitchen",
+  "ipa": "/ˈkɪtʃən/",
+  "pos": "noun",
+  "th": "ห้องครัว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My mother is in the kitchen.",
+    "th": "แม่อยู่ในครัว"
+   },
+   {
+    "en": "Our kitchen is very small.",
+    "th": "ครัวของเราเล็กมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-092",
+  "word": "eat",
+  "ipa": "/it/",
+  "pos": "verb",
+  "th": "กิน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We eat dinner at seven.",
+    "th": "เรากินข้าวเย็นตอนหนึ่งทุ่ม"
+   },
+   {
+    "en": "I eat rice every day.",
+    "th": "ฉันกินข้าวทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-093",
+  "word": "drink",
+  "ipa": "/drɪŋk/",
+  "pos": "verb",
+  "th": "ดื่ม",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I drink coffee every morning.",
+    "th": "ฉันดื่มกาแฟทุกเช้า"
+   },
+   {
+    "en": "Do you want to drink something?",
+    "th": "อยากดื่มอะไรไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-094",
+  "word": "food",
+  "ipa": "/fud/",
+  "pos": "noun",
+  "th": "อาหาร",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I like Thai food.",
+    "th": "ฉันชอบอาหารไทย"
+   },
+   {
+    "en": "There is no food in the house.",
+    "th": "ที่บ้านไม่มีอะไรกินเลย"
+   }
+  ]
+ },
+ {
+  "id": "a1-095",
+  "word": "rice",
+  "ipa": "/raɪs/",
+  "pos": "noun",
+  "th": "ข้าว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We eat rice for dinner.",
+    "th": "มื้อเย็นเรากินข้าว"
+   },
+   {
+    "en": "This bag of rice is cheap.",
+    "th": "ข้าวถุงนี้ราคาถูก"
+   }
+  ]
+ },
+ {
+  "id": "a1-096",
+  "word": "bread",
+  "ipa": "/brɛd/",
+  "pos": "noun",
+  "th": "ขนมปัง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I eat bread for breakfast.",
+    "th": "ฉันกินขนมปังเป็นอาหารเช้า"
+   },
+   {
+    "en": "Please buy some bread at the shop.",
+    "th": "ช่วยซื้อขนมปังที่ร้านด้วยนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-097",
+  "word": "milk",
+  "ipa": "/mɪlk/",
+  "pos": "noun",
+  "th": "นม",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The baby drinks milk.",
+    "th": "ลูกกินนม"
+   },
+   {
+    "en": "We need milk from the shop.",
+    "th": "เราต้องซื้อนมที่ร้าน"
+   }
+  ]
+ },
+ {
+  "id": "a1-098",
+  "word": "coffee",
+  "ipa": "/ˈkɔfi/",
+  "pos": "noun",
+  "th": "กาแฟ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Do you want a coffee?",
+    "th": "อยากดื่มกาแฟไหม"
+   },
+   {
+    "en": "My father likes black coffee.",
+    "th": "พ่อของฉันชอบกาแฟดำ"
+   }
+  ]
+ },
+ {
+  "id": "a1-099",
+  "word": "egg",
+  "ipa": "/ɛɡ/",
+  "pos": "noun",
+  "th": "ไข่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I eat two eggs for breakfast.",
+    "th": "ฉันกินไข่สองฟองเป็นอาหารเช้า"
+   },
+   {
+    "en": "How much are the eggs?",
+    "th": "ไข่ราคาเท่าไหร่"
+   }
+  ]
+ },
+ {
+  "id": "a1-100",
+  "word": "fruit",
+  "ipa": "/frut/",
+  "pos": "noun",
+  "th": "ผลไม้",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I eat fruit every day.",
+    "th": "ฉันกินผลไม้ทุกวัน"
+   },
+   {
+    "en": "This fruit is very sweet.",
+    "th": "ผลไม้นี้หวานมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-101",
+  "word": "breakfast",
+  "ipa": "/ˈbrɛkfəst/",
+  "pos": "noun",
+  "th": "อาหารเช้า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have breakfast at seven.",
+    "th": "ฉันกินอาหารเช้าตอนเจ็ดโมง"
+   },
+   {
+    "en": "My mother cooks breakfast for us.",
+    "th": "แม่ทำอาหารเช้าให้เรา"
+   }
+  ]
+ },
+ {
+  "id": "a1-102",
+  "word": "lunch",
+  "ipa": "/lʌntʃ/",
+  "pos": "noun",
+  "th": "อาหารกลางวัน, มื้อเที่ยง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "What do you want for lunch?",
+    "th": "มื้อเที่ยงอยากกินอะไร"
+   },
+   {
+    "en": "We have lunch at home on Sunday.",
+    "th": "วันอาทิตย์เรากินมื้อเที่ยงที่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "a1-103",
+  "word": "dinner",
+  "ipa": "/ˈdɪnɚ/",
+  "pos": "noun",
+  "th": "อาหารเย็น",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Come and eat, dinner is ready.",
+    "th": "มากินข้าวกัน อาหารเย็นพร้อมแล้ว"
+   },
+   {
+    "en": "My father cooks dinner on Friday.",
+    "th": "วันศุกร์พ่อทำอาหารเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a1-104",
+  "word": "shop",
+  "ipa": "/ʃɑp/",
+  "pos": "noun",
+  "th": "ร้าน, ร้านค้า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The shop opens at eight.",
+    "th": "ร้านเปิดแปดโมง"
+   },
+   {
+    "en": "Is there a shop near your house?",
+    "th": "ใกล้บ้านคุณมีร้านค้าไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-105",
+  "word": "buy",
+  "ipa": "/baɪ/",
+  "pos": "verb",
+  "th": "ซื้อ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I buy food at the market.",
+    "th": "ฉันซื้ออาหารที่ตลาด"
+   },
+   {
+    "en": "Can you buy some eggs, please?",
+    "th": "ช่วยซื้อไข่หน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-106",
+  "word": "cheap",
+  "ipa": "/tʃip/",
+  "pos": "adjective",
+  "th": "ถูก, ราคาถูก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The fruit here is very cheap.",
+    "th": "ผลไม้ที่นี่ถูกมาก"
+   },
+   {
+    "en": "This shirt is cheap and nice.",
+    "th": "เสื้อตัวนี้ถูกและสวย"
+   }
+  ]
+ },
+ {
+  "id": "a1-107",
+  "word": "expensive",
+  "ipa": "/ɪkˈspɛnsɪv/",
+  "pos": "adjective",
+  "th": "แพง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This phone is too expensive.",
+    "th": "โทรศัพท์เครื่องนี้แพงเกินไป"
+   },
+   {
+    "en": "Food in this shop is expensive.",
+    "th": "อาหารในร้านนี้แพง"
+   }
+  ]
+ },
+ {
+  "id": "a1-108",
+  "word": "morning",
+  "ipa": "/ˈmɔrnɪŋ/",
+  "pos": "noun",
+  "th": "ตอนเช้า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I get up at six in the morning.",
+    "th": "ฉันตื่นนอนตอนหกโมงเช้า"
+   },
+   {
+    "en": "Good morning, did you sleep well?",
+    "th": "อรุณสวัสดิ์ หลับสบายไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-109",
+  "word": "night",
+  "ipa": "/naɪt/",
+  "pos": "noun",
+  "th": "กลางคืน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I watch TV at night.",
+    "th": "ฉันดูทีวีตอนกลางคืน"
+   },
+   {
+    "en": "Good night, see you tomorrow.",
+    "th": "ฝันดีนะ เจอกันพรุ่งนี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-110",
+  "word": "sleep",
+  "ipa": "/slip/",
+  "pos": "verb",
+  "th": "นอน, หลับ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I sleep eight hours every night.",
+    "th": "ฉันนอนคืนละแปดชั่วโมง"
+   },
+   {
+    "en": "The baby sleeps in our room.",
+    "th": "ลูกนอนในห้องของเรา"
+   }
+  ]
+ },
+ {
+  "id": "a1-111",
+  "word": "get up",
+  "ipa": "/ɡɛt ˈʌp/",
+  "pos": "phrase",
+  "th": "ตื่นนอน, ลุกขึ้น",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I get up at six.",
+    "th": "ฉันตื่นนอนตอนหกโมง"
+   },
+   {
+    "en": "What time do you get up?",
+    "th": "คุณตื่นกี่โมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-112",
+  "word": "clean",
+  "ipa": "/klin/",
+  "pos": "verb",
+  "th": "ทำความสะอาด",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I clean the house on Saturday.",
+    "th": "ฉันทำความสะอาดบ้านวันเสาร์"
+   },
+   {
+    "en": "Please clean your room.",
+    "th": "ช่วยเก็บห้องให้เรียบร้อยด้วย"
+   }
+  ]
+ },
+ {
+  "id": "a1-113",
+  "word": "cook",
+  "ipa": "/kʊk/",
+  "pos": "verb",
+  "th": "ทำอาหาร",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My mother cooks very well.",
+    "th": "แม่ทำอาหารเก่งมาก"
+   },
+   {
+    "en": "I cook rice for dinner.",
+    "th": "ฉันหุงข้าวไว้กินมื้อเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a1-114",
+  "word": "wash",
+  "ipa": "/wɑʃ/",
+  "pos": "verb",
+  "th": "ล้าง, ซัก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Wash your hands before dinner.",
+    "th": "ล้างมือก่อนกินข้าวเย็นนะ"
+   },
+   {
+    "en": "I wash the dishes after dinner.",
+    "th": "ฉันล้างจานหลังมื้อเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a1-115",
+  "word": "happy",
+  "ipa": "/ˈhæpi/",
+  "pos": "adjective",
+  "th": "มีความสุข, ดีใจ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My family is very happy.",
+    "th": "ครอบครัวของฉันมีความสุขมาก"
+   },
+   {
+    "en": "Happy birthday, I love you, Mom!",
+    "th": "สุขสันต์วันเกิดนะแม่ รักแม่นะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-116",
+  "word": "tired",
+  "ipa": "/ˈtaɪɚd/",
+  "pos": "adjective",
+  "th": "เหนื่อย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I am tired after work.",
+    "th": "ฉันเหนื่อยหลังเลิกงาน"
+   },
+   {
+    "en": "The children are tired tonight.",
+    "th": "คืนนี้เด็กๆ เหนื่อยกันแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a1-117",
+  "word": "hungry",
+  "ipa": "/ˈhʌŋɡri/",
+  "pos": "adjective",
+  "th": "หิว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I am very hungry now.",
+    "th": "ตอนนี้ฉันหิวมาก"
+   },
+   {
+    "en": "Are you hungry? Dinner is ready.",
+    "th": "หิวไหม ข้าวเย็นพร้อมแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a1-118",
+  "word": "today",
+  "ipa": "/təˈdeɪ/",
+  "pos": "adverb",
+  "th": "วันนี้",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "What day is it today?",
+    "th": "วันนี้วันอะไร"
+   },
+   {
+    "en": "I am at home today.",
+    "th": "วันนี้ฉันอยู่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "a1-119",
+  "word": "clock",
+  "ipa": "/klɑk/",
+  "pos": "noun",
+  "th": "นาฬิกา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The clock in the kitchen is slow.",
+    "th": "นาฬิกาในครัวเดินช้า"
+   },
+   {
+    "en": "Look at the clock, it's late!",
+    "th": "ดูนาฬิกาสิ สายแล้ว!"
+   }
+  ]
+ },
+ {
+  "id": "a1-120",
+  "word": "door",
+  "ipa": "/dɔr/",
+  "pos": "noun",
+  "th": "ประตู",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please close the door.",
+    "th": "ช่วยปิดประตูด้วย"
+   },
+   {
+    "en": "Someone is at the door.",
+    "th": "มีคนอยู่หน้าประตู"
+   }
+  ]
+ }
+]

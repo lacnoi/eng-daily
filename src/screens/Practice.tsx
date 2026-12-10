@@ -1,0 +1,44 @@
+import type { Open } from '../App'
+
+// Modes from the design doc, in the phase each one arrives.
+const LATER = [
+  { name: 'ฟังประโยค', phase: 2 },
+  { name: 'พูดตาม', phase: 2 },
+  { name: 'อ่านจับใจความ', phase: 3 },
+  { name: 'แต่งประโยค', phase: 3 },
+  { name: 'เติมคำในช่องว่าง', phase: 3 },
+  { name: 'เรียงคำเป็นประโยค', phase: 3 },
+  { name: 'สมุดจุดอ่อน', phase: 3 },
+  { name: 'บทสนทนาตามสถานการณ์', phase: 4 },
+]
+
+export default function Practice({ open }: { open: Open }) {
+  return (
+    <div className="page">
+      <h1>ฝึก</h1>
+      <section className="card">
+        <h2>ท่องศัพท์</h2>
+        <p className="small">ทบทวนคำที่ถึงรอบ แล้วต่อด้วยคำใหม่ที่เหลือของวันนี้</p>
+        <button className="primary" onClick={() => open({ kind: 'session', mode: 'all' })}>
+          เริ่มท่องบัตรคำ
+        </button>
+      </section>
+      <section className="card">
+        <h2>เร็ว ๆ นี้</h2>
+        <ul className="later-list">
+          {LATER.map((m) => (
+            <li key={m.name}>
+              {m.name}
+              <span className="small">เฟส {m.phase}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section className="card">
+        <h2>ทดสอบเสียงบนมือถือ</h2>
+        <p className="small">เช็กว่าเครื่องอ่านออกเสียง ฟังเสียงพูด และอัดเสียงได้</p>
+        <button onClick={() => open({ kind: 'speech' })}>เปิดหน้าทดสอบเสียง</button>
+      </section>
+    </div>
+  )
+}

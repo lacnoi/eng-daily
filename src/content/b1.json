@@ -1,0 +1,1883 @@
+[
+ {
+  "id": "b1-001",
+  "word": "deadline",
+  "ipa": "/ˈdɛdlaɪn/",
+  "pos": "noun",
+  "th": "กำหนดส่ง, เส้นตาย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The deadline for the report is next Monday.",
+    "th": "กำหนดส่งรายงานคือวันจันทร์หน้า"
+   },
+   {
+    "en": "I'm afraid we won't meet the deadline this time.",
+    "th": "เกรงว่าครั้งนี้เราจะส่งงานไม่ทันกำหนด"
+   }
+  ]
+ },
+ {
+  "id": "b1-002",
+  "word": "postpone",
+  "ipa": "/poʊstˈpoʊn/",
+  "pos": "verb",
+  "th": "เลื่อนออกไป",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need to postpone the meeting until Friday.",
+    "th": "เราต้องเลื่อนการประชุมไปเป็นวันศุกร์"
+   },
+   {
+    "en": "The launch was postponed because the product wasn't ready.",
+    "th": "การเปิดตัวถูกเลื่อนออกไปเพราะสินค้ายังไม่พร้อม"
+   }
+  ]
+ },
+ {
+  "id": "b1-003",
+  "word": "agenda",
+  "ipa": "/əˈdʒɛndə/",
+  "pos": "noun",
+  "th": "วาระการประชุม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please send me the agenda before the meeting.",
+    "th": "ช่วยส่งวาระการประชุมให้ผมก่อนประชุมด้วยนะ"
+   },
+   {
+    "en": "The new budget is the first item on the agenda.",
+    "th": "เรื่องงบประมาณใหม่เป็นวาระแรกของการประชุม"
+   }
+  ]
+ },
+ {
+  "id": "b1-005",
+  "word": "forward",
+  "ipa": "/ˈfɔrwərd/",
+  "pos": "verb",
+  "th": "ส่งต่อ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Could you forward this email to the sales team?",
+    "th": "ช่วยส่งต่ออีเมลนี้ให้ทีมขายหน่อยได้ไหม"
+   },
+   {
+    "en": "I'll forward you the client's message right now.",
+    "th": "เดี๋ยวฉันส่งต่อข้อความของลูกค้าให้คุณเลยนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-007",
+  "word": "supervisor",
+  "ipa": "/ˈsupərˌvaɪzər/",
+  "pos": "noun",
+  "th": "หัวหน้างาน, ผู้ควบคุมงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'll ask my supervisor if I can leave early.",
+    "th": "ฉันจะถามหัวหน้าว่าขอกลับก่อนได้ไหม"
+   },
+   {
+    "en": "My supervisor checks every report before it goes out.",
+    "th": "หัวหน้าตรวจรายงานทุกฉบับก่อนส่งออกไป"
+   }
+  ]
+ },
+ {
+  "id": "b1-008",
+  "word": "promotion",
+  "ipa": "/prəˈmoʊʃən/",
+  "pos": "noun",
+  "th": "การเลื่อนตำแหน่ง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He got a promotion after two years in the company.",
+    "th": "เขาได้เลื่อนตำแหน่งหลังจากทำงานที่บริษัทมาสองปี"
+   },
+   {
+    "en": "She is hoping for a promotion this year.",
+    "th": "เธอหวังว่าปีนี้จะได้เลื่อนตำแหน่ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-009",
+  "word": "resign",
+  "ipa": "/rɪˈzaɪn/",
+  "pos": "verb",
+  "th": "ลาออก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He resigned because he found a better job.",
+    "th": "เขาลาออกเพราะได้งานที่ดีกว่า"
+   },
+   {
+    "en": "I'm thinking of resigning at the end of the year.",
+    "th": "ฉันกำลังคิดจะลาออกตอนสิ้นปี"
+   }
+  ]
+ },
+ {
+  "id": "b1-010",
+  "word": "apply for",
+  "ipa": "/əˈplaɪ fɔr/",
+  "pos": "phrase",
+  "th": "สมัคร, ยื่นขอ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'm going to apply for the manager position.",
+    "th": "ฉันจะสมัครตำแหน่งผู้จัดการ"
+   },
+   {
+    "en": "Many people applied for the job last month.",
+    "th": "เดือนที่แล้วมีคนสมัครงานนี้เยอะมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-011",
+  "word": "candidate",
+  "ipa": "/ˈkændɪˌdeɪt/",
+  "pos": "noun",
+  "th": "ผู้สมัคร",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We interviewed five candidates for the position.",
+    "th": "เราสัมภาษณ์ผู้สมัครห้าคนสำหรับตำแหน่งนี้"
+   },
+   {
+    "en": "She is the best candidate because of her experience.",
+    "th": "เธอเป็นผู้สมัครที่ดีที่สุดเพราะมีประสบการณ์"
+   }
+  ]
+ },
+ {
+  "id": "b1-012",
+  "word": "responsibility",
+  "ipa": "/rɪˌspɑnsəˈbɪləti/",
+  "pos": "noun",
+  "th": "ความรับผิดชอบ, หน้าที่",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Training new staff is one of my responsibilities.",
+    "th": "การฝึกพนักงานใหม่เป็นหนึ่งในหน้าที่ของฉัน"
+   },
+   {
+    "en": "The project is your responsibility from now on.",
+    "th": "ตั้งแต่นี้ไปโปรเจกต์นี้อยู่ในความรับผิดชอบของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-013",
+  "word": "task",
+  "ipa": "/tæsk/",
+  "pos": "noun",
+  "th": "งาน, ภารกิจ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I have three important tasks to finish today.",
+    "th": "วันนี้ฉันมีงานสำคัญสามอย่างที่ต้องทำให้เสร็จ"
+   },
+   {
+    "en": "Let's divide the tasks between the team members.",
+    "th": "มาแบ่งงานกันในทีมเถอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-016",
+  "word": "negotiate",
+  "ipa": "/nɪˈɡoʊʃiˌeɪt/",
+  "pos": "verb",
+  "th": "เจรจา, ต่อรอง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We negotiated a better price with the supplier.",
+    "th": "เราต่อรองกับซัพพลายเออร์ได้ราคาที่ดีขึ้น"
+   },
+   {
+    "en": "You should negotiate your salary before you accept the offer.",
+    "th": "คุณควรต่อรองเงินเดือนก่อนตอบรับข้อเสนอ"
+   }
+  ]
+ },
+ {
+  "id": "b1-017",
+  "word": "proposal",
+  "ipa": "/prəˈpoʊzəl/",
+  "pos": "noun",
+  "th": "ข้อเสนอ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'll send you the proposal by the end of the day.",
+    "th": "ฉันจะส่งข้อเสนอให้คุณภายในวันนี้"
+   },
+   {
+    "en": "The manager accepted our proposal for a new website.",
+    "th": "ผู้จัดการรับข้อเสนอของเราเรื่องทำเว็บไซต์ใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-018",
+  "word": "budget",
+  "ipa": "/ˈbʌdʒɪt/",
+  "pos": "noun",
+  "th": "งบประมาณ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We can't hire more staff because of the small budget.",
+    "th": "เราจ้างพนักงานเพิ่มไม่ได้เพราะงบน้อย"
+   },
+   {
+    "en": "The project is already over budget.",
+    "th": "โปรเจกต์นี้ใช้เงินเกินงบไปแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-019",
+  "word": "feedback",
+  "ipa": "/ˈfidˌbæk/",
+  "pos": "noun",
+  "th": "ความคิดเห็น, คำติชม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Thanks for your feedback on my presentation.",
+    "th": "ขอบคุณสำหรับคำติชมเรื่องการนำเสนอของฉันนะ"
+   },
+   {
+    "en": "We asked customers for feedback about the new app.",
+    "th": "เราขอความคิดเห็นจากลูกค้าเกี่ยวกับแอปใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-020",
+  "word": "set up",
+  "ipa": "/ˌsɛt ˈʌp/",
+  "pos": "phrase",
+  "th": "จัด, นัด, ติดตั้ง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you set up a meeting with the client?",
+    "th": "ช่วยนัดประชุมกับลูกค้าให้หน่อยได้ไหม"
+   },
+   {
+    "en": "IT will set up your computer on your first day.",
+    "th": "ฝ่ายไอทีจะติดตั้งคอมพิวเตอร์ให้คุณในวันแรก"
+   }
+  ]
+ },
+ {
+  "id": "b1-021",
+  "word": "follow up",
+  "ipa": "/ˌfɑloʊ ˈʌp/",
+  "pos": "phrase",
+  "th": "ติดตาม, ตามเรื่อง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'll follow up with the client next week.",
+    "th": "สัปดาห์หน้าฉันจะตามเรื่องกับลูกค้าอีกที"
+   },
+   {
+    "en": "Please follow up on the invoice if they don't pay.",
+    "th": "ถ้าเขายังไม่จ่าย ช่วยตามเรื่องใบแจ้งหนี้ด้วยนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-022",
+  "word": "deal with",
+  "ipa": "/ˈdil wɪð/",
+  "pos": "phrase",
+  "th": "จัดการ, รับมือ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I have to deal with a lot of emails every morning.",
+    "th": "ทุกเช้าฉันต้องจัดการอีเมลเยอะมาก"
+   },
+   {
+    "en": "Who is dealing with the customer's complaint?",
+    "th": "ใครกำลังจัดการเรื่องที่ลูกค้าร้องเรียนอยู่"
+   }
+  ]
+ },
+ {
+  "id": "b1-023",
+  "word": "in charge of",
+  "ipa": "/ɪn ˈtʃɑrdʒ əv/",
+  "pos": "phrase",
+  "th": "รับผิดชอบ, ดูแล",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sarah is in charge of the new project.",
+    "th": "ซาร่าห์เป็นคนดูแลโปรเจกต์ใหม่"
+   },
+   {
+    "en": "Who is in charge of ordering office supplies?",
+    "th": "ใครรับผิดชอบเรื่องสั่งอุปกรณ์สำนักงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-024",
+  "word": "efficient",
+  "ipa": "/ɪˈfɪʃənt/",
+  "pos": "adjective",
+  "th": "มีประสิทธิภาพ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new system is much more efficient than the old one.",
+    "th": "ระบบใหม่มีประสิทธิภาพกว่าระบบเก่ามาก"
+   },
+   {
+    "en": "She is very efficient and always finishes work early.",
+    "th": "เธอทำงานคล่องมากและทำเสร็จก่อนเวลาเสมอ"
+   }
+  ]
+ },
+ {
+  "id": "b1-025",
+  "word": "experienced",
+  "ipa": "/ɪkˈspɪriənst/",
+  "pos": "adjective",
+  "th": "มีประสบการณ์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We are looking for an experienced accountant.",
+    "th": "เรากำลังหานักบัญชีที่มีประสบการณ์"
+   },
+   {
+    "en": "He is experienced in managing large teams.",
+    "th": "เขามีประสบการณ์ในการบริหารทีมใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "b1-026",
+  "word": "qualification",
+  "ipa": "/ˌkwɑləfɪˈkeɪʃən/",
+  "pos": "noun",
+  "th": "คุณวุฒิ, คุณสมบัติ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What qualifications do I need for this job?",
+    "th": "งานนี้ต้องมีคุณวุฒิอะไรบ้าง"
+   },
+   {
+    "en": "She has the right qualifications and experience.",
+    "th": "เธอมีคุณวุฒิและประสบการณ์ตรงตามที่ต้องการ"
+   }
+  ]
+ },
+ {
+  "id": "b1-027",
+  "word": "reliable",
+  "ipa": "/rɪˈlaɪəbəl/",
+  "pos": "adjective",
+  "th": "ไว้ใจได้, เชื่อถือได้",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He is a reliable worker who never misses a deadline.",
+    "th": "เขาเป็นคนทำงานที่ไว้ใจได้ ไม่เคยส่งงานช้าเลย"
+   },
+   {
+    "en": "We need a more reliable internet connection in the office.",
+    "th": "ออฟฟิศเราต้องการอินเทอร์เน็ตที่เสถียรกว่านี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-028",
+  "word": "submit",
+  "ipa": "/səbˈmɪt/",
+  "pos": "verb",
+  "th": "ส่ง, ยื่น",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please submit your report by Thursday afternoon.",
+    "th": "กรุณาส่งรายงานภายในบ่ายวันพฤหัสบดี"
+   },
+   {
+    "en": "I submitted my application online yesterday.",
+    "th": "เมื่อวานฉันยื่นใบสมัครทางออนไลน์ไปแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-029",
+  "word": "approve",
+  "ipa": "/əˈpruv/",
+  "pos": "verb",
+  "th": "อนุมัติ, เห็นชอบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The manager has approved my holiday request.",
+    "th": "ผู้จัดการอนุมัติวันลาพักร้อนของฉันแล้ว"
+   },
+   {
+    "en": "We can't start until the budget is approved.",
+    "th": "เราเริ่มไม่ได้จนกว่างบจะได้รับอนุมัติ"
+   }
+  ]
+ },
+ {
+  "id": "b1-030",
+  "word": "requirement",
+  "ipa": "/rɪˈkwaɪərmənt/",
+  "pos": "noun",
+  "th": "ข้อกำหนด, ความต้องการ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Speaking English is a requirement for this position.",
+    "th": "ตำแหน่งนี้กำหนดว่าต้องพูดภาษาอังกฤษได้"
+   },
+   {
+    "en": "Let's check the client's requirements before we start.",
+    "th": "มาดูความต้องการของลูกค้าก่อนเริ่มงานกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-031",
+  "word": "issue",
+  "ipa": "/ˈɪʃu/",
+  "pos": "noun",
+  "th": "ปัญหา, ประเด็น",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We had a technical issue during the video call.",
+    "th": "เรามีปัญหาทางเทคนิคระหว่างวิดีโอคอล"
+   },
+   {
+    "en": "Let's discuss this issue at the next meeting.",
+    "th": "เรามาคุยประเด็นนี้กันในการประชุมครั้งหน้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-032",
+  "word": "progress",
+  "ipa": "/ˈprɑɡrɛs/",
+  "pos": "noun",
+  "th": "ความคืบหน้า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you give me an update on your progress?",
+    "th": "ช่วยอัปเดตความคืบหน้าให้ฉันหน่อยได้ไหม"
+   },
+   {
+    "en": "We've made good progress on the project this week.",
+    "th": "สัปดาห์นี้โปรเจกต์ของเราคืบหน้าไปได้ดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-033",
+  "word": "summary",
+  "ipa": "/ˈsʌməri/",
+  "pos": "noun",
+  "th": "สรุป, บทสรุป",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Could you write a short summary of the meeting?",
+    "th": "ช่วยเขียนสรุปการประชุมสั้น ๆ ได้ไหม"
+   },
+   {
+    "en": "The summary is at the beginning of the report.",
+    "th": "บทสรุปอยู่ตอนต้นของรายงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-034",
+  "word": "overtime",
+  "ipa": "/ˈoʊvərˌtaɪm/",
+  "pos": "noun",
+  "th": "การทำงานล่วงเวลา, โอที",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I worked two hours of overtime last night.",
+    "th": "เมื่อคืนฉันทำโอทีไปสองชั่วโมง"
+   },
+   {
+    "en": "Do we get paid for overtime on weekends?",
+    "th": "ทำโอทีวันเสาร์อาทิตย์ได้ค่าจ้างไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-036",
+  "word": "employer",
+  "ipa": "/ɛmˈplɔɪər/",
+  "pos": "noun",
+  "th": "นายจ้าง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My employer pays for my English classes.",
+    "th": "นายจ้างจ่ายค่าเรียนภาษาอังกฤษให้ฉัน"
+   },
+   {
+    "en": "You should tell your employer if you are sick.",
+    "th": "ถ้าป่วยคุณควรแจ้งนายจ้าง"
+   }
+  ]
+ },
+ {
+  "id": "b1-037",
+  "word": "recruit",
+  "ipa": "/rɪˈkrut/",
+  "pos": "verb",
+  "th": "รับสมัคร, รับคนเข้าทำงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We are recruiting new staff for the Bangkok office.",
+    "th": "เรากำลังรับสมัครพนักงานใหม่ให้สำนักงานกรุงเทพฯ"
+   },
+   {
+    "en": "The company recruited ten graduates this year.",
+    "th": "ปีนี้บริษัทรับเด็กจบใหม่เข้าทำงานสิบคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-038",
+  "word": "look forward to",
+  "ipa": "/lʊk ˈfɔrwərd tu/",
+  "pos": "phrase",
+  "th": "ตั้งตารอ, หวังว่าจะได้",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I look forward to hearing from you soon.",
+    "th": "หวังว่าจะได้รับการติดต่อกลับจากคุณเร็ว ๆ นี้"
+   },
+   {
+    "en": "We are looking forward to working with your team.",
+    "th": "เราตั้งตารอที่จะได้ทำงานกับทีมของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-039",
+  "word": "on behalf of",
+  "ipa": "/ɑn bɪˈhæf əv/",
+  "pos": "phrase",
+  "th": "ในนามของ, แทน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'm writing on behalf of my manager.",
+    "th": "ฉันเขียนมาในนามของผู้จัดการ"
+   },
+   {
+    "en": "She accepted the award on behalf of the team.",
+    "th": "เธอขึ้นรับรางวัลในนามของทีม"
+   }
+  ]
+ },
+ {
+  "id": "b1-040",
+  "word": "invoice",
+  "ipa": "/ˈɪnvɔɪs/",
+  "pos": "noun",
+  "th": "ใบแจ้งหนี้",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'll send the invoice to your accounts department.",
+    "th": "ฉันจะส่งใบแจ้งหนี้ไปที่ฝ่ายบัญชีของคุณ"
+   },
+   {
+    "en": "The invoice must be paid within thirty days.",
+    "th": "ใบแจ้งหนี้นี้ต้องชำระภายในสามสิบวัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-041",
+  "word": "itinerary",
+  "ipa": "/aɪˈtɪnəˌrɛri/",
+  "pos": "noun",
+  "th": "กำหนดการเดินทาง",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our travel agent sent us the full itinerary.",
+    "th": "บริษัททัวร์ส่งกำหนดการเดินทางทั้งหมดมาให้เราแล้ว"
+   },
+   {
+    "en": "Visiting the old town is on our itinerary.",
+    "th": "การเที่ยวเมืองเก่าอยู่ในกำหนดการของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-042",
+  "word": "refund",
+  "ipa": "/ˈriˌfʌnd/",
+  "pos": "noun",
+  "th": "เงินคืน, การคืนเงิน",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can I get a refund if I cancel my flight?",
+    "th": "ถ้ายกเลิกเที่ยวบิน ฉันจะได้เงินคืนไหม"
+   },
+   {
+    "en": "The hotel gave us a full refund for the room.",
+    "th": "โรงแรมคืนเงินค่าห้องให้เราเต็มจำนวน"
+   }
+  ]
+ },
+ {
+  "id": "b1-043",
+  "word": "accommodation",
+  "ipa": "/əˌkɑməˈdeɪʃən/",
+  "pos": "noun",
+  "th": "ที่พัก",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The price includes flights and accommodation.",
+    "th": "ราคานี้รวมตั๋วเครื่องบินและที่พักแล้ว"
+   },
+   {
+    "en": "It was hard to find cheap accommodation near the beach.",
+    "th": "หาที่พักราคาถูกใกล้ชายหาดยากมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-045",
+  "word": "destination",
+  "ipa": "/ˌdɛstəˈneɪʃən/",
+  "pos": "noun",
+  "th": "จุดหมายปลายทาง",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Japan is a popular destination for Thai tourists.",
+    "th": "ญี่ปุ่นเป็นจุดหมายยอดนิยมของนักท่องเที่ยวไทย"
+   },
+   {
+    "en": "We reached our destination late in the evening.",
+    "th": "เราถึงจุดหมายตอนค่ำ"
+   }
+  ]
+ },
+ {
+  "id": "b1-049",
+  "word": "exchange rate",
+  "ipa": "/ɪksˈtʃeɪndʒ ˌreɪt/",
+  "pos": "noun",
+  "th": "อัตราแลกเปลี่ยน",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The exchange rate is better in the city center.",
+    "th": "อัตราแลกเปลี่ยนในตัวเมืองดีกว่า"
+   },
+   {
+    "en": "Check the exchange rate before you change your money.",
+    "th": "เช็กอัตราแลกเปลี่ยนก่อนแลกเงิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-053",
+  "word": "cancellation",
+  "ipa": "/ˌkænsəˈleɪʃən/",
+  "pos": "noun",
+  "th": "การยกเลิก",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There is a cancellation fee of fifty dollars.",
+    "th": "มีค่าธรรมเนียมการยกเลิกห้าสิบดอลลาร์"
+   },
+   {
+    "en": "Because of the cancellation, we had to stay another night.",
+    "th": "เพราะเที่ยวบินถูกยกเลิก เราเลยต้องค้างอีกคืน"
+   }
+  ]
+ },
+ {
+  "id": "b1-054",
+  "word": "connection",
+  "ipa": "/kəˈnɛkʃən/",
+  "pos": "noun",
+  "th": "เที่ยวต่อ, การต่อเครื่อง",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I missed my connection in Dubai because of the storm.",
+    "th": "ฉันต่อเครื่องที่ดูไบไม่ทันเพราะพายุ"
+   },
+   {
+    "en": "We only have forty minutes for our connection.",
+    "th": "เรามีเวลาต่อเครื่องแค่สี่สิบนาที"
+   }
+  ]
+ },
+ {
+  "id": "b1-055",
+  "word": "board",
+  "ipa": "/bɔrd/",
+  "pos": "verb",
+  "th": "ขึ้น (เครื่องบิน รถ เรือ)",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Passengers can now board the plane through gate twelve.",
+    "th": "ผู้โดยสารขึ้นเครื่องได้แล้วที่ประตูสิบสอง"
+   },
+   {
+    "en": "We boarded the train just before it left.",
+    "th": "เราขึ้นรถไฟทันก่อนรถออกพอดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-056",
+  "word": "aisle",
+  "ipa": "/aɪl/",
+  "pos": "noun",
+  "th": "ทางเดิน (ระหว่างที่นั่ง)",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Would you prefer a window or an aisle seat?",
+    "th": "คุณอยากได้ที่นั่งริมหน้าต่างหรือริมทางเดิน"
+   },
+   {
+    "en": "Please keep the aisle clear during the flight.",
+    "th": "ระหว่างเที่ยวบินกรุณาอย่าวางของขวางทางเดิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-057",
+  "word": "baggage claim",
+  "ipa": "/ˈbæɡɪdʒ ˌkleɪm/",
+  "pos": "noun",
+  "th": "จุดรับกระเป๋า",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We waited at baggage claim for almost an hour.",
+    "th": "เรารอที่จุดรับกระเป๋าเกือบชั่วโมง"
+   },
+   {
+    "en": "Follow the signs to baggage claim after you land.",
+    "th": "หลังเครื่องลงให้เดินตามป้ายไปที่จุดรับกระเป๋า"
+   }
+  ]
+ },
+ {
+  "id": "b1-058",
+  "word": "overbooked",
+  "ipa": "/ˌoʊvərˈbʊkt/",
+  "pos": "adjective",
+  "th": "จองเกินจำนวน",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The flight was overbooked, so they offered us a voucher.",
+    "th": "เที่ยวบินขายตั๋วเกินที่นั่ง เขาเลยให้บัตรกำนัลเรามา"
+   },
+   {
+    "en": "Sorry, the hotel is overbooked tonight.",
+    "th": "ขออภัยค่ะ คืนนี้โรงแรมรับจองเกินจำนวนห้อง"
+   }
+  ]
+ },
+ {
+  "id": "b1-059",
+  "word": "jet lag",
+  "ipa": "/ˈdʒɛt ˌlæɡ/",
+  "pos": "noun",
+  "th": "อาการเจ็ตแล็ก, อาการปรับเวลาไม่ทัน",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I couldn't sleep for two nights because of jet lag.",
+    "th": "ฉันนอนไม่หลับไปสองคืนเพราะเจ็ตแล็ก"
+   },
+   {
+    "en": "Drinking water helps with jet lag on long flights.",
+    "th": "ดื่มน้ำเยอะ ๆ ช่วยลดอาการเจ็ตแล็กเวลาบินไกล"
+   }
+  ]
+ },
+ {
+  "id": "b1-060",
+  "word": "guided tour",
+  "ipa": "/ˌɡaɪdɪd ˈtʊr/",
+  "pos": "noun",
+  "th": "ทัวร์ที่มีไกด์นำ",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We joined a guided tour of the old palace.",
+    "th": "เราเข้าร่วมทัวร์ชมพระราชวังเก่าที่มีไกด์นำ"
+   },
+   {
+    "en": "The guided tour starts at nine from the main entrance.",
+    "th": "ทัวร์พร้อมไกด์เริ่มเก้าโมงที่ทางเข้าหลัก"
+   }
+  ]
+ },
+ {
+  "id": "b1-061",
+  "word": "local",
+  "ipa": "/ˈloʊkəl/",
+  "pos": "adjective",
+  "th": "ท้องถิ่น, คนพื้นที่",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We tried some local food at the night market.",
+    "th": "เราลองชิมอาหารท้องถิ่นที่ตลาดกลางคืน"
+   },
+   {
+    "en": "Ask a local person for directions if you get lost.",
+    "th": "ถ้าหลงทางก็ลองถามคนแถวนั้นดู"
+   }
+  ]
+ },
+ {
+  "id": "b1-062",
+  "word": "scenery",
+  "ipa": "/ˈsinəri/",
+  "pos": "noun",
+  "th": "ทิวทัศน์, วิว",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The scenery on the mountain road was amazing.",
+    "th": "วิวระหว่างทางขึ้นเขาสวยมาก"
+   },
+   {
+    "en": "We stopped the car to take photos of the scenery.",
+    "th": "เราจอดรถเพื่อถ่ายรูปวิว"
+   }
+  ]
+ },
+ {
+  "id": "b1-063",
+  "word": "landmark",
+  "ipa": "/ˈlændˌmɑrk/",
+  "pos": "noun",
+  "th": "สถานที่สำคัญ, จุดสังเกต",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The tower is the most famous landmark in the city.",
+    "th": "หอคอยนี้เป็นสถานที่ที่ดังที่สุดในเมือง"
+   },
+   {
+    "en": "Use the big temple as a landmark to find the hotel.",
+    "th": "ใช้วัดใหญ่เป็นจุดสังเกตเพื่อหาโรงแรม"
+   }
+  ]
+ },
+ {
+  "id": "b1-064",
+  "word": "fare",
+  "ipa": "/fɛr/",
+  "pos": "noun",
+  "th": "ค่าโดยสาร",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "How much is the bus fare to the airport?",
+    "th": "ค่ารถเมล์ไปสนามบินเท่าไร"
+   },
+   {
+    "en": "Taxi fares are higher after midnight.",
+    "th": "ค่าแท็กซี่แพงขึ้นหลังเที่ยงคืน"
+   }
+  ]
+ },
+ {
+  "id": "b1-066",
+  "word": "one-way",
+  "ipa": "/ˌwʌnˈweɪ/",
+  "pos": "adjective",
+  "th": "เที่ยวเดียว, ทางเดียว",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I bought a one-way ticket because my plans might change.",
+    "th": "ฉันซื้อตั๋วเที่ยวเดียวเพราะแผนอาจเปลี่ยน"
+   },
+   {
+    "en": "Is this a one-way street, or can I turn here?",
+    "th": "ถนนนี้เป็นทางเดินรถทางเดียวหรือเปล่า เลี้ยวตรงนี้ได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-067",
+  "word": "round trip",
+  "ipa": "/ˌraʊnd ˈtrɪp/",
+  "pos": "noun",
+  "th": "การเดินทางไป-กลับ",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "A round trip to the island costs about twenty dollars.",
+    "th": "ไปกลับเกาะราคาประมาณยี่สิบดอลลาร์"
+   },
+   {
+    "en": "The round trip takes about three hours by boat.",
+    "th": "นั่งเรือไปกลับใช้เวลาประมาณสามชั่วโมง"
+   }
+  ]
+ },
+ {
+  "id": "b1-068",
+  "word": "vacancy",
+  "ipa": "/ˈveɪkənsi/",
+  "pos": "noun",
+  "th": "ห้องว่าง, ตำแหน่งว่าง",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The sign outside the motel said there was no vacancy.",
+    "th": "ป้ายหน้าโมเต็ลบอกว่าห้องเต็ม"
+   },
+   {
+    "en": "Do you have any vacancies for this weekend?",
+    "th": "สุดสัปดาห์นี้มีห้องว่างไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-069",
+  "word": "complaint",
+  "ipa": "/kəmˈpleɪnt/",
+  "pos": "noun",
+  "th": "คำร้องเรียน",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I made a complaint about the noisy room.",
+    "th": "ฉันร้องเรียนเรื่องห้องเสียงดัง"
+   },
+   {
+    "en": "The airline answered my complaint after two weeks.",
+    "th": "สายการบินตอบเรื่องที่ฉันร้องเรียนหลังผ่านไปสองสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-070",
+  "word": "lost and found",
+  "ipa": "/ˌlɔst ən ˈfaʊnd/",
+  "pos": "noun",
+  "th": "แผนกรับแจ้งของหาย",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I left my jacket on the train, so I called lost and found.",
+    "th": "ฉันลืมแจ็กเก็ตไว้บนรถไฟ เลยโทรไปแผนกรับแจ้งของหาย"
+   },
+   {
+    "en": "Is there a lost and found office at this station?",
+    "th": "สถานีนี้มีจุดรับแจ้งของหายไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-071",
+  "word": "travel insurance",
+  "ipa": "/ˈtrævəl ɪnˌʃʊrəns/",
+  "pos": "noun",
+  "th": "ประกันการเดินทาง",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Travel insurance paid for my doctor in Japan.",
+    "th": "ประกันการเดินทางจ่ายค่าหมอให้ฉันตอนอยู่ญี่ปุ่น"
+   },
+   {
+    "en": "Don't forget to buy travel insurance before your trip.",
+    "th": "อย่าลืมซื้อประกันการเดินทางก่อนไปเที่ยวนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-072",
+  "word": "embassy",
+  "ipa": "/ˈɛmbəsi/",
+  "pos": "noun",
+  "th": "สถานทูต",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "If you lose your passport, contact your embassy immediately.",
+    "th": "ถ้าทำพาสปอร์ตหาย ให้ติดต่อสถานทูตทันที"
+   },
+   {
+    "en": "I have an appointment at the embassy for my visa.",
+    "th": "ฉันมีนัดที่สถานทูตเรื่องวีซ่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-074",
+  "word": "hostel",
+  "ipa": "/ˈhɑstəl/",
+  "pos": "noun",
+  "th": "โฮสเทล, ที่พักราคาประหยัด",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We stayed in a cheap hostel near the station.",
+    "th": "เราพักโฮสเทลราคาถูกใกล้สถานี"
+   },
+   {
+    "en": "The hostel has a shared kitchen for guests.",
+    "th": "โฮสเทลนี้มีครัวรวมให้แขกใช้"
+   }
+  ]
+ },
+ {
+  "id": "b1-075",
+  "word": "carry-on",
+  "ipa": "/ˈkæriˌɑn/",
+  "pos": "noun",
+  "th": "กระเป๋าถือขึ้นเครื่อง",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "My carry-on was too heavy, so I had to pay extra.",
+    "th": "กระเป๋าถือขึ้นเครื่องของฉันหนักเกิน เลยต้องจ่ายเพิ่ม"
+   },
+   {
+    "en": "You can only bring one carry-on onto the plane.",
+    "th": "นำกระเป๋าถือขึ้นเครื่องได้แค่ใบเดียว"
+   }
+  ]
+ },
+ {
+  "id": "b1-077",
+  "word": "get lost",
+  "ipa": "/ˌɡɛt ˈlɔst/",
+  "pos": "phrase",
+  "th": "หลงทาง",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We got lost in the old town without a map.",
+    "th": "เราหลงทางในเมืองเก่าเพราะไม่มีแผนที่"
+   },
+   {
+    "en": "Download a map so you don't get lost.",
+    "th": "โหลดแผนที่ไว้จะได้ไม่หลงทาง"
+   }
+  ]
+ },
+ {
+  "id": "b1-078",
+  "word": "explore",
+  "ipa": "/ɪkˈsplɔr/",
+  "pos": "verb",
+  "th": "สำรวจ, เที่ยวชม",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We rented bikes to explore the island.",
+    "th": "เราเช่าจักรยานปั่นเที่ยวรอบเกาะ"
+   },
+   {
+    "en": "I love exploring small streets in a new city.",
+    "th": "ฉันชอบเดินสำรวจตรอกซอกซอยในเมืองที่ไม่เคยไป"
+   }
+  ]
+ },
+ {
+  "id": "b1-080",
+  "word": "terminal",
+  "ipa": "/ˈtɜrmɪnəl/",
+  "pos": "noun",
+  "th": "อาคารผู้โดยสาร",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our flight leaves from the international terminal.",
+    "th": "เที่ยวบินของเราออกจากอาคารผู้โดยสารระหว่างประเทศ"
+   },
+   {
+    "en": "There is a free shuttle bus between the terminals.",
+    "th": "มีรถรับส่งฟรีระหว่างอาคารผู้โดยสาร"
+   }
+  ]
+ },
+ {
+  "id": "b1-081",
+  "word": "run out of",
+  "ipa": "/ˌrʌn ˈaʊt əv/",
+  "pos": "phrase",
+  "th": "หมด, ใช้จนหมด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We've run out of milk, so I'll buy some.",
+    "th": "นมหมดแล้ว เดี๋ยวฉันไปซื้อมาให้"
+   },
+   {
+    "en": "My phone always runs out of battery in the afternoon.",
+    "th": "โทรศัพท์ฉันแบตหมดทุกบ่ายเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-083",
+  "word": "prescription",
+  "ipa": "/prɪˈskrɪpʃən/",
+  "pos": "noun",
+  "th": "ใบสั่งยา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You can't buy this medicine without a prescription.",
+    "th": "ยานี้ซื้อไม่ได้ถ้าไม่มีใบสั่งแพทย์"
+   },
+   {
+    "en": "The doctor gave me a prescription for my cough.",
+    "th": "หมอเขียนใบสั่งยาแก้ไอให้ฉัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-084",
+  "word": "symptom",
+  "ipa": "/ˈsɪmptəm/",
+  "pos": "noun",
+  "th": "อาการ (ของโรค)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Fever and a sore throat are common symptoms of flu.",
+    "th": "ไข้กับเจ็บคอเป็นอาการที่พบบ่อยของไข้หวัดใหญ่"
+   },
+   {
+    "en": "Tell the doctor about all of your symptoms.",
+    "th": "บอกหมอให้ครบทุกอาการนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-085",
+  "word": "recover",
+  "ipa": "/rɪˈkʌvər/",
+  "pos": "verb",
+  "th": "ฟื้นตัว, หายป่วย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It took me two weeks to recover from the flu.",
+    "th": "ฉันใช้เวลาสองสัปดาห์กว่าจะหายจากไข้หวัดใหญ่"
+   },
+   {
+    "en": "My grandmother is recovering well after her operation.",
+    "th": "คุณยายฟื้นตัวได้ดีหลังผ่าตัด"
+   }
+  ]
+ },
+ {
+  "id": "b1-086",
+  "word": "afford",
+  "ipa": "/əˈfɔrd/",
+  "pos": "verb",
+  "th": "มีเงินพอ, จ่ายไหว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We can't afford a new car this year.",
+    "th": "ปีนี้เราไม่มีเงินพอจะซื้อรถใหม่"
+   },
+   {
+    "en": "I can only afford a small apartment in the city.",
+    "th": "ฉันจ่ายไหวแค่ห้องเล็ก ๆ ในเมือง"
+   }
+  ]
+ },
+ {
+  "id": "b1-087",
+  "word": "savings",
+  "ipa": "/ˈseɪvɪŋz/",
+  "pos": "noun",
+  "th": "เงินออม, เงินเก็บ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I used my savings to pay for the course.",
+    "th": "ฉันใช้เงินเก็บจ่ายค่าเรียน"
+   },
+   {
+    "en": "She adds some money to her savings every month.",
+    "th": "เธอเก็บเงินเพิ่มทุกเดือน"
+   }
+  ]
+ },
+ {
+  "id": "b1-088",
+  "word": "bargain",
+  "ipa": "/ˈbɑrɡən/",
+  "pos": "noun",
+  "th": "ของถูก, ของคุ้มราคา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This jacket was a real bargain at half price.",
+    "th": "แจ็กเก็ตตัวนี้ลดครึ่งราคา คุ้มสุด ๆ"
+   },
+   {
+    "en": "You can find great bargains at the Sunday market.",
+    "th": "ที่ตลาดนัดวันอาทิตย์มีของถูกและดีเยอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-090",
+  "word": "debt",
+  "ipa": "/dɛt/",
+  "pos": "noun",
+  "th": "หนี้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He is still paying off his credit card debt.",
+    "th": "เขายังผ่อนหนี้บัตรเครดิตอยู่"
+   },
+   {
+    "en": "I don't like being in debt to my friends.",
+    "th": "ฉันไม่ชอบติดหนี้เพื่อน"
+   }
+  ]
+ },
+ {
+  "id": "b1-091",
+  "word": "household",
+  "ipa": "/ˈhaʊsˌhoʊld/",
+  "pos": "noun",
+  "th": "ครัวเรือน, คนในบ้าน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Everyone in our household helps with the cooking.",
+    "th": "ทุกคนในบ้านเราช่วยกันทำอาหาร"
+   },
+   {
+    "en": "Our household bills went up again this month.",
+    "th": "เดือนนี้ค่าใช้จ่ายในบ้านขึ้นอีกแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-092",
+  "word": "chores",
+  "ipa": "/tʃɔrz/",
+  "pos": "noun",
+  "th": "งานบ้าน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My kids help with the chores on weekends.",
+    "th": "ลูก ๆ ช่วยทำงานบ้านช่วงเสาร์อาทิตย์"
+   },
+   {
+    "en": "I usually do the chores after dinner.",
+    "th": "ปกติฉันทำงานบ้านหลังมื้อเย็น"
+   }
+  ]
+ },
+ {
+  "id": "b1-094",
+  "word": "tidy up",
+  "ipa": "/ˌtaɪdi ˈʌp/",
+  "pos": "phrase",
+  "th": "เก็บกวาด, จัดให้เรียบร้อย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please tidy up your room before your grandparents arrive.",
+    "th": "เก็บห้องให้เรียบร้อยก่อนปู่ย่ามาถึงนะ"
+   },
+   {
+    "en": "We spent the afternoon tidying up the garden.",
+    "th": "เราใช้เวลาช่วงบ่ายจัดสวนให้เรียบร้อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-097",
+  "word": "leftovers",
+  "ipa": "/ˈlɛftˌoʊvərz/",
+  "pos": "noun",
+  "th": "อาหารที่เหลือ, ของเหลือ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We had the leftovers from the party for lunch.",
+    "th": "มื้อกลางวันเรากินของที่เหลือจากงานปาร์ตี้"
+   },
+   {
+    "en": "Please put the leftovers in the fridge.",
+    "th": "เอาอาหารที่เหลือเข้าตู้เย็นด้วยนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-098",
+  "word": "get along with",
+  "ipa": "/ɡɛt əˈlɔŋ wɪð/",
+  "pos": "phrase",
+  "th": "เข้ากันได้ดีกับ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I get along well with my sister's husband.",
+    "th": "ฉันเข้ากับสามีของน้องสาวได้ดี"
+   },
+   {
+    "en": "Do your kids get along with each other?",
+    "th": "ลูก ๆ ของคุณเข้ากันได้ดีไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-099",
+  "word": "argument",
+  "ipa": "/ˈɑrɡjəmənt/",
+  "pos": "noun",
+  "th": "การทะเลาะ, การโต้เถียง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We had an argument about money last night.",
+    "th": "เมื่อคืนเราทะเลาะกันเรื่องเงิน"
+   },
+   {
+    "en": "They never have arguments in front of the children.",
+    "th": "พวกเขาไม่เคยทะเลาะกันต่อหน้าลูก"
+   }
+  ]
+ },
+ {
+  "id": "b1-100",
+  "word": "apologize",
+  "ipa": "/əˈpɑləˌdʒaɪz/",
+  "pos": "verb",
+  "th": "ขอโทษ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I apologized to my friend for being late.",
+    "th": "ฉันขอโทษเพื่อนที่มาสาย"
+   },
+   {
+    "en": "You should apologize to your brother right now.",
+    "th": "เธอควรขอโทษน้องเดี๋ยวนี้เลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-101",
+  "word": "relationship",
+  "ipa": "/rɪˈleɪʃənˌʃɪp/",
+  "pos": "noun",
+  "th": "ความสัมพันธ์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a good relationship with my parents.",
+    "th": "ฉันกับพ่อแม่มีความสัมพันธ์ที่ดีต่อกัน"
+   },
+   {
+    "en": "They have been in a relationship for three years.",
+    "th": "พวกเขาคบกันมาสามปีแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-102",
+  "word": "take up",
+  "ipa": "/ˌteɪk ˈʌp/",
+  "pos": "phrase",
+  "th": "เริ่ม (งานอดิเรก/กิจกรรมใหม่)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I took up yoga to reduce my stress.",
+    "th": "ฉันเริ่มเล่นโยคะเพื่อลดความเครียด"
+   },
+   {
+    "en": "She wants to take up painting after she retires.",
+    "th": "เธออยากเริ่มวาดภาพหลังเกษียณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-103",
+  "word": "work out",
+  "ipa": "/ˌwɜrk ˈaʊt/",
+  "pos": "phrase",
+  "th": "ออกกำลังกาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I work out at the gym three times a week.",
+    "th": "ฉันออกกำลังกายที่ยิมสัปดาห์ละสามครั้ง"
+   },
+   {
+    "en": "He works out every morning before work.",
+    "th": "เขาออกกำลังกายทุกเช้าก่อนไปทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-104",
+  "word": "diet",
+  "ipa": "/ˈdaɪət/",
+  "pos": "noun",
+  "th": "อาหารการกิน, การควบคุมอาหาร",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm on a diet, so no cake for me.",
+    "th": "ฉันกำลังคุมอาหาร ไม่เอาเค้กนะ"
+   },
+   {
+    "en": "A healthy diet includes lots of fruit and vegetables.",
+    "th": "อาหารที่ดีต่อสุขภาพควรมีผักและผลไม้เยอะ ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-105",
+  "word": "injury",
+  "ipa": "/ˈɪndʒəri/",
+  "pos": "noun",
+  "th": "การบาดเจ็บ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He can't play football because of a knee injury.",
+    "th": "เขาเล่นฟุตบอลไม่ได้เพราะเจ็บเข่า"
+   },
+   {
+    "en": "Stretching before running helps prevent injuries.",
+    "th": "การยืดเส้นก่อนวิ่งช่วยป้องกันการบาดเจ็บ"
+   }
+  ]
+ },
+ {
+  "id": "b1-106",
+  "word": "sore",
+  "ipa": "/sɔr/",
+  "pos": "adjective",
+  "th": "เจ็บ, ปวด, ระบม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My legs are sore after yesterday's long walk.",
+    "th": "ขาฉันปวดหลังจากเดินไกลเมื่อวาน"
+   },
+   {
+    "en": "I have a sore throat and a headache.",
+    "th": "ฉันเจ็บคอและปวดหัว"
+   }
+  ]
+ },
+ {
+  "id": "b1-107",
+  "word": "allergic",
+  "ipa": "/əˈlɜrdʒɪk/",
+  "pos": "adjective",
+  "th": "แพ้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm allergic to seafood, so I can't eat shrimp.",
+    "th": "ฉันแพ้อาหารทะเล เลยกินกุ้งไม่ได้"
+   },
+   {
+    "en": "Is your son allergic to any medicine?",
+    "th": "ลูกชายคุณแพ้ยาอะไรไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-108",
+  "word": "exhausted",
+  "ipa": "/ɪɡˈzɔstɪd/",
+  "pos": "adjective",
+  "th": "เหนื่อยมาก, หมดแรง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I was exhausted after cleaning the whole house.",
+    "th": "ฉันเหนื่อยมากหลังทำความสะอาดทั้งบ้าน"
+   },
+   {
+    "en": "She felt exhausted because the baby cried all night.",
+    "th": "เธอหมดแรงเพราะลูกร้องทั้งคืน"
+   }
+  ]
+ },
+ {
+  "id": "b1-109",
+  "word": "stressed",
+  "ipa": "/strɛst/",
+  "pos": "adjective",
+  "th": "เครียด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I feel stressed when I have too many bills.",
+    "th": "ฉันเครียดเวลามีบิลต้องจ่ายเยอะ ๆ"
+   },
+   {
+    "en": "Don't get stressed about small problems at home.",
+    "th": "อย่าเครียดกับปัญหาเล็ก ๆ ในบ้านเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-110",
+  "word": "look after",
+  "ipa": "/ˌlʊk ˈæftər/",
+  "pos": "phrase",
+  "th": "ดูแล",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Can you look after my cat this weekend?",
+    "th": "สุดสัปดาห์นี้ช่วยดูแลแมวให้ฉันหน่อยได้ไหม"
+   },
+   {
+    "en": "She looks after her elderly parents at home.",
+    "th": "เธอดูแลพ่อแม่ที่สูงอายุอยู่ที่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "b1-111",
+  "word": "loan",
+  "ipa": "/loʊn/",
+  "pos": "noun",
+  "th": "เงินกู้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We took out a loan to buy our house.",
+    "th": "เรากู้เงินมาซื้อบ้าน"
+   },
+   {
+    "en": "I'll pay back the loan in five years.",
+    "th": "ฉันจะใช้หนี้เงินกู้ให้หมดภายในห้าปี"
+   }
+  ]
+ },
+ {
+  "id": "b1-112",
+  "word": "install",
+  "ipa": "/ɪnˈstɔl/",
+  "pos": "verb",
+  "th": "ติดตั้ง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "A technician came to install our new air conditioner.",
+    "th": "ช่างมาติดตั้งแอร์ตัวใหม่ให้เรา"
+   },
+   {
+    "en": "I installed a banking app on my phone.",
+    "th": "ฉันติดตั้งแอปธนาคารในโทรศัพท์แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-113",
+  "word": "plumber",
+  "ipa": "/ˈplʌmər/",
+  "pos": "noun",
+  "th": "ช่างประปา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We need to call a plumber because the sink is leaking.",
+    "th": "เราต้องเรียกช่างประปาเพราะอ่างล้างจานรั่ว"
+   },
+   {
+    "en": "The plumber fixed the toilet in twenty minutes.",
+    "th": "ช่างประปาซ่อมชักโครกเสร็จในยี่สิบนาที"
+   }
+  ]
+ },
+ {
+  "id": "b1-114",
+  "word": "landlord",
+  "ipa": "/ˈlændˌlɔrd/",
+  "pos": "noun",
+  "th": "เจ้าของห้องเช่า, เจ้าของบ้านเช่า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Our landlord wants to raise the rent next year.",
+    "th": "เจ้าของห้องจะขึ้นค่าเช่าปีหน้า"
+   },
+   {
+    "en": "I called the landlord about the broken window.",
+    "th": "ฉันโทรหาเจ้าของห้องเรื่องหน้าต่างแตก"
+   }
+  ]
+ },
+ {
+  "id": "b1-115",
+  "word": "deposit",
+  "ipa": "/dɪˈpɑzɪt/",
+  "pos": "noun",
+  "th": "เงินมัดจำ, เงินประกัน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We paid a two-month deposit for the apartment.",
+    "th": "เราจ่ายเงินประกันห้องไปสองเดือน"
+   },
+   {
+    "en": "You'll get your deposit back when you move out.",
+    "th": "คุณจะได้เงินประกันคืนตอนย้ายออก"
+   }
+  ]
+ },
+ {
+  "id": "b1-116",
+  "word": "subscription",
+  "ipa": "/səbˈskrɪpʃən/",
+  "pos": "noun",
+  "th": "การสมัครสมาชิก, ค่าสมาชิก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I canceled my music subscription to save money.",
+    "th": "ฉันยกเลิกสมาชิกแอปฟังเพลงเพื่อประหยัดเงิน"
+   },
+   {
+    "en": "The gym subscription costs thirty dollars a month.",
+    "th": "ค่าสมาชิกยิมเดือนละสามสิบดอลลาร์"
+   }
+  ]
+ },
+ {
+  "id": "b1-117",
+  "word": "commute",
+  "ipa": "/kəˈmjut/",
+  "pos": "verb",
+  "th": "เดินทางไปกลับที่ทำงาน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I commute to the city by train every day.",
+    "th": "ฉันนั่งรถไฟเข้าเมืองไปทำงานทุกวัน"
+   },
+   {
+    "en": "She commutes for two hours, so she reads on the bus.",
+    "th": "เธอเดินทางวันละสองชั่วโมง เลยอ่านหนังสือบนรถเมล์"
+   }
+  ]
+ },
+ {
+  "id": "b1-118",
+  "word": "volunteer",
+  "ipa": "/ˌvɑlənˈtɪr/",
+  "pos": "verb",
+  "th": "อาสา, เป็นอาสาสมัคร",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I volunteer at an animal shelter on Sundays.",
+    "th": "ฉันเป็นอาสาสมัครที่บ้านพักสัตว์ทุกวันอาทิตย์"
+   },
+   {
+    "en": "My son volunteered to wash the dishes tonight.",
+    "th": "คืนนี้ลูกชายอาสาล้างจานเอง"
+   }
+  ]
+ },
+ {
+  "id": "b1-119",
+  "word": "anniversary",
+  "ipa": "/ˌænəˈvɜrsəri/",
+  "pos": "noun",
+  "th": "วันครบรอบ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We're going out for dinner on our wedding anniversary.",
+    "th": "เราจะออกไปกินข้าวนอกบ้านในวันครบรอบแต่งงาน"
+   },
+   {
+    "en": "Today is my parents' thirtieth wedding anniversary.",
+    "th": "วันนี้เป็นวันครบรอบแต่งงานสามสิบปีของพ่อแม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-120",
+  "word": "cheer up",
+  "ipa": "/ˌtʃɪr ˈʌp/",
+  "pos": "phrase",
+  "th": "ทำให้อารมณ์ดีขึ้น, ร่าเริงขึ้น",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I bought her flowers to cheer her up.",
+    "th": "ฉันซื้อดอกไม้ให้เธอเพื่อให้เธออารมณ์ดีขึ้น"
+   },
+   {
+    "en": "Cheer up! Things will get better very soon.",
+    "th": "ร่าเริงหน่อยสิ เดี๋ยวอะไร ๆ ก็ดีขึ้น"
+   }
+  ]
+ }
+]
