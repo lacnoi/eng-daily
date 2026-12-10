@@ -1,0 +1,4486 @@
+[
+ {
+  "id": "b1-ox2-001",
+  "word": "measure",
+  "ipa": "/ˈmɛʒər/",
+  "pos": "noun",
+  "th": "มาตรการ, หน่วยวัด",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The city took new measures to reduce traffic.",
+    "th": "เมืองนี้ใช้มาตรการใหม่เพื่อลดปัญหาการจราจร"
+   },
+   {
+    "en": "A meter is a measure of length.",
+    "th": "เมตรเป็นหน่วยวัดความยาว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-002",
+  "word": "medium",
+  "ipa": "/ˈmidiəm/",
+  "pos": "adjective",
+  "th": "ขนาดกลาง, ปานกลาง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I'd like a medium coffee, please.",
+    "th": "ขอกาแฟแก้วกลางหนึ่งแก้ว"
+   },
+   {
+    "en": "He is of medium height and has short hair.",
+    "th": "เขาสูงปานกลางและผมสั้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-003",
+  "word": "mental",
+  "ipa": "/ˈmɛntəl/",
+  "pos": "adjective",
+  "th": "ทางจิตใจ, ทางสมอง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Exercise is good for your mental health.",
+    "th": "การออกกำลังกายดีต่อสุขภาพจิต"
+   },
+   {
+    "en": "She made a mental note to call him later.",
+    "th": "เธอจำไว้ในใจว่าจะโทรหาเขาทีหลัง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-004",
+  "word": "mention",
+  "ipa": "/ˈmɛnʃən/",
+  "pos": "noun",
+  "th": "การเอ่ยถึง, การพูดถึง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There was no mention of the meeting in his email.",
+    "th": "อีเมลของเขาไม่ได้พูดถึงการประชุมเลย"
+   },
+   {
+    "en": "The film got a brief mention in the news.",
+    "th": "หนังเรื่องนี้ถูกพูดถึงสั้น ๆ ในข่าว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-005",
+  "word": "mild",
+  "ipa": "/maɪld/",
+  "pos": "adjective",
+  "th": "อ่อน ๆ, ไม่รุนแรง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The weather is mild here in winter.",
+    "th": "ที่นี่อากาศไม่หนาวมากในฤดูหนาว"
+   },
+   {
+    "en": "Could you make my curry mild, please?",
+    "th": "ช่วยทำแกงของฉันไม่เผ็ดมากได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-006",
+  "word": "mine",
+  "ipa": "/maɪn/",
+  "pos": "noun",
+  "th": "เหมือง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "His father worked in a coal mine for years.",
+    "th": "พ่อของเขาทำงานในเหมืองถ่านหินมาหลายปี"
+   },
+   {
+    "en": "The old gold mine is now a museum.",
+    "th": "เหมืองทองเก่าแห่งนั้นตอนนี้เป็นพิพิธภัณฑ์"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-007",
+  "word": "mixture",
+  "ipa": "/ˈmɪkstʃər/",
+  "pos": "noun",
+  "th": "ส่วนผสม, การผสมผสาน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Pour the mixture into a baking pan.",
+    "th": "เทส่วนผสมลงในถาดอบ"
+   },
+   {
+    "en": "I felt a mixture of fear and excitement.",
+    "th": "ฉันรู้สึกทั้งกลัวและตื่นเต้นปนกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-008",
+  "word": "move",
+  "ipa": "/muv/",
+  "pos": "noun",
+  "th": "การย้าย, การเคลื่อนไหว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Changing jobs was a good move for her.",
+    "th": "การเปลี่ยนงานเป็นการตัดสินใจที่ดีสำหรับเธอ"
+   },
+   {
+    "en": "Don't make a move until I say so.",
+    "th": "อย่าขยับจนกว่าฉันจะบอก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-009",
+  "word": "mud",
+  "ipa": "/mʌd/",
+  "pos": "noun",
+  "th": "โคลน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "My shoes were covered in mud after the walk.",
+    "th": "รองเท้าฉันเปื้อนโคลนเต็มไปหมดหลังเดินเล่น"
+   },
+   {
+    "en": "The car got stuck in the mud.",
+    "th": "รถติดหล่มโคลน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-010",
+  "word": "murder",
+  "ipa": "/ˈmɝdər/",
+  "pos": "noun",
+  "th": "การฆาตกรรม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The police are investigating the murder.",
+    "th": "ตำรวจกำลังสืบสวนคดีฆาตกรรม"
+   },
+   {
+    "en": "She loves reading murder mysteries at night.",
+    "th": "เธอชอบอ่านนิยายสืบสวนฆาตกรรมตอนกลางคืน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-011",
+  "word": "mystery",
+  "ipa": "/ˈmɪstəri/",
+  "pos": "noun",
+  "th": "ความลึกลับ, เรื่องลึกลับ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "How he got the money is still a mystery.",
+    "th": "เขาได้เงินมาอย่างไรยังเป็นปริศนาอยู่"
+   },
+   {
+    "en": "I'm reading a great mystery novel.",
+    "th": "ฉันกำลังอ่านนิยายแนวลึกลับที่สนุกมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-012",
+  "word": "nail",
+  "ipa": "/neɪl/",
+  "pos": "noun",
+  "th": "เล็บ, ตะปู",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You should stop biting your nails.",
+    "th": "คุณควรเลิกกัดเล็บได้แล้ว"
+   },
+   {
+    "en": "He hit the nail with a hammer.",
+    "th": "เขาตอกตะปูด้วยค้อน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-013",
+  "word": "narrative",
+  "ipa": "/ˈnærətɪv/",
+  "pos": "adjective",
+  "th": "เชิงบรรยาย, เกี่ยวกับการเล่าเรื่อง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We studied a long narrative poem in class.",
+    "th": "เราเรียนบทกวีเชิงเล่าเรื่องยาว ๆ ในชั้นเรียน"
+   },
+   {
+    "en": "Her narrative style makes history easy to follow.",
+    "th": "ลีลาการเล่าเรื่องของเธอทำให้ประวัติศาสตร์เข้าใจง่าย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-014",
+  "word": "nation",
+  "ipa": "/ˈneɪʃən/",
+  "pos": "noun",
+  "th": "ประเทศ, ชาติ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The whole nation watched the game on TV.",
+    "th": "คนทั้งประเทศดูการแข่งขันทางทีวี"
+   },
+   {
+    "en": "Leaders from many nations met in Geneva.",
+    "th": "ผู้นำจากหลายประเทศประชุมกันที่เจนีวา"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-015",
+  "word": "naturally",
+  "ipa": "/ˈnætʃərəli/",
+  "pos": "adverb",
+  "th": "โดยธรรมชาติ, แน่นอน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Naturally, she was upset about the news.",
+    "th": "แน่นอนว่าเธอเสียใจกับข่าวนั้น"
+   },
+   {
+    "en": "Her hair is naturally curly.",
+    "th": "ผมของเธอหยิกโดยธรรมชาติ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-016",
+  "word": "necessarily",
+  "ipa": "/ˌnɛsəˈsɛrəli/",
+  "pos": "adverb",
+  "th": "จำเป็นต้อง, เสมอไป",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Expensive things are not necessarily better.",
+    "th": "ของแพงไม่จำเป็นต้องดีกว่าเสมอไป"
+   },
+   {
+    "en": "That doesn't necessarily mean he's wrong.",
+    "th": "นั่นไม่ได้แปลว่าเขาผิดเสมอไป"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-017",
+  "word": "needle",
+  "ipa": "/ˈnidəl/",
+  "pos": "noun",
+  "th": "เข็ม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Can you put the thread through this needle?",
+    "th": "ช่วยร้อยด้ายเข้าเข็มนี้ให้หน่อยได้ไหม"
+   },
+   {
+    "en": "I don't like needles at the doctor's.",
+    "th": "ฉันไม่ชอบเข็มฉีดยาเวลาไปหาหมอ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-019",
+  "word": "neither",
+  "ipa": "/ˈniðər/",
+  "pos": "adverb",
+  "th": "ก็ไม่เช่นกัน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I can't swim, and neither can my brother.",
+    "th": "ฉันว่ายน้ำไม่เป็น น้องชายฉันก็ไม่เป็นเหมือนกัน"
+   },
+   {
+    "en": "\"I don't like coffee.\" \"Me neither.\"",
+    "th": "\"ฉันไม่ชอบกาแฟ\" \"ฉันก็ไม่ชอบเหมือนกัน\""
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-020",
+  "word": "net",
+  "ipa": "/nɛt/",
+  "pos": "noun",
+  "th": "ตาข่าย, แห",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The ball hit the net and fell back.",
+    "th": "ลูกบอลกระทบตาข่ายแล้วตกกลับมา"
+   },
+   {
+    "en": "The fishermen pulled their nets out of the sea.",
+    "th": "ชาวประมงดึงแหขึ้นจากทะเล"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-021",
+  "word": "nor",
+  "ipa": "/nɔr/",
+  "pos": "adverb",
+  "th": "และก็ไม่",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He didn't call, nor did he send a message.",
+    "th": "เขาไม่โทรมา และก็ไม่ส่งข้อความมาด้วย"
+   },
+   {
+    "en": "She neither smokes nor drinks.",
+    "th": "เธอไม่สูบบุหรี่และไม่ดื่มเหล้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-022",
+  "word": "northern",
+  "ipa": "/ˈnɔrðərn/",
+  "pos": "adjective",
+  "th": "ทางเหนือ, ภาคเหนือ",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Chiang Mai is in northern Thailand.",
+    "th": "เชียงใหม่อยู่ทางภาคเหนือของประเทศไทย"
+   },
+   {
+    "en": "The northern part of the country is colder.",
+    "th": "ทางตอนเหนือของประเทศอากาศหนาวกว่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-023",
+  "word": "nuclear",
+  "ipa": "/ˈnukliər/",
+  "pos": "adjective",
+  "th": "นิวเคลียร์",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The country has two nuclear power plants.",
+    "th": "ประเทศนั้นมีโรงไฟฟ้านิวเคลียร์สองแห่ง"
+   },
+   {
+    "en": "Many people are afraid of nuclear weapons.",
+    "th": "หลายคนกลัวอาวุธนิวเคลียร์"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-024",
+  "word": "obvious",
+  "ipa": "/ˈɑbviəs/",
+  "pos": "adjective",
+  "th": "ชัดเจน, เห็นได้ชัด",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "It was obvious that she was tired.",
+    "th": "เห็นได้ชัดว่าเธอเหนื่อย"
+   },
+   {
+    "en": "The answer seems obvious now.",
+    "th": "ตอนนี้คำตอบดูชัดเจนแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-025",
+  "word": "occasion",
+  "ipa": "/əˈkeɪʒən/",
+  "pos": "noun",
+  "th": "โอกาส, งานพิเศษ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "This dress is for a special occasion.",
+    "th": "ชุดนี้ไว้ใส่ในโอกาสพิเศษ"
+   },
+   {
+    "en": "I've met him on several occasions.",
+    "th": "ฉันเคยเจอเขาหลายครั้งแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-026",
+  "word": "occur",
+  "ipa": "/əˈkɝ/",
+  "pos": "verb",
+  "th": "เกิดขึ้น, นึกขึ้นได้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The accident occurred late at night.",
+    "th": "อุบัติเหตุเกิดขึ้นตอนดึก"
+   },
+   {
+    "en": "It never occurred to me to ask.",
+    "th": "ฉันไม่เคยนึกจะถามเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-027",
+  "word": "odd",
+  "ipa": "/ɑd/",
+  "pos": "adjective",
+  "th": "แปลก, (เลข) คี่",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "It's odd that he didn't call.",
+    "th": "แปลกที่เขาไม่โทรมา"
+   },
+   {
+    "en": "One, three and five are odd numbers.",
+    "th": "หนึ่ง สาม และห้าเป็นเลขคี่"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-028",
+  "word": "official",
+  "ipa": "/əˈfɪʃəl/",
+  "pos": "adjective",
+  "th": "อย่างเป็นทางการ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "English is an official language in India.",
+    "th": "ภาษาอังกฤษเป็นภาษาราชการในอินเดีย"
+   },
+   {
+    "en": "Please check the official website for details.",
+    "th": "โปรดดูรายละเอียดที่เว็บไซต์ทางการ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-029",
+  "word": "old-fashioned",
+  "ipa": "/ˌoʊldˈfæʃənd/",
+  "pos": "adjective",
+  "th": "ล้าสมัย, แบบโบราณ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "My grandfather has old-fashioned ideas about marriage.",
+    "th": "คุณตามีความคิดเรื่องการแต่งงานแบบหัวโบราณ"
+   },
+   {
+    "en": "That jacket looks a bit old-fashioned.",
+    "th": "แจ็กเก็ตตัวนั้นดูล้าสมัยไปหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-030",
+  "word": "organizer",
+  "ipa": "/ˈɔrɡəˌnaɪzər/",
+  "pos": "noun",
+  "th": "ผู้จัดงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The organizers expect over a thousand guests.",
+    "th": "ผู้จัดงานคาดว่าจะมีแขกมากกว่าพันคน"
+   },
+   {
+    "en": "She was the main organizer of the conference.",
+    "th": "เธอเป็นผู้จัดงานหลักของการประชุมครั้งนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-031",
+  "word": "originally",
+  "ipa": "/əˈrɪdʒənəli/",
+  "pos": "adverb",
+  "th": "เดิมที, แต่แรก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I'm originally from Khon Kaen.",
+    "th": "เดิมทีฉันเป็นคนขอนแก่น"
+   },
+   {
+    "en": "The house was originally built in 1920.",
+    "th": "บ้านหลังนี้เดิมสร้างขึ้นในปี 1920"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-032",
+  "word": "ought",
+  "ipa": "/ɔt/",
+  "pos": "verb",
+  "th": "ควรจะ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "You ought to see a doctor about that cough.",
+    "th": "คุณควรไปหาหมอเรื่องอาการไอนั้น"
+   },
+   {
+    "en": "We ought to leave soon or we'll be late.",
+    "th": "เราควรออกเดินทางเร็ว ๆ ไม่งั้นจะสาย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-033",
+  "word": "ours",
+  "ipa": "/ˈaʊərz/",
+  "pos": "pronoun",
+  "th": "ของพวกเรา",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "That red car over there isn't ours.",
+    "th": "รถสีแดงคันนั้นไม่ใช่ของพวกเรา"
+   },
+   {
+    "en": "Their house is bigger than ours.",
+    "th": "บ้านของพวกเขาใหญ่กว่าบ้านของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-034",
+  "word": "outdoors",
+  "ipa": "/ˌaʊtˈdɔrz/",
+  "pos": "adverb",
+  "th": "กลางแจ้ง, นอกบ้าน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The kids love playing outdoors.",
+    "th": "เด็ก ๆ ชอบเล่นกลางแจ้ง"
+   },
+   {
+    "en": "We ate outdoors because the weather was nice.",
+    "th": "เรากินข้าวนอกบ้านเพราะอากาศดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-035",
+  "word": "particularly",
+  "ipa": "/pərˈtɪkjələrli/",
+  "pos": "adverb",
+  "th": "โดยเฉพาะ, เป็นพิเศษ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I'm not particularly hungry right now.",
+    "th": "ตอนนี้ฉันไม่ได้หิวเป็นพิเศษ"
+   },
+   {
+    "en": "The food was good, particularly the soup.",
+    "th": "อาหารอร่อย โดยเฉพาะซุป"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-036",
+  "word": "pass",
+  "ipa": "/pæs/",
+  "pos": "noun",
+  "th": "บัตรผ่าน, การส่งลูก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "You need a pass to enter the building.",
+    "th": "คุณต้องมีบัตรผ่านเพื่อเข้าตึก"
+   },
+   {
+    "en": "He made a perfect pass to his teammate.",
+    "th": "เขาส่งลูกให้เพื่อนร่วมทีมได้อย่างสมบูรณ์แบบ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-037",
+  "word": "passion",
+  "ipa": "/ˈpæʃən/",
+  "pos": "noun",
+  "th": "ความหลงใหล, ความรักอย่างแรงกล้า",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Cooking is her real passion.",
+    "th": "การทำอาหารคือสิ่งที่เธอหลงใหลจริง ๆ"
+   },
+   {
+    "en": "He speaks about music with great passion.",
+    "th": "เขาพูดถึงดนตรีด้วยความหลงใหลอย่างมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-038",
+  "word": "path",
+  "ipa": "/pæθ/",
+  "pos": "noun",
+  "th": "ทางเดิน, เส้นทาง",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Follow the path down to the beach.",
+    "th": "เดินตามทางเดินลงไปที่ชายหาด"
+   },
+   {
+    "en": "A small path runs through the forest.",
+    "th": "มีทางเดินเล็ก ๆ ตัดผ่านป่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-039",
+  "word": "perfectly",
+  "ipa": "/ˈpɝfɪktli/",
+  "pos": "adverb",
+  "th": "อย่างสมบูรณ์แบบ, โดยสิ้นเชิง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The dress fits you perfectly.",
+    "th": "ชุดนี้พอดีกับคุณมาก"
+   },
+   {
+    "en": "I'm perfectly happy to wait here.",
+    "th": "ฉันยินดีรอที่นี่อย่างไม่มีปัญหาเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-040",
+  "word": "personally",
+  "ipa": "/ˈpɝsənəli/",
+  "pos": "adverb",
+  "th": "โดยส่วนตัว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Personally, I prefer tea to coffee.",
+    "th": "โดยส่วนตัวฉันชอบชามากกว่ากาแฟ"
+   },
+   {
+    "en": "I want to thank you personally.",
+    "th": "ฉันอยากขอบคุณคุณด้วยตัวเอง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-041",
+  "word": "photographer",
+  "ipa": "/fəˈtɑɡrəfər/",
+  "pos": "noun",
+  "th": "ช่างภาพ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We hired a photographer for the wedding.",
+    "th": "เราจ้างช่างภาพมาถ่ายงานแต่งงาน"
+   },
+   {
+    "en": "She works as a photographer for a magazine.",
+    "th": "เธอทำงานเป็นช่างภาพให้นิตยสาร"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-042",
+  "word": "pin",
+  "ipa": "/pɪn/",
+  "pos": "noun",
+  "th": "เข็มหมุด, รหัส PIN",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She held the paper together with a pin.",
+    "th": "เธอใช้เข็มหมุดกลัดกระดาษไว้ด้วยกัน"
+   },
+   {
+    "en": "Never tell anyone your PIN number.",
+    "th": "อย่าบอกรหัสบัตรของคุณกับใครเด็ดขาด"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-043",
+  "word": "planning",
+  "ipa": "/ˈplænɪŋ/",
+  "pos": "noun",
+  "th": "การวางแผน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The trip needs careful planning.",
+    "th": "การเดินทางนี้ต้องวางแผนอย่างรอบคอบ"
+   },
+   {
+    "en": "The project is still in the planning stage.",
+    "th": "โปรเจกต์ยังอยู่ในขั้นวางแผน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-044",
+  "word": "pleasant",
+  "ipa": "/ˈplɛzənt/",
+  "pos": "adjective",
+  "th": "น่ารื่นรมย์, น่าพอใจ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We had a pleasant evening together.",
+    "th": "เราใช้เวลาตอนเย็นด้วยกันอย่างมีความสุข"
+   },
+   {
+    "en": "The hotel staff were very pleasant.",
+    "th": "พนักงานโรงแรมเป็นมิตรมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-045",
+  "word": "pleasure",
+  "ipa": "/ˈplɛʒər/",
+  "pos": "noun",
+  "th": "ความยินดี, ความสุข",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "It was a pleasure to meet you.",
+    "th": "ยินดีที่ได้รู้จักคุณ"
+   },
+   {
+    "en": "Reading gives me a lot of pleasure.",
+    "th": "การอ่านทำให้ฉันมีความสุขมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-046",
+  "word": "plenty",
+  "ipa": "/ˈplɛnti/",
+  "pos": "pronoun",
+  "th": "มากมาย, เหลือเฟือ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Don't worry, we have plenty of time.",
+    "th": "ไม่ต้องห่วง เรามีเวลาเหลือเฟือ"
+   },
+   {
+    "en": "There's plenty of food for everyone.",
+    "th": "มีอาหารเยอะพอสำหรับทุกคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-047",
+  "word": "poem",
+  "ipa": "/ˈpoʊəm/",
+  "pos": "noun",
+  "th": "บทกวี",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She wrote a poem for her mother.",
+    "th": "เธอเขียนบทกวีให้แม่"
+   },
+   {
+    "en": "We had to learn the poem by heart.",
+    "th": "เราต้องท่องจำบทกวีนั้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-048",
+  "word": "poet",
+  "ipa": "/ˈpoʊət/",
+  "pos": "noun",
+  "th": "กวี",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Sunthorn Phu is a famous Thai poet.",
+    "th": "สุนทรภู่เป็นกวีไทยที่มีชื่อเสียง"
+   },
+   {
+    "en": "The poet read his work to a small crowd.",
+    "th": "กวีอ่านผลงานของเขาให้คนกลุ่มเล็ก ๆ ฟัง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-049",
+  "word": "poetry",
+  "ipa": "/ˈpoʊətri/",
+  "pos": "noun",
+  "th": "กวีนิพนธ์, บทกวี",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I don't read much poetry.",
+    "th": "ฉันไม่ค่อยอ่านบทกวี"
+   },
+   {
+    "en": "She has published two books of poetry.",
+    "th": "เธอตีพิมพ์หนังสือบทกวีมาแล้วสองเล่ม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-050",
+  "word": "poison",
+  "ipa": "/ˈpɔɪzən/",
+  "pos": "noun",
+  "th": "ยาพิษ, สารพิษ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Keep the rat poison away from children.",
+    "th": "เก็บยาเบื่อหนูให้ห่างจากเด็ก"
+   },
+   {
+    "en": "Some mushrooms contain a deadly poison.",
+    "th": "เห็ดบางชนิดมีพิษร้ายแรงถึงตาย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-051",
+  "word": "poisonous",
+  "ipa": "/ˈpɔɪzənəs/",
+  "pos": "adjective",
+  "th": "มีพิษ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Be careful, that snake is poisonous.",
+    "th": "ระวังนะ งูตัวนั้นมีพิษ"
+   },
+   {
+    "en": "Some plants in the garden are poisonous to cats.",
+    "th": "พืชบางชนิดในสวนมีพิษต่อแมว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-052",
+  "word": "political",
+  "ipa": "/pəˈlɪtɪkəl/",
+  "pos": "adjective",
+  "th": "ทางการเมือง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "They never talk about political issues at dinner.",
+    "th": "พวกเขาไม่เคยคุยเรื่องการเมืองตอนกินข้าว"
+   },
+   {
+    "en": "The country is going through a political crisis.",
+    "th": "ประเทศกำลังเผชิญวิกฤตทางการเมือง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-053",
+  "word": "politician",
+  "ipa": "/ˌpɑləˈtɪʃən/",
+  "pos": "noun",
+  "th": "นักการเมือง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Many people don't trust politicians.",
+    "th": "หลายคนไม่ไว้ใจนักการเมือง"
+   },
+   {
+    "en": "The politician promised to build a new hospital.",
+    "th": "นักการเมืองคนนั้นสัญญาว่าจะสร้างโรงพยาบาลใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-054",
+  "word": "politics",
+  "ipa": "/ˈpɑlətɪks/",
+  "pos": "noun",
+  "th": "การเมือง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I'm not very interested in politics.",
+    "th": "ฉันไม่ค่อยสนใจการเมือง"
+   },
+   {
+    "en": "He wants to go into politics one day.",
+    "th": "เขาอยากเข้าสู่วงการการเมืองสักวัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-055",
+  "word": "portrait",
+  "ipa": "/ˈpɔrtrɪt/",
+  "pos": "noun",
+  "th": "ภาพเหมือน, ภาพบุคคล",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There's a portrait of the king on the wall.",
+    "th": "มีภาพของพระมหากษัตริย์อยู่บนผนัง"
+   },
+   {
+    "en": "She paints portraits of local people.",
+    "th": "เธอวาดภาพบุคคลของคนในท้องถิ่น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-056",
+  "word": "possibly",
+  "ipa": "/ˈpɑsəbli/",
+  "pos": "adverb",
+  "th": "อาจจะ, เป็นไปได้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "It will possibly rain this afternoon.",
+    "th": "บ่ายนี้ฝนอาจจะตก"
+   },
+   {
+    "en": "Could you possibly help me with this?",
+    "th": "คุณพอจะช่วยฉันเรื่องนี้ได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-057",
+  "word": "pot",
+  "ipa": "/pɑt/",
+  "pos": "noun",
+  "th": "หม้อ, กระถาง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Put the rice in a large pot.",
+    "th": "ใส่ข้าวลงในหม้อใบใหญ่"
+   },
+   {
+    "en": "I planted the flowers in a pot.",
+    "th": "ฉันปลูกดอกไม้ไว้ในกระถาง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-058",
+  "word": "poverty",
+  "ipa": "/ˈpɑvərti/",
+  "pos": "noun",
+  "th": "ความยากจน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Many families still live in poverty.",
+    "th": "หลายครอบครัวยังคงใช้ชีวิตอย่างยากจน"
+   },
+   {
+    "en": "Education can help people escape poverty.",
+    "th": "การศึกษาช่วยให้คนหลุดพ้นจากความยากจนได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-059",
+  "word": "powder",
+  "ipa": "/ˈpaʊdər/",
+  "pos": "noun",
+  "th": "ผง, แป้ง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Add a spoonful of chili powder.",
+    "th": "ใส่พริกป่นหนึ่งช้อน"
+   },
+   {
+    "en": "She put some powder on her face.",
+    "th": "เธอทาแป้งบนหน้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-060",
+  "word": "powerful",
+  "ipa": "/ˈpaʊərfəl/",
+  "pos": "adjective",
+  "th": "ทรงพลัง, มีอำนาจ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He is one of the most powerful men in the country.",
+    "th": "เขาเป็นหนึ่งในคนที่มีอำนาจที่สุดในประเทศ"
+   },
+   {
+    "en": "This laptop has a very powerful battery.",
+    "th": "แล็ปท็อปเครื่องนี้มีแบตเตอรี่ที่ทรงพลังมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-061",
+  "word": "practical",
+  "ipa": "/ˈpræktɪkəl/",
+  "pos": "adjective",
+  "th": "ใช้ได้จริง, ปฏิบัติได้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "These shoes are practical for walking.",
+    "th": "รองเท้าคู่นี้ใช้เดินได้จริง"
+   },
+   {
+    "en": "We need a practical solution to this problem.",
+    "th": "เราต้องการทางแก้ปัญหานี้ที่ทำได้จริง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-062",
+  "word": "pray",
+  "ipa": "/preɪ/",
+  "pos": "verb",
+  "th": "สวดมนต์, อธิษฐาน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "My grandmother prays every morning.",
+    "th": "คุณยายสวดมนต์ทุกเช้า"
+   },
+   {
+    "en": "We prayed for good weather on the wedding day.",
+    "th": "เราภาวนาให้อากาศดีในวันแต่งงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-063",
+  "word": "prayer",
+  "ipa": "/prɛr/",
+  "pos": "noun",
+  "th": "คำอธิษฐาน, การสวดมนต์",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She said a short prayer before eating.",
+    "th": "เธอสวดภาวนาสั้น ๆ ก่อนกินข้าว"
+   },
+   {
+    "en": "The monks gather for morning prayers.",
+    "th": "พระสงฆ์มารวมกันทำวัตรเช้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-064",
+  "word": "prediction",
+  "ipa": "/prɪˈdɪkʃən/",
+  "pos": "noun",
+  "th": "การคาดการณ์, คำทำนาย",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "His prediction about the game was correct.",
+    "th": "การคาดการณ์ผลการแข่งขันของเขาถูกต้อง"
+   },
+   {
+    "en": "It's hard to make predictions about the future.",
+    "th": "การทำนายอนาคตเป็นเรื่องยาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-065",
+  "word": "prepared",
+  "ipa": "/prɪˈpɛrd/",
+  "pos": "adjective",
+  "th": "เตรียมพร้อม, เต็มใจ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I wasn't prepared for the test.",
+    "th": "ฉันไม่ได้เตรียมตัวสอบ"
+   },
+   {
+    "en": "Are you prepared to work on weekends?",
+    "th": "คุณยินดีทำงานวันหยุดสุดสัปดาห์ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-066",
+  "word": "press",
+  "ipa": "/prɛs/",
+  "pos": "noun",
+  "th": "สื่อมวลชน, หนังสือพิมพ์",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The actor refused to talk to the press.",
+    "th": "นักแสดงปฏิเสธที่จะให้สัมภาษณ์สื่อ"
+   },
+   {
+    "en": "The new law got a lot of attention in the press.",
+    "th": "กฎหมายใหม่ได้รับความสนใจจากสื่ออย่างมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-067",
+  "word": "pretend",
+  "ipa": "/prɪˈtɛnd/",
+  "pos": "verb",
+  "th": "แกล้งทำ, เสแสร้ง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He pretended to be asleep.",
+    "th": "เขาแกล้งทำเป็นหลับ"
+   },
+   {
+    "en": "Let's pretend we're on a desert island.",
+    "th": "มาสมมติกันว่าเราอยู่บนเกาะร้าง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-068",
+  "word": "previous",
+  "ipa": "/ˈpriviəs/",
+  "pos": "adjective",
+  "th": "ก่อนหน้า, ที่แล้ว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "My previous job was in Bangkok.",
+    "th": "งานก่อนหน้าของฉันอยู่ที่กรุงเทพฯ"
+   },
+   {
+    "en": "I had met her on a previous visit.",
+    "th": "ฉันเคยพบเธอตอนมาครั้งก่อน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-069",
+  "word": "previously",
+  "ipa": "/ˈpriviəsli/",
+  "pos": "adverb",
+  "th": "ก่อนหน้านี้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She previously worked as a nurse.",
+    "th": "ก่อนหน้านี้เธอทำงานเป็นพยาบาล"
+   },
+   {
+    "en": "I had never previously been to Japan.",
+    "th": "ก่อนหน้านี้ฉันไม่เคยไปญี่ปุ่นเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-070",
+  "word": "priest",
+  "ipa": "/prist/",
+  "pos": "noun",
+  "th": "บาทหลวง, นักบวช",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The priest spoke at the funeral.",
+    "th": "บาทหลวงกล่าวในงานศพ"
+   },
+   {
+    "en": "He trained for years to become a priest.",
+    "th": "เขาฝึกฝนมาหลายปีเพื่อเป็นบาทหลวง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-071",
+  "word": "primary",
+  "ipa": "/ˈpraɪˌmɛri/",
+  "pos": "adjective",
+  "th": "หลัก, (โรงเรียน) ประถม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Our primary goal is to keep customers happy.",
+    "th": "เป้าหมายหลักของเราคือทำให้ลูกค้าพอใจ"
+   },
+   {
+    "en": "My son goes to the local primary school.",
+    "th": "ลูกชายฉันเรียนโรงเรียนประถมแถวบ้าน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-072",
+  "word": "prince",
+  "ipa": "/prɪns/",
+  "pos": "noun",
+  "th": "เจ้าชาย",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The prince visited the hospital yesterday.",
+    "th": "เจ้าชายเสด็จเยี่ยมโรงพยาบาลเมื่อวานนี้"
+   },
+   {
+    "en": "In the story, the prince saves the girl.",
+    "th": "ในนิทาน เจ้าชายช่วยหญิงสาวไว้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-073",
+  "word": "princess",
+  "ipa": "/ˈprɪnsɛs/",
+  "pos": "noun",
+  "th": "เจ้าหญิง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "My daughter wants to dress like a princess.",
+    "th": "ลูกสาวฉันอยากแต่งตัวเหมือนเจ้าหญิง"
+   },
+   {
+    "en": "The princess opened the new library.",
+    "th": "เจ้าหญิงทรงเปิดห้องสมุดแห่งใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-074",
+  "word": "printing",
+  "ipa": "/ˈprɪntɪŋ/",
+  "pos": "noun",
+  "th": "การพิมพ์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The printing of the books took two weeks.",
+    "th": "การพิมพ์หนังสือใช้เวลาสองสัปดาห์"
+   },
+   {
+    "en": "Color printing costs more than black and white.",
+    "th": "การพิมพ์สีแพงกว่าการพิมพ์ขาวดำ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-075",
+  "word": "prisoner",
+  "ipa": "/ˈprɪzənər/",
+  "pos": "noun",
+  "th": "นักโทษ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The prisoner escaped during the night.",
+    "th": "นักโทษหลบหนีไปตอนกลางคืน"
+   },
+   {
+    "en": "The soldiers were taken prisoner.",
+    "th": "ทหารเหล่านั้นถูกจับเป็นเชลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-076",
+  "word": "private",
+  "ipa": "/ˈpraɪvət/",
+  "pos": "adjective",
+  "th": "ส่วนตัว, เอกชน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "This is a private conversation.",
+    "th": "นี่เป็นการคุยกันเป็นการส่วนตัว"
+   },
+   {
+    "en": "She goes to a private hospital.",
+    "th": "เธอไปโรงพยาบาลเอกชน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-077",
+  "word": "producer",
+  "ipa": "/prəˈdusər/",
+  "pos": "noun",
+  "th": "ผู้ผลิต, โปรดิวเซอร์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Thailand is a big producer of rice.",
+    "th": "ไทยเป็นผู้ผลิตข้าวรายใหญ่"
+   },
+   {
+    "en": "She works as a TV producer.",
+    "th": "เธอทำงานเป็นโปรดิวเซอร์รายการทีวี"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-078",
+  "word": "production",
+  "ipa": "/prəˈdʌkʃən/",
+  "pos": "noun",
+  "th": "การผลิต",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Car production went up last year.",
+    "th": "การผลิตรถยนต์เพิ่มขึ้นเมื่อปีที่แล้ว"
+   },
+   {
+    "en": "The factory stopped production for a week.",
+    "th": "โรงงานหยุดการผลิตหนึ่งสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-079",
+  "word": "proper",
+  "ipa": "/ˈprɑpər/",
+  "pos": "adjective",
+  "th": "เหมาะสม, ที่ถูกต้อง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "You need a proper coat for the winter.",
+    "th": "คุณต้องมีเสื้อโค้ตดี ๆ สำหรับหน้าหนาว"
+   },
+   {
+    "en": "Put the tools back in their proper place.",
+    "th": "เก็บเครื่องมือกลับไปที่ที่ถูกต้อง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-080",
+  "word": "properly",
+  "ipa": "/ˈprɑpərli/",
+  "pos": "adverb",
+  "th": "อย่างถูกต้อง, อย่างเหมาะสม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Make sure the door is properly closed.",
+    "th": "ตรวจดูให้แน่ใจว่าปิดประตูสนิทแล้ว"
+   },
+   {
+    "en": "I couldn't sleep properly last night.",
+    "th": "เมื่อคืนฉันนอนหลับไม่สนิทเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-081",
+  "word": "protest",
+  "ipa": "/ˈproʊtɛst/",
+  "pos": "noun",
+  "th": "การประท้วง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Thousands joined the protest in the city center.",
+    "th": "คนหลายพันคนร่วมการประท้วงกลางเมือง"
+   },
+   {
+    "en": "They left the meeting in protest.",
+    "th": "พวกเขาเดินออกจากการประชุมเพื่อแสดงการคัดค้าน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-082",
+  "word": "prove",
+  "ipa": "/pruv/",
+  "pos": "verb",
+  "th": "พิสูจน์",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Can you prove that you were at home?",
+    "th": "คุณพิสูจน์ได้ไหมว่าคุณอยู่บ้าน"
+   },
+   {
+    "en": "She worked hard to prove herself at work.",
+    "th": "เธอทำงานหนักเพื่อพิสูจน์ตัวเองในที่ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-083",
+  "word": "pull",
+  "ipa": "/pʊl/",
+  "pos": "noun",
+  "th": "การดึง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Give the rope a strong pull.",
+    "th": "ดึงเชือกแรง ๆ"
+   },
+   {
+    "en": "One pull on the handle opens the door.",
+    "th": "ดึงที่จับครั้งเดียวประตูก็เปิด"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-084",
+  "word": "punish",
+  "ipa": "/ˈpʌnɪʃ/",
+  "pos": "verb",
+  "th": "ลงโทษ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The teacher punished him for being late.",
+    "th": "ครูลงโทษเขาที่มาสาย"
+   },
+   {
+    "en": "People who break the law should be punished.",
+    "th": "คนที่ทำผิดกฎหมายควรได้รับการลงโทษ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-085",
+  "word": "punishment",
+  "ipa": "/ˈpʌnɪʃmənt/",
+  "pos": "noun",
+  "th": "การลงโทษ, บทลงโทษ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The punishment for stealing is very serious.",
+    "th": "บทลงโทษสำหรับการขโมยรุนแรงมาก"
+   },
+   {
+    "en": "As a punishment, he couldn't watch TV.",
+    "th": "เขาถูกลงโทษห้ามดูทีวี"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-086",
+  "word": "push",
+  "ipa": "/pʊʃ/",
+  "pos": "noun",
+  "th": "การผลัก, การดัน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The car started after a small push.",
+    "th": "รถติดเครื่องหลังจากเข็นนิดหน่อย"
+   },
+   {
+    "en": "Give the door a push; it's a bit stuck.",
+    "th": "ผลักประตูหน่อย มันติดนิดหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-087",
+  "word": "qualify",
+  "ipa": "/ˈkwɑləˌfaɪ/",
+  "pos": "verb",
+  "th": "มีคุณสมบัติ, ผ่านเข้ารอบ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She qualified as a doctor last year.",
+    "th": "เธอได้เป็นแพทย์เต็มตัวเมื่อปีที่แล้ว"
+   },
+   {
+    "en": "Our team qualified for the final.",
+    "th": "ทีมเราผ่านเข้ารอบชิงชนะเลิศ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-088",
+  "word": "queue",
+  "ipa": "/kju/",
+  "pos": "noun",
+  "th": "แถว (ต่อคิว)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There was a long queue at the bank.",
+    "th": "มีคิวยาวที่ธนาคาร"
+   },
+   {
+    "en": "Please join the queue and wait your turn.",
+    "th": "กรุณาต่อแถวและรอคิว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-089",
+  "word": "quotation",
+  "ipa": "/kwoʊˈteɪʃən/",
+  "pos": "noun",
+  "th": "คำพูดที่ยกมา, ใบเสนอราคา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you send us a quotation for the work?",
+    "th": "ช่วยส่งใบเสนอราคาสำหรับงานนี้มาให้เราได้ไหม"
+   },
+   {
+    "en": "He began his speech with a famous quotation.",
+    "th": "เขาเริ่มสุนทรพจน์ด้วยคำพูดที่มีชื่อเสียง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-090",
+  "word": "racing",
+  "ipa": "/ˈreɪsɪŋ/",
+  "pos": "noun",
+  "th": "การแข่งรถ, การแข่งความเร็ว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He loves watching car racing on TV.",
+    "th": "เขาชอบดูการแข่งรถทางทีวี"
+   },
+   {
+    "en": "Horse racing is popular in that country.",
+    "th": "การแข่งม้าเป็นที่นิยมในประเทศนั้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-091",
+  "word": "range",
+  "ipa": "/reɪndʒ/",
+  "pos": "noun",
+  "th": "ช่วง, ความหลากหลาย",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The store sells a wide range of shoes.",
+    "th": "ร้านนี้ขายรองเท้าหลากหลายแบบ"
+   },
+   {
+    "en": "The price range is from 100 to 500 baht.",
+    "th": "ช่วงราคาอยู่ระหว่าง 100 ถึง 500 บาท"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-092",
+  "word": "rare",
+  "ipa": "/rɛr/",
+  "pos": "adjective",
+  "th": "หายาก, (เนื้อ) สุกน้อย",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "This bird is very rare in Thailand.",
+    "th": "นกชนิดนี้หายากมากในประเทศไทย"
+   },
+   {
+    "en": "I'd like my steak rare, please.",
+    "th": "ขอสเต๊กแบบสุกน้อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-093",
+  "word": "rarely",
+  "ipa": "/ˈrɛrli/",
+  "pos": "adverb",
+  "th": "แทบจะไม่, นาน ๆ ครั้ง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I rarely eat breakfast before work.",
+    "th": "ฉันแทบไม่กินอาหารเช้าก่อนไปทำงานเลย"
+   },
+   {
+    "en": "It rarely snows in this city.",
+    "th": "เมืองนี้หิมะแทบไม่ตก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-094",
+  "word": "reaction",
+  "ipa": "/riˈækʃən/",
+  "pos": "noun",
+  "th": "ปฏิกิริยา, การตอบสนอง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "What was his reaction to the news?",
+    "th": "เขามีปฏิกิริยาอย่างไรกับข่าวนั้น"
+   },
+   {
+    "en": "She had an allergic reaction to the shrimp.",
+    "th": "เธอแพ้กุ้ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-095",
+  "word": "reality",
+  "ipa": "/riˈæləti/",
+  "pos": "noun",
+  "th": "ความเป็นจริง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "In reality, the job was very hard.",
+    "th": "ในความเป็นจริง งานนั้นยากมาก"
+   },
+   {
+    "en": "His dream of owning a café became reality.",
+    "th": "ความฝันที่จะมีร้านกาแฟของเขากลายเป็นจริง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-096",
+  "word": "reflect",
+  "ipa": "/rɪˈflɛkt/",
+  "pos": "verb",
+  "th": "สะท้อน, ไตร่ตรอง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The mountains were reflected in the lake.",
+    "th": "ภูเขาสะท้อนอยู่ในทะเลสาบ"
+   },
+   {
+    "en": "Take some time to reflect on your decision.",
+    "th": "ใช้เวลาไตร่ตรองการตัดสินใจของคุณสักหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-097",
+  "word": "regularly",
+  "ipa": "/ˈrɛɡjələrli/",
+  "pos": "adverb",
+  "th": "เป็นประจำ, สม่ำเสมอ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I go to the gym regularly.",
+    "th": "ฉันไปยิมเป็นประจำ"
+   },
+   {
+    "en": "Check your email regularly for updates.",
+    "th": "ตรวจอีเมลเป็นประจำเพื่อดูข่าวสารล่าสุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-098",
+  "word": "relate",
+  "ipa": "/rɪˈleɪt/",
+  "pos": "verb",
+  "th": "เกี่ยวข้อง, เข้าใจความรู้สึก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I can relate to how you feel.",
+    "th": "ฉันเข้าใจความรู้สึกของคุณ"
+   },
+   {
+    "en": "The questions relate to last week's lesson.",
+    "th": "คำถามเกี่ยวข้องกับบทเรียนเมื่อสัปดาห์ที่แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-099",
+  "word": "related",
+  "ipa": "/rɪˈleɪtɪd/",
+  "pos": "adjective",
+  "th": "เกี่ยวข้อง, เป็นญาติกัน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Are you and Tom related to each other?",
+    "th": "คุณกับทอมเป็นญาติกันหรือเปล่า"
+   },
+   {
+    "en": "He has health problems related to stress.",
+    "th": "เขามีปัญหาสุขภาพที่เกี่ยวข้องกับความเครียด"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-100",
+  "word": "relation",
+  "ipa": "/rɪˈleɪʃən/",
+  "pos": "noun",
+  "th": "ความสัมพันธ์, ญาติ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The two countries have good relations.",
+    "th": "สองประเทศมีความสัมพันธ์ที่ดีต่อกัน"
+   },
+   {
+    "en": "She is a distant relation of mine.",
+    "th": "เธอเป็นญาติห่าง ๆ ของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-101",
+  "word": "relaxed",
+  "ipa": "/rɪˈlækst/",
+  "pos": "adjective",
+  "th": "ผ่อนคลาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You look very relaxed after your holiday.",
+    "th": "คุณดูผ่อนคลายมากหลังกลับจากวันหยุด"
+   },
+   {
+    "en": "The café has a relaxed atmosphere.",
+    "th": "ร้านกาแฟนี้มีบรรยากาศสบาย ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-102",
+  "word": "relaxing",
+  "ipa": "/rɪˈlæksɪŋ/",
+  "pos": "adjective",
+  "th": "ที่ทำให้ผ่อนคลาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "A hot bath is very relaxing.",
+    "th": "การแช่น้ำร้อนช่วยให้ผ่อนคลายมาก"
+   },
+   {
+    "en": "We had a relaxing weekend at the beach.",
+    "th": "เราใช้เวลาสุดสัปดาห์แบบสบาย ๆ ที่ชายหาด"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-103",
+  "word": "release",
+  "ipa": "/rɪˈlis/",
+  "pos": "noun",
+  "th": "การปล่อย, การเปิดตัว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The film's release was delayed until May.",
+    "th": "การฉายหนังเรื่องนี้ถูกเลื่อนไปเป็นเดือนพฤษภาคม"
+   },
+   {
+    "en": "His family celebrated his release from prison.",
+    "th": "ครอบครัวฉลองที่เขาได้รับการปล่อยตัวจากคุก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-104",
+  "word": "religion",
+  "ipa": "/rɪˈlɪdʒən/",
+  "pos": "noun",
+  "th": "ศาสนา",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Buddhism is the main religion in Thailand.",
+    "th": "ศาสนาพุทธเป็นศาสนาหลักในประเทศไทย"
+   },
+   {
+    "en": "We should respect other people's religions.",
+    "th": "เราควรเคารพศาสนาของคนอื่น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-105",
+  "word": "remain",
+  "ipa": "/rɪˈmeɪn/",
+  "pos": "verb",
+  "th": "ยังคง, อยู่ต่อ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Please remain in your seats.",
+    "th": "กรุณานั่งอยู่กับที่"
+   },
+   {
+    "en": "The shop will remain closed until Monday.",
+    "th": "ร้านจะยังคงปิดจนถึงวันจันทร์"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-106",
+  "word": "renewable",
+  "ipa": "/rɪˈnuəbəl/",
+  "pos": "adjective",
+  "th": "หมุนเวียนได้, ต่ออายุได้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Solar power is a renewable energy source.",
+    "th": "พลังงานแสงอาทิตย์เป็นแหล่งพลังงานหมุนเวียน"
+   },
+   {
+    "en": "The contract is renewable every year.",
+    "th": "สัญญานี้ต่ออายุได้ทุกปี"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-107",
+  "word": "repeat",
+  "ipa": "/rɪˈpit/",
+  "pos": "noun",
+  "th": "การทำซ้ำ, รายการฉายซ้ำ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There's nothing on TV but repeats.",
+    "th": "ทีวีมีแต่รายการฉายซ้ำ"
+   },
+   {
+    "en": "We don't want a repeat of last year's problems.",
+    "th": "เราไม่อยากให้ปัญหาแบบปีที่แล้วเกิดขึ้นอีก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-108",
+  "word": "repeated",
+  "ipa": "/rɪˈpitɪd/",
+  "pos": "adjective",
+  "th": "ซ้ำ ๆ, ครั้งแล้วครั้งเล่า",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Despite repeated warnings, he kept driving fast.",
+    "th": "แม้จะถูกเตือนซ้ำแล้วซ้ำเล่า เขาก็ยังขับรถเร็ว"
+   },
+   {
+    "en": "After repeated attempts, she finally passed.",
+    "th": "หลังจากพยายามหลายครั้ง ในที่สุดเธอก็สอบผ่าน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-109",
+  "word": "represent",
+  "ipa": "/ˌrɛprɪˈzɛnt/",
+  "pos": "verb",
+  "th": "เป็นตัวแทน, แทน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She will represent our company at the meeting.",
+    "th": "เธอจะเป็นตัวแทนบริษัทของเราในการประชุม"
+   },
+   {
+    "en": "The red line represents the main road.",
+    "th": "เส้นสีแดงแทนถนนสายหลัก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-110",
+  "word": "responsible",
+  "ipa": "/rɪˈspɑnsəbəl/",
+  "pos": "adjective",
+  "th": "รับผิดชอบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Who is responsible for this project?",
+    "th": "ใครเป็นผู้รับผิดชอบโปรเจกต์นี้"
+   },
+   {
+    "en": "You are responsible for locking the office.",
+    "th": "คุณมีหน้าที่ล็อกออฟฟิศ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-111",
+  "word": "retired",
+  "ipa": "/rɪˈtaɪərd/",
+  "pos": "adjective",
+  "th": "เกษียณแล้ว",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My father is a retired teacher.",
+    "th": "พ่อฉันเป็นครูเกษียณ"
+   },
+   {
+    "en": "Since she retired, she has more free time.",
+    "th": "ตั้งแต่เกษียณ เธอก็มีเวลาว่างมากขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-112",
+  "word": "revise",
+  "ipa": "/rɪˈvaɪz/",
+  "pos": "verb",
+  "th": "แก้ไข, ปรับปรุง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Please revise your report before Friday.",
+    "th": "กรุณาแก้ไขรายงานของคุณก่อนวันศุกร์"
+   },
+   {
+    "en": "They had to revise their plans because of the rain.",
+    "th": "พวกเขาต้องปรับแผนเพราะฝนตก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-113",
+  "word": "robot",
+  "ipa": "/ˈroʊbɑt/",
+  "pos": "noun",
+  "th": "หุ่นยนต์",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Robots build cars in this factory.",
+    "th": "หุ่นยนต์ประกอบรถยนต์ในโรงงานนี้"
+   },
+   {
+    "en": "My son built a small robot at school.",
+    "th": "ลูกชายฉันสร้างหุ่นยนต์ตัวเล็ก ๆ ที่โรงเรียน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-114",
+  "word": "roll",
+  "ipa": "/roʊl/",
+  "pos": "noun",
+  "th": "ม้วน, ขนมปังก้อนกลม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We need another roll of toilet paper.",
+    "th": "เราต้องการกระดาษชำระอีกม้วน"
+   },
+   {
+    "en": "I had a cheese roll for lunch.",
+    "th": "ฉันกินขนมปังไส้ชีสเป็นมื้อกลางวัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-115",
+  "word": "romantic",
+  "ipa": "/roʊˈmæntɪk/",
+  "pos": "adjective",
+  "th": "โรแมนติก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We had a romantic dinner by the river.",
+    "th": "เราทานมื้อค่ำแสนโรแมนติกริมแม่น้ำ"
+   },
+   {
+    "en": "She loves watching romantic movies.",
+    "th": "เธอชอบดูหนังโรแมนติก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-116",
+  "word": "rope",
+  "ipa": "/roʊp/",
+  "pos": "noun",
+  "th": "เชือก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Tie the boat with a strong rope.",
+    "th": "ผูกเรือด้วยเชือกเส้นที่แข็งแรง"
+   },
+   {
+    "en": "The kids were jumping rope in the yard.",
+    "th": "เด็ก ๆ กำลังกระโดดเชือกอยู่ในสนาม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-117",
+  "word": "rough",
+  "ipa": "/rʌf/",
+  "pos": "adjective",
+  "th": "หยาบ, ขรุขระ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The road to the village is very rough.",
+    "th": "ถนนไปหมู่บ้านขรุขระมาก"
+   },
+   {
+    "en": "Can you give me a rough idea of the cost?",
+    "th": "ช่วยบอกค่าใช้จ่ายคร่าว ๆ ได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-118",
+  "word": "row",
+  "ipa": "/roʊ/",
+  "pos": "noun",
+  "th": "แถว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We sat in the front row.",
+    "th": "เรานั่งแถวหน้า"
+   },
+   {
+    "en": "It rained for five days in a row.",
+    "th": "ฝนตกติดต่อกันห้าวัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-119",
+  "word": "royal",
+  "ipa": "/ˈrɔɪəl/",
+  "pos": "adjective",
+  "th": "ของราชวงศ์, หลวง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Many tourists visit the royal palace every day.",
+    "th": "นักท่องเที่ยวจำนวนมากไปชมพระราชวังทุกวัน"
+   },
+   {
+    "en": "The royal family appeared on TV.",
+    "th": "พระราชวงศ์ปรากฏพระองค์ทางโทรทัศน์"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-120",
+  "word": "rugby",
+  "ipa": "/ˈrʌɡbi/",
+  "pos": "noun",
+  "th": "รักบี้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He plays rugby every Saturday.",
+    "th": "เขาเล่นรักบี้ทุกวันเสาร์"
+   },
+   {
+    "en": "Rugby is a very physical sport.",
+    "th": "รักบี้เป็นกีฬาที่ต้องปะทะกันมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-121",
+  "word": "safety",
+  "ipa": "/ˈseɪfti/",
+  "pos": "noun",
+  "th": "ความปลอดภัย",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Wear a helmet for your own safety.",
+    "th": "สวมหมวกกันน็อกเพื่อความปลอดภัยของคุณเอง"
+   },
+   {
+    "en": "Safety is our first concern at work.",
+    "th": "ความปลอดภัยคือสิ่งที่เราใส่ใจเป็นอันดับแรกในที่ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-122",
+  "word": "sailor",
+  "ipa": "/ˈseɪlər/",
+  "pos": "noun",
+  "th": "กะลาสี, ลูกเรือ",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The sailors spent months at sea.",
+    "th": "ลูกเรือใช้เวลาอยู่กลางทะเลหลายเดือน"
+   },
+   {
+    "en": "My grandfather was a sailor in the navy.",
+    "th": "ปู่ของฉันเคยเป็นทหารเรือ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-123",
+  "word": "scientific",
+  "ipa": "/ˌsaɪənˈtɪfɪk/",
+  "pos": "adjective",
+  "th": "ทางวิทยาศาสตร์",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There is no scientific proof for that idea.",
+    "th": "ไม่มีหลักฐานทางวิทยาศาสตร์รองรับความคิดนั้น"
+   },
+   {
+    "en": "She reads scientific magazines for fun.",
+    "th": "เธออ่านนิตยสารวิทยาศาสตร์เพื่อความเพลิดเพลิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-124",
+  "word": "script",
+  "ipa": "/skrɪpt/",
+  "pos": "noun",
+  "th": "บท (ละคร/ภาพยนตร์)",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The actors are reading the script.",
+    "th": "นักแสดงกำลังอ่านบท"
+   },
+   {
+    "en": "He wrote the script for the movie.",
+    "th": "เขาเขียนบทภาพยนตร์เรื่องนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-125",
+  "word": "secondary",
+  "ipa": "/ˈsɛkənˌdɛri/",
+  "pos": "adjective",
+  "th": "รอง, (โรงเรียน) มัธยม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Money is secondary to happiness for her.",
+    "th": "สำหรับเธอ เงินสำคัญน้อยกว่าความสุข"
+   },
+   {
+    "en": "She teaches math at a secondary school.",
+    "th": "เธอสอนคณิตศาสตร์ที่โรงเรียนมัธยม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-126",
+  "word": "seed",
+  "ipa": "/sid/",
+  "pos": "noun",
+  "th": "เมล็ด",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Plant the seeds in spring.",
+    "th": "ปลูกเมล็ดในฤดูใบไม้ผลิ"
+   },
+   {
+    "en": "Watermelon has a lot of black seeds.",
+    "th": "แตงโมมีเมล็ดสีดำเยอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-127",
+  "word": "seriously",
+  "ipa": "/ˈsɪriəsli/",
+  "pos": "adverb",
+  "th": "อย่างจริงจัง, อย่างรุนแรง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He was seriously hurt in the accident.",
+    "th": "เขาบาดเจ็บสาหัสจากอุบัติเหตุ"
+   },
+   {
+    "en": "You should take your health more seriously.",
+    "th": "คุณควรใส่ใจสุขภาพให้จริงจังกว่านี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-128",
+  "word": "servant",
+  "ipa": "/ˈsɝvənt/",
+  "pos": "noun",
+  "th": "คนรับใช้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The rich family had three servants.",
+    "th": "ครอบครัวรวยนั้นมีคนรับใช้สามคน"
+   },
+   {
+    "en": "Teachers are public servants in many countries.",
+    "th": "ในหลายประเทศครูเป็นข้าราชการ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-129",
+  "word": "set",
+  "ipa": "/sɛt/",
+  "pos": "noun",
+  "th": "ชุด",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I bought a new set of plates.",
+    "th": "ฉันซื้อจานชุดใหม่"
+   },
+   {
+    "en": "He keeps a set of keys at his office.",
+    "th": "เขาเก็บกุญแจสำรองไว้ที่ออฟฟิศหนึ่งชุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-130",
+  "word": "setting",
+  "ipa": "/ˈsɛtɪŋ/",
+  "pos": "noun",
+  "th": "ฉาก, การตั้งค่า",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The hotel is in a beautiful setting by the lake.",
+    "th": "โรงแรมตั้งอยู่ในที่สวยงามริมทะเลสาบ"
+   },
+   {
+    "en": "Change the settings on your phone.",
+    "th": "เปลี่ยนการตั้งค่าในโทรศัพท์ของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-131",
+  "word": "sex",
+  "ipa": "/sɛks/",
+  "pos": "noun",
+  "th": "เพศ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Please write your name, age and sex.",
+    "th": "กรุณาเขียนชื่อ อายุ และเพศ"
+   },
+   {
+    "en": "The class has students of both sexes.",
+    "th": "ชั้นเรียนนี้มีนักเรียนทั้งสองเพศ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-132",
+  "word": "sexual",
+  "ipa": "/ˈsɛkʃuəl/",
+  "pos": "adjective",
+  "th": "ทางเพศ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Sexual harassment at work is against the law.",
+    "th": "การล่วงละเมิดทางเพศในที่ทำงานผิดกฎหมาย"
+   },
+   {
+    "en": "The school teaches children about sexual health.",
+    "th": "โรงเรียนสอนเด็ก ๆ เรื่องสุขภาพทางเพศ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-133",
+  "word": "shake",
+  "ipa": "/ʃeɪk/",
+  "pos": "noun",
+  "th": "การเขย่า, มิลค์เชค",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Give the bottle a good shake.",
+    "th": "เขย่าขวดแรง ๆ"
+   },
+   {
+    "en": "I ordered a chocolate shake.",
+    "th": "ฉันสั่งช็อกโกแลตปั่น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-134",
+  "word": "sharp",
+  "ipa": "/ʃɑrp/",
+  "pos": "adjective",
+  "th": "คม, แหลม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Be careful, the knife is very sharp.",
+    "th": "ระวังนะ มีดคมมาก"
+   },
+   {
+    "en": "She felt a sharp pain in her side.",
+    "th": "เธอรู้สึกเจ็บแปลบที่สีข้าง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-135",
+  "word": "shell",
+  "ipa": "/ʃɛl/",
+  "pos": "noun",
+  "th": "เปลือกหอย, เปลือก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The children collected shells on the beach.",
+    "th": "เด็ก ๆ เก็บเปลือกหอยที่ชายหาด"
+   },
+   {
+    "en": "Crack the egg shell carefully.",
+    "th": "ค่อย ๆ ต่อยเปลือกไข่"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-136",
+  "word": "shine",
+  "ipa": "/ʃaɪn/",
+  "pos": "verb",
+  "th": "ส่องแสง, เป็นเงา",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The sun is shining today.",
+    "th": "วันนี้แดดออก"
+   },
+   {
+    "en": "He polished his shoes until they shone.",
+    "th": "เขาขัดรองเท้าจนเป็นเงา"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-137",
+  "word": "shiny",
+  "ipa": "/ˈʃaɪni/",
+  "pos": "adjective",
+  "th": "เป็นมันวาว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She bought a shiny red car.",
+    "th": "เธอซื้อรถสีแดงเงาวับ"
+   },
+   {
+    "en": "The floor is clean and shiny.",
+    "th": "พื้นสะอาดและเป็นเงา"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-138",
+  "word": "shoot",
+  "ipa": "/ʃut/",
+  "pos": "verb",
+  "th": "ยิง, ถ่ายทำ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He shot the ball into the goal.",
+    "th": "เขายิงลูกเข้าประตู"
+   },
+   {
+    "en": "They shot the film in Chiang Mai.",
+    "th": "พวกเขาถ่ายทำหนังเรื่องนี้ที่เชียงใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-139",
+  "word": "sight",
+  "ipa": "/saɪt/",
+  "pos": "noun",
+  "th": "การมองเห็น, สถานที่น่าชม",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We saw all the famous sights in Rome.",
+    "th": "เราเที่ยวชมสถานที่ดัง ๆ ในโรมครบหมดแล้ว"
+   },
+   {
+    "en": "My grandmother's sight is getting worse.",
+    "th": "สายตาของคุณยายแย่ลงเรื่อย ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-140",
+  "word": "silent",
+  "ipa": "/ˈsaɪlənt/",
+  "pos": "adjective",
+  "th": "เงียบ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The room went silent when he walked in.",
+    "th": "ห้องเงียบกริบเมื่อเขาเดินเข้ามา"
+   },
+   {
+    "en": "Please put your phone on silent mode.",
+    "th": "กรุณาปิดเสียงโทรศัพท์ของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-141",
+  "word": "silly",
+  "ipa": "/ˈsɪli/",
+  "pos": "adjective",
+  "th": "โง่ ๆ, ไร้สาระ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Don't be silly, of course you can come.",
+    "th": "อย่าคิดมากน่า คุณมาได้อยู่แล้ว"
+   },
+   {
+    "en": "It was a silly mistake.",
+    "th": "มันเป็นความผิดพลาดโง่ ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-142",
+  "word": "similarity",
+  "ipa": "/ˌsɪməˈlærəti/",
+  "pos": "noun",
+  "th": "ความคล้ายคลึง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There are many similarities between Thai and Lao.",
+    "th": "ภาษาไทยกับภาษาลาวมีความคล้ายคลึงกันมาก"
+   },
+   {
+    "en": "I can see the similarity between you and your sister.",
+    "th": "ฉันเห็นว่าคุณกับพี่สาวหน้าคล้ายกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-143",
+  "word": "similarly",
+  "ipa": "/ˈsɪmələrli/",
+  "pos": "adverb",
+  "th": "ในทำนองเดียวกัน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The twins were dressed similarly.",
+    "th": "ฝาแฝดแต่งตัวคล้ายกัน"
+   },
+   {
+    "en": "Prices went up. Similarly, rents also increased.",
+    "th": "ราคาสินค้าสูงขึ้น ค่าเช่าก็เพิ่มขึ้นเช่นเดียวกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-144",
+  "word": "simply",
+  "ipa": "/ˈsɪmpli/",
+  "pos": "adverb",
+  "th": "เพียงแค่, อย่างเรียบง่าย",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Simply press this button to start.",
+    "th": "แค่กดปุ่มนี้ก็เริ่มได้เลย"
+   },
+   {
+    "en": "They live simply in a small village.",
+    "th": "พวกเขาใช้ชีวิตเรียบง่ายในหมู่บ้านเล็ก ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-145",
+  "word": "since",
+  "ipa": "/sɪns/",
+  "pos": "adverb",
+  "th": "ตั้งแต่นั้นมา",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He left in May and hasn't called since.",
+    "th": "เขาจากไปตั้งแต่เดือนพฤษภาคมและไม่โทรมาอีกเลย"
+   },
+   {
+    "en": "I met her in 2015 and we've been friends ever since.",
+    "th": "ฉันรู้จักเธอในปี 2015 และเราเป็นเพื่อนกันตั้งแต่นั้นมา"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-146",
+  "word": "smart",
+  "ipa": "/smɑrt/",
+  "pos": "adjective",
+  "th": "ฉลาด, แต่งตัวดี",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She is a very smart student.",
+    "th": "เธอเป็นนักเรียนที่ฉลาดมาก"
+   },
+   {
+    "en": "You look smart in that suit.",
+    "th": "คุณดูดีมากในชุดสูทนั้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-147",
+  "word": "smooth",
+  "ipa": "/smuð/",
+  "pos": "adjective",
+  "th": "เรียบ, ราบรื่น",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The baby's skin is so smooth.",
+    "th": "ผิวเด็กทารกเนียนมาก"
+   },
+   {
+    "en": "We had a smooth flight to Tokyo.",
+    "th": "เที่ยวบินไปโตเกียวของเราราบรื่นดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-148",
+  "word": "soil",
+  "ipa": "/sɔɪl/",
+  "pos": "noun",
+  "th": "ดิน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The soil here is good for growing rice.",
+    "th": "ดินที่นี่เหมาะกับการปลูกข้าว"
+   },
+   {
+    "en": "Put some fresh soil in the pot.",
+    "th": "ใส่ดินใหม่ลงในกระถางหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-149",
+  "word": "solid",
+  "ipa": "/ˈsɑlɪd/",
+  "pos": "adjective",
+  "th": "แข็ง, มั่นคง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The table is made of solid wood.",
+    "th": "โต๊ะทำจากไม้เนื้อแข็ง"
+   },
+   {
+    "en": "The lake was frozen solid.",
+    "th": "ทะเลสาบแข็งตัวเป็นน้ำแข็ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-150",
+  "word": "southern",
+  "ipa": "/ˈsʌðərn/",
+  "pos": "adjective",
+  "th": "ทางใต้, ภาคใต้",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Phuket is in southern Thailand.",
+    "th": "ภูเก็ตอยู่ทางภาคใต้ของประเทศไทย"
+   },
+   {
+    "en": "Southern food is usually very spicy.",
+    "th": "อาหารใต้มักจะเผ็ดมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-151",
+  "word": "specifically",
+  "ipa": "/spəˈsɪfɪkli/",
+  "pos": "adverb",
+  "th": "โดยเฉพาะ, อย่างเจาะจง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I specifically asked for no sugar.",
+    "th": "ฉันบอกชัด ๆ แล้วว่าไม่ใส่น้ำตาล"
+   },
+   {
+    "en": "This book is written specifically for children.",
+    "th": "หนังสือเล่มนี้เขียนขึ้นสำหรับเด็กโดยเฉพาะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-152",
+  "word": "spending",
+  "ipa": "/ˈspɛndɪŋ/",
+  "pos": "noun",
+  "th": "การใช้จ่าย",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The government plans to cut spending.",
+    "th": "รัฐบาลวางแผนจะลดการใช้จ่าย"
+   },
+   {
+    "en": "I keep track of my monthly spending.",
+    "th": "ฉันจดบันทึกค่าใช้จ่ายรายเดือน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-153",
+  "word": "spirit",
+  "ipa": "/ˈspɪrɪt/",
+  "pos": "noun",
+  "th": "จิตใจ, วิญญาณ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The team showed great spirit.",
+    "th": "ทีมแสดงให้เห็นถึงกำลังใจที่ยอดเยี่ยม"
+   },
+   {
+    "en": "Some people believe in spirits.",
+    "th": "บางคนเชื่อเรื่องวิญญาณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-154",
+  "word": "spoken",
+  "ipa": "/ˈspoʊkən/",
+  "pos": "adjective",
+  "th": "ที่พูด, ภาษาพูด",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "My spoken English is better than my writing.",
+    "th": "ภาษาอังกฤษด้านการพูดของฉันดีกว่าการเขียน"
+   },
+   {
+    "en": "This word is common in spoken Thai.",
+    "th": "คำนี้ใช้บ่อยในภาษาไทยแบบพูด"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-155",
+  "word": "spot",
+  "ipa": "/spɑt/",
+  "pos": "noun",
+  "th": "จุด, สถานที่",
+  "level": "B1",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "This is a great spot for a picnic.",
+    "th": "ที่นี่เป็นจุดที่เหมาะกับการปิกนิกมาก"
+   },
+   {
+    "en": "There's a red spot on your shirt.",
+    "th": "มีจุดสีแดงบนเสื้อของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-156",
+  "word": "state",
+  "ipa": "/steɪt/",
+  "pos": "adjective",
+  "th": "ของรัฐ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She went to a state school.",
+    "th": "เธอเรียนโรงเรียนรัฐบาล"
+   },
+   {
+    "en": "The president made a state visit to Japan.",
+    "th": "ประธานาธิบดีเยือนญี่ปุ่นอย่างเป็นทางการ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-157",
+  "word": "statistic",
+  "ipa": "/stəˈtɪstɪk/",
+  "pos": "noun",
+  "th": "สถิติ, ตัวเลขสถิติ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The statistics show that sales are going up.",
+    "th": "สถิติแสดงว่ายอดขายกำลังเพิ่มขึ้น"
+   },
+   {
+    "en": "One worrying statistic is the rise in crime.",
+    "th": "ตัวเลขสถิติที่น่ากังวลคืออาชญากรรมที่เพิ่มขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-158",
+  "word": "stick",
+  "ipa": "/stɪk/",
+  "pos": "noun",
+  "th": "ไม้, กิ่งไม้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The dog ran after the stick.",
+    "th": "สุนัขวิ่งไล่ตามกิ่งไม้"
+   },
+   {
+    "en": "My grandfather walks with a stick.",
+    "th": "คุณปู่เดินโดยใช้ไม้เท้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-159",
+  "word": "still",
+  "ipa": "/stɪl/",
+  "pos": "adjective",
+  "th": "นิ่ง, (น้ำ) ไม่อัดลม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Please stand still for the photo.",
+    "th": "ยืนนิ่ง ๆ เพื่อถ่ายรูปหน่อย"
+   },
+   {
+    "en": "Would you like still or sparkling water?",
+    "th": "คุณอยากได้น้ำเปล่าธรรมดาหรือน้ำโซดา"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-160",
+  "word": "string",
+  "ipa": "/strɪŋ/",
+  "pos": "noun",
+  "th": "เชือก, สาย",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Tie the box with a piece of string.",
+    "th": "ผูกกล่องด้วยเชือกเส้นหนึ่ง"
+   },
+   {
+    "en": "One of my guitar strings broke.",
+    "th": "สายกีตาร์ของฉันขาดไปหนึ่งเส้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-161",
+  "word": "strongly",
+  "ipa": "/ˈstrɔŋli/",
+  "pos": "adverb",
+  "th": "อย่างหนักแน่น, อย่างมาก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I strongly believe that he is innocent.",
+    "th": "ฉันเชื่ออย่างหนักแน่นว่าเขาบริสุทธิ์"
+   },
+   {
+    "en": "We strongly recommend booking in advance.",
+    "th": "เราแนะนำอย่างยิ่งให้จองล่วงหน้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-162",
+  "word": "studio",
+  "ipa": "/ˈstudiˌoʊ/",
+  "pos": "noun",
+  "th": "สตูดิโอ, ห้องชุดขนาดเล็ก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The band is recording in the studio.",
+    "th": "วงดนตรีกำลังอัดเสียงในสตูดิโอ"
+   },
+   {
+    "en": "I rent a small studio near the university.",
+    "th": "ฉันเช่าห้องสตูดิโอเล็ก ๆ ใกล้มหาวิทยาลัย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-163",
+  "word": "stuff",
+  "ipa": "/stʌf/",
+  "pos": "noun",
+  "th": "ของ, สิ่งของ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Where can I put my stuff?",
+    "th": "ฉันวางของไว้ตรงไหนได้"
+   },
+   {
+    "en": "I have a lot of stuff to do today.",
+    "th": "วันนี้ฉันมีเรื่องต้องทำเยอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-164",
+  "word": "substance",
+  "ipa": "/ˈsʌbstəns/",
+  "pos": "noun",
+  "th": "สาร, สสาร",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "This substance is dangerous to touch.",
+    "th": "สารนี้อันตรายหากสัมผัส"
+   },
+   {
+    "en": "Water is the most common substance on Earth.",
+    "th": "น้ำเป็นสารที่พบมากที่สุดบนโลก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-165",
+  "word": "successfully",
+  "ipa": "/səkˈsɛsfəli/",
+  "pos": "adverb",
+  "th": "อย่างประสบความสำเร็จ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She successfully passed her driving test.",
+    "th": "เธอสอบใบขับขี่ผ่านแล้ว"
+   },
+   {
+    "en": "The team successfully finished the project on time.",
+    "th": "ทีมทำโปรเจกต์เสร็จทันเวลาอย่างประสบความสำเร็จ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-166",
+  "word": "sudden",
+  "ipa": "/ˈsʌdən/",
+  "pos": "adjective",
+  "th": "ทันทีทันใด, กะทันหัน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There was a sudden change in the weather.",
+    "th": "อากาศเปลี่ยนแปลงอย่างกะทันหัน"
+   },
+   {
+    "en": "His sudden death shocked everyone.",
+    "th": "การเสียชีวิตอย่างกะทันหันของเขาทำให้ทุกคนตกใจ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-167",
+  "word": "suffer",
+  "ipa": "/ˈsʌfər/",
+  "pos": "verb",
+  "th": "ทนทุกข์, ป่วยเป็น",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She suffers from bad headaches.",
+    "th": "เธอปวดหัวรุนแรงเป็นประจำ"
+   },
+   {
+    "en": "Many farmers suffered because of the drought.",
+    "th": "ชาวนาหลายคนเดือดร้อนเพราะภัยแล้ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-168",
+  "word": "suitable",
+  "ipa": "/ˈsutəbəl/",
+  "pos": "adjective",
+  "th": "เหมาะสม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "This movie is not suitable for children.",
+    "th": "หนังเรื่องนี้ไม่เหมาะกับเด็ก"
+   },
+   {
+    "en": "Is this time suitable for you?",
+    "th": "เวลานี้สะดวกสำหรับคุณไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-169",
+  "word": "supporter",
+  "ipa": "/səˈpɔrtər/",
+  "pos": "noun",
+  "th": "ผู้สนับสนุน, แฟนกีฬา",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He is a big supporter of the local team.",
+    "th": "เขาเป็นแฟนตัวยงของทีมท้องถิ่น"
+   },
+   {
+    "en": "The plan has many supporters in the town.",
+    "th": "แผนนี้มีผู้สนับสนุนมากมายในเมือง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-170",
+  "word": "surely",
+  "ipa": "/ˈʃʊrli/",
+  "pos": "adverb",
+  "th": "แน่นอน, คงจะ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Surely you don't believe that story?",
+    "th": "คุณคงไม่เชื่อเรื่องนั้นหรอกใช่ไหม"
+   },
+   {
+    "en": "Things will surely get better soon.",
+    "th": "อีกไม่นานทุกอย่างจะดีขึ้นแน่นอน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-171",
+  "word": "surface",
+  "ipa": "/ˈsɝfəs/",
+  "pos": "noun",
+  "th": "พื้นผิว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Clean the surface of the table.",
+    "th": "เช็ดผิวโต๊ะให้สะอาด"
+   },
+   {
+    "en": "The fish swam up to the surface.",
+    "th": "ปลาว่ายขึ้นมาที่ผิวน้ำ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-172",
+  "word": "survive",
+  "ipa": "/sərˈvaɪv/",
+  "pos": "verb",
+  "th": "รอดชีวิต, อยู่รอด",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Everyone survived the plane crash.",
+    "th": "ทุกคนรอดชีวิตจากเหตุเครื่องบินตก"
+   },
+   {
+    "en": "Small shops find it hard to survive.",
+    "th": "ร้านเล็ก ๆ อยู่รอดได้ยาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-173",
+  "word": "tail",
+  "ipa": "/teɪl/",
+  "pos": "noun",
+  "th": "หาง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The dog is wagging its tail.",
+    "th": "สุนัขกำลังกระดิกหาง"
+   },
+   {
+    "en": "Monkeys use their tails to hold branches.",
+    "th": "ลิงใช้หางเกาะกิ่งไม้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-174",
+  "word": "talented",
+  "ipa": "/ˈtæləntɪd/",
+  "pos": "adjective",
+  "th": "มีพรสวรรค์",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She is a very talented singer.",
+    "th": "เธอเป็นนักร้องที่มีพรสวรรค์มาก"
+   },
+   {
+    "en": "Our school has many talented students.",
+    "th": "โรงเรียนของเรามีนักเรียนที่มีความสามารถหลายคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-175",
+  "word": "technical",
+  "ipa": "/ˈtɛknɪkəl/",
+  "pos": "adjective",
+  "th": "ทางเทคนิค",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We had some technical problems with the computer.",
+    "th": "เรามีปัญหาทางเทคนิคกับคอมพิวเตอร์นิดหน่อย"
+   },
+   {
+    "en": "The manual is too technical for me.",
+    "th": "คู่มือนี้ใช้ศัพท์เทคนิคมากเกินไปสำหรับฉัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-176",
+  "word": "technique",
+  "ipa": "/tɛkˈnik/",
+  "pos": "noun",
+  "th": "เทคนิค, วิธีการ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He has a good swimming technique.",
+    "th": "เขามีเทคนิคการว่ายน้ำที่ดี"
+   },
+   {
+    "en": "The teacher showed us a new technique.",
+    "th": "ครูสอนเทคนิคใหม่ให้พวกเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-177",
+  "word": "tend",
+  "ipa": "/tɛnd/",
+  "pos": "verb",
+  "th": "มีแนวโน้ม, มักจะ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I tend to get up early.",
+    "th": "ฉันมักจะตื่นเช้า"
+   },
+   {
+    "en": "Prices tend to rise in December.",
+    "th": "ราคามักจะสูงขึ้นในเดือนธันวาคม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-178",
+  "word": "that",
+  "ipa": "/ðæt/",
+  "pos": "adverb",
+  "th": "ขนาดนั้น",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The movie wasn't that good.",
+    "th": "หนังไม่ได้ดีขนาดนั้น"
+   },
+   {
+    "en": "I didn't know it was that far.",
+    "th": "ฉันไม่รู้ว่ามันไกลขนาดนั้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-179",
+  "word": "theirs",
+  "ipa": "/ðɛrz/",
+  "pos": "pronoun",
+  "th": "ของพวกเขา",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Our garden is smaller than theirs.",
+    "th": "สวนของเราเล็กกว่าของพวกเขา"
+   },
+   {
+    "en": "Is this black dog theirs or yours?",
+    "th": "สุนัขสีดำตัวนี้เป็นของพวกเขาหรือของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-180",
+  "word": "theme",
+  "ipa": "/θim/",
+  "pos": "noun",
+  "th": "หัวข้อ, ธีม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The theme of the party is the 1980s.",
+    "th": "ธีมของงานปาร์ตี้คือยุค 80"
+   },
+   {
+    "en": "Love is the main theme of the book.",
+    "th": "ความรักเป็นแก่นเรื่องหลักของหนังสือเล่มนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-181",
+  "word": "theory",
+  "ipa": "/ˈθiəri/",
+  "pos": "noun",
+  "th": "ทฤษฎี",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "In theory, the plan should work.",
+    "th": "ตามทฤษฎีแล้ว แผนนี้น่าจะได้ผล"
+   },
+   {
+    "en": "He has a theory about why it happened.",
+    "th": "เขามีทฤษฎีว่าทำไมมันถึงเกิดขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-182",
+  "word": "therefore",
+  "ipa": "/ˈðɛrfɔr/",
+  "pos": "adverb",
+  "th": "ดังนั้น",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "It was raining; therefore, we stayed inside.",
+    "th": "ฝนตก ดังนั้นเราจึงอยู่ในบ้าน"
+   },
+   {
+    "en": "He is ill and therefore can't come to work.",
+    "th": "เขาป่วย จึงมาทำงานไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-183",
+  "word": "this",
+  "ipa": "/ðɪs/",
+  "pos": "adverb",
+  "th": "ขนาดนี้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I didn't think it would be this hard.",
+    "th": "ฉันไม่คิดว่ามันจะยากขนาดนี้"
+   },
+   {
+    "en": "I've never been this tired before.",
+    "th": "ฉันไม่เคยเหนื่อยขนาดนี้มาก่อน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-184",
+  "word": "though",
+  "ipa": "/ðoʊ/",
+  "pos": "adverb",
+  "th": "อย่างไรก็ตาม, แต่",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The food was cheap. It was good, though.",
+    "th": "อาหารราคาถูก แต่ก็อร่อยนะ"
+   },
+   {
+    "en": "It's a nice car. I wouldn't buy it, though.",
+    "th": "รถสวยดี แต่ฉันคงไม่ซื้อหรอก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-185",
+  "word": "throughout",
+  "ipa": "/θruˈaʊt/",
+  "pos": "adverb",
+  "th": "ตลอด, ทั่วทั้ง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The house was painted white throughout.",
+    "th": "บ้านทั้งหลังทาสีขาว"
+   },
+   {
+    "en": "It rained throughout the night.",
+    "th": "ฝนตกตลอดทั้งคืน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-186",
+  "word": "tight",
+  "ipa": "/taɪt/",
+  "pos": "adjective",
+  "th": "คับ, แน่น",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "These jeans are too tight for me.",
+    "th": "กางเกงยีนส์ตัวนี้คับเกินไปสำหรับฉัน"
+   },
+   {
+    "en": "We're on a tight schedule today.",
+    "th": "วันนี้ตารางงานของเราแน่นมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-187",
+  "word": "till",
+  "ipa": "/tɪl/",
+  "pos": "conjunction",
+  "th": "จนกว่า, จนกระทั่ง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Wait here till I come back.",
+    "th": "รออยู่ตรงนี้จนกว่าฉันจะกลับมา"
+   },
+   {
+    "en": "We talked till the sun came up.",
+    "th": "เราคุยกันจนพระอาทิตย์ขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-188",
+  "word": "tin",
+  "ipa": "/tɪn/",
+  "pos": "noun",
+  "th": "กระป๋อง, ดีบุก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Open a tin of tomatoes for the sauce.",
+    "th": "เปิดมะเขือเทศกระป๋องมาทำซอส"
+   },
+   {
+    "en": "She keeps cookies in an old tin.",
+    "th": "เธอเก็บคุกกี้ไว้ในกระป๋องเก่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-189",
+  "word": "tiny",
+  "ipa": "/ˈtaɪni/",
+  "pos": "adjective",
+  "th": "เล็กมาก, จิ๋ว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "They live in a tiny apartment.",
+    "th": "พวกเขาอาศัยอยู่ในอพาร์ตเมนต์เล็กจิ๋ว"
+   },
+   {
+    "en": "The baby has tiny hands.",
+    "th": "เด็กทารกมีมือเล็กนิดเดียว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-190",
+  "word": "toe",
+  "ipa": "/toʊ/",
+  "pos": "noun",
+  "th": "นิ้วเท้า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I hurt my toe on the door.",
+    "th": "นิ้วเท้าฉันชนประตูจนเจ็บ"
+   },
+   {
+    "en": "She stood on her toes to reach the shelf.",
+    "th": "เธอเขย่งปลายเท้าเพื่อหยิบของบนชั้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-191",
+  "word": "tongue",
+  "ipa": "/tʌŋ/",
+  "pos": "noun",
+  "th": "ลิ้น, ภาษา",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I burned my tongue on the hot soup.",
+    "th": "ฉันโดนซุปร้อนลวกลิ้น"
+   },
+   {
+    "en": "Thai is her mother tongue.",
+    "th": "ภาษาไทยเป็นภาษาแม่ของเธอ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-192",
+  "word": "totally",
+  "ipa": "/ˈtoʊtəli/",
+  "pos": "adverb",
+  "th": "โดยสิ้นเชิง, ทั้งหมด",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I totally forgot about the meeting.",
+    "th": "ฉันลืมเรื่องประชุมไปเลย"
+   },
+   {
+    "en": "You're totally right about the price.",
+    "th": "เรื่องราคาคุณพูดถูกทุกอย่าง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-193",
+  "word": "touch",
+  "ipa": "/tʌtʃ/",
+  "pos": "noun",
+  "th": "การสัมผัส, การติดต่อ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Let's keep in touch after the trip.",
+    "th": "หลังทริปนี้เรามาติดต่อกันไว้นะ"
+   },
+   {
+    "en": "The screen works with a light touch.",
+    "th": "หน้าจอทำงานได้แค่แตะเบา ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-194",
+  "word": "trade",
+  "ipa": "/treɪd/",
+  "pos": "noun",
+  "th": "การค้า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Trade between the two countries is growing.",
+    "th": "การค้าระหว่างสองประเทศกำลังเติบโต"
+   },
+   {
+    "en": "He learned his trade as a carpenter.",
+    "th": "เขาเรียนรู้อาชีพช่างไม้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-195",
+  "word": "translation",
+  "ipa": "/trænsˈleɪʃən/",
+  "pos": "noun",
+  "th": "การแปล, คำแปล",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I read the book in English translation.",
+    "th": "ฉันอ่านหนังสือเล่มนี้ฉบับแปลภาษาอังกฤษ"
+   },
+   {
+    "en": "This translation is not very accurate.",
+    "th": "คำแปลนี้ไม่ค่อยถูกต้อง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-196",
+  "word": "treat",
+  "ipa": "/trit/",
+  "pos": "verb",
+  "th": "ปฏิบัติต่อ, รักษา, เลี้ยง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She treats everyone with respect.",
+    "th": "เธอปฏิบัติต่อทุกคนด้วยความเคารพ"
+   },
+   {
+    "en": "Let me treat you to dinner tonight.",
+    "th": "คืนนี้ให้ฉันเลี้ยงข้าวคุณนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-197",
+  "word": "trick",
+  "ipa": "/trɪk/",
+  "pos": "noun",
+  "th": "กลอุบาย, เคล็ดลับ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The magician showed us a card trick.",
+    "th": "นักมายากลแสดงมายากลไพ่ให้เราดู"
+   },
+   {
+    "en": "Is there a trick to opening this jar?",
+    "th": "มีเคล็ดลับในการเปิดขวดโหลนี้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-198",
+  "word": "truth",
+  "ipa": "/truθ/",
+  "pos": "noun",
+  "th": "ความจริง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Please tell me the truth.",
+    "th": "กรุณาบอกความจริงกับฉัน"
+   },
+   {
+    "en": "There is some truth in what he says.",
+    "th": "สิ่งที่เขาพูดก็มีส่วนจริงอยู่บ้าง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-199",
+  "word": "tube",
+  "ipa": "/tub/",
+  "pos": "noun",
+  "th": "หลอด, ท่อ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I need a new tube of toothpaste.",
+    "th": "ฉันต้องการยาสีฟันหลอดใหม่"
+   },
+   {
+    "en": "Water flows through this plastic tube.",
+    "th": "น้ำไหลผ่านท่อพลาสติกนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-200",
+  "word": "typically",
+  "ipa": "/ˈtɪpɪkli/",
+  "pos": "adverb",
+  "th": "โดยทั่วไป, ตามปกติ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I typically leave work at six.",
+    "th": "ปกติฉันเลิกงานตอนหกโมงเย็น"
+   },
+   {
+    "en": "The trip typically takes two hours.",
+    "th": "การเดินทางนี้มักใช้เวลาสองชั่วโมง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-202",
+  "word": "ugly",
+  "ipa": "/ˈʌɡli/",
+  "pos": "adjective",
+  "th": "น่าเกลียด",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "That building is really ugly.",
+    "th": "ตึกนั้นน่าเกลียดมาก"
+   },
+   {
+    "en": "I think the old sofa looks ugly.",
+    "th": "ฉันว่าโซฟาเก่าดูไม่สวยเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-203",
+  "word": "unable",
+  "ipa": "/ʌnˈeɪbəl/",
+  "pos": "adjective",
+  "th": "ไม่สามารถ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I'm unable to come to the meeting.",
+    "th": "ฉันไม่สามารถมาประชุมได้"
+   },
+   {
+    "en": "He was unable to find his keys.",
+    "th": "เขาหากุญแจไม่เจอ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-204",
+  "word": "uncomfortable",
+  "ipa": "/ʌnˈkʌmftərbəl/",
+  "pos": "adjective",
+  "th": "ไม่สบาย, อึดอัด",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "These chairs are really uncomfortable.",
+    "th": "เก้าอี้พวกนี้นั่งไม่สบายเลย"
+   },
+   {
+    "en": "I felt uncomfortable at the party.",
+    "th": "ฉันรู้สึกอึดอัดในงานปาร์ตี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-205",
+  "word": "underwear",
+  "ipa": "/ˈʌndərˌwɛr/",
+  "pos": "noun",
+  "th": "ชุดชั้นใน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Pack enough underwear for the trip.",
+    "th": "เตรียมชุดชั้นในให้พอสำหรับการเดินทาง"
+   },
+   {
+    "en": "She bought new underwear at the market.",
+    "th": "เธอซื้อชุดชั้นในใหม่ที่ตลาด"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-206",
+  "word": "unemployment",
+  "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+  "pos": "noun",
+  "th": "การว่างงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Unemployment has gone down this year.",
+    "th": "อัตราการว่างงานลดลงในปีนี้"
+   },
+   {
+    "en": "He has been on unemployment for three months.",
+    "th": "เขาว่างงานมาสามเดือนแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-207",
+  "word": "unfair",
+  "ipa": "/ʌnˈfɛr/",
+  "pos": "adjective",
+  "th": "ไม่ยุติธรรม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "It's unfair to blame him for everything.",
+    "th": "การโทษเขาทุกเรื่องมันไม่ยุติธรรม"
+   },
+   {
+    "en": "The rules are unfair to new players.",
+    "th": "กฎไม่ยุติธรรมกับผู้เล่นใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-208",
+  "word": "union",
+  "ipa": "/ˈjunjən/",
+  "pos": "noun",
+  "th": "สหภาพ, การรวมกัน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She joined the teachers' union.",
+    "th": "เธอเข้าร่วมสหภาพครู"
+   },
+   {
+    "en": "The union asked for higher pay.",
+    "th": "สหภาพเรียกร้องค่าจ้างที่สูงขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-209",
+  "word": "unless",
+  "ipa": "/ənˈlɛs/",
+  "pos": "conjunction",
+  "th": "เว้นแต่, ถ้าไม่",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "You won't pass unless you study.",
+    "th": "คุณจะสอบไม่ผ่านถ้าไม่อ่านหนังสือ"
+   },
+   {
+    "en": "I'll walk unless it rains.",
+    "th": "ฉันจะเดินไป เว้นแต่ฝนจะตก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-210",
+  "word": "unlike",
+  "ipa": "/ʌnˈlaɪk/",
+  "pos": "preposition",
+  "th": "ไม่เหมือน, ต่างจาก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Unlike his brother, he loves sports.",
+    "th": "เขาชอบกีฬา ไม่เหมือนพี่ชาย"
+   },
+   {
+    "en": "It's unlike her to be late.",
+    "th": "ไม่ใช่นิสัยเธอเลยที่จะมาสาย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-211",
+  "word": "unlikely",
+  "ipa": "/ʌnˈlaɪkli/",
+  "pos": "adjective",
+  "th": "ไม่น่าจะเป็นไปได้",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "It's unlikely to rain today.",
+    "th": "วันนี้ฝนไม่น่าจะตก"
+   },
+   {
+    "en": "He is unlikely to win the race.",
+    "th": "เขาไม่น่าจะชนะการแข่งขัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-212",
+  "word": "unnecessary",
+  "ipa": "/ʌnˈnɛsəˌsɛri/",
+  "pos": "adjective",
+  "th": "ไม่จำเป็น",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Try not to buy unnecessary things online.",
+    "th": "พยายามอย่าซื้อของที่ไม่จำเป็นทางออนไลน์"
+   },
+   {
+    "en": "That comment was totally unnecessary.",
+    "th": "ความเห็นนั้นไม่จำเป็นเลยสักนิด"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-213",
+  "word": "unpleasant",
+  "ipa": "/ʌnˈplɛzənt/",
+  "pos": "adjective",
+  "th": "ไม่น่าพอใจ, ไม่น่ารื่นรมย์",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "There was an unpleasant smell in the kitchen.",
+    "th": "มีกลิ่นเหม็นในห้องครัว"
+   },
+   {
+    "en": "He was very unpleasant to the waiter.",
+    "th": "เขาทำตัวไม่ดีกับพนักงานเสิร์ฟเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-214",
+  "word": "used",
+  "ipa": "/juzd/",
+  "pos": "adjective",
+  "th": "มือสอง, ใช้แล้ว",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "He bought a used car last week.",
+    "th": "เขาซื้อรถมือสองเมื่อสัปดาห์ที่แล้ว"
+   },
+   {
+    "en": "Put the used towels in the basket.",
+    "th": "ใส่ผ้าเช็ดตัวที่ใช้แล้วลงในตะกร้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-215",
+  "word": "used to",
+  "ipa": "/ˈjust tu/",
+  "pos": "adjective",
+  "th": "คุ้นเคยกับ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I'm used to getting up early.",
+    "th": "ฉันชินกับการตื่นเช้าแล้ว"
+   },
+   {
+    "en": "She isn't used to the cold weather yet.",
+    "th": "เธอยังไม่ชินกับอากาศหนาว"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-216",
+  "word": "valuable",
+  "ipa": "/ˈvæljəbəl/",
+  "pos": "adjective",
+  "th": "มีค่า, มีคุณค่า",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Keep your valuable things in the hotel safe.",
+    "th": "เก็บของมีค่าไว้ในตู้เซฟของโรงแรม"
+   },
+   {
+    "en": "She gave me some valuable advice.",
+    "th": "เธอให้คำแนะนำที่มีค่ากับฉัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-217",
+  "word": "value",
+  "ipa": "/ˈvælju/",
+  "pos": "noun",
+  "th": "มูลค่า, คุณค่า",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The value of the house has gone up.",
+    "th": "มูลค่าของบ้านเพิ่มขึ้น"
+   },
+   {
+    "en": "This set menu is good value for money.",
+    "th": "เซ็ตเมนูนี้คุ้มค่าเงิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-218",
+  "word": "various",
+  "ipa": "/ˈvɛriəs/",
+  "pos": "adjective",
+  "th": "หลากหลาย, ต่าง ๆ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The shirt comes in various colors.",
+    "th": "เสื้อตัวนี้มีหลายสี"
+   },
+   {
+    "en": "I've lived in various cities.",
+    "th": "ฉันเคยอาศัยอยู่ในหลายเมือง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-219",
+  "word": "version",
+  "ipa": "/ˈvɝʒən/",
+  "pos": "noun",
+  "th": "รุ่น, ฉบับ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Download the latest version of the app.",
+    "th": "ดาวน์โหลดแอปเวอร์ชันล่าสุด"
+   },
+   {
+    "en": "I prefer the original version of the song.",
+    "th": "ฉันชอบเพลงนี้ต้นฉบับมากกว่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-220",
+  "word": "victim",
+  "ipa": "/ˈvɪktəm/",
+  "pos": "noun",
+  "th": "เหยื่อ, ผู้เสียหาย",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The victim was taken to the hospital.",
+    "th": "ผู้บาดเจ็บถูกนำส่งโรงพยาบาล"
+   },
+   {
+    "en": "He was the victim of an online scam.",
+    "th": "เขาตกเป็นเหยื่อการหลอกลวงทางออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-221",
+  "word": "viewer",
+  "ipa": "/ˈvjuər/",
+  "pos": "noun",
+  "th": "ผู้ชม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The show has millions of viewers.",
+    "th": "รายการนี้มีผู้ชมหลายล้านคน"
+   },
+   {
+    "en": "Viewers can vote by phone.",
+    "th": "ผู้ชมสามารถโหวตทางโทรศัพท์ได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-222",
+  "word": "violent",
+  "ipa": "/ˈvaɪələnt/",
+  "pos": "adjective",
+  "th": "รุนแรง, ใช้ความรุนแรง",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I don't let my kids watch violent movies.",
+    "th": "ฉันไม่ให้ลูกดูหนังที่มีความรุนแรง"
+   },
+   {
+    "en": "A violent storm hit the coast last night.",
+    "th": "พายุรุนแรงพัดถล่มชายฝั่งเมื่อคืนนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-223",
+  "word": "warn",
+  "ipa": "/wɔrn/",
+  "pos": "verb",
+  "th": "เตือน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I warned you not to touch it.",
+    "th": "ฉันเตือนคุณแล้วว่าอย่าแตะมัน"
+   },
+   {
+    "en": "The sign warns drivers about the sharp turn.",
+    "th": "ป้ายเตือนคนขับเรื่องทางโค้งหักศอก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-224",
+  "word": "weapon",
+  "ipa": "/ˈwɛpən/",
+  "pos": "noun",
+  "th": "อาวุธ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The police found a weapon in his car.",
+    "th": "ตำรวจพบอาวุธในรถของเขา"
+   },
+   {
+    "en": "Weapons are not allowed on the plane.",
+    "th": "ห้ามนำอาวุธขึ้นเครื่องบิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-225",
+  "word": "western",
+  "ipa": "/ˈwɛstərn/",
+  "pos": "adjective",
+  "th": "ทางตะวันตก, แบบตะวันตก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Kanchanaburi is in western Thailand.",
+    "th": "กาญจนบุรีอยู่ทางภาคตะวันตกของประเทศไทย"
+   },
+   {
+    "en": "Many young people like Western food.",
+    "th": "คนรุ่นใหม่หลายคนชอบอาหารฝรั่ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-226",
+  "word": "whatever",
+  "ipa": "/wʌtˈɛvər/",
+  "pos": "determiner",
+  "th": "อะไรก็ตาม, ไม่ว่าอะไร",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Take whatever food you want.",
+    "th": "หยิบอาหารอะไรก็ได้ที่คุณอยาก"
+   },
+   {
+    "en": "Whatever problems you have, call me.",
+    "th": "ไม่ว่าคุณจะมีปัญหาอะไร โทรหาฉันนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-227",
+  "word": "whenever",
+  "ipa": "/wɛnˈɛvər/",
+  "pos": "conjunction",
+  "th": "เมื่อไรก็ตาม, ทุกครั้งที่",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Call me whenever you need help.",
+    "th": "โทรหาฉันได้ทุกเมื่อที่ต้องการความช่วยเหลือ"
+   },
+   {
+    "en": "Whenever I visit, she cooks for me.",
+    "th": "ทุกครั้งที่ฉันไปหา เธอจะทำอาหารให้ฉันกิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-228",
+  "word": "whether",
+  "ipa": "/ˈwɛðər/",
+  "pos": "conjunction",
+  "th": "ว่า...หรือไม่",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "I don't know whether he is coming.",
+    "th": "ฉันไม่รู้ว่าเขาจะมาหรือเปล่า"
+   },
+   {
+    "en": "Ask her whether she wants tea or coffee.",
+    "th": "ถามเธอว่าอยากได้ชาหรือกาแฟ"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-230",
+  "word": "will",
+  "ipa": "/wɪl/",
+  "pos": "noun",
+  "th": "ความตั้งใจ, พินัยกรรม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "She has a strong will to succeed.",
+    "th": "เธอมีความตั้งใจแรงกล้าที่จะประสบความสำเร็จ"
+   },
+   {
+    "en": "He left his house to his son in his will.",
+    "th": "เขายกบ้านให้ลูกชายในพินัยกรรม"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-231",
+  "word": "wing",
+  "ipa": "/wɪŋ/",
+  "pos": "noun",
+  "th": "ปีก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The bird hurt its wing.",
+    "th": "นกได้รับบาดเจ็บที่ปีก"
+   },
+   {
+    "en": "I'd like a seat near the wing.",
+    "th": "ฉันขอที่นั่งใกล้ปีกเครื่องบิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-232",
+  "word": "within",
+  "ipa": "/wɪˈðɪn/",
+  "pos": "preposition",
+  "th": "ภายใน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "Please reply within three days.",
+    "th": "กรุณาตอบกลับภายในสามวัน"
+   },
+   {
+    "en": "There are two hotels within walking distance.",
+    "th": "มีโรงแรมสองแห่งในระยะที่เดินไปถึงได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-233",
+  "word": "wonder",
+  "ipa": "/ˈwʌndər/",
+  "pos": "noun",
+  "th": "ความมหัศจรรย์, ความประหลาดใจ",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "No wonder you're tired; you worked all night.",
+    "th": "ไม่แปลกที่คุณเหนื่อย ก็คุณทำงานทั้งคืน"
+   },
+   {
+    "en": "The children looked at the stars in wonder.",
+    "th": "เด็ก ๆ มองดวงดาวด้วยความทึ่ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-234",
+  "word": "wool",
+  "ipa": "/wʊl/",
+  "pos": "noun",
+  "th": "ขนสัตว์, ไหมพรม",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "This sweater is made of wool.",
+    "th": "เสื้อสเวตเตอร์ตัวนี้ทำจากขนแกะ"
+   },
+   {
+    "en": "My grandmother knits with colorful wool.",
+    "th": "คุณยายถักด้วยไหมพรมหลากสี"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-235",
+  "word": "worldwide",
+  "ipa": "/ˌwɝldˈwaɪd/",
+  "pos": "adjective",
+  "th": "ทั่วโลก",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "The song was a worldwide hit.",
+    "th": "เพลงนี้ดังไปทั่วโลก"
+   },
+   {
+    "en": "The company has a worldwide network of offices.",
+    "th": "บริษัทมีเครือข่ายสำนักงานทั่วโลก"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-236",
+  "word": "worry",
+  "ipa": "/ˈwɝi/",
+  "pos": "noun",
+  "th": "ความกังวล",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "My biggest worry is money.",
+    "th": "สิ่งที่ฉันกังวลที่สุดคือเรื่องเงิน"
+   },
+   {
+    "en": "She has a lot of worries about her new job.",
+    "th": "เธอกังวลหลายเรื่องเกี่ยวกับงานใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-237",
+  "word": "written",
+  "ipa": "/ˈrɪtən/",
+  "pos": "adjective",
+  "th": "เป็นลายลักษณ์อักษร, ข้อเขียน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "We need a written agreement.",
+    "th": "เราต้องมีข้อตกลงเป็นลายลักษณ์อักษร"
+   },
+   {
+    "en": "The written exam is on Monday.",
+    "th": "สอบข้อเขียนวันจันทร์"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-238",
+  "word": "yard",
+  "ipa": "/jɑrd/",
+  "pos": "noun",
+  "th": "สนามหญ้าหน้าบ้าน, หลา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The kids are playing in the yard.",
+    "th": "เด็ก ๆ กำลังเล่นอยู่ในสนามหน้าบ้าน"
+   },
+   {
+    "en": "The beach is only a hundred yards away.",
+    "th": "ชายหาดอยู่ห่างไปแค่ร้อยหลา"
+   }
+  ]
+ },
+ {
+  "id": "b1-ox2-239",
+  "word": "youth",
+  "ipa": "/juθ/",
+  "pos": "noun",
+  "th": "วัยหนุ่มสาว, เยาวชน",
+  "level": "B1",
+  "cat": "general",
+  "ex": [
+   {
+    "en": "In his youth, he was a good runner.",
+    "th": "ตอนหนุ่ม ๆ เขาเป็นนักวิ่งที่เก่ง"
+   },
+   {
+    "en": "The town built a new youth center.",
+    "th": "เมืองนี้สร้างศูนย์เยาวชนแห่งใหม่"
+   }
+  ]
+ }
+]

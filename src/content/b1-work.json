@@ -1463,25 +1463,6 @@
   ]
  },
  {
-  "id": "b1-work-078",
-  "word": "analyze",
-  "ipa": "/ˈænəlaɪz/",
-  "pos": "verb",
-  "th": "วิเคราะห์",
-  "level": "B1",
-  "cat": "work",
-  "ex": [
-   {
-    "en": "We need to analyze why customers are leaving.",
-    "th": "เราต้องวิเคราะห์ว่าทำไมลูกค้าถึงจากไป"
-   },
-   {
-    "en": "She analyzed the sales data for the whole year.",
-    "th": "เธอวิเคราะห์ข้อมูลยอดขายของทั้งปี"
-   }
-  ]
- },
- {
   "id": "b1-work-079",
   "word": "analysis",
   "ipa": "/əˈnæləsɪs/",

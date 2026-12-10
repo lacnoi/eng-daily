@@ -3458,25 +3458,6 @@
   ]
  },
  {
-  "id": "b1-travel-183",
-  "word": "meter",
-  "ipa": "/ˈmitɚ/",
-  "pos": "noun",
-  "th": "มิเตอร์",
-  "level": "B1",
-  "cat": "travel",
-  "ex": [
-   {
-    "en": "Ask the driver to turn on the meter.",
-    "th": "ขอให้คนขับกดมิเตอร์"
-   },
-   {
-    "en": "The driver refused to use the meter and asked for more.",
-    "th": "คนขับไม่ยอมกดมิเตอร์และขอเงินเพิ่ม"
-   }
-  ]
- },
- {
   "id": "b1-travel-184",
   "word": "navigate",
   "ipa": "/ˈnævɪˌɡeɪt/",
