@@ -604,3 +604,45 @@ button.big-bottom {
   line-height: 1.35;
   text-align: left;
 }
+
+/* Repeat-after */
+.speak-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.speak-target {
+  font-size: 20px;
+  line-height: 1.5;
+  justify-content: center;
+}
+
+.speak-play {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mic-big {
+  align-self: center;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  font-size: 36px;
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.mic-big.on {
+  background: var(--bad-soft);
+  border-color: var(--bad);
+  animation: mic-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes mic-pulse {
+  50% {
+    transform: scale(1.08);
+  }
+}

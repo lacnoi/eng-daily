@@ -50,7 +50,11 @@ function similarSentences(target: string, pool: string[], count: number): string
   return shuffle(scored.slice(0, 10)).slice(0, count).map((x) => x.s)
 }
 
-export async function buildListeningSet(mode: ListenMode = 'mix', n = LISTEN_PER_SET): Promise<ListenItem[]> {
+export type Candidate = { id: string; wordId: string; en: string; th: string; order: number }
+
+// Sentences from the words being learned, the ones done least often in the given
+// practice modes first (never-done ones before anything repeated), one per word where possible.
+export async function pickSentences(n: number, modes: string[]): Promise<Candidate[]> {
   const s = await getSettings()
   const words = await allWords()
   const cards = await db.cards.toArray()
@@ -68,7 +72,7 @@ export async function buildListeningSet(mode: ListenMode = 'mix', n = LISTEN_PER
   // Every candidate sentence, recent words first. Sentence ids are wordId#index, so
   // sentences in word packs added later are picked up automatically.
   const seen = new Set<string>()
-  const candidates: { id: string; wordId: string; en: string; th: string; order: number }[] = []
+  const candidates: Candidate[] = []
   for (const w of [...shuffle(recent), ...fallback]) {
     for (const ex of sentencesOf(w)) {
       if (ex.th && !seen.has(ex.en)) {
@@ -78,15 +82,12 @@ export async function buildListeningSet(mode: ListenMode = 'mix', n = LISTEN_PER
     }
   }
 
-  // Sentences heard the fewest times come first (never-heard ones before anything
-  // repeated); within that, recent words keep their priority.
-  const heard = new Map<string, number>()
-  const past = await db.attempts.where('mode').anyOf(LISTEN_MODES).toArray()
-  for (const a of past) heard.set(a.itemId, (heard.get(a.itemId) ?? 0) + 1)
-  candidates.sort((a, b) => (heard.get(a.id) ?? 0) - (heard.get(b.id) ?? 0) || a.order - b.order)
+  const done = new Map<string, number>()
+  const past = await db.attempts.where('mode').anyOf(modes).toArray()
+  for (const a of past) done.set(a.itemId, (done.get(a.itemId) ?? 0) + 1)
+  candidates.sort((a, b) => (done.get(a.id) ?? 0) - (done.get(b.id) ?? 0) || a.order - b.order)
 
-  // One sentence per word where possible, so a set covers more words.
-  const picked: typeof candidates = []
+  const picked: Candidate[] = []
   const usedWords = new Set<string>()
   for (const c of candidates) {
     if (picked.length >= n) break
@@ -98,6 +99,13 @@ export async function buildListeningSet(mode: ListenMode = 'mix', n = LISTEN_PER
     if (picked.length >= n) break
     if (!picked.includes(c)) picked.push(c)
   }
+  return picked
+}
+
+export async function buildListeningSet(mode: ListenMode = 'mix', n = LISTEN_PER_SET): Promise<ListenItem[]> {
+  const level: Level = (await getSettings()).level ?? 'A1'
+  const words = await allWords()
+  const picked = await pickSentences(n, LISTEN_MODES)
 
   // Wrong choices: meanings of other sentences at the same level.
   const levelEx = words.filter((w) => w.level === level).flatMap((w) => sentencesOf(w))

@@ -12,6 +12,7 @@ import SpeechTest from './screens/SpeechTest'
 import Listen from './screens/Listen'
 import type { ListenMode } from './data/listening'
 import DialogueListen from './screens/DialogueListen'
+import Speak from './screens/Speak'
 import './styles.css'
 
 type Tab = 'today' | 'practice' | 'words' | 'stats'
@@ -23,6 +24,7 @@ export type Overlay =
   | { kind: 'listen'; mode: ListenMode }
   | { kind: 'dialogue' }
   | { kind: 'meeting' }
+  | { kind: 'speak' }
 
 export type Open = (o: Overlay) => void
 
@@ -77,6 +79,8 @@ export default function App() {
         return <DialogueListen kind="dialogue" onClose={close} />
       case 'meeting':
         return <DialogueListen kind="meeting" onClose={close} />
+      case 'speak':
+        return <Speak onClose={close} />
     }
   }
 

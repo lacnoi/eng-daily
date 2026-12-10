@@ -3,7 +3,6 @@ import { MEETINGS } from '../data/dialogues'
 
 // Modes from the design doc, in the phase each one arrives.
 const LATER = [
-  { name: 'พูดตาม', phase: 2 },
   { name: 'อ่านจับใจความ', phase: 3 },
   { name: 'แต่งประโยค', phase: 3 },
   { name: 'เติมคำในช่องว่าง', phase: 3 },
@@ -38,6 +37,13 @@ export default function Practice({ open }: { open: Open }) {
             <button onClick={() => open({ kind: 'meeting' })}>ฟังประชุมงาน</button>
           </>
         )}
+      </section>
+      <section className="card">
+        <h2>ฝึกพูด</h2>
+        <p className="small">ฟังประโยคจากคำที่กำลังเรียน แล้วพูดตาม เครื่องจะบอกว่าคำไหนยังฟังไม่ออก ชุดละ 5 ประโยค (ต้องต่อเน็ต)</p>
+        <button className="primary" onClick={() => open({ kind: 'speak' })}>
+          ฟังแล้วพูดตาม
+        </button>
       </section>
       <section className="card">
         <h2>เร็ว ๆ นี้</h2>

@@ -3,18 +3,20 @@ import { LEVEL_TH } from '../data/content'
 import { db, getSettings, saveSettings, useLive } from '../data/db'
 import { addExtraNew, buildPlan, statusOf, streak } from '../data/study'
 import { LISTEN_PER_SET, listenedToday } from '../data/listening'
+import { SPEAK_PER_SET, spokenToday } from '../data/speaking'
 
 const BACKUP_EVERY_DAYS = 7
 const EXTRA_NEW = 5
 
 export default function Today({ open }: { open: Open }) {
   const data = useLive(async () => {
-    const [plan, settings, cards, days, listened] = await Promise.all([
+    const [plan, settings, cards, days, listened, spoken] = await Promise.all([
       buildPlan(),
       getSettings(),
       db.cards.toArray(),
       db.days.toArray(),
       listenedToday(),
+      spokenToday(),
     ])
     return {
       plan,
@@ -24,6 +26,7 @@ export default function Today({ open }: { open: Open }) {
       firstStudied: Math.min(...cards.map((c) => c.addedAt)),
       streak: streak(days),
       listened,
+      spoken,
       now: Date.now(),
     }
   })
@@ -60,6 +63,13 @@ export default function Today({ open }: { open: Open }) {
           : `${LISTEN_PER_SET} ประโยคจากคำที่กำลังเรียน`,
       done: data.listened >= LISTEN_PER_SET,
       start: () => open({ kind: 'listen', mode: 'mix' }),
+    },
+    {
+      key: 'speak',
+      title: 'ฝึกพูดตาม',
+      detail: data.spoken >= SPEAK_PER_SET ? `พูดแล้ว ${data.spoken} ประโยค` : `${SPEAK_PER_SET} ประโยค ฟังแล้วพูดตาม`,
+      done: data.spoken >= SPEAK_PER_SET,
+      start: () => open({ kind: 'speak' }),
     },
   ]
   const next = steps.find((s) => !s.done)
@@ -130,7 +140,7 @@ export default function Today({ open }: { open: Open }) {
             </li>
           ))}
           <li className="step later">
-            <span className="step-title">พูดตาม อ่าน แต่งประโยค</span>
+            <span className="step-title">อ่าน แต่งประโยค</span>
             <span className="small">จะเพิ่มเข้าแผนในเวอร์ชันถัดไป</span>
           </li>
         </ol>
