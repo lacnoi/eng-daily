@@ -18,6 +18,9 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       devOptions: { enabled: true },
+      // The word packs are bundled into the app script, which grows past Workbox's 2 MiB default.
+      // Raise the limit so the whole app stays available offline.
+      workbox: { maximumFileSizeToCacheInBytes: 6 * 1024 * 1024 },
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'EngDaily',

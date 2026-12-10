@@ -2,7 +2,6 @@ import type { Open } from '../App'
 
 // Modes from the design doc, in the phase each one arrives.
 const LATER = [
-  { name: 'ฟังประโยค', phase: 2 },
   { name: 'พูดตาม', phase: 2 },
   { name: 'อ่านจับใจความ', phase: 3 },
   { name: 'แต่งประโยค', phase: 3 },
@@ -21,6 +20,13 @@ export default function Practice({ open }: { open: Open }) {
         <p className="small">ทบทวนคำที่ถึงรอบ แล้วต่อด้วยคำใหม่ที่เหลือของวันนี้</p>
         <button className="primary" onClick={() => open({ kind: 'session', mode: 'all' })}>
           เริ่มท่องบัตรคำ
+        </button>
+      </section>
+      <section className="card">
+        <h2>ฝึกฟัง</h2>
+        <p className="small">ฟังประโยคจากคำที่กำลังเรียน แล้วเลือกความหมาย หรือพิมพ์ตามที่ได้ยิน ชุดละ 8 ประโยค</p>
+        <button className="primary" onClick={() => open({ kind: 'listen' })}>
+          เริ่มฝึกฟัง
         </button>
       </section>
       <section className="card">

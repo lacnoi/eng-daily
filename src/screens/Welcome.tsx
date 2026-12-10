@@ -32,7 +32,7 @@ export default function Welcome({ open }: { open: Open }) {
             </button>
           ))}
         </div>
-        <p className="small">ระดับ B2 และ C1 จะมาในเวอร์ชันถัดไป เปลี่ยนระดับได้ทุกเมื่อในหน้าตั้งค่า</p>
+        <p className="small">ระดับที่สูงกว่านี้จะมาในเวอร์ชันถัดไป เปลี่ยนระดับได้ทุกเมื่อในหน้าตั้งค่า</p>
       </section>
     </div>
   )

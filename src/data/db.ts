@@ -18,6 +18,9 @@ export type CardRow = Omit<FsrsCard, 'due' | 'last_review'> & {
 
 export type ReviewRow = { id?: number; wordId: string; rating: number; time: number; durationMs: number; direction: string }
 
+// One answer in a practice mode other than flashcards (listening now; reading and writing later).
+export type AttemptRow = { id?: number; mode: string; itemId: string; score: number; answer: string; createdAt: number }
+
 export type LevelTestRow = { id?: number; kind: 'placement'; level: Level; score: number; total: number; createdAt: number }
 
 // Each day's planned and finished items, for the streak.
@@ -43,7 +46,7 @@ export const DEFAULT_SETTINGS: Settings = {
   maxReviews: 150,
   voice: '',
   rate: 0.9,
-  categories: ['work', 'travel', 'daily'],
+  categories: ['work', 'travel', 'daily', 'general'],
   lastBackup: 0,
 }
 
@@ -53,17 +56,32 @@ export const db = new Dexie('engdaily') as Dexie & {
   customWords: EntityTable<Word, 'id'>
   settings: EntityTable<Settings, 'id'>
   levelTests: EntityTable<LevelTestRow, 'id'>
+  attempts: EntityTable<AttemptRow, 'id'>
   days: EntityTable<DayRow, 'date'>
 }
 
-db.version(1).stores({
+const STORES = {
   cards: 'wordId, due, addedAt',
   reviewLog: '++id, wordId, time',
   customWords: 'id, word',
   settings: 'id',
   levelTests: '++id, createdAt',
   days: 'date',
-})
+}
+db.version(1).stores(STORES)
+// Version 2 added the "general" category: switch it on for people who already have settings.
+db.version(2)
+  .stores(STORES)
+  .upgrade((tx) =>
+    tx
+      .table('settings')
+      .toCollection()
+      .modify((s: Settings) => {
+        if (!s.categories.includes('general')) s.categories.push('general')
+      }),
+  )
+// Version 3 added practice attempts (listening).
+db.version(3).stores({ ...STORES, attempts: '++id, mode, createdAt' })
 
 export async function getSettings(): Promise<Settings> {
   return { ...DEFAULT_SETTINGS, ...(await db.settings.get('main')) }

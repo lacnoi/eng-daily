@@ -9,6 +9,7 @@ import Session, { type SessionMode } from './screens/Session'
 import Placement from './screens/Placement'
 import Welcome from './screens/Welcome'
 import SpeechTest from './screens/SpeechTest'
+import Listen from './screens/Listen'
 import './styles.css'
 
 type Tab = 'today' | 'practice' | 'words' | 'stats'
@@ -17,6 +18,7 @@ export type Overlay =
   | { kind: 'placement' }
   | { kind: 'settings' }
   | { kind: 'speech' }
+  | { kind: 'listen' }
 
 export type Open = (o: Overlay) => void
 
@@ -65,6 +67,8 @@ export default function App() {
         return <SettingsScreen open={open} onClose={close} />
       case 'speech':
         return <SpeechTest onClose={close} />
+      case 'listen':
+        return <Listen onClose={close} />
     }
   }
 

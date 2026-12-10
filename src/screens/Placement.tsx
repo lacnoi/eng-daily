@@ -95,7 +95,7 @@ export default function Placement({ onClose }: { onClose: () => void }) {
           <h2>{LEVEL_TH[result]}</h2>
           <p className="small">
             ตอบถูก {right} ข้อ แอปจะเริ่มคำใหม่จากระดับ {result}
-            {top && ' ซึ่งเป็นระดับสูงสุดที่มีในเวอร์ชันนี้ (B2 และ C1 จะตามมา)'}
+            {top && ' ซึ่งเป็นระดับสูงสุดที่มีในเวอร์ชันนี้ (ระดับที่สูงกว่านี้จะตามมา)'}
           </p>
           <button
             className="primary"

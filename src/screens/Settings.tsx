@@ -36,6 +36,7 @@ export default function SettingsScreen({ open, onClose }: { open: Open; onClose:
       customWords: await db.customWords.toArray(),
       levelTests: await db.levelTests.toArray(),
       days: await db.days.toArray(),
+      attempts: await db.attempts.toArray(),
     }
     const blob = new Blob([JSON.stringify(data)], { type: 'application/json' })
     const a = document.createElement('a')
@@ -52,13 +53,15 @@ export default function SettingsScreen({ open, onClose }: { open: Open; onClose:
       const data = JSON.parse(await file.text())
       if (data.app !== 'engdaily' || data.version !== BACKUP_VERSION) throw new Error('not an EngDaily backup')
       if (!confirm(`แทนที่ข้อมูลทั้งหมดในเครื่องด้วยไฟล์สำรองวันที่ ${String(data.exportedAt).slice(0, 10)}?`)) return
-      await db.transaction('rw', [db.cards, db.reviewLog, db.customWords, db.levelTests, db.days, db.settings], async () => {
-        for (const t of [db.cards, db.reviewLog, db.customWords, db.levelTests, db.days, db.settings]) await t.clear()
+      await db.transaction('rw', [db.cards, db.reviewLog, db.customWords, db.levelTests, db.days, db.settings, db.attempts], async () => {
+        for (const t of [db.cards, db.reviewLog, db.customWords, db.levelTests, db.days, db.settings, db.attempts])
+          await t.clear()
         await db.cards.bulkPut(data.cards)
         await db.reviewLog.bulkPut(data.reviewLog)
         await db.customWords.bulkPut(data.customWords)
         await db.levelTests.bulkPut(data.levelTests)
         await db.days.bulkPut(data.days)
+        await db.attempts.bulkPut(data.attempts ?? [])
         await db.settings.put({ ...data.settings, id: 'main' })
       })
       setMessage('กู้ข้อมูลจากไฟล์สำรองแล้ว')

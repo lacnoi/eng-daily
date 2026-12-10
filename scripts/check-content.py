@@ -14,7 +14,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "src" / "content"
 ORDER = ["a1", "a2", "b1", "b2", "c1"]
 KEYS = {"id", "word", "ipa", "pos", "th", "level", "cat", "ex"}
-CATS = {"work", "travel", "daily"}
+CATS = {"work", "travel", "daily", "general"}
 POS = {"noun", "verb", "adjective", "adverb", "phrase", "preposition", "pronoun", "determiner", "conjunction", "interjection"}
 ENDINGS = ("ครับ", "ค่ะ", "คะ")
 
@@ -29,10 +29,18 @@ def strip_polite(text: str) -> str:
 
 seen: dict[str, str] = {}
 problems = 0
-for name in ORDER:
-    path = ROOT / f"{name}.json"
-    if not path.exists():
-        continue
+def files():
+    # Same order as the app: by level, the core pack (a1.json) before topic packs (a1-work.json).
+    for level in ORDER:
+        core = ROOT / f"{level}.json"
+        if core.exists():
+            yield core
+        yield from sorted(ROOT.glob(f"{level}-*.json"))
+
+
+totals: dict[str, int] = {}
+for path in files():
+    name = path.stem
     entries = json.loads(path.read_text(encoding="utf-8"))
     kept = []
     for e in entries:
@@ -52,7 +60,7 @@ for name in ORDER:
         if key in seen:
             print(f"{e['id']}: '{e['word']}' already in {seen[key]}, removed")
             continue
-        seen[key] = name.upper()
+        seen[key] = name
         for ex in e["ex"]:
             ex["th"] = strip_polite(ex["th"])
         e["th"] = strip_polite(e["th"])
@@ -60,5 +68,9 @@ for name in ORDER:
     path.write_text(json.dumps(kept, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     counts = {c: sum(1 for e in kept if e["cat"] == c) for c in sorted(CATS)}
     print(f"{name}: {len(kept)} words {counts}")
+    level = name.split("-")[0].upper()
+    totals[level] = totals.get(level, 0) + len(kept)
+
+print("total:", totals, sum(totals.values()))
 
 sys.exit(1 if problems else 0)
