@@ -15,6 +15,8 @@ export type ListenItem = {
 }
 
 export const LISTEN_PER_SET = 8
+// Dictation (type what you hear) is off for now at the user's request; the screen still supports it.
+const WITH_DICTATION = false
 export const LISTEN_MODES = ['listen-meaning', 'listen-dictation']
 
 function shuffle<T>(a: T[]): T[] {
@@ -59,7 +61,7 @@ export async function buildListeningSet(n = LISTEN_PER_SET): Promise<ListenItem[
   const pool = words.filter((w) => w.level === level).flatMap((w) => w.ex.map((e) => e.th)).filter(Boolean)
 
   return picked.map((p, i) => {
-    if (i % 2 === 1) return { id: p.id, en: p.en, th: p.th, kind: 'dictation' }
+    if (WITH_DICTATION && i % 2 === 1) return { id: p.id, en: p.en, th: p.th, kind: 'dictation' }
     const wrong = shuffle(pool.filter((t) => t !== p.th)).slice(0, 3)
     const options = shuffle([p.th, ...wrong])
     return { id: p.id, en: p.en, th: p.th, kind: 'meaning', options, answer: options.indexOf(p.th) }
