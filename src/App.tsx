@@ -22,6 +22,7 @@ export type Overlay =
   | { kind: 'speech' }
   | { kind: 'listen'; mode: ListenMode }
   | { kind: 'dialogue' }
+  | { kind: 'meeting' }
 
 export type Open = (o: Overlay) => void
 
@@ -73,7 +74,9 @@ export default function App() {
       case 'listen':
         return <Listen mode={top.mode} onClose={close} />
       case 'dialogue':
-        return <DialogueListen onClose={close} />
+        return <DialogueListen kind="dialogue" onClose={close} />
+      case 'meeting':
+        return <DialogueListen kind="meeting" onClose={close} />
     }
   }
 

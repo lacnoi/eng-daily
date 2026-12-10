@@ -1,4 +1,5 @@
 import type { Open } from '../App'
+import { MEETINGS } from '../data/dialogues'
 
 // Modes from the design doc, in the phase each one arrives.
 const LATER = [
@@ -31,6 +32,12 @@ export default function Practice({ open }: { open: Open }) {
         <button onClick={() => open({ kind: 'listen', mode: 'meaning' })}>ฟังแล้วเลือกความหมาย</button>
         <p className="small">ฟังบทสนทนาสั้นระหว่างสองคน แล้วตอบคำถาม 2–3 ข้อ</p>
         <button onClick={() => open({ kind: 'dialogue' })}>ฟังบทสนทนา</button>
+        {MEETINGS.length > 0 && (
+          <>
+            <p className="small">ฟังประชุมงาน 3–4 คน แล้วตอบว่าตกลงอะไรกัน ใครทำอะไร เมื่อไหร่</p>
+            <button onClick={() => open({ kind: 'meeting' })}>ฟังประชุมงาน</button>
+          </>
+        )}
       </section>
       <section className="card">
         <h2>เร็ว ๆ นี้</h2>

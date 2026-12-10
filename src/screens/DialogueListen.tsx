@@ -2,14 +2,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { CATEGORY_TH } from '../data/content'
 import { db } from '../data/db'
-import { DIALOGUE_MODE, pickDialogue, type Dialogue } from '../data/dialogues'
+import { modeOf, pickDialogue, type Dialogue, type DialogueKind } from '../data/dialogues'
 import { sayLine } from '../speech/say'
 import { stopSpeaking, ttsSupported } from '../speech/tts'
 import { TopBar } from './Placement'
 
 const SPEEDS = [0.75, 1, 1.25]
 
-export default function DialogueListen({ onClose }: { onClose: () => void }) {
+export default function DialogueListen({ kind, onClose }: { kind: DialogueKind; onClose: () => void }) {
   const [dialogue, setDialogue] = useState<Dialogue | null | undefined>(null)
   const [speed, setSpeed] = useState(1)
   const [playing, setPlaying] = useState<number | null>(null) // index of the line being spoken
@@ -19,7 +19,7 @@ export default function DialogueListen({ onClose }: { onClose: () => void }) {
   const picksRef = useRef<(number | undefined)[]>([]) // latest answers, safe against quick taps
 
   async function load(excludeId?: string) {
-    const d = await pickDialogue(excludeId)
+    const d = await pickDialogue(kind, excludeId)
     setDialogue(d)
     picksRef.current = []
     setPicks([])
@@ -27,14 +27,14 @@ export default function DialogueListen({ onClose }: { onClose: () => void }) {
   }
 
   useEffect(() => {
-    pickDialogue().then(setDialogue)
+    pickDialogue(kind).then(setDialogue)
     // Leaving the screen cancels any playback still running.
     const playback = run
     return () => {
       playback.current++
       stopSpeaking()
     }
-  }, [])
+  }, [kind])
 
   async function playAll(from = 0) {
     if (!dialogue) return
@@ -64,7 +64,7 @@ export default function DialogueListen({ onClose }: { onClose: () => void }) {
     if (answered) {
       const right = dialogue.questions.filter((q, k) => next[k] === q.answer).length
       await db.attempts.add({
-        mode: DIALOGUE_MODE,
+        mode: modeOf(kind),
         itemId: dialogue.id,
         score: Math.round((right / dialogue.questions.length) * 100),
         answer: next.join(','),
@@ -85,7 +85,7 @@ export default function DialogueListen({ onClose }: { onClose: () => void }) {
     return (
       <div className="page">
         <TopBar onClose={onClose} progress={0} />
-        <p className="small">ยังไม่มีบทสนทนาสำหรับระดับและหมวดที่เลือก</p>
+        <p className="small">ยังไม่มี{kind === 'meeting' ? 'บทประชุม' : 'บทสนทนา'}สำหรับระดับและหมวดที่เลือก</p>
       </div>
     )
 
@@ -97,13 +97,13 @@ export default function DialogueListen({ onClose }: { onClose: () => void }) {
     <div className="page">
       <TopBar onClose={onClose} progress={answeredCount / dialogue.questions.length} />
       <p className="small">
-        ฟังบทสนทนา · {dialogue.level} · {CATEGORY_TH[dialogue.cat]}
+        {kind === 'meeting' ? 'ฟังประชุม' : 'ฟังบทสนทนา'} · {dialogue.level} · {CATEGORY_TH[dialogue.cat]}
       </p>
 
       <section className="card center">
         <h2>{dialogue.title}</h2>
         <p className="small">
-          {dialogue.speakers[0]} กับ {dialogue.speakers[1]} · {dialogue.lines.length} บรรทัด
+          {dialogue.speakers.join(', ')} · {dialogue.lines.length} บรรทัด
         </p>
         {playing === null ? (
           <button className="play-big" onClick={() => playAll()} aria-label="ฟังบทสนทนา">

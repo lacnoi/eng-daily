@@ -3,6 +3,7 @@
 import type { Level } from './content'
 import { db, getSettings, startOfToday } from './db'
 import { allWords } from './study'
+import { sentencesOf } from './sentences'
 
 export type ListenKind = 'meaning' | 'sentence' | 'dictation'
 // Which question types a set uses; 'mix' alternates meaning and sentence.
@@ -69,12 +70,12 @@ export async function buildListeningSet(mode: ListenMode = 'mix', n = LISTEN_PER
   const seen = new Set<string>()
   const candidates: { id: string; wordId: string; en: string; th: string; order: number }[] = []
   for (const w of [...shuffle(recent), ...fallback]) {
-    w.ex.forEach((ex, k) => {
+    for (const ex of sentencesOf(w)) {
       if (ex.th && !seen.has(ex.en)) {
         seen.add(ex.en)
-        candidates.push({ id: `${w.id}#${k}`, wordId: w.id, en: ex.en, th: ex.th, order: candidates.length })
+        candidates.push({ id: ex.id, wordId: w.id, en: ex.en, th: ex.th, order: candidates.length })
       }
-    })
+    }
   }
 
   // Sentences heard the fewest times come first (never-heard ones before anything
@@ -99,7 +100,7 @@ export async function buildListeningSet(mode: ListenMode = 'mix', n = LISTEN_PER
   }
 
   // Wrong choices: meanings of other sentences at the same level.
-  const levelEx = words.filter((w) => w.level === level).flatMap((w) => w.ex)
+  const levelEx = words.filter((w) => w.level === level).flatMap((w) => sentencesOf(w))
   const pool = levelEx.map((e) => e.th).filter(Boolean)
   const enPool = [...new Set(levelEx.map((e) => e.en))]
 

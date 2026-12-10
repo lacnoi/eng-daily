@@ -8,8 +8,8 @@ export type { Grade }
 
 const scheduler = fsrs(generatorParameters({ enable_fuzz: true, enable_short_term: true }))
 
-// A card counts as remembered once FSRS expects it to stay in memory for three weeks.
-const KNOWN_STABILITY_DAYS = 21
+// A word counts as known after a correct meaning answer on this many different days in a row.
+export const CORRECT_DAYS_TO_KNOW = 5
 
 export type WordStatus = 'new' | 'learning' | 'known'
 
@@ -17,7 +17,7 @@ export function statusOf(card: CardRow | undefined): WordStatus {
   if (!card) return 'new'
   // A word marked "already known" stays known until it is forgotten in a review.
   if (card.alreadyKnown && card.lapses === 0) return 'known'
-  return card.state === State.Review && card.stability >= KNOWN_STABILITY_DAYS ? 'known' : 'learning'
+  return card.mastered ? 'known' : 'learning'
 }
 
 function toFsrs(row: CardRow | undefined, now: Date): FsrsCard {
@@ -49,17 +49,52 @@ export function intervalLabel(ms: number): string {
 }
 
 // Saves one answer: the card's next review, the log entry and today's tally.
-export async function rate(word: Word, row: CardRow | undefined, grade: Grade, durationMs: number, direction: string) {
+function startOfDay(d: Date, addDays = 0): number {
+  const x = new Date(d)
+  x.setHours(0, 0, 0, 0)
+  x.setDate(x.getDate() + addDays)
+  return x.getTime()
+}
+
+// correct: the result of a meaning quiz (undefined when the word is only being introduced).
+export async function rate(
+  word: Word,
+  row: CardRow | undefined,
+  grade: Grade,
+  durationMs: number,
+  direction: string,
+  correct?: boolean,
+) {
   const now = new Date()
   const next = scheduler.next(toFsrs(row, now), now, grade).card
+  const day = today()
+  let correctDays = row?.correctDays ?? 0
+  let lastCorrectDay = row?.lastCorrectDay
+  let lastWrongDay = row?.lastWrongDay
+  if (correct === true && lastCorrectDay !== day && lastWrongDay !== day) {
+    correctDays += 1
+    lastCorrectDay = day
+  } else if (correct === false) {
+    correctDays = 0
+    lastWrongDay = day
+  }
+  // Words being learned come back every day until they are known: a correct answer
+  // brings the word back tomorrow, a wrong one in a minute (again in this session).
+  let due = next.due.getTime()
+  if (correct === true) due = startOfDay(now, 1)
+  else if (correct === false) due = now.getTime() + 60 * 1000
   const saved: CardRow = {
     ...next,
     wordId: word.id,
-    due: next.due.getTime(),
+    due,
     last_review: next.last_review?.getTime(),
     addedAt: row?.addedAt ?? now.getTime(),
     suspended: row?.suspended,
     alreadyKnown: row?.alreadyKnown,
+    correctDays,
+    lastCorrectDay,
+    lastWrongDay,
+    mastered: correctDays >= CORRECT_DAYS_TO_KNOW,
   }
   await db.transaction('rw', db.cards, db.reviewLog, db.days, async () => {
     await db.cards.put(saved)
@@ -123,7 +158,7 @@ export async function buildPlan(): Promise<Plan> {
 
   // Review cards due any time today; cards still in short learning steps only once their minutes are up.
   const dueAll = cards
-    .filter((c) => !c.suspended && byId.has(c.wordId))
+    .filter((c) => !c.suspended && !c.mastered && byId.has(c.wordId))
     .filter((c) => (c.state === State.Review ? c.due < endOfDay : c.due <= now))
     .sort((a, b) => a.due - b.due)
 

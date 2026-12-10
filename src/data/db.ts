@@ -14,6 +14,12 @@ export type CardRow = Omit<FsrsCard, 'due' | 'last_review'> & {
   suspended?: boolean
   // Marked "already known" when first shown: not counted as a word learned that day.
   alreadyKnown?: boolean
+  // Meaning quiz: days in a row with a correct answer (one per day), and whether it reached
+  // CORRECT_DAYS_TO_KNOW, after which the word counts as known and leaves the review queue.
+  correctDays?: number
+  lastCorrectDay?: string
+  lastWrongDay?: string // a wrong answer means that day doesn't count, even if right later
+  mastered?: boolean
 }
 
 export type ReviewRow = { id?: number; wordId: string; rating: number; time: number; durationMs: number; direction: string }
