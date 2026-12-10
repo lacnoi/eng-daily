@@ -10,6 +10,7 @@ import Placement from './screens/Placement'
 import Welcome from './screens/Welcome'
 import SpeechTest from './screens/SpeechTest'
 import Listen from './screens/Listen'
+import DialogueListen from './screens/DialogueListen'
 import './styles.css'
 
 type Tab = 'today' | 'practice' | 'words' | 'stats'
@@ -19,6 +20,7 @@ export type Overlay =
   | { kind: 'settings' }
   | { kind: 'speech' }
   | { kind: 'listen' }
+  | { kind: 'dialogue' }
 
 export type Open = (o: Overlay) => void
 
@@ -69,6 +71,8 @@ export default function App() {
         return <SpeechTest onClose={close} />
       case 'listen':
         return <Listen onClose={close} />
+      case 'dialogue':
+        return <DialogueListen onClose={close} />
     }
   }
 

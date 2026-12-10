@@ -1,0 +1,5132 @@
+[
+ {
+  "id": "b1-work-001",
+  "word": "regarding",
+  "ipa": "/rɪˈɡɑrdɪŋ/",
+  "pos": "preposition",
+  "th": "เกี่ยวกับ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'm writing regarding the meeting next Tuesday.",
+    "th": "ผมเขียนมาเกี่ยวกับการประชุมวันอังคารหน้า"
+   },
+   {
+    "en": "Do you have any questions regarding the new policy?",
+    "th": "คุณมีคำถามเกี่ยวกับนโยบายใหม่ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-002",
+  "word": "inquiry",
+  "ipa": "/ˈɪŋkwəri/",
+  "pos": "noun",
+  "th": "การสอบถาม, คำถาม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Thank you for your inquiry about our services.",
+    "th": "ขอบคุณที่สอบถามเกี่ยวกับบริการของเรา"
+   },
+   {
+    "en": "We receive many inquiries from customers every day.",
+    "th": "เราได้รับคำถามจากลูกค้าจำนวนมากทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-003",
+  "word": "recipient",
+  "ipa": "/rɪˈsɪpiənt/",
+  "pos": "noun",
+  "th": "ผู้รับ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Check the recipient's address before you send the email.",
+    "th": "ตรวจสอบที่อยู่ผู้รับก่อนส่งอีเมล"
+   },
+   {
+    "en": "The message was sent to the wrong recipient by mistake.",
+    "th": "ข้อความถูกส่งไปผิดคนโดยไม่ได้ตั้งใจ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-004",
+  "word": "subject line",
+  "ipa": "/ˈsʌbdʒɪkt laɪn/",
+  "pos": "noun",
+  "th": "หัวเรื่องอีเมล",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Write a clear subject line so people know what it's about.",
+    "th": "เขียนหัวเรื่องให้ชัดเจนเพื่อให้คนรู้ว่าเป็นเรื่องอะไร"
+   },
+   {
+    "en": "Her subject line said \"Urgent: budget changes for next month.\"",
+    "th": "หัวเรื่องของเธอเขียนว่า \"ด่วน: การเปลี่ยนแปลงงบประมาณเดือนหน้า\""
+   }
+  ]
+ },
+ {
+  "id": "b1-work-005",
+  "word": "response",
+  "ipa": "/rɪˈspɑns/",
+  "pos": "noun",
+  "th": "การตอบกลับ, คำตอบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We had a very positive response from our customers.",
+    "th": "เราได้รับการตอบรับที่ดีมากจากลูกค้า"
+   },
+   {
+    "en": "I'm still waiting for a response to my email.",
+    "th": "ฉันยังรออีเมลตอบกลับอยู่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-006",
+  "word": "respond",
+  "ipa": "/rɪˈspɑnd/",
+  "pos": "verb",
+  "th": "ตอบกลับ, ตอบสนอง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We try to respond to all emails within 24 hours.",
+    "th": "เราพยายามตอบอีเมลทุกฉบับภายใน 24 ชั่วโมง"
+   },
+   {
+    "en": "She responded quickly to the customer's complaint.",
+    "th": "เธอตอบข้อร้องเรียนของลูกค้าอย่างรวดเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-007",
+  "word": "request",
+  "ipa": "/rɪˈkwɛst/",
+  "pos": "noun",
+  "th": "คำขอ, การร้องขอ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We received your request and will reply soon.",
+    "th": "เราได้รับคำขอของคุณแล้วและจะตอบกลับเร็ว ๆ นี้"
+   },
+   {
+    "en": "He made a request for two extra days off.",
+    "th": "เขายื่นขอวันหยุดเพิ่มอีกสองวัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-008",
+  "word": "as soon as possible",
+  "ipa": "/æz sun æz ˈpɑsəbəl/",
+  "pos": "phrase",
+  "th": "เร็วที่สุดเท่าที่จะทำได้",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please send me the figures as soon as possible.",
+    "th": "กรุณาส่งตัวเลขมาให้ฉันโดยเร็วที่สุด"
+   },
+   {
+    "en": "We need to fix this problem as soon as possible.",
+    "th": "เราต้องแก้ปัญหานี้ให้เร็วที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-009",
+  "word": "clarify",
+  "ipa": "/ˈklɛrəfaɪ/",
+  "pos": "verb",
+  "th": "ชี้แจง, ทำให้ชัดเจน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Could you clarify what you mean by \"next week\"?",
+    "th": "ช่วยอธิบายให้ชัดหน่อยได้ไหมว่า \"สัปดาห์หน้า\" หมายถึงอะไร"
+   },
+   {
+    "en": "The manager clarified the new rules at the meeting.",
+    "th": "ผู้จัดการชี้แจงกฎใหม่ในที่ประชุม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-010",
+  "word": "kind regards",
+  "ipa": "/kaɪnd rɪˈɡɑrdz/",
+  "pos": "phrase",
+  "th": "ด้วยความนับถือ (ลงท้ายอีเมล)",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She always ends her work emails with \"Kind regards.\"",
+    "th": "เธอมักลงท้ายอีเมลงานด้วยคำว่า \"Kind regards\""
+   },
+   {
+    "en": "\"Kind regards\" is a safe way to end a work email.",
+    "th": "\"Kind regards\" เป็นคำลงท้ายอีเมลงานที่ใช้ได้ทุกโอกาส"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-011",
+  "word": "sincerely",
+  "ipa": "/sɪnˈsɪrli/",
+  "pos": "adverb",
+  "th": "ด้วยความนับถือ, อย่างจริงใจ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Formal letters often end with \"Sincerely\" and your name.",
+    "th": "จดหมายทางการมักลงท้ายด้วย \"Sincerely\" ตามด้วยชื่อของคุณ"
+   },
+   {
+    "en": "We sincerely apologize for the delay in your order.",
+    "th": "เราขออภัยอย่างสูงที่คำสั่งซื้อของคุณล่าช้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-012",
+  "word": "get in touch",
+  "ipa": "/ɡɛt ɪn tʌtʃ/",
+  "pos": "phrase",
+  "th": "ติดต่อ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please get in touch if you have any questions.",
+    "th": "หากมีคำถามใด ๆ โปรดติดต่อมา"
+   },
+   {
+    "en": "I'll get in touch with the supplier this afternoon.",
+    "th": "บ่ายนี้ฉันจะติดต่อผู้จัดส่งสินค้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-013",
+  "word": "reply all",
+  "ipa": "/rɪˈplaɪ ɔl/",
+  "pos": "phrase",
+  "th": "ตอบกลับทุกคน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Don't reply all unless everyone needs to read it.",
+    "th": "อย่ากดตอบกลับทุกคนถ้าไม่จำเป็นต้องให้ทุกคนอ่าน"
+   },
+   {
+    "en": "He clicked \"reply all\" and the whole office saw his message.",
+    "th": "เขากด \"ตอบกลับทุกคน\" ทั้งออฟฟิศเลยเห็นข้อความของเขา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-014",
+  "word": "contact details",
+  "ipa": "/ˈkɑntækt dɪˈteɪlz/",
+  "pos": "noun",
+  "th": "ข้อมูลติดต่อ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please add your contact details at the end of the email.",
+    "th": "โปรดใส่ข้อมูลติดต่อของคุณไว้ท้ายอีเมล"
+   },
+   {
+    "en": "I've updated my contact details on the company website.",
+    "th": "ฉันอัปเดตข้อมูลติดต่อบนเว็บไซต์บริษัทแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-015",
+  "word": "out of office",
+  "ipa": "/aʊt əv ˈɔfɪs/",
+  "pos": "phrase",
+  "th": "ไม่อยู่ที่ทำงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'll be out of office until Monday morning.",
+    "th": "ฉันจะไม่อยู่ออฟฟิศจนถึงเช้าวันจันทร์"
+   },
+   {
+    "en": "Remember to turn on your out of office message.",
+    "th": "อย่าลืมเปิดข้อความแจ้งว่าไม่อยู่ออฟฟิศ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-016",
+  "word": "participate",
+  "ipa": "/pɑrˈtɪsəpeɪt/",
+  "pos": "verb",
+  "th": "มีส่วนร่วม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Everyone is encouraged to participate in the discussion.",
+    "th": "ทุกคนได้รับการสนับสนุนให้มีส่วนร่วมในการพูดคุย"
+   },
+   {
+    "en": "She doesn't often participate in team meetings.",
+    "th": "เธอไม่ค่อยมีส่วนร่วมในการประชุมทีม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-017",
+  "word": "brainstorm",
+  "ipa": "/ˈbreɪnstɔrm/",
+  "pos": "verb",
+  "th": "ระดมความคิด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Let's brainstorm some ideas for the new advertisement.",
+    "th": "มาระดมความคิดสำหรับโฆษณาตัวใหม่กันเถอะ"
+   },
+   {
+    "en": "We brainstormed for an hour and found three good names.",
+    "th": "เราระดมความคิดกันหนึ่งชั่วโมงและได้ชื่อดี ๆ สามชื่อ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-018",
+  "word": "propose",
+  "ipa": "/prəˈpoʊz/",
+  "pos": "verb",
+  "th": "เสนอ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I propose that we meet every Monday at nine.",
+    "th": "ฉันเสนอให้เราประชุมกันทุกวันจันทร์เก้าโมง"
+   },
+   {
+    "en": "He proposed a new way to reduce costs.",
+    "th": "เขาเสนอวิธีใหม่ในการลดค่าใช้จ่าย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-019",
+  "word": "disagreement",
+  "ipa": "/ˌdɪsəˈɡrimənt/",
+  "pos": "noun",
+  "th": "ความเห็นไม่ตรงกัน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There was a disagreement about the budget.",
+    "th": "มีความเห็นไม่ตรงกันเรื่องงบประมาณ"
+   },
+   {
+    "en": "They solved their disagreement after a long talk.",
+    "th": "พวกเขาคลี่คลายความเห็นที่ไม่ตรงกันได้หลังคุยกันนาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-020",
+  "word": "reach an agreement",
+  "ipa": "/ritʃ ən əˈɡrimənt/",
+  "pos": "phrase",
+  "th": "ตกลงกันได้",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "After two hours, we finally reached an agreement.",
+    "th": "หลังจากสองชั่วโมง ในที่สุดเราก็ตกลงกันได้"
+   },
+   {
+    "en": "Both companies hope to reach an agreement soon.",
+    "th": "ทั้งสองบริษัทหวังว่าจะตกลงกันได้เร็ว ๆ นี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-021",
+  "word": "vote",
+  "ipa": "/voʊt/",
+  "pos": "verb",
+  "th": "ลงคะแนนเสียง, โหวต",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Let's vote on the two designs now.",
+    "th": "มาโหวตเลือกระหว่างสองแบบนี้กันเลย"
+   },
+   {
+    "en": "Most people voted for the blue logo.",
+    "th": "คนส่วนใหญ่โหวตให้โลโก้สีน้ำเงิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-022",
+  "word": "majority",
+  "ipa": "/məˈdʒɔrəti/",
+  "pos": "noun",
+  "th": "เสียงส่วนใหญ่, ส่วนมาก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The majority of the staff want flexible hours.",
+    "th": "พนักงานส่วนใหญ่ต้องการเวลาทำงานที่ยืดหยุ่น"
+   },
+   {
+    "en": "The plan was accepted by a large majority.",
+    "th": "แผนนี้ผ่านด้วยเสียงส่วนใหญ่อย่างท่วมท้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-023",
+  "word": "objective",
+  "ipa": "/əbˈdʒɛktɪv/",
+  "pos": "noun",
+  "th": "วัตถุประสงค์, เป้าหมาย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The main objective of this meeting is to plan the launch.",
+    "th": "วัตถุประสงค์หลักของการประชุมนี้คือวางแผนการเปิดตัว"
+   },
+   {
+    "en": "Each team member has clear objectives for the year.",
+    "th": "สมาชิกทีมแต่ละคนมีเป้าหมายที่ชัดเจนสำหรับปีนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-024",
+  "word": "outcome",
+  "ipa": "/ˈaʊtkʌm/",
+  "pos": "noun",
+  "th": "ผลลัพธ์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The outcome of the survey surprised the whole team.",
+    "th": "ผลสำรวจทำให้ทั้งทีมแปลกใจ"
+   },
+   {
+    "en": "Nobody knows what the outcome of the talks will be.",
+    "th": "ยังไม่มีใครรู้ว่าผลการเจรจาจะออกมาอย่างไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-025",
+  "word": "conclusion",
+  "ipa": "/kənˈkluʒən/",
+  "pos": "noun",
+  "th": "ข้อสรุป",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We didn't come to any conclusion at the meeting.",
+    "th": "เราไม่ได้ข้อสรุปอะไรในที่ประชุม"
+   },
+   {
+    "en": "The conclusion of the report is on page ten.",
+    "th": "บทสรุปของรายงานอยู่หน้าสิบ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-026",
+  "word": "summarize",
+  "ipa": "/ˈsʌməraɪz/",
+  "pos": "verb",
+  "th": "สรุป",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you summarize the main points in one email?",
+    "th": "ช่วยสรุปประเด็นหลักในอีเมลฉบับเดียวได้ไหม"
+   },
+   {
+    "en": "At the end, the manager summarized what we had agreed.",
+    "th": "ตอนท้าย ผู้จัดการสรุปสิ่งที่เราตกลงกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-027",
+  "word": "interrupt",
+  "ipa": "/ˌɪntəˈrʌpt/",
+  "pos": "verb",
+  "th": "ขัดจังหวะ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sorry to interrupt, but I have a quick question.",
+    "th": "ขอโทษที่ขัดจังหวะ แต่ฉันมีคำถามสั้น ๆ"
+   },
+   {
+    "en": "Please don't interrupt people when they are speaking.",
+    "th": "โปรดอย่าขัดจังหวะคนอื่นขณะที่เขากำลังพูด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-028",
+  "word": "go over",
+  "ipa": "/ɡoʊ ˈoʊvɚ/",
+  "pos": "phrase",
+  "th": "ทบทวน, ตรวจดูอีกครั้ง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Let's go over the plan one more time.",
+    "th": "มาทบทวนแผนกันอีกครั้ง"
+   },
+   {
+    "en": "I went over the figures, and they look correct.",
+    "th": "ฉันตรวจตัวเลขอีกรอบแล้ว ดูถูกต้อง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-029",
+  "word": "item",
+  "ipa": "/ˈaɪtəm/",
+  "pos": "noun",
+  "th": "หัวข้อ, รายการ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The next item on the agenda is the new website.",
+    "th": "หัวข้อถัดไปในวาระคือเว็บไซต์ใหม่"
+   },
+   {
+    "en": "We only had time to discuss three items today.",
+    "th": "วันนี้เรามีเวลาคุยแค่สามหัวข้อ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-030",
+  "word": "handout",
+  "ipa": "/ˈhændaʊt/",
+  "pos": "noun",
+  "th": "เอกสารแจก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please take a handout before the presentation starts.",
+    "th": "โปรดหยิบเอกสารแจกก่อนการนำเสนอจะเริ่ม"
+   },
+   {
+    "en": "The handout has all the numbers from today's talk.",
+    "th": "เอกสารแจกมีตัวเลขทั้งหมดจากการบรรยายวันนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-031",
+  "word": "debate",
+  "ipa": "/dɪˈbeɪt/",
+  "pos": "noun",
+  "th": "การถกเถียง, การอภิปราย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There was a long debate about working from home.",
+    "th": "มีการถกเถียงกันนานเรื่องการทำงานจากที่บ้าน"
+   },
+   {
+    "en": "After some debate, we chose the cheaper option.",
+    "th": "หลังจากถกกันพักหนึ่ง เราเลือกตัวเลือกที่ถูกกว่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-032",
+  "word": "call off",
+  "ipa": "/kɔl ɔf/",
+  "pos": "phrase",
+  "th": "ยกเลิก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The meeting was called off because the boss was ill.",
+    "th": "การประชุมถูกยกเลิกเพราะหัวหน้าป่วย"
+   },
+   {
+    "en": "We had to call off the event because of the weather.",
+    "th": "เราต้องยกเลิกงานเพราะสภาพอากาศ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-033",
+  "word": "move on",
+  "ipa": "/muv ɑn/",
+  "pos": "phrase",
+  "th": "ไปต่อ (หัวข้อถัดไป)",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "OK, let's move on to the next item.",
+    "th": "โอเค ไปต่อหัวข้อถัดไปกันเลย"
+   },
+   {
+    "en": "Before we move on, are there any questions?",
+    "th": "ก่อนจะไปต่อ มีคำถามไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-034",
+  "word": "phase",
+  "ipa": "/feɪz/",
+  "pos": "noun",
+  "th": "ช่วง, ระยะ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The first phase of the project ends in June.",
+    "th": "ระยะแรกของโครงการจะสิ้นสุดในเดือนมิถุนายน"
+   },
+   {
+    "en": "We're now starting the testing phase.",
+    "th": "ตอนนี้เรากำลังเริ่มช่วงทดสอบ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-035",
+  "word": "on schedule",
+  "ipa": "/ɑn ˈskɛdʒul/",
+  "pos": "phrase",
+  "th": "ตามกำหนด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Don't worry, the project is on schedule.",
+    "th": "ไม่ต้องห่วง โครงการเป็นไปตามกำหนด"
+   },
+   {
+    "en": "We need to work harder to stay on schedule.",
+    "th": "เราต้องทำงานหนักขึ้นเพื่อให้ทันตามกำหนด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-036",
+  "word": "ahead of schedule",
+  "ipa": "/əˈhɛd əv ˈskɛdʒul/",
+  "pos": "phrase",
+  "th": "เร็วกว่ากำหนด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Great news: we finished the job ahead of schedule.",
+    "th": "ข่าวดี เราทำงานเสร็จเร็วกว่ากำหนด"
+   },
+   {
+    "en": "The new office opened a month ahead of schedule.",
+    "th": "ออฟฟิศใหม่เปิดเร็วกว่ากำหนดหนึ่งเดือน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-037",
+  "word": "extension",
+  "ipa": "/ɪkˈstɛnʃən/",
+  "pos": "noun",
+  "th": "การขยายเวลา, เบอร์ต่อภายใน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I asked my manager for an extension on the report.",
+    "th": "ฉันขอผู้จัดการขยายเวลาส่งรายงาน"
+   },
+   {
+    "en": "You can reach me on extension 214.",
+    "th": "คุณติดต่อฉันได้ที่เบอร์ต่อ 214"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-038",
+  "word": "prioritize",
+  "ipa": "/praɪˈɔrətaɪz/",
+  "pos": "verb",
+  "th": "จัดลำดับความสำคัญ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "You need to prioritize your tasks every morning.",
+    "th": "คุณต้องจัดลำดับความสำคัญของงานทุกเช้า"
+   },
+   {
+    "en": "We prioritized the orders from our biggest customers.",
+    "th": "เราจัดการคำสั่งซื้อของลูกค้ารายใหญ่ที่สุดก่อน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-039",
+  "word": "launch",
+  "ipa": "/lɔntʃ/",
+  "pos": "verb",
+  "th": "เปิดตัว",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We plan to launch the new app in March.",
+    "th": "เราวางแผนจะเปิดตัวแอปใหม่ในเดือนมีนาคม"
+   },
+   {
+    "en": "The company launched three new products this year.",
+    "th": "บริษัทเปิดตัวสินค้าใหม่สามตัวในปีนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-040",
+  "word": "timeline",
+  "ipa": "/ˈtaɪmlaɪn/",
+  "pos": "noun",
+  "th": "กรอบเวลา, ไทม์ไลน์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Here is the timeline for the whole project.",
+    "th": "นี่คือไทม์ไลน์ของทั้งโครงการ"
+   },
+   {
+    "en": "The timeline is too short for such a big job.",
+    "th": "กรอบเวลาสั้นเกินไปสำหรับงานใหญ่ขนาดนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-041",
+  "word": "resource",
+  "ipa": "/ˈrisɔrs/",
+  "pos": "noun",
+  "th": "ทรัพยากร",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We don't have enough resources to finish on time.",
+    "th": "เราไม่มีทรัพยากรพอที่จะทำเสร็จทันเวลา"
+   },
+   {
+    "en": "Time is our most important resource.",
+    "th": "เวลาคือทรัพยากรที่สำคัญที่สุดของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-042",
+  "word": "achieve",
+  "ipa": "/əˈtʃiv/",
+  "pos": "verb",
+  "th": "บรรลุ, ทำได้สำเร็จ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We achieved all our sales targets this year.",
+    "th": "ปีนี้เราทำยอดขายได้ตามเป้าทั้งหมด"
+   },
+   {
+    "en": "What do you want to achieve in your career?",
+    "th": "คุณอยากประสบความสำเร็จอะไรในอาชีพการงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-043",
+  "word": "achievement",
+  "ipa": "/əˈtʃivmənt/",
+  "pos": "noun",
+  "th": "ความสำเร็จ, ผลงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Winning this contract was a great achievement for the team.",
+    "th": "การได้สัญญานี้เป็นความสำเร็จครั้งใหญ่ของทีม"
+   },
+   {
+    "en": "List your main achievements on your resume.",
+    "th": "ระบุผลงานสำคัญของคุณในเรซูเม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-044",
+  "word": "assign",
+  "ipa": "/əˈsaɪn/",
+  "pos": "verb",
+  "th": "มอบหมาย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The manager assigned each of us a different task.",
+    "th": "ผู้จัดการมอบหมายงานที่ต่างกันให้แต่ละคน"
+   },
+   {
+    "en": "I was assigned to the new marketing project.",
+    "th": "ฉันได้รับมอบหมายให้อยู่ในโครงการการตลาดใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-045",
+  "word": "workload",
+  "ipa": "/ˈwɝkloʊd/",
+  "pos": "noun",
+  "th": "ปริมาณงาน, ภาระงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My workload is very heavy at the end of the month.",
+    "th": "ช่วงสิ้นเดือนงานของฉันหนักมาก"
+   },
+   {
+    "en": "We hired two more people to reduce everyone's workload.",
+    "th": "เราจ้างเพิ่มอีกสองคนเพื่อลดภาระงานของทุกคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-046",
+  "word": "effort",
+  "ipa": "/ˈɛfɚt/",
+  "pos": "noun",
+  "th": "ความพยายาม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Thank you for all your effort on this project.",
+    "th": "ขอบคุณสำหรับความพยายามทั้งหมดในโครงการนี้"
+   },
+   {
+    "en": "We made a real effort to finish early.",
+    "th": "เราพยายามอย่างมากที่จะทำให้เสร็จเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-047",
+  "word": "succeed",
+  "ipa": "/səkˈsid/",
+  "pos": "verb",
+  "th": "ประสบความสำเร็จ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "You need good planning to succeed in business.",
+    "th": "คุณต้องวางแผนดีจึงจะประสบความสำเร็จในธุรกิจ"
+   },
+   {
+    "en": "We succeeded in winning the contract.",
+    "th": "เราได้สัญญานี้มาสำเร็จ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-048",
+  "word": "failure",
+  "ipa": "/ˈfeɪljɚ/",
+  "pos": "noun",
+  "th": "ความล้มเหลว",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The project was a failure, but we learned a lot.",
+    "th": "โครงการล้มเหลว แต่เราได้เรียนรู้มาก"
+   },
+   {
+    "en": "A power failure stopped all the machines.",
+    "th": "ไฟดับทำให้เครื่องจักรทั้งหมดหยุดทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-049",
+  "word": "challenge",
+  "ipa": "/ˈtʃælɪndʒ/",
+  "pos": "noun",
+  "th": "ความท้าทาย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Finding good staff is a big challenge for us.",
+    "th": "การหาพนักงานดี ๆ เป็นความท้าทายใหญ่สำหรับเรา"
+   },
+   {
+    "en": "I enjoy the challenge of working with new clients.",
+    "th": "ฉันชอบความท้าทายในการทำงานกับลูกค้าใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-050",
+  "word": "challenging",
+  "ipa": "/ˈtʃælɪndʒɪŋ/",
+  "pos": "adjective",
+  "th": "ท้าทาย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This has been a challenging year for the company.",
+    "th": "ปีนี้เป็นปีที่ท้าทายสำหรับบริษัท"
+   },
+   {
+    "en": "She wants a more challenging job.",
+    "th": "เธออยากได้งานที่ท้าทายกว่านี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-051",
+  "word": "opportunity",
+  "ipa": "/ˌɑpɚˈtunəti/",
+  "pos": "noun",
+  "th": "โอกาส",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This job is a great opportunity to learn new skills.",
+    "th": "งานนี้เป็นโอกาสดีที่จะได้เรียนรู้ทักษะใหม่"
+   },
+   {
+    "en": "We had the opportunity to meet the director.",
+    "th": "เรามีโอกาสได้พบผู้อำนวยการ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-052",
+  "word": "improvement",
+  "ipa": "/ɪmˈpruvmənt/",
+  "pos": "noun",
+  "th": "การปรับปรุง, การพัฒนา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There has been a big improvement in sales.",
+    "th": "ยอดขายดีขึ้นอย่างมาก"
+   },
+   {
+    "en": "Do you have any ideas for improvement?",
+    "th": "คุณมีไอเดียในการปรับปรุงบ้างไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-053",
+  "word": "effective",
+  "ipa": "/ɪˈfɛktɪv/",
+  "pos": "adjective",
+  "th": "มีประสิทธิผล, ได้ผล",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Email is an effective way to reach our customers.",
+    "th": "อีเมลเป็นวิธีที่ได้ผลในการเข้าถึงลูกค้าของเรา"
+   },
+   {
+    "en": "The new training was very effective.",
+    "th": "การอบรมใหม่ได้ผลดีมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-054",
+  "word": "productive",
+  "ipa": "/prəˈdʌktɪv/",
+  "pos": "adjective",
+  "th": "มีประสิทธิภาพ, ได้งาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'm most productive early in the morning.",
+    "th": "ฉันทำงานได้มากที่สุดตอนเช้าตรู่"
+   },
+   {
+    "en": "It was a short but very productive meeting.",
+    "th": "เป็นการประชุมที่สั้นแต่ได้งานมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-055",
+  "word": "standard",
+  "ipa": "/ˈstændɚd/",
+  "pos": "noun",
+  "th": "มาตรฐาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our work must meet international standards.",
+    "th": "งานของเราต้องได้มาตรฐานสากล"
+   },
+   {
+    "en": "The standard of service here is very high.",
+    "th": "มาตรฐานการบริการที่นี่สูงมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-056",
+  "word": "process",
+  "ipa": "/ˈprɑsɛs/",
+  "pos": "noun",
+  "th": "กระบวนการ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The hiring process usually takes about a month.",
+    "th": "กระบวนการจ้างงานปกติใช้เวลาประมาณหนึ่งเดือน"
+   },
+   {
+    "en": "We changed the process to make it faster.",
+    "th": "เราเปลี่ยนกระบวนการเพื่อให้เร็วขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-057",
+  "word": "procedure",
+  "ipa": "/prəˈsidʒɚ/",
+  "pos": "noun",
+  "th": "ขั้นตอน, วิธีปฏิบัติ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please follow the safety procedure at all times.",
+    "th": "โปรดปฏิบัติตามขั้นตอนความปลอดภัยตลอดเวลา"
+   },
+   {
+    "en": "What's the procedure for ordering new equipment?",
+    "th": "ขั้นตอนการสั่งอุปกรณ์ใหม่เป็นอย่างไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-058",
+  "word": "method",
+  "ipa": "/ˈmɛθəd/",
+  "pos": "noun",
+  "th": "วิธีการ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need a better method of tracking orders.",
+    "th": "เราต้องการวิธีติดตามคำสั่งซื้อที่ดีกว่านี้"
+   },
+   {
+    "en": "Which payment method do you prefer?",
+    "th": "คุณสะดวกชำระเงินแบบไหน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-059",
+  "word": "strategy",
+  "ipa": "/ˈstrætədʒi/",
+  "pos": "noun",
+  "th": "กลยุทธ์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our strategy is to focus on young customers.",
+    "th": "กลยุทธ์ของเราคือเน้นลูกค้าวัยรุ่น"
+   },
+   {
+    "en": "The company needs a new marketing strategy.",
+    "th": "บริษัทต้องการกลยุทธ์การตลาดใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-060",
+  "word": "purpose",
+  "ipa": "/ˈpɝpəs/",
+  "pos": "noun",
+  "th": "จุดประสงค์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What is the purpose of this meeting?",
+    "th": "จุดประสงค์ของการประชุมนี้คืออะไร"
+   },
+   {
+    "en": "The purpose of the survey is to understand our customers.",
+    "th": "จุดประสงค์ของแบบสำรวจคือเพื่อเข้าใจลูกค้าของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-061",
+  "word": "work on",
+  "ipa": "/wɝk ɑn/",
+  "pos": "phrase",
+  "th": "ทำ (งาน), พัฒนา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'm working on the sales report right now.",
+    "th": "ตอนนี้ฉันกำลังทำรายงานยอดขายอยู่"
+   },
+   {
+    "en": "We need to work on our communication skills.",
+    "th": "เราต้องพัฒนาทักษะการสื่อสาร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-062",
+  "word": "carry out",
+  "ipa": "/ˈkæri aʊt/",
+  "pos": "phrase",
+  "th": "ดำเนินการ, ทำ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We carried out a survey of 500 customers.",
+    "th": "เราทำแบบสำรวจลูกค้า 500 คน"
+   },
+   {
+    "en": "The repairs will be carried out next weekend.",
+    "th": "การซ่อมจะดำเนินการสุดสัปดาห์หน้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-063",
+  "word": "on track",
+  "ipa": "/ɑn træk/",
+  "pos": "phrase",
+  "th": "เป็นไปตามแผน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Are we still on track to finish by June?",
+    "th": "เรายังทำได้ตามแผนที่จะเสร็จภายในมิถุนายนไหม"
+   },
+   {
+    "en": "The project is back on track after a slow start.",
+    "th": "โครงการกลับมาเป็นไปตามแผนหลังจากเริ่มช้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-064",
+  "word": "catch up on",
+  "ipa": "/kætʃ ʌp ɑn/",
+  "pos": "phrase",
+  "th": "ตามทำ (งานที่ค้าง)",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I stayed late to catch up on my emails.",
+    "th": "ฉันอยู่ดึกเพื่อตามเคลียร์อีเมล"
+   },
+   {
+    "en": "I need a quiet day to catch up on paperwork.",
+    "th": "ฉันต้องการวันเงียบ ๆ สักวันเพื่อเคลียร์งานเอกสาร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-065",
+  "word": "paperwork",
+  "ipa": "/ˈpeɪpɚwɝk/",
+  "pos": "noun",
+  "th": "งานเอกสาร",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I spend too much time on paperwork every week.",
+    "th": "ฉันใช้เวลากับงานเอกสารมากเกินไปทุกสัปดาห์"
+   },
+   {
+    "en": "Please complete the paperwork before your first day.",
+    "th": "โปรดทำเอกสารให้เรียบร้อยก่อนวันแรกที่เริ่มงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-066",
+  "word": "take on",
+  "ipa": "/teɪk ɑn/",
+  "pos": "phrase",
+  "th": "รับ (งาน, คน) เพิ่ม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I can't take on any more work this week.",
+    "th": "สัปดาห์นี้ฉันรับงานเพิ่มไม่ได้แล้ว"
+   },
+   {
+    "en": "The shop is taking on extra staff for the holidays.",
+    "th": "ร้านกำลังรับพนักงานเพิ่มสำหรับช่วงเทศกาล"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-067",
+  "word": "figure",
+  "ipa": "/ˈfɪɡjɚ/",
+  "pos": "noun",
+  "th": "ตัวเลข",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The sales figures for May were very good.",
+    "th": "ตัวเลขยอดขายเดือนพฤษภาคมดีมาก"
+   },
+   {
+    "en": "Can you check these figures before the meeting?",
+    "th": "ช่วยเช็กตัวเลขเหล่านี้ก่อนประชุมได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-068",
+  "word": "percentage",
+  "ipa": "/pɚˈsɛntɪdʒ/",
+  "pos": "noun",
+  "th": "เปอร์เซ็นต์, ร้อยละ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "A small percentage of customers asked for a refund.",
+    "th": "ลูกค้าส่วนน้อยขอคืนเงิน"
+   },
+   {
+    "en": "What percentage of our sales come from online?",
+    "th": "ยอดขายกี่เปอร์เซ็นต์มาจากช่องทางออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-069",
+  "word": "average",
+  "ipa": "/ˈævərɪdʒ/",
+  "pos": "noun",
+  "th": "ค่าเฉลี่ย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "On average, we get fifty orders a day.",
+    "th": "โดยเฉลี่ยเราได้รับคำสั่งซื้อวันละห้าสิบรายการ"
+   },
+   {
+    "en": "Our prices are higher than the average.",
+    "th": "ราคาของเราสูงกว่าค่าเฉลี่ย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-070",
+  "word": "rise",
+  "ipa": "/raɪz/",
+  "pos": "verb",
+  "th": "เพิ่มขึ้น, สูงขึ้น",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Prices have risen quickly this year.",
+    "th": "ปีนี้ราคาสูงขึ้นอย่างรวดเร็ว"
+   },
+   {
+    "en": "Profits rose for the third year in a row.",
+    "th": "กำไรเพิ่มขึ้นเป็นปีที่สามติดต่อกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-071",
+  "word": "decline",
+  "ipa": "/dɪˈklaɪn/",
+  "pos": "verb",
+  "th": "ลดลง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sales of printed newspapers continue to decline.",
+    "th": "ยอดขายหนังสือพิมพ์ยังคงลดลงอย่างต่อเนื่อง"
+   },
+   {
+    "en": "The number of visitors declined slightly in July.",
+    "th": "จำนวนผู้เยี่ยมชมลดลงเล็กน้อยในเดือนกรกฎาคม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-072",
+  "word": "growth",
+  "ipa": "/ɡroʊθ/",
+  "pos": "noun",
+  "th": "การเติบโต",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company has seen strong growth this year.",
+    "th": "ปีนี้บริษัทเติบโตอย่างแข็งแกร่ง"
+   },
+   {
+    "en": "We expect slow growth in the next few months.",
+    "th": "เราคาดว่าจะเติบโตช้าในอีกไม่กี่เดือนข้างหน้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-073",
+  "word": "loss",
+  "ipa": "/lɔs/",
+  "pos": "noun",
+  "th": "การขาดทุน, การสูญเสีย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company made a loss for the second year.",
+    "th": "บริษัทขาดทุนเป็นปีที่สอง"
+   },
+   {
+    "en": "We can't continue to sell at a loss.",
+    "th": "เราขายแบบขาดทุนต่อไปไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-074",
+  "word": "graph",
+  "ipa": "/ɡræf/",
+  "pos": "noun",
+  "th": "กราฟ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The graph shows a big rise in March.",
+    "th": "กราฟแสดงการเพิ่มขึ้นอย่างมากในเดือนมีนาคม"
+   },
+   {
+    "en": "Can you make a graph of these numbers?",
+    "th": "ช่วยทำกราฟจากตัวเลขเหล่านี้ได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-075",
+  "word": "statistics",
+  "ipa": "/stəˈtɪstɪks/",
+  "pos": "noun",
+  "th": "สถิติ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The latest statistics show that more people work from home.",
+    "th": "สถิติล่าสุดแสดงว่ามีคนทำงานจากที่บ้านมากขึ้น"
+   },
+   {
+    "en": "According to our statistics, Monday is the busiest day.",
+    "th": "ตามสถิติของเรา วันจันทร์เป็นวันที่ยุ่งที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-076",
+  "word": "compare",
+  "ipa": "/kəmˈpɛr/",
+  "pos": "verb",
+  "th": "เปรียบเทียบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Let's compare this year's results with last year's.",
+    "th": "มาเปรียบเทียบผลปีนี้กับปีที่แล้วกัน"
+   },
+   {
+    "en": "Customers often compare prices online before buying.",
+    "th": "ลูกค้ามักเปรียบเทียบราคาออนไลน์ก่อนซื้อ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-077",
+  "word": "comparison",
+  "ipa": "/kəmˈpærɪsən/",
+  "pos": "noun",
+  "th": "การเปรียบเทียบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "In comparison with May, June was a quiet month.",
+    "th": "เมื่อเทียบกับพฤษภาคม มิถุนายนเป็นเดือนที่เงียบ"
+   },
+   {
+    "en": "I made a comparison of three different suppliers.",
+    "th": "ฉันเปรียบเทียบซัพพลายเออร์สามราย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-078",
+  "word": "analyze",
+  "ipa": "/ˈænəlaɪz/",
+  "pos": "verb",
+  "th": "วิเคราะห์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need to analyze why customers are leaving.",
+    "th": "เราต้องวิเคราะห์ว่าทำไมลูกค้าถึงจากไป"
+   },
+   {
+    "en": "She analyzed the sales data for the whole year.",
+    "th": "เธอวิเคราะห์ข้อมูลยอดขายของทั้งปี"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-079",
+  "word": "analysis",
+  "ipa": "/əˈnæləsɪs/",
+  "pos": "noun",
+  "th": "การวิเคราะห์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "His analysis of the market was very helpful.",
+    "th": "การวิเคราะห์ตลาดของเขามีประโยชน์มาก"
+   },
+   {
+    "en": "We'll do a full analysis of the results next week.",
+    "th": "เราจะวิเคราะห์ผลอย่างละเอียดสัปดาห์หน้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-080",
+  "word": "survey",
+  "ipa": "/ˈsɝveɪ/",
+  "pos": "noun",
+  "th": "แบบสำรวจ, การสำรวจ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We sent a short survey to all our customers.",
+    "th": "เราส่งแบบสำรวจสั้น ๆ ไปให้ลูกค้าทุกคน"
+   },
+   {
+    "en": "The survey shows that staff want more training.",
+    "th": "ผลสำรวจแสดงว่าพนักงานต้องการการอบรมเพิ่ม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-081",
+  "word": "trend",
+  "ipa": "/trɛnd/",
+  "pos": "noun",
+  "th": "แนวโน้ม, กระแส",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There is a clear trend toward online shopping.",
+    "th": "มีแนวโน้มชัดเจนที่คนหันมาซื้อของออนไลน์"
+   },
+   {
+    "en": "We need to follow the latest trends in design.",
+    "th": "เราต้องตามกระแสล่าสุดด้านการออกแบบ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-082",
+  "word": "sharply",
+  "ipa": "/ˈʃɑrpli/",
+  "pos": "adverb",
+  "th": "อย่างมาก, อย่างรวดเร็ว",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Costs rose sharply after the price of oil went up.",
+    "th": "ต้นทุนพุ่งขึ้นอย่างมากหลังราคาน้ำมันขึ้น"
+   },
+   {
+    "en": "Sales fell sharply in the second quarter.",
+    "th": "ยอดขายลดลงฮวบในไตรมาสที่สอง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-083",
+  "word": "slightly",
+  "ipa": "/ˈslaɪtli/",
+  "pos": "adverb",
+  "th": "เล็กน้อย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Profits were slightly higher than last year.",
+    "th": "กำไรสูงกว่าปีที่แล้วเล็กน้อย"
+   },
+   {
+    "en": "The meeting started slightly later than we planned.",
+    "th": "การประชุมเริ่มช้ากว่าที่วางแผนไว้เล็กน้อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-084",
+  "word": "gradually",
+  "ipa": "/ˈɡrædʒuəli/",
+  "pos": "adverb",
+  "th": "ทีละน้อย, ค่อย ๆ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sales gradually increased over the summer.",
+    "th": "ยอดขายค่อย ๆ เพิ่มขึ้นตลอดช่วงหน้าร้อน"
+   },
+   {
+    "en": "New staff gradually learn how everything works.",
+    "th": "พนักงานใหม่ค่อย ๆ เรียนรู้ว่าทุกอย่างทำงานอย่างไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-085",
+  "word": "approximately",
+  "ipa": "/əˈprɑksəmətli/",
+  "pos": "adverb",
+  "th": "ประมาณ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The trip will cost approximately ten thousand baht.",
+    "th": "การเดินทางจะใช้เงินประมาณหนึ่งหมื่นบาท"
+   },
+   {
+    "en": "Approximately half of our staff work from home.",
+    "th": "พนักงานประมาณครึ่งหนึ่งทำงานจากที่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-086",
+  "word": "calculate",
+  "ipa": "/ˈkælkjəleɪt/",
+  "pos": "verb",
+  "th": "คำนวณ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you calculate the total cost for me?",
+    "th": "ช่วยคำนวณต้นทุนรวมให้หน่อยได้ไหม"
+   },
+   {
+    "en": "We calculated that we need ten more workers.",
+    "th": "เราคำนวณแล้วว่าต้องการคนงานเพิ่มอีกสิบคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-087",
+  "word": "amount",
+  "ipa": "/əˈmaʊnt/",
+  "pos": "noun",
+  "th": "จำนวน, ปริมาณ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We spent a large amount of money on advertising.",
+    "th": "เราใช้เงินจำนวนมากไปกับการโฆษณา"
+   },
+   {
+    "en": "Please check the amount on the invoice.",
+    "th": "โปรดตรวจสอบจำนวนเงินในใบแจ้งหนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-088",
+  "word": "quarter",
+  "ipa": "/ˈkwɔrtɚ/",
+  "pos": "noun",
+  "th": "ไตรมาส",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our sales were strong in the first quarter.",
+    "th": "ยอดขายของเราแข็งแกร่งในไตรมาสแรก"
+   },
+   {
+    "en": "The next quarter will be difficult for everyone.",
+    "th": "ไตรมาสหน้าจะลำบากสำหรับทุกคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-089",
+  "word": "annual",
+  "ipa": "/ˈænjuəl/",
+  "pos": "adjective",
+  "th": "ประจำปี",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The annual report comes out every March.",
+    "th": "รายงานประจำปีออกทุกเดือนมีนาคม"
+   },
+   {
+    "en": "Our annual party is in December this year.",
+    "th": "งานเลี้ยงประจำปีของเราปีนี้จัดในเดือนธันวาคม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-090",
+  "word": "accurate",
+  "ipa": "/ˈækjərət/",
+  "pos": "adjective",
+  "th": "แม่นยำ, ถูกต้อง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please make sure all the numbers are accurate.",
+    "th": "โปรดตรวจให้แน่ใจว่าตัวเลขทั้งหมดถูกต้อง"
+   },
+   {
+    "en": "We need accurate information before we decide.",
+    "th": "เราต้องการข้อมูลที่ถูกต้องก่อนตัดสินใจ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-091",
+  "word": "detailed",
+  "ipa": "/dɪˈteɪld/",
+  "pos": "adjective",
+  "th": "ละเอียด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She wrote a detailed report about the problem.",
+    "th": "เธอเขียนรายงานโดยละเอียดเกี่ยวกับปัญหา"
+   },
+   {
+    "en": "We need a more detailed plan before we start.",
+    "th": "เราต้องมีแผนที่ละเอียดกว่านี้ก่อนจะเริ่ม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-092",
+  "word": "record",
+  "ipa": "/ˈrɛkɚd/",
+  "pos": "noun",
+  "th": "บันทึก, สถิติ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Keep a record of every call you make to customers.",
+    "th": "บันทึกการโทรหาลูกค้าไว้ทุกครั้ง"
+   },
+   {
+    "en": "This month we had record sales.",
+    "th": "เดือนนี้ยอดขายของเราทำสถิติสูงสุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-093",
+  "word": "management",
+  "ipa": "/ˈmænɪdʒmənt/",
+  "pos": "noun",
+  "th": "การบริหาร, ฝ่ายบริหาร",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The management decided to open a new branch.",
+    "th": "ฝ่ายบริหารตัดสินใจเปิดสาขาใหม่"
+   },
+   {
+    "en": "Good time management is important in this job.",
+    "th": "การบริหารเวลาที่ดีสำคัญในงานนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-094",
+  "word": "leadership",
+  "ipa": "/ˈlidɚʃɪp/",
+  "pos": "noun",
+  "th": "ภาวะผู้นำ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She showed great leadership during the difficult months.",
+    "th": "เธอแสดงภาวะผู้นำที่ยอดเยี่ยมในช่วงหลายเดือนที่ยากลำบาก"
+   },
+   {
+    "en": "The company offers leadership training for new managers.",
+    "th": "บริษัทมีการอบรมภาวะผู้นำสำหรับผู้จัดการใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-095",
+  "word": "cooperate",
+  "ipa": "/koʊˈɑpəreɪt/",
+  "pos": "verb",
+  "th": "ร่วมมือ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The two departments need to cooperate more closely.",
+    "th": "สองแผนกต้องร่วมมือกันใกล้ชิดมากขึ้น"
+   },
+   {
+    "en": "Thank you for cooperating with our safety check.",
+    "th": "ขอบคุณที่ให้ความร่วมมือในการตรวจความปลอดภัย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-096",
+  "word": "encourage",
+  "ipa": "/ɪnˈkɝɪdʒ/",
+  "pos": "verb",
+  "th": "สนับสนุน, ให้กำลังใจ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My manager encouraged me to apply for the job.",
+    "th": "ผู้จัดการสนับสนุนให้ฉันสมัครงานนั้น"
+   },
+   {
+    "en": "We encourage staff to share their ideas.",
+    "th": "เราส่งเสริมให้พนักงานแบ่งปันความคิด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-097",
+  "word": "motivate",
+  "ipa": "/ˈmoʊtəveɪt/",
+  "pos": "verb",
+  "th": "จูงใจ, กระตุ้น",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "A good leader knows how to motivate people.",
+    "th": "ผู้นำที่ดีรู้วิธีจูงใจคน"
+   },
+   {
+    "en": "Bonuses can motivate staff to work harder.",
+    "th": "โบนัสช่วยกระตุ้นให้พนักงานทำงานหนักขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-098",
+  "word": "motivated",
+  "ipa": "/ˈmoʊtəveɪtɪd/",
+  "pos": "adjective",
+  "th": "มีแรงจูงใจ, กระตือรือร้น",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We're looking for someone who is highly motivated.",
+    "th": "เรากำลังมองหาคนที่กระตือรือร้นสูง"
+   },
+   {
+    "en": "It's hard to stay motivated when work is boring.",
+    "th": "มันยากที่จะมีแรงจูงใจเมื่องานน่าเบื่อ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-099",
+  "word": "responsible for",
+  "ipa": "/rɪˈspɑnsəbəl fɔr/",
+  "pos": "phrase",
+  "th": "รับผิดชอบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Who is responsible for ordering office supplies?",
+    "th": "ใครรับผิดชอบการสั่งอุปกรณ์สำนักงาน"
+   },
+   {
+    "en": "She is responsible for all our social media accounts.",
+    "th": "เธอรับผิดชอบบัญชีโซเชียลมีเดียทั้งหมดของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-100",
+  "word": "take responsibility for",
+  "ipa": "/teɪk rɪˌspɑnsəˈbɪləti fɔr/",
+  "pos": "phrase",
+  "th": "รับผิดชอบต่อ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "A good manager takes responsibility for the team's mistakes.",
+    "th": "ผู้จัดการที่ดีรับผิดชอบต่อความผิดพลาดของทีม"
+   },
+   {
+    "en": "I'll take responsibility for planning the event.",
+    "th": "ฉันจะรับผิดชอบการวางแผนงานนี้เอง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-101",
+  "word": "role",
+  "ipa": "/roʊl/",
+  "pos": "noun",
+  "th": "บทบาท, หน้าที่",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What is your role in the project?",
+    "th": "บทบาทของคุณในโครงการนี้คืออะไร"
+   },
+   {
+    "en": "She plays an important role in our sales team.",
+    "th": "เธอมีบทบาทสำคัญในทีมขายของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-102",
+  "word": "duty",
+  "ipa": "/ˈduti/",
+  "pos": "noun",
+  "th": "หน้าที่",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Answering the phone is one of my main duties.",
+    "th": "การรับโทรศัพท์เป็นหนึ่งในหน้าที่หลักของฉัน"
+   },
+   {
+    "en": "Which manager is on duty this weekend?",
+    "th": "ผู้จัดการคนไหนเข้าเวรสุดสัปดาห์นี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-103",
+  "word": "guidance",
+  "ipa": "/ˈɡaɪdəns/",
+  "pos": "noun",
+  "th": "คำแนะนำ, การชี้แนะ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "New employees get guidance from a senior colleague.",
+    "th": "พนักงานใหม่ได้รับคำแนะนำจากเพื่อนร่วมงานรุ่นพี่"
+   },
+   {
+    "en": "Thank you for your guidance on this project.",
+    "th": "ขอบคุณสำหรับคำชี้แนะในโครงการนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-104",
+  "word": "advise",
+  "ipa": "/ədˈvaɪz/",
+  "pos": "verb",
+  "th": "แนะนำ, ให้คำปรึกษา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'd advise you to check the contract carefully.",
+    "th": "ฉันแนะนำให้คุณตรวจสัญญาอย่างละเอียด"
+   },
+   {
+    "en": "Our lawyer advised us not to sign it yet.",
+    "th": "ทนายของเราแนะนำว่ายังไม่ควรเซ็น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-105",
+  "word": "organization",
+  "ipa": "/ˌɔrɡənəˈzeɪʃən/",
+  "pos": "noun",
+  "th": "องค์กร, การจัดระเบียบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She has worked for the organization for ten years.",
+    "th": "เธอทำงานกับองค์กรนี้มาสิบปีแล้ว"
+   },
+   {
+    "en": "Good organization makes the office run smoothly.",
+    "th": "การจัดระเบียบที่ดีทำให้งานในออฟฟิศราบรื่น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-106",
+  "word": "partnership",
+  "ipa": "/ˈpɑrtnɚʃɪp/",
+  "pos": "noun",
+  "th": "ความร่วมมือ, การเป็นหุ้นส่วน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We started a partnership with a local hotel.",
+    "th": "เราเริ่มร่วมมือกับโรงแรมในท้องถิ่น"
+   },
+   {
+    "en": "The partnership has been good for both companies.",
+    "th": "ความร่วมมือนี้ดีต่อทั้งสองบริษัท"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-107",
+  "word": "firm",
+  "ipa": "/fɝm/",
+  "pos": "noun",
+  "th": "บริษัท",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He works for a small law firm in the city.",
+    "th": "เขาทำงานให้บริษัทกฎหมายเล็ก ๆ ในเมือง"
+   },
+   {
+    "en": "The firm employs over two hundred people.",
+    "th": "บริษัทนี้มีพนักงานกว่าสองร้อยคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-108",
+  "word": "run a business",
+  "ipa": "/rʌn ə ˈbɪznəs/",
+  "pos": "phrase",
+  "th": "ทำธุรกิจ, บริหารกิจการ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My parents run a business selling furniture.",
+    "th": "พ่อแม่ฉันทำธุรกิจขายเฟอร์นิเจอร์"
+   },
+   {
+    "en": "It's not easy to run a business alone.",
+    "th": "การทำธุรกิจคนเดียวไม่ใช่เรื่องง่าย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-109",
+  "word": "delegate",
+  "ipa": "/ˈdɛləɡeɪt/",
+  "pos": "verb",
+  "th": "มอบหมายงาน, กระจายงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Good managers know how to delegate work.",
+    "th": "ผู้จัดการที่ดีรู้วิธีกระจายงาน"
+   },
+   {
+    "en": "I delegated the smaller tasks to my assistant.",
+    "th": "ฉันมอบหมายงานย่อย ๆ ให้ผู้ช่วย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-110",
+  "word": "deal",
+  "ipa": "/dil/",
+  "pos": "noun",
+  "th": "ข้อตกลง, ดีล",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We made a deal with a new supplier.",
+    "th": "เราทำข้อตกลงกับซัพพลายเออร์รายใหม่"
+   },
+   {
+    "en": "The deal is worth over a million dollars.",
+    "th": "ดีลนี้มีมูลค่ากว่าหนึ่งล้านดอลลาร์"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-111",
+  "word": "employ",
+  "ipa": "/ɪmˈplɔɪ/",
+  "pos": "verb",
+  "th": "จ้างงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The factory employs about five hundred workers.",
+    "th": "โรงงานจ้างคนงานประมาณห้าร้อยคน"
+   },
+   {
+    "en": "How many people does your company employ?",
+    "th": "บริษัทของคุณมีพนักงานกี่คน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-112",
+  "word": "employment",
+  "ipa": "/ɪmˈplɔɪmənt/",
+  "pos": "noun",
+  "th": "การจ้างงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He found employment at a hotel near the beach.",
+    "th": "เขาได้งานที่โรงแรมใกล้ชายหาด"
+   },
+   {
+    "en": "The new factory will bring employment to the area.",
+    "th": "โรงงานใหม่จะสร้างงานให้กับพื้นที่นี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-113",
+  "word": "unemployed",
+  "ipa": "/ˌʌnɪmˈplɔɪd/",
+  "pos": "adjective",
+  "th": "ว่างงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He was unemployed for six months before finding this job.",
+    "th": "เขาว่างงานหกเดือนก่อนจะได้งานนี้"
+   },
+   {
+    "en": "The course helps unemployed people learn new skills.",
+    "th": "หลักสูตรนี้ช่วยให้คนว่างงานได้เรียนรู้ทักษะใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-114",
+  "word": "lay off",
+  "ipa": "/leɪ ɔf/",
+  "pos": "phrase",
+  "th": "เลิกจ้าง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The factory laid off fifty workers last month.",
+    "th": "โรงงานเลิกจ้างคนงานห้าสิบคนเมื่อเดือนที่แล้ว"
+   },
+   {
+    "en": "Many people were laid off when sales fell.",
+    "th": "หลายคนถูกเลิกจ้างเมื่อยอดขายตก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-115",
+  "word": "retirement",
+  "ipa": "/rɪˈtaɪɚmənt/",
+  "pos": "noun",
+  "th": "การเกษียณ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We had a small party for his retirement.",
+    "th": "เราจัดงานเลี้ยงเล็ก ๆ ฉลองการเกษียณของเขา"
+   },
+   {
+    "en": "She's saving money for her retirement.",
+    "th": "เธอกำลังเก็บเงินไว้ใช้ตอนเกษียณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-116",
+  "word": "profession",
+  "ipa": "/prəˈfɛʃən/",
+  "pos": "noun",
+  "th": "อาชีพ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Teaching is a profession that needs a lot of patience.",
+    "th": "การสอนเป็นอาชีพที่ต้องใช้ความอดทนมาก"
+   },
+   {
+    "en": "What made you choose this profession?",
+    "th": "อะไรทำให้คุณเลือกอาชีพนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-117",
+  "word": "workshop",
+  "ipa": "/ˈwɝkʃɑp/",
+  "pos": "noun",
+  "th": "เวิร์กช็อป, การอบรมเชิงปฏิบัติการ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'm going to a workshop on customer service.",
+    "th": "ฉันจะไปเวิร์กช็อปเรื่องบริการลูกค้า"
+   },
+   {
+    "en": "The workshop taught us how to give better presentations.",
+    "th": "เวิร์กช็อปสอนเราวิธีนำเสนองานให้ดีขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-118",
+  "word": "benefit",
+  "ipa": "/ˈbɛnəfɪt/",
+  "pos": "noun",
+  "th": "สวัสดิการ, ประโยชน์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The job has good benefits, like free health insurance.",
+    "th": "งานนี้มีสวัสดิการดี เช่น ประกันสุขภาพฟรี"
+   },
+   {
+    "en": "One benefit of working from home is no commute.",
+    "th": "ข้อดีอย่างหนึ่งของการทำงานจากบ้านคือไม่ต้องเดินทาง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-119",
+  "word": "pension",
+  "ipa": "/ˈpɛnʃən/",
+  "pos": "noun",
+  "th": "เงินบำนาญ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company pays into a pension for every worker.",
+    "th": "บริษัทจ่ายเงินสมทบบำนาญให้พนักงานทุกคน"
+   },
+   {
+    "en": "My father lives on his pension now.",
+    "th": "ตอนนี้พ่อของฉันใช้ชีวิตด้วยเงินบำนาญ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-120",
+  "word": "permanent",
+  "ipa": "/ˈpɝmənənt/",
+  "pos": "adjective",
+  "th": "ถาวร, ประจำ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "After six months, he got a permanent contract.",
+    "th": "หลังหกเดือน เขาได้สัญญาจ้างแบบประจำ"
+   },
+   {
+    "en": "Is this a permanent job or a temporary one?",
+    "th": "งานนี้เป็นงานประจำหรืองานชั่วคราว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-121",
+  "word": "temporary",
+  "ipa": "/ˈtɛmpərɛri/",
+  "pos": "adjective",
+  "th": "ชั่วคราว",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need temporary staff for the busy season.",
+    "th": "เราต้องการพนักงานชั่วคราวสำหรับช่วงที่ยุ่ง"
+   },
+   {
+    "en": "This is only a temporary solution to the problem.",
+    "th": "นี่เป็นเพียงทางแก้ปัญหาชั่วคราว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-122",
+  "word": "flexible",
+  "ipa": "/ˈflɛksəbəl/",
+  "pos": "adjective",
+  "th": "ยืดหยุ่น",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our company offers flexible working hours.",
+    "th": "บริษัทของเรามีเวลาทำงานที่ยืดหยุ่น"
+   },
+   {
+    "en": "I'm flexible, so any day next week is fine.",
+    "th": "ฉันยืดหยุ่นได้ วันไหนสัปดาห์หน้าก็ได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-123",
+  "word": "wage",
+  "ipa": "/weɪdʒ/",
+  "pos": "noun",
+  "th": "ค่าจ้าง, ค่าแรง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The minimum wage went up this year.",
+    "th": "ค่าแรงขั้นต่ำขึ้นในปีนี้"
+   },
+   {
+    "en": "They pay a good wage for this kind of work.",
+    "th": "พวกเขาจ่ายค่าจ้างดีสำหรับงานประเภทนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-124",
+  "word": "performance",
+  "ipa": "/pɚˈfɔrməns/",
+  "pos": "noun",
+  "th": "ผลงาน, ผลการปฏิบัติงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My manager is happy with my performance this year.",
+    "th": "ผู้จัดการพอใจกับผลงานของฉันปีนี้"
+   },
+   {
+    "en": "We review each employee's performance twice a year.",
+    "th": "เราประเมินผลงานพนักงานแต่ละคนปีละสองครั้ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-125",
+  "word": "evaluate",
+  "ipa": "/ɪˈvæljueɪt/",
+  "pos": "verb",
+  "th": "ประเมิน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need to evaluate the results before we continue.",
+    "th": "เราต้องประเมินผลก่อนดำเนินการต่อ"
+   },
+   {
+    "en": "Managers evaluate their staff at the end of the year.",
+    "th": "ผู้จัดการประเมินพนักงานตอนสิ้นปี"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-126",
+  "word": "occupation",
+  "ipa": "/ˌɑkjəˈpeɪʃən/",
+  "pos": "noun",
+  "th": "อาชีพ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please write your name and occupation on the form.",
+    "th": "โปรดเขียนชื่อและอาชีพของคุณลงในแบบฟอร์ม"
+   },
+   {
+    "en": "Nursing is one of the busiest occupations.",
+    "th": "พยาบาลเป็นหนึ่งในอาชีพที่ยุ่งที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-127",
+  "word": "well-paid",
+  "ipa": "/ˌwɛlˈpeɪd/",
+  "pos": "adjective",
+  "th": "ได้ค่าตอบแทนดี",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She has a well-paid job in a big bank.",
+    "th": "เธอมีงานที่ได้เงินดีในธนาคารใหญ่"
+   },
+   {
+    "en": "Jobs in IT are usually well-paid.",
+    "th": "งานด้านไอทีมักได้ค่าตอบแทนดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-128",
+  "word": "customer service",
+  "ipa": "/ˈkʌstəmɚ ˈsɝvɪs/",
+  "pos": "noun",
+  "th": "การบริการลูกค้า, ฝ่ายบริการลูกค้า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Call customer service if your order doesn't arrive.",
+    "th": "โทรหาฝ่ายบริการลูกค้าถ้าสินค้าที่สั่งไม่มาส่ง"
+   },
+   {
+    "en": "They are famous for their excellent customer service.",
+    "th": "พวกเขามีชื่อเสียงด้านบริการลูกค้าที่ยอดเยี่ยม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-129",
+  "word": "satisfaction",
+  "ipa": "/ˌsætɪsˈfækʃən/",
+  "pos": "noun",
+  "th": "ความพึงพอใจ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Customer satisfaction is very important to us.",
+    "th": "ความพึงพอใจของลูกค้าสำคัญมากสำหรับเรา"
+   },
+   {
+    "en": "We do a satisfaction survey every six months.",
+    "th": "เราทำแบบสำรวจความพึงพอใจทุกหกเดือน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-130",
+  "word": "supply",
+  "ipa": "/səˈplaɪ/",
+  "pos": "verb",
+  "th": "จัดหา, จัดส่ง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We supply fresh fruit to hotels and restaurants.",
+    "th": "เราส่งผลไม้สดให้โรงแรมและร้านอาหาร"
+   },
+   {
+    "en": "The company supplies parts to car factories.",
+    "th": "บริษัทส่งชิ้นส่วนให้โรงงานรถยนต์"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-131",
+  "word": "shipment",
+  "ipa": "/ˈʃɪpmənt/",
+  "pos": "noun",
+  "th": "การขนส่ง, สินค้าที่ส่งมา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The next shipment will arrive on Tuesday.",
+    "th": "สินค้าล็อตต่อไปจะมาถึงวันอังคาร"
+   },
+   {
+    "en": "Part of the shipment was damaged.",
+    "th": "สินค้าบางส่วนในล็อตนี้เสียหาย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-132",
+  "word": "guarantee",
+  "ipa": "/ˌɡærənˈti/",
+  "pos": "noun",
+  "th": "การรับประกัน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "All our products come with a one-year guarantee.",
+    "th": "สินค้าทุกชิ้นของเรามีการรับประกันหนึ่งปี"
+   },
+   {
+    "en": "There's no guarantee that the plan will work.",
+    "th": "ไม่มีอะไรรับประกันว่าแผนนี้จะได้ผล"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-133",
+  "word": "warranty",
+  "ipa": "/ˈwɔrənti/",
+  "pos": "noun",
+  "th": "การรับประกันสินค้า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The laptop is still under warranty, so the repair is free.",
+    "th": "แล็ปท็อปยังอยู่ในประกัน ค่าซ่อมจึงฟรี"
+   },
+   {
+    "en": "The warranty doesn't cover damage from water.",
+    "th": "การรับประกันไม่ครอบคลุมความเสียหายจากน้ำ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-134",
+  "word": "demand",
+  "ipa": "/dɪˈmænd/",
+  "pos": "noun",
+  "th": "ความต้องการ (ของตลาด)",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There is a high demand for electric cars.",
+    "th": "ความต้องการรถยนต์ไฟฟ้าสูงมาก"
+   },
+   {
+    "en": "We can't produce enough to meet demand.",
+    "th": "เราผลิตได้ไม่พอกับความต้องการ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-135",
+  "word": "advertise",
+  "ipa": "/ˈædvɚtaɪz/",
+  "pos": "verb",
+  "th": "โฆษณา, ประกาศ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We advertise our products on social media.",
+    "th": "เราโฆษณาสินค้าของเราบนโซเชียลมีเดีย"
+   },
+   {
+    "en": "The job was advertised on several websites.",
+    "th": "งานนี้ถูกประกาศบนเว็บไซต์หลายแห่ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-136",
+  "word": "advertising",
+  "ipa": "/ˈædvɚtaɪzɪŋ/",
+  "pos": "noun",
+  "th": "การโฆษณา, วงการโฆษณา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We spent less on advertising this year.",
+    "th": "ปีนี้เราใช้เงินกับการโฆษณาน้อยลง"
+   },
+   {
+    "en": "She has worked in advertising for ten years.",
+    "th": "เธอทำงานในวงการโฆษณามาสิบปี"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-137",
+  "word": "campaign",
+  "ipa": "/kæmˈpeɪn/",
+  "pos": "noun",
+  "th": "แคมเปญ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new advertising campaign starts next month.",
+    "th": "แคมเปญโฆษณาใหม่จะเริ่มเดือนหน้า"
+   },
+   {
+    "en": "Our summer campaign brought in many new customers.",
+    "th": "แคมเปญหน้าร้อนของเราดึงลูกค้าใหม่มาได้มาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-138",
+  "word": "competitor",
+  "ipa": "/kəmˈpɛtɪtɚ/",
+  "pos": "noun",
+  "th": "คู่แข่ง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our competitors are selling the same product for less.",
+    "th": "คู่แข่งของเรากำลังขายสินค้าแบบเดียวกันในราคาถูกกว่า"
+   },
+   {
+    "en": "We need to watch what our main competitor does.",
+    "th": "เราต้องจับตาดูสิ่งที่คู่แข่งหลักทำ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-139",
+  "word": "compete",
+  "ipa": "/kəmˈpit/",
+  "pos": "verb",
+  "th": "แข่งขัน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Small shops find it hard to compete with big stores.",
+    "th": "ร้านเล็ก ๆ แข่งขันกับห้างใหญ่ได้ยาก"
+   },
+   {
+    "en": "We compete on quality, not on price.",
+    "th": "เราแข่งกันด้วยคุณภาพ ไม่ใช่ราคา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-140",
+  "word": "consumer",
+  "ipa": "/kənˈsumɚ/",
+  "pos": "noun",
+  "th": "ผู้บริโภค",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Consumers are spending less money on clothes this year.",
+    "th": "ปีนี้ผู้บริโภคใช้จ่ายเงินกับเสื้อผ้าน้อยลง"
+   },
+   {
+    "en": "We want to know what consumers think of our product.",
+    "th": "เราอยากรู้ว่าผู้บริโภคคิดอย่างไรกับสินค้าของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-141",
+  "word": "logo",
+  "ipa": "/ˈloʊɡoʊ/",
+  "pos": "noun",
+  "th": "โลโก้",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company changed its logo last year.",
+    "th": "บริษัทเปลี่ยนโลโก้เมื่อปีที่แล้ว"
+   },
+   {
+    "en": "Our logo is printed on every box.",
+    "th": "โลโก้ของเราพิมพ์อยู่บนกล่องทุกใบ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-142",
+  "word": "commercial",
+  "ipa": "/kəˈmɝʃəl/",
+  "pos": "adjective",
+  "th": "เชิงพาณิชย์, ทางการค้า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The building is used for commercial purposes only.",
+    "th": "อาคารนี้ใช้เพื่อการพาณิชย์เท่านั้น"
+   },
+   {
+    "en": "The film was a big commercial success.",
+    "th": "ภาพยนตร์เรื่องนี้ประสบความสำเร็จทางการค้าอย่างมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-143",
+  "word": "goods",
+  "ipa": "/ɡʊdz/",
+  "pos": "noun",
+  "th": "สินค้า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The goods will be delivered within three days.",
+    "th": "สินค้าจะถูกจัดส่งภายในสามวัน"
+   },
+   {
+    "en": "We sell goods to shops all over the country.",
+    "th": "เราขายสินค้าให้ร้านค้าทั่วประเทศ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-144",
+  "word": "import",
+  "ipa": "/ɪmˈpɔrt/",
+  "pos": "verb",
+  "th": "นำเข้า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We import most of our coffee from Brazil.",
+    "th": "เรานำเข้ากาแฟส่วนใหญ่จากบราซิล"
+   },
+   {
+    "en": "The company imports furniture from Europe.",
+    "th": "บริษัทนำเข้าเฟอร์นิเจอร์จากยุโรป"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-145",
+  "word": "export",
+  "ipa": "/ɪkˈspɔrt/",
+  "pos": "verb",
+  "th": "ส่งออก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Thailand exports a lot of rice every year.",
+    "th": "ประเทศไทยส่งออกข้าวจำนวนมากทุกปี"
+   },
+   {
+    "en": "We started to export our products to Vietnam.",
+    "th": "เราเริ่มส่งออกสินค้าไปเวียดนาม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-146",
+  "word": "manufacture",
+  "ipa": "/ˌmænjəˈfæktʃɚ/",
+  "pos": "verb",
+  "th": "ผลิต",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The factory manufactures parts for washing machines.",
+    "th": "โรงงานผลิตชิ้นส่วนเครื่องซักผ้า"
+   },
+   {
+    "en": "These shoes are manufactured in Vietnam.",
+    "th": "รองเท้าเหล่านี้ผลิตในเวียดนาม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-147",
+  "word": "produce",
+  "ipa": "/prəˈdus/",
+  "pos": "verb",
+  "th": "ผลิต",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The factory produces a thousand bottles an hour.",
+    "th": "โรงงานผลิตขวดได้ชั่วโมงละหนึ่งพันขวด"
+   },
+   {
+    "en": "We produce our own bread every morning.",
+    "th": "เราอบขนมปังเองทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-148",
+  "word": "handle",
+  "ipa": "/ˈhændəl/",
+  "pos": "verb",
+  "th": "จัดการ, รับมือ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She handles all the customer complaints.",
+    "th": "เธอดูแลข้อร้องเรียนของลูกค้าทั้งหมด"
+   },
+   {
+    "en": "Can you handle this problem without me?",
+    "th": "คุณจัดการปัญหานี้โดยไม่มีฉันได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-149",
+  "word": "cope with",
+  "ipa": "/koʊp wɪð/",
+  "pos": "phrase",
+  "th": "รับมือกับ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "How do you cope with stress at work?",
+    "th": "คุณรับมือกับความเครียดในที่ทำงานอย่างไร"
+   },
+   {
+    "en": "The small team couldn't cope with so many orders.",
+    "th": "ทีมเล็ก ๆ รับมือกับคำสั่งซื้อมากขนาดนั้นไม่ไหว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-150",
+  "word": "fault",
+  "ipa": "/fɔlt/",
+  "pos": "noun",
+  "th": "ความผิด, ข้อบกพร่อง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "It's not your fault that the order was late.",
+    "th": "ไม่ใช่ความผิดของคุณที่สินค้ามาช้า"
+   },
+   {
+    "en": "The engineer found a fault in the machine.",
+    "th": "วิศวกรพบข้อบกพร่องในเครื่องจักร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-151",
+  "word": "misunderstanding",
+  "ipa": "/ˌmɪsʌndɚˈstændɪŋ/",
+  "pos": "noun",
+  "th": "ความเข้าใจผิด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sorry, there was a misunderstanding about the delivery date.",
+    "th": "ขอโทษ มีความเข้าใจผิดเรื่องวันจัดส่ง"
+   },
+   {
+    "en": "Clear emails help us avoid misunderstandings with clients.",
+    "th": "อีเมลที่ชัดเจนช่วยให้เราเลี่ยงความเข้าใจผิดกับลูกค้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-152",
+  "word": "conflict",
+  "ipa": "/ˈkɑnflɪkt/",
+  "pos": "noun",
+  "th": "ความขัดแย้ง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There was some conflict between the two teams.",
+    "th": "มีความขัดแย้งบางอย่างระหว่างสองทีม"
+   },
+   {
+    "en": "A good manager knows how to deal with conflict.",
+    "th": "ผู้จัดการที่ดีรู้วิธีจัดการความขัดแย้ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-153",
+  "word": "compromise",
+  "ipa": "/ˈkɑmprəmaɪz/",
+  "pos": "noun",
+  "th": "การประนีประนอม, การพบกันครึ่งทาง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "After a long talk, we found a compromise.",
+    "th": "หลังจากคุยกันนาน เราก็หาทางออกที่ทั้งสองฝ่ายรับได้"
+   },
+   {
+    "en": "Both sides had to make a compromise on price.",
+    "th": "ทั้งสองฝ่ายต้องยอมกันคนละครึ่งทางเรื่องราคา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-154",
+  "word": "prevent",
+  "ipa": "/prɪˈvɛnt/",
+  "pos": "verb",
+  "th": "ป้องกัน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Regular checks help prevent problems with the machines.",
+    "th": "การตรวจเช็กสม่ำเสมอช่วยป้องกันปัญหาเครื่องจักร"
+   },
+   {
+    "en": "How can we prevent this mistake from happening again?",
+    "th": "เราจะป้องกันไม่ให้ความผิดพลาดนี้เกิดขึ้นอีกได้อย่างไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-155",
+  "word": "affect",
+  "ipa": "/əˈfɛkt/",
+  "pos": "verb",
+  "th": "ส่งผลกระทบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The bad weather affected our deliveries this week.",
+    "th": "สภาพอากาศไม่ดีส่งผลต่อการจัดส่งของเราสัปดาห์นี้"
+   },
+   {
+    "en": "How will the new rules affect our team?",
+    "th": "กฎใหม่จะส่งผลต่อทีมของเราอย่างไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-156",
+  "word": "cause",
+  "ipa": "/kɔz/",
+  "pos": "verb",
+  "th": "ทำให้เกิด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The computer problem caused a long delay.",
+    "th": "ปัญหาคอมพิวเตอร์ทำให้ล่าช้าไปนาน"
+   },
+   {
+    "en": "Sorry for any trouble this may have caused.",
+    "th": "ขออภัยสำหรับความไม่สะดวกที่อาจเกิดขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-157",
+  "word": "pressure",
+  "ipa": "/ˈprɛʃɚ/",
+  "pos": "noun",
+  "th": "ความกดดัน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We're under a lot of pressure to finish on time.",
+    "th": "เราถูกกดดันอย่างมากให้ทำเสร็จทันเวลา"
+   },
+   {
+    "en": "Some people work well under pressure.",
+    "th": "บางคนทำงานได้ดีภายใต้ความกดดัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-158",
+  "word": "go wrong",
+  "ipa": "/ɡoʊ rɔŋ/",
+  "pos": "phrase",
+  "th": "ผิดพลาด, เกิดปัญหา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "If anything goes wrong, call me right away.",
+    "th": "ถ้ามีอะไรผิดพลาด โทรหาฉันทันที"
+   },
+   {
+    "en": "Everything went wrong on the day of the launch.",
+    "th": "ทุกอย่างผิดพลาดไปหมดในวันเปิดตัว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-159",
+  "word": "shortage",
+  "ipa": "/ˈʃɔrtɪdʒ/",
+  "pos": "noun",
+  "th": "การขาดแคลน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There's a shortage of nurses in many hospitals.",
+    "th": "โรงพยาบาลหลายแห่งขาดแคลนพยาบาล"
+   },
+   {
+    "en": "A shortage of parts slowed down production.",
+    "th": "การขาดแคลนชิ้นส่วนทำให้การผลิตช้าลง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-160",
+  "word": "lack",
+  "ipa": "/læk/",
+  "pos": "noun",
+  "th": "การขาด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The project failed because of a lack of money.",
+    "th": "โครงการล้มเหลวเพราะขาดเงินทุน"
+   },
+   {
+    "en": "There's a lack of communication between the teams.",
+    "th": "ทีมต่าง ๆ ขาดการสื่อสารกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-161",
+  "word": "backup",
+  "ipa": "/ˈbækʌp/",
+  "pos": "noun",
+  "th": "การสำรองข้อมูล, แผนสำรอง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Always make a backup of important files.",
+    "th": "สำรองไฟล์สำคัญไว้เสมอ"
+   },
+   {
+    "en": "We need a backup plan in case it rains.",
+    "th": "เราต้องมีแผนสำรองเผื่อฝนตก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-162",
+  "word": "database",
+  "ipa": "/ˈdeɪtəbeɪs/",
+  "pos": "noun",
+  "th": "ฐานข้อมูล",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "All customer details are kept in a database.",
+    "th": "ข้อมูลลูกค้าทั้งหมดถูกเก็บไว้ในฐานข้อมูล"
+   },
+   {
+    "en": "Please add the new suppliers to the database.",
+    "th": "โปรดเพิ่มซัพพลายเออร์รายใหม่ลงในฐานข้อมูล"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-163",
+  "word": "equipment",
+  "ipa": "/ɪˈkwɪpmənt/",
+  "pos": "noun",
+  "th": "อุปกรณ์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The office needs new computer equipment.",
+    "th": "ออฟฟิศต้องการอุปกรณ์คอมพิวเตอร์ใหม่"
+   },
+   {
+    "en": "Please turn off all equipment before you leave.",
+    "th": "โปรดปิดอุปกรณ์ทั้งหมดก่อนกลับ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-164",
+  "word": "communication",
+  "ipa": "/kəˌmjunɪˈkeɪʃən/",
+  "pos": "noun",
+  "th": "การสื่อสาร",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Good communication is the key to good teamwork.",
+    "th": "การสื่อสารที่ดีคือหัวใจของการทำงานเป็นทีม"
+   },
+   {
+    "en": "Most of our communication is by email.",
+    "th": "การสื่อสารส่วนใหญ่ของเราเป็นทางอีเมล"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-165",
+  "word": "communicate",
+  "ipa": "/kəˈmjunɪkeɪt/",
+  "pos": "verb",
+  "th": "สื่อสาร",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We communicate with the overseas team by video call.",
+    "th": "เราสื่อสารกับทีมต่างประเทศผ่านวิดีโอคอล"
+   },
+   {
+    "en": "She communicates her ideas very clearly.",
+    "th": "เธอสื่อสารความคิดได้ชัดเจนมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-166",
+  "word": "expand",
+  "ipa": "/ɪkˈspænd/",
+  "pos": "verb",
+  "th": "ขยาย (กิจการ)",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company plans to expand into China next year.",
+    "th": "บริษัทวางแผนขยายกิจการไปจีนปีหน้า"
+   },
+   {
+    "en": "We expanded our team from five to fifteen people.",
+    "th": "เราขยายทีมจากห้าคนเป็นสิบห้าคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-167",
+  "word": "invest",
+  "ipa": "/ɪnˈvɛst/",
+  "pos": "verb",
+  "th": "ลงทุน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company invested a lot of money in new machines.",
+    "th": "บริษัทลงทุนเงินจำนวนมากกับเครื่องจักรใหม่"
+   },
+   {
+    "en": "We want to invest more in staff training.",
+    "th": "เราต้องการลงทุนกับการอบรมพนักงานมากขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-168",
+  "word": "investment",
+  "ipa": "/ɪnˈvɛstmənt/",
+  "pos": "noun",
+  "th": "การลงทุน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new software was a good investment.",
+    "th": "ซอฟต์แวร์ใหม่เป็นการลงทุนที่คุ้มค่า"
+   },
+   {
+    "en": "We need more investment to grow the business.",
+    "th": "เราต้องการเงินลงทุนเพิ่มเพื่อขยายธุรกิจ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-169",
+  "word": "require",
+  "ipa": "/rɪˈkwaɪɚ/",
+  "pos": "verb",
+  "th": "ต้องการ, กำหนดให้",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This job requires good computer skills.",
+    "th": "งานนี้ต้องใช้ทักษะคอมพิวเตอร์ที่ดี"
+   },
+   {
+    "en": "All visitors are required to sign in at reception.",
+    "th": "ผู้มาติดต่อทุกคนต้องลงชื่อที่แผนกต้อนรับ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-170",
+  "word": "business trip",
+  "ipa": "/ˈbɪznəs trɪp/",
+  "pos": "noun",
+  "th": "การเดินทางไปทำงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'm going on a business trip to Tokyo next week.",
+    "th": "สัปดาห์หน้าฉันจะไปทำงานที่โตเกียว"
+   },
+   {
+    "en": "He takes about six business trips a year.",
+    "th": "เขาเดินทางไปทำงานประมาณปีละหกครั้ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-171",
+  "word": "reduce",
+  "ipa": "/rɪˈdus/",
+  "pos": "verb",
+  "th": "ลด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need to reduce our costs by ten percent.",
+    "th": "เราต้องลดต้นทุนลงสิบเปอร์เซ็นต์"
+   },
+   {
+    "en": "Using email has reduced the amount of paper we use.",
+    "th": "การใช้อีเมลช่วยลดปริมาณกระดาษที่เราใช้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-172",
+  "word": "arrangement",
+  "ipa": "/əˈreɪndʒmənt/",
+  "pos": "noun",
+  "th": "การเตรียมการ, ข้อตกลง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'll make all the travel arrangements for the trip.",
+    "th": "ฉันจะจัดการเรื่องการเดินทางทั้งหมดสำหรับทริปนี้"
+   },
+   {
+    "en": "We have a special arrangement with this hotel.",
+    "th": "เรามีข้อตกลงพิเศษกับโรงแรมนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-173",
+  "word": "check with",
+  "ipa": "/tʃɛk wɪð/",
+  "pos": "phrase",
+  "th": "สอบถาม, เช็กกับ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I need to check with my boss first.",
+    "th": "ฉันต้องถามหัวหน้าก่อน"
+   },
+   {
+    "en": "Let me check with the warehouse and call you back.",
+    "th": "ขอเช็กกับคลังสินค้าแล้วจะโทรกลับไป"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-174",
+  "word": "further",
+  "ipa": "/ˈfɝðɚ/",
+  "pos": "adjective",
+  "th": "เพิ่มเติม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please contact me if you need any further information.",
+    "th": "หากต้องการข้อมูลเพิ่มเติม โปรดติดต่อฉัน"
+   },
+   {
+    "en": "We will discuss this further at the next meeting.",
+    "th": "เราจะคุยเรื่องนี้เพิ่มเติมในการประชุมครั้งหน้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-175",
+  "word": "formal",
+  "ipa": "/ˈfɔrməl/",
+  "pos": "adjective",
+  "th": "เป็นทางการ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Use formal language when you write to a new client.",
+    "th": "ใช้ภาษาที่เป็นทางการเมื่อเขียนถึงลูกค้าใหม่"
+   },
+   {
+    "en": "We received a formal complaint from a customer today.",
+    "th": "วันนี้เราได้รับข้อร้องเรียนอย่างเป็นทางการจากลูกค้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-176",
+  "word": "informal",
+  "ipa": "/ɪnˈfɔrməl/",
+  "pos": "adjective",
+  "th": "ไม่เป็นทางการ, กันเอง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We had an informal chat about the project over coffee.",
+    "th": "เราคุยเรื่องโครงการกันแบบสบาย ๆ ระหว่างดื่มกาแฟ"
+   },
+   {
+    "en": "You can be informal when you email your team.",
+    "th": "เวลาส่งอีเมลถึงทีมตัวเองเขียนแบบกันเองได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-177",
+  "word": "participant",
+  "ipa": "/pɑrˈtɪsəpənt/",
+  "pos": "noun",
+  "th": "ผู้เข้าร่วม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Each participant will get a certificate after the course.",
+    "th": "ผู้เข้าร่วมแต่ละคนจะได้รับใบประกาศหลังจบหลักสูตร"
+   },
+   {
+    "en": "There were thirty participants at the training day.",
+    "th": "มีผู้เข้าร่วมวันอบรมสามสิบคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-178",
+  "word": "discussion",
+  "ipa": "/dɪˈskʌʃən/",
+  "pos": "noun",
+  "th": "การพูดคุย, การอภิปราย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We had a long discussion about the new prices.",
+    "th": "เราคุยกันนานเรื่องราคาใหม่"
+   },
+   {
+    "en": "After some discussion, the team agreed on a plan.",
+    "th": "หลังจากพูดคุยกันสักพัก ทีมก็ตกลงเรื่องแผนได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-179",
+  "word": "persuade",
+  "ipa": "/pɚˈsweɪd/",
+  "pos": "verb",
+  "th": "โน้มน้าว, ชักชวน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I persuaded my boss to let me work from home.",
+    "th": "ฉันโน้มน้าวหัวหน้าให้ฉันทำงานจากบ้านได้"
+   },
+   {
+    "en": "We need to persuade customers to try our new service.",
+    "th": "เราต้องโน้มน้าวให้ลูกค้าลองบริการใหม่ของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-180",
+  "word": "convince",
+  "ipa": "/kənˈvɪns/",
+  "pos": "verb",
+  "th": "ทำให้เชื่อ, โน้มน้าว",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She convinced the client that our plan was better.",
+    "th": "เธอทำให้ลูกค้าเชื่อว่าแผนของเราดีกว่า"
+   },
+   {
+    "en": "I'm not convinced this idea will save us money.",
+    "th": "ฉันไม่ค่อยเชื่อว่าไอเดียนี้จะช่วยเราประหยัดเงิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-181",
+  "word": "recommendation",
+  "ipa": "/ˌrɛkəmɛnˈdeɪʃən/",
+  "pos": "noun",
+  "th": "คำแนะนำ, ข้อเสนอแนะ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The report ends with five recommendations for the company.",
+    "th": "รายงานปิดท้ายด้วยข้อเสนอแนะห้าข้อสำหรับบริษัท"
+   },
+   {
+    "en": "I got this job because of a recommendation from a friend.",
+    "th": "ฉันได้งานนี้เพราะเพื่อนแนะนำมา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-182",
+  "word": "approval",
+  "ipa": "/əˈpruvəl/",
+  "pos": "noun",
+  "th": "การอนุมัติ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need the manager's approval before we spend this money.",
+    "th": "เราต้องได้รับการอนุมัติจากผู้จัดการก่อนใช้เงินก้อนนี้"
+   },
+   {
+    "en": "The plan finally got approval from head office.",
+    "th": "ในที่สุดแผนนี้ก็ได้รับการอนุมัติจากสำนักงานใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-183",
+  "word": "reject",
+  "ipa": "/rɪˈdʒɛkt/",
+  "pos": "verb",
+  "th": "ปฏิเสธ, ไม่อนุมัติ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The director rejected our idea because it was too expensive.",
+    "th": "ผู้อำนวยการไม่อนุมัติไอเดียของเราเพราะแพงเกินไป"
+   },
+   {
+    "en": "Her first application was rejected, but she tried again.",
+    "th": "ใบสมัครแรกของเธอถูกปฏิเสธ แต่เธอก็ลองอีกครั้ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-184",
+  "word": "consider",
+  "ipa": "/kənˈsɪdɚ/",
+  "pos": "verb",
+  "th": "พิจารณา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We are considering opening a new office in Phuket.",
+    "th": "เรากำลังพิจารณาเปิดออฟฟิศใหม่ที่ภูเก็ต"
+   },
+   {
+    "en": "Please consider all the costs before you decide.",
+    "th": "โปรดพิจารณาค่าใช้จ่ายทั้งหมดก่อนตัดสินใจ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-185",
+  "word": "option",
+  "ipa": "/ˈɑpʃən/",
+  "pos": "noun",
+  "th": "ทางเลือก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have two options: hire more staff or work overtime.",
+    "th": "เรามีสองทางเลือก คือจ้างคนเพิ่มหรือทำงานล่วงเวลา"
+   },
+   {
+    "en": "Working from home is an option on Fridays.",
+    "th": "วันศุกร์เลือกทำงานจากบ้านได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-186",
+  "word": "alternative",
+  "ipa": "/ɔlˈtɝnətɪv/",
+  "pos": "noun",
+  "th": "ทางเลือกอื่น",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "If the hotel is full, we need an alternative.",
+    "th": "ถ้าโรงแรมเต็ม เราต้องมีทางเลือกอื่น"
+   },
+   {
+    "en": "Is there a cheaper alternative to this software?",
+    "th": "มีโปรแกรมอื่นที่ถูกกว่านี้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-187",
+  "word": "advantage",
+  "ipa": "/ədˈvæntɪdʒ/",
+  "pos": "noun",
+  "th": "ข้อได้เปรียบ, ข้อดี",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "One advantage of this job is the flexible hours.",
+    "th": "ข้อดีอย่างหนึ่งของงานนี้คือเวลาทำงานที่ยืดหยุ่น"
+   },
+   {
+    "en": "Speaking English gives you an advantage at work.",
+    "th": "การพูดภาษาอังกฤษได้ทำให้คุณได้เปรียบในที่ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-188",
+  "word": "disadvantage",
+  "ipa": "/ˌdɪsədˈvæntɪdʒ/",
+  "pos": "noun",
+  "th": "ข้อเสีย, ข้อเสียเปรียบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The main disadvantage of the plan is the cost.",
+    "th": "ข้อเสียหลักของแผนนี้คือค่าใช้จ่าย"
+   },
+   {
+    "en": "Small companies are often at a disadvantage.",
+    "th": "บริษัทเล็กมักเสียเปรียบ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-189",
+  "word": "aim",
+  "ipa": "/eɪm/",
+  "pos": "noun",
+  "th": "เป้าหมาย, จุดมุ่งหมาย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our aim is to double sales in two years.",
+    "th": "เป้าหมายของเราคือเพิ่มยอดขายเป็นสองเท่าในสองปี"
+   },
+   {
+    "en": "The aim of the training is to improve teamwork.",
+    "th": "จุดมุ่งหมายของการอบรมคือพัฒนาการทำงานเป็นทีม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-190",
+  "word": "focus on",
+  "ipa": "/ˈfoʊkəs ɑn/",
+  "pos": "phrase",
+  "th": "เน้น, มุ่งความสนใจไปที่",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This year we will focus on online sales.",
+    "th": "ปีนี้เราจะเน้นยอดขายออนไลน์"
+   },
+   {
+    "en": "Let's focus on the most important problems first.",
+    "th": "มาเน้นปัญหาที่สำคัญที่สุดก่อนกันเถอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-191",
+  "word": "in detail",
+  "ipa": "/ɪn ˈditeɪl/",
+  "pos": "phrase",
+  "th": "อย่างละเอียด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you explain the new process in detail?",
+    "th": "ช่วยอธิบายขั้นตอนใหม่อย่างละเอียดได้ไหม"
+   },
+   {
+    "en": "We'll look at the costs in detail tomorrow.",
+    "th": "พรุ่งนี้เราจะดูค่าใช้จ่ายอย่างละเอียด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-192",
+  "word": "overview",
+  "ipa": "/ˈoʊvɚvju/",
+  "pos": "noun",
+  "th": "ภาพรวม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "First, I'll give you a short overview of the project.",
+    "th": "ก่อนอื่น ฉันจะเล่าภาพรวมของโครงการสั้น ๆ"
+   },
+   {
+    "en": "This page gives an overview of our main services.",
+    "th": "หน้านี้แสดงภาพรวมบริการหลักของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-193",
+  "word": "outline",
+  "ipa": "/ˈaʊtlaɪn/",
+  "pos": "verb",
+  "th": "สรุปเค้าโครง, อธิบายคร่าว ๆ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you outline your plan in five minutes?",
+    "th": "ช่วยอธิบายแผนของคุณคร่าว ๆ ภายในห้านาทีได้ไหม"
+   },
+   {
+    "en": "The manager outlined the main changes for next year.",
+    "th": "ผู้จัดการสรุปความเปลี่ยนแปลงหลักสำหรับปีหน้าคร่าว ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-194",
+  "word": "essential",
+  "ipa": "/ɪˈsɛnʃəl/",
+  "pos": "adjective",
+  "th": "จำเป็นมาก, สำคัญ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Good computer skills are essential for this job.",
+    "th": "ทักษะคอมพิวเตอร์ที่ดีเป็นสิ่งจำเป็นสำหรับงานนี้"
+   },
+   {
+    "en": "It's essential that everyone reads the safety rules.",
+    "th": "ทุกคนจำเป็นต้องอ่านกฎความปลอดภัย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-195",
+  "word": "on hold",
+  "ipa": "/ɑn hoʊld/",
+  "pos": "phrase",
+  "th": "ระงับไว้ก่อน, รอสาย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The project is on hold until we find more money.",
+    "th": "โครงการถูกระงับไว้ก่อนจนกว่าเราจะหาเงินได้เพิ่ม"
+   },
+   {
+    "en": "I was on hold for twenty minutes before someone answered.",
+    "th": "ฉันรอสายอยู่ยี่สิบนาทีกว่าจะมีคนรับ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-196",
+  "word": "feature",
+  "ipa": "/ˈfitʃɚ/",
+  "pos": "noun",
+  "th": "คุณสมบัติ, ฟีเจอร์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new phone has some useful features for business users.",
+    "th": "โทรศัพท์รุ่นใหม่มีฟีเจอร์ที่มีประโยชน์สำหรับคนทำงาน"
+   },
+   {
+    "en": "Which feature do customers like most?",
+    "th": "ลูกค้าชอบฟีเจอร์ไหนมากที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-197",
+  "word": "predict",
+  "ipa": "/prɪˈdɪkt/",
+  "pos": "verb",
+  "th": "คาดการณ์, ทำนาย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Experts predict that prices will rise next year.",
+    "th": "ผู้เชี่ยวชาญคาดการณ์ว่าราคาจะสูงขึ้นปีหน้า"
+   },
+   {
+    "en": "It's hard to predict how customers will react.",
+    "th": "ยากที่จะคาดเดาว่าลูกค้าจะมีปฏิกิริยาอย่างไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-198",
+  "word": "significant",
+  "ipa": "/sɪɡˈnɪfɪkənt/",
+  "pos": "adjective",
+  "th": "สำคัญ, มากพอสมควร",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There has been a significant increase in complaints.",
+    "th": "ข้อร้องเรียนเพิ่มขึ้นอย่างเห็นได้ชัด"
+   },
+   {
+    "en": "This is a significant change for our team.",
+    "th": "นี่เป็นการเปลี่ยนแปลงครั้งสำคัญสำหรับทีมเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-199",
+  "word": "senior",
+  "ipa": "/ˈsinjɚ/",
+  "pos": "adjective",
+  "th": "อาวุโส, ระดับสูง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She is a senior manager in the finance department.",
+    "th": "เธอเป็นผู้จัดการอาวุโสในฝ่ายการเงิน"
+   },
+   {
+    "en": "Senior staff will meet with the director on Friday.",
+    "th": "พนักงานระดับสูงจะประชุมกับผู้อำนวยการวันศุกร์"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-200",
+  "word": "junior",
+  "ipa": "/ˈdʒunjɚ/",
+  "pos": "adjective",
+  "th": "ระดับต้น, รุ่นน้อง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He started as a junior designer three years ago.",
+    "th": "เขาเริ่มจากนักออกแบบระดับต้นเมื่อสามปีก่อน"
+   },
+   {
+    "en": "Junior staff can ask their mentors for help.",
+    "th": "พนักงานรุ่นน้องขอความช่วยเหลือจากพี่เลี้ยงได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-201",
+  "word": "executive",
+  "ipa": "/ɪɡˈzɛkjətɪv/",
+  "pos": "noun",
+  "th": "ผู้บริหาร",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Two executives from head office are visiting us today.",
+    "th": "วันนี้ผู้บริหารสองคนจากสำนักงานใหญ่มาเยี่ยมเรา"
+   },
+   {
+    "en": "She became a senior executive at the age of thirty-five.",
+    "th": "เธอได้เป็นผู้บริหารระดับสูงตอนอายุสามสิบห้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-202",
+  "word": "founder",
+  "ipa": "/ˈfaʊndɚ/",
+  "pos": "noun",
+  "th": "ผู้ก่อตั้ง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The founder of the company still works in the office.",
+    "th": "ผู้ก่อตั้งบริษัทยังคงทำงานอยู่ที่ออฟฟิศ"
+   },
+   {
+    "en": "She is the founder of a small online business.",
+    "th": "เธอเป็นผู้ก่อตั้งธุรกิจออนไลน์เล็ก ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-203",
+  "word": "establish",
+  "ipa": "/ɪˈstæblɪʃ/",
+  "pos": "verb",
+  "th": "ก่อตั้ง, สร้าง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company was established in 1995 in Bangkok.",
+    "th": "บริษัทก่อตั้งขึ้นที่กรุงเทพฯ ในปี 1995"
+   },
+   {
+    "en": "We want to establish a good relationship with new clients.",
+    "th": "เราต้องการสร้างความสัมพันธ์ที่ดีกับลูกค้าใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-204",
+  "word": "recruitment",
+  "ipa": "/rɪˈkrutmənt/",
+  "pos": "noun",
+  "th": "การสรรหาพนักงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Recruitment of new staff takes a lot of time.",
+    "th": "การสรรหาพนักงานใหม่ใช้เวลามาก"
+   },
+   {
+    "en": "She works in recruitment for a large hotel.",
+    "th": "เธอทำงานด้านสรรหาบุคลากรให้โรงแรมใหญ่แห่งหนึ่ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-205",
+  "word": "job offer",
+  "ipa": "/dʒɑb ˈɔfɚ/",
+  "pos": "noun",
+  "th": "ข้อเสนองาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I got a job offer from a company in Singapore.",
+    "th": "ฉันได้รับข้อเสนองานจากบริษัทในสิงคโปร์"
+   },
+   {
+    "en": "She accepted the job offer the same day.",
+    "th": "เธอตอบรับข้อเสนองานในวันเดียวกันนั้นเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-206",
+  "word": "job title",
+  "ipa": "/dʒɑb ˈtaɪtəl/",
+  "pos": "noun",
+  "th": "ชื่อตำแหน่งงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My job title is \"Sales and Marketing Assistant.\"",
+    "th": "ชื่อตำแหน่งของฉันคือ \"ผู้ช่วยฝ่ายขายและการตลาด\""
+   },
+   {
+    "en": "Please write your job title under your name.",
+    "th": "โปรดเขียนตำแหน่งงานไว้ใต้ชื่อของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-207",
+  "word": "job description",
+  "ipa": "/dʒɑb dɪˈskrɪpʃən/",
+  "pos": "noun",
+  "th": "รายละเอียดงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Read the job description carefully before you apply.",
+    "th": "อ่านรายละเอียดงานให้ดีก่อนสมัคร"
+   },
+   {
+    "en": "Answering phones is not in my job description.",
+    "th": "การรับโทรศัพท์ไม่ได้อยู่ในรายละเอียดงานของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-208",
+  "word": "qualified",
+  "ipa": "/ˈkwɑləfaɪd/",
+  "pos": "adjective",
+  "th": "มีคุณสมบัติ, ผ่านการรับรอง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need a qualified accountant to check the figures.",
+    "th": "เราต้องการนักบัญชีที่มีวุฒิมาตรวจตัวเลข"
+   },
+   {
+    "en": "She is well qualified for the manager's job.",
+    "th": "เธอมีคุณสมบัติเหมาะกับงานผู้จัดการมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-209",
+  "word": "skilled",
+  "ipa": "/skɪld/",
+  "pos": "adjective",
+  "th": "มีทักษะ, ชำนาญ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The factory needs more skilled workers.",
+    "th": "โรงงานต้องการคนงานที่มีทักษะเพิ่ม"
+   },
+   {
+    "en": "He is very skilled at fixing computers.",
+    "th": "เขาชำนาญเรื่องซ่อมคอมพิวเตอร์มาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-210",
+  "word": "strength",
+  "ipa": "/strɛŋkθ/",
+  "pos": "noun",
+  "th": "จุดแข็ง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What do you think is your greatest strength?",
+    "th": "คุณคิดว่าจุดแข็งที่สุดของคุณคืออะไร"
+   },
+   {
+    "en": "Our main strength is our fast customer service.",
+    "th": "จุดแข็งหลักของเราคือบริการลูกค้าที่รวดเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-211",
+  "word": "weakness",
+  "ipa": "/ˈwiknəs/",
+  "pos": "noun",
+  "th": "จุดอ่อน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "One weakness of our website is that it's slow.",
+    "th": "จุดอ่อนอย่างหนึ่งของเว็บไซต์เราคือโหลดช้า"
+   },
+   {
+    "en": "In interviews, they often ask about your weaknesses.",
+    "th": "ในการสัมภาษณ์ เขามักถามถึงจุดอ่อนของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-212",
+  "word": "award",
+  "ipa": "/əˈwɔrd/",
+  "pos": "noun",
+  "th": "รางวัล",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our team won an award for the best new product.",
+    "th": "ทีมของเราได้รางวัลสินค้าใหม่ยอดเยี่ยม"
+   },
+   {
+    "en": "She received an award for ten years of service.",
+    "th": "เธอได้รับรางวัลจากการทำงานครบสิบปี"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-213",
+  "word": "appreciate",
+  "ipa": "/əˈpriʃieɪt/",
+  "pos": "verb",
+  "th": "ซาบซึ้ง, ขอบคุณ, เห็นคุณค่า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I really appreciate your help with the report.",
+    "th": "ฉันขอบคุณมากที่ช่วยเรื่องรายงาน"
+   },
+   {
+    "en": "We would appreciate a quick reply.",
+    "th": "เราจะขอบคุณมากหากได้รับคำตอบโดยเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-214",
+  "word": "praise",
+  "ipa": "/preɪz/",
+  "pos": "verb",
+  "th": "ชมเชย, ยกย่อง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The manager praised the team for their hard work.",
+    "th": "ผู้จัดการชมทีมที่ทำงานหนัก"
+   },
+   {
+    "en": "Customers praised our quick and friendly service.",
+    "th": "ลูกค้าชมบริการที่รวดเร็วและเป็นมิตรของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-215",
+  "word": "criticize",
+  "ipa": "/ˈkrɪtəsaɪz/",
+  "pos": "verb",
+  "th": "วิจารณ์, ติ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Try not to criticize people in front of others.",
+    "th": "พยายามอย่าตำหนิคนอื่นต่อหน้าคนอื่น"
+   },
+   {
+    "en": "The report was criticized for being too long.",
+    "th": "รายงานถูกวิจารณ์ว่ายาวเกินไป"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-216",
+  "word": "regulation",
+  "ipa": "/ˌrɛɡjəˈleɪʃən/",
+  "pos": "noun",
+  "th": "กฎระเบียบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "All factories must follow the safety regulations.",
+    "th": "โรงงานทุกแห่งต้องปฏิบัติตามกฎความปลอดภัย"
+   },
+   {
+    "en": "There are new regulations for importing food.",
+    "th": "มีกฎระเบียบใหม่เรื่องการนำเข้าอาหาร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-217",
+  "word": "confidential",
+  "ipa": "/ˌkɑnfɪˈdɛnʃəl/",
+  "pos": "adjective",
+  "th": "เป็นความลับ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This information is confidential, so please don't share it.",
+    "th": "ข้อมูลนี้เป็นความลับ โปรดอย่าแชร์"
+   },
+   {
+    "en": "All salaries in the company are kept confidential.",
+    "th": "เงินเดือนทุกคนในบริษัทถูกเก็บเป็นความลับ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-218",
+  "word": "access",
+  "ipa": "/ˈæksɛs/",
+  "pos": "noun",
+  "th": "การเข้าถึง, สิทธิ์เข้าใช้",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Only managers have access to this folder.",
+    "th": "เฉพาะผู้จัดการเท่านั้นที่เข้าถึงโฟลเดอร์นี้ได้"
+   },
+   {
+    "en": "You'll get access to the system on your first day.",
+    "th": "คุณจะได้สิทธิ์เข้าระบบในวันแรกที่เริ่มงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-219",
+  "word": "freelancer",
+  "ipa": "/ˈfrilænsɚ/",
+  "pos": "noun",
+  "th": "ฟรีแลนซ์, ผู้รับงานอิสระ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We hired a freelancer to design our new website.",
+    "th": "เราจ้างฟรีแลนซ์มาออกแบบเว็บไซต์ใหม่"
+   },
+   {
+    "en": "As a freelancer, she works for many different clients.",
+    "th": "ในฐานะฟรีแลนซ์ เธอรับงานจากลูกค้าหลายราย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-220",
+  "word": "self-employed",
+  "ipa": "/ˌsɛlf ɪmˈplɔɪd/",
+  "pos": "adjective",
+  "th": "ประกอบอาชีพอิสระ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My father has been self-employed for twenty years.",
+    "th": "พ่อของฉันทำอาชีพอิสระมายี่สิบปีแล้ว"
+   },
+   {
+    "en": "Being self-employed means you can choose your own hours.",
+    "th": "การทำอาชีพอิสระหมายความว่าคุณเลือกเวลาทำงานเองได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-221",
+  "word": "workforce",
+  "ipa": "/ˈwɝkfɔrs/",
+  "pos": "noun",
+  "th": "กำลังแรงงาน, พนักงานทั้งหมด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Half of our workforce is under thirty years old.",
+    "th": "พนักงานครึ่งหนึ่งของเราอายุต่ำกว่าสามสิบ"
+   },
+   {
+    "en": "The company plans to reduce its workforce next year.",
+    "th": "บริษัทวางแผนลดจำนวนพนักงานในปีหน้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-222",
+  "word": "attendance",
+  "ipa": "/əˈtɛndəns/",
+  "pos": "noun",
+  "th": "การเข้าร่วม, การมาทำงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Attendance at the safety meeting is required for everyone.",
+    "th": "ทุกคนต้องเข้าร่วมการประชุมเรื่องความปลอดภัย"
+   },
+   {
+    "en": "His attendance has been poor this month.",
+    "th": "เดือนนี้เขาขาดงานบ่อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-223",
+  "word": "clock in",
+  "ipa": "/klɑk ɪn/",
+  "pos": "phrase",
+  "th": "ตอกบัตรเข้างาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Workers must clock in before eight o'clock.",
+    "th": "พนักงานต้องตอกบัตรเข้างานก่อนแปดโมง"
+   },
+   {
+    "en": "I forgot to clock in this morning.",
+    "th": "เช้านี้ฉันลืมตอกบัตรเข้างาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-224",
+  "word": "make a living",
+  "ipa": "/meɪk ə ˈlɪvɪŋ/",
+  "pos": "phrase",
+  "th": "หาเลี้ยงชีพ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She makes a living as a freelance translator.",
+    "th": "เธอหาเลี้ยงชีพด้วยการเป็นนักแปลอิสระ"
+   },
+   {
+    "en": "It's hard to make a living from art.",
+    "th": "การหาเลี้ยงชีพด้วยงานศิลปะเป็นเรื่องยาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-225",
+  "word": "relocate",
+  "ipa": "/riˈloʊkeɪt/",
+  "pos": "verb",
+  "th": "ย้ายที่ตั้ง, ย้ายไปทำงานที่อื่น",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company is relocating its office to Chiang Mai.",
+    "th": "บริษัทกำลังย้ายออฟฟิศไปเชียงใหม่"
+   },
+   {
+    "en": "Would you be willing to relocate for this job?",
+    "th": "คุณยินดีย้ายที่อยู่เพื่องานนี้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-226",
+  "word": "replace",
+  "ipa": "/rɪˈpleɪs/",
+  "pos": "verb",
+  "th": "แทนที่, เปลี่ยนใหม่",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need to replace the old printer.",
+    "th": "เราต้องเปลี่ยนเครื่องพิมพ์เครื่องเก่า"
+   },
+   {
+    "en": "Who will replace Anna when she leaves?",
+    "th": "ใครจะมาแทนแอนนาเมื่อเธอลาออก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-227",
+  "word": "mentor",
+  "ipa": "/ˈmɛntɔr/",
+  "pos": "noun",
+  "th": "พี่เลี้ยง, ที่ปรึกษา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Every new employee gets a mentor for the first month.",
+    "th": "พนักงานใหม่ทุกคนจะมีพี่เลี้ยงในเดือนแรก"
+   },
+   {
+    "en": "My mentor taught me how to deal with difficult clients.",
+    "th": "พี่เลี้ยงของฉันสอนวิธีรับมือกับลูกค้าที่จัดการยาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-228",
+  "word": "seminar",
+  "ipa": "/ˈsɛmənɑr/",
+  "pos": "noun",
+  "th": "การสัมมนา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I attended a seminar on online marketing last week.",
+    "th": "สัปดาห์ที่แล้วฉันไปสัมมนาเรื่องการตลาดออนไลน์"
+   },
+   {
+    "en": "The seminar will be held in the main hall.",
+    "th": "การสัมมนาจะจัดที่ห้องโถงใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-229",
+  "word": "expert",
+  "ipa": "/ˈɛkspɝt/",
+  "pos": "noun",
+  "th": "ผู้เชี่ยวชาญ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We asked an expert to check our computer system.",
+    "th": "เราขอให้ผู้เชี่ยวชาญมาตรวจระบบคอมพิวเตอร์"
+   },
+   {
+    "en": "She is an expert in international trade.",
+    "th": "เธอเป็นผู้เชี่ยวชาญด้านการค้าระหว่างประเทศ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-230",
+  "word": "consultant",
+  "ipa": "/kənˈsʌltənt/",
+  "pos": "noun",
+  "th": "ที่ปรึกษา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company hired a consultant to improve its sales.",
+    "th": "บริษัทจ้างที่ปรึกษามาช่วยเพิ่มยอดขาย"
+   },
+   {
+    "en": "She works as a business consultant in Bangkok.",
+    "th": "เธอเป็นที่ปรึกษาธุรกิจอยู่ที่กรุงเทพฯ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-231",
+  "word": "retailer",
+  "ipa": "/ˈriteɪlɚ/",
+  "pos": "noun",
+  "th": "ผู้ค้าปลีก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We sell our products to retailers all over Thailand.",
+    "th": "เราขายสินค้าให้ร้านค้าปลีกทั่วประเทศไทย"
+   },
+   {
+    "en": "Many retailers now sell more online than in stores.",
+    "th": "ผู้ค้าปลีกหลายรายตอนนี้ขายออนไลน์ได้มากกว่าหน้าร้าน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-232",
+  "word": "distribute",
+  "ipa": "/dɪˈstrɪbjut/",
+  "pos": "verb",
+  "th": "แจกจ่าย, กระจายสินค้า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please distribute these handouts before the meeting starts.",
+    "th": "โปรดแจกเอกสารเหล่านี้ก่อนเริ่มประชุม"
+   },
+   {
+    "en": "We distribute our products to over fifty shops.",
+    "th": "เรากระจายสินค้าไปยังร้านค้ากว่าห้าสิบแห่ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-233",
+  "word": "track",
+  "ipa": "/træk/",
+  "pos": "verb",
+  "th": "ติดตาม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "You can track your order on our website.",
+    "th": "คุณติดตามคำสั่งซื้อได้บนเว็บไซต์ของเรา"
+   },
+   {
+    "en": "We use an app to track how much time we spend.",
+    "th": "เราใช้แอปติดตามว่าใช้เวลาไปเท่าไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-234",
+  "word": "quote",
+  "ipa": "/kwoʊt/",
+  "pos": "noun",
+  "th": "ใบเสนอราคา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you send me a quote for two hundred chairs?",
+    "th": "ช่วยส่งใบเสนอราคาเก้าอี้สองร้อยตัวให้ฉันได้ไหม"
+   },
+   {
+    "en": "We got three quotes and chose the cheapest one.",
+    "th": "เราได้ใบเสนอราคาสามใบและเลือกใบที่ถูกที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-235",
+  "word": "affordable",
+  "ipa": "/əˈfɔrdəbəl/",
+  "pos": "adjective",
+  "th": "ราคาไม่แพง, พอจ่ายได้",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We want to offer good food at affordable prices.",
+    "th": "เราต้องการเสนออาหารดี ๆ ในราคาที่จับต้องได้"
+   },
+   {
+    "en": "This software is affordable for small businesses.",
+    "th": "ซอฟต์แวร์นี้ราคาไม่แพงสำหรับธุรกิจเล็ก ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-236",
+  "word": "competitive",
+  "ipa": "/kəmˈpɛtətɪv/",
+  "pos": "adjective",
+  "th": "มีการแข่งขันสูง, สู้ได้ (ราคา)",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We offer a competitive salary and good benefits.",
+    "th": "เราเสนอเงินเดือนที่สู้ได้และสวัสดิการดี"
+   },
+   {
+    "en": "The phone market is very competitive.",
+    "th": "ตลาดโทรศัพท์มีการแข่งขันสูงมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-237",
+  "word": "negotiation",
+  "ipa": "/nɪˌɡoʊʃiˈeɪʃən/",
+  "pos": "noun",
+  "th": "การเจรจาต่อรอง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "After long negotiations, they signed the contract.",
+    "th": "หลังเจรจากันนาน พวกเขาก็เซ็นสัญญา"
+   },
+   {
+    "en": "The negotiation with the supplier went very well.",
+    "th": "การเจรจากับซัพพลายเออร์ไปได้ดีมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-238",
+  "word": "terms",
+  "ipa": "/tɝmz/",
+  "pos": "noun",
+  "th": "เงื่อนไข",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please read the terms of the contract carefully.",
+    "th": "โปรดอ่านเงื่อนไขของสัญญาอย่างละเอียด"
+   },
+   {
+    "en": "We agreed on the terms of payment.",
+    "th": "เราตกลงเงื่อนไขการชำระเงินกันแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-239",
+  "word": "faulty",
+  "ipa": "/ˈfɔlti/",
+  "pos": "adjective",
+  "th": "ชำรุด, บกพร่อง",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The customer returned a faulty laptop.",
+    "th": "ลูกค้านำแล็ปท็อปที่ชำรุดมาคืน"
+   },
+   {
+    "en": "We will replace any faulty products for free.",
+    "th": "เราจะเปลี่ยนสินค้าที่ชำรุดให้ฟรี"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-240",
+  "word": "damaged",
+  "ipa": "/ˈdæmɪdʒd/",
+  "pos": "adjective",
+  "th": "เสียหาย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Some of the boxes arrived damaged.",
+    "th": "กล่องบางใบมาถึงในสภาพเสียหาย"
+   },
+   {
+    "en": "Please take photos of any damaged items.",
+    "th": "โปรดถ่ายรูปสินค้าที่เสียหายไว้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-241",
+  "word": "reassure",
+  "ipa": "/ˌriəˈʃʊr/",
+  "pos": "verb",
+  "th": "ทำให้มั่นใจ, ทำให้สบายใจ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I reassured the customer that the order would arrive tomorrow.",
+    "th": "ฉันยืนยันกับลูกค้าให้สบายใจว่าสินค้าจะมาถึงพรุ่งนี้"
+   },
+   {
+    "en": "The manager reassured staff that nobody would lose their job.",
+    "th": "ผู้จัดการทำให้พนักงานสบายใจว่าจะไม่มีใครตกงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-242",
+  "word": "commitment",
+  "ipa": "/kəˈmɪtmənt/",
+  "pos": "noun",
+  "th": "ความทุ่มเท, ข้อผูกมัด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Thank you for your commitment to the team this year.",
+    "th": "ขอบคุณสำหรับความทุ่มเทให้ทีมตลอดปีนี้"
+   },
+   {
+    "en": "I can't come because I have other commitments.",
+    "th": "ฉันมาไม่ได้เพราะมีภาระอื่นอยู่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-243",
+  "word": "dedicated",
+  "ipa": "/ˈdɛdɪkeɪtɪd/",
+  "pos": "adjective",
+  "th": "ทุ่มเท",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She is a very dedicated and hard worker.",
+    "th": "เธอเป็นคนที่ทุ่มเทและทำงานหนักมาก"
+   },
+   {
+    "en": "We have a dedicated team for online orders.",
+    "th": "เรามีทีมที่ดูแลคำสั่งซื้อออนไลน์โดยเฉพาะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-244",
+  "word": "develop",
+  "ipa": "/dɪˈvɛləp/",
+  "pos": "verb",
+  "th": "พัฒนา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We are developing a new app for our customers.",
+    "th": "เรากำลังพัฒนาแอปใหม่สำหรับลูกค้า"
+   },
+   {
+    "en": "The course helps you develop your leadership skills.",
+    "th": "หลักสูตรนี้ช่วยพัฒนาทักษะภาวะผู้นำของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-245",
+  "word": "development",
+  "ipa": "/dɪˈvɛləpmənt/",
+  "pos": "noun",
+  "th": "การพัฒนา",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new product is still in development.",
+    "th": "สินค้าใหม่ยังอยู่ในขั้นพัฒนา"
+   },
+   {
+    "en": "The company cares about the development of its staff.",
+    "th": "บริษัทใส่ใจการพัฒนาพนักงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-246",
+  "word": "questionnaire",
+  "ipa": "/ˌkwɛstʃəˈnɛr/",
+  "pos": "noun",
+  "th": "แบบสอบถาม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please fill out this short questionnaire about our service.",
+    "th": "โปรดกรอกแบบสอบถามสั้น ๆ เกี่ยวกับบริการของเรา"
+   },
+   {
+    "en": "We sent a questionnaire to all new employees.",
+    "th": "เราส่งแบบสอบถามให้พนักงานใหม่ทุกคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-247",
+  "word": "slogan",
+  "ipa": "/ˈsloʊɡən/",
+  "pos": "noun",
+  "th": "สโลแกน, คำขวัญ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need a short, catchy slogan for the campaign.",
+    "th": "เราต้องการสโลแกนสั้น ๆ ที่จำง่ายสำหรับแคมเปญ"
+   },
+   {
+    "en": "Everyone knows the company's famous slogan.",
+    "th": "ทุกคนรู้จักสโลแกนดังของบริษัทนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-248",
+  "word": "leaflet",
+  "ipa": "/ˈliflɪt/",
+  "pos": "noun",
+  "th": "ใบปลิว, แผ่นพับ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We gave out leaflets about our new shop.",
+    "th": "เราแจกใบปลิวเกี่ยวกับร้านใหม่ของเรา"
+   },
+   {
+    "en": "The leaflet explains our prices and services.",
+    "th": "แผ่นพับอธิบายราคาและบริการของเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-249",
+  "word": "publicity",
+  "ipa": "/pʌbˈlɪsəti/",
+  "pos": "noun",
+  "th": "การประชาสัมพันธ์, การเป็นข่าว",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The event got a lot of publicity on social media.",
+    "th": "งานนี้เป็นที่พูดถึงมากบนโซเชียลมีเดีย"
+   },
+   {
+    "en": "Good publicity can help a small business grow.",
+    "th": "การประชาสัมพันธ์ที่ดีช่วยให้ธุรกิจเล็ก ๆ เติบโตได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-250",
+  "word": "helpdesk",
+  "ipa": "/ˈhɛlpdɛsk/",
+  "pos": "noun",
+  "th": "ฝ่ายช่วยเหลือ, เฮลป์เดสก์",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Call the helpdesk if you forget your password.",
+    "th": "โทรหาฝ่ายเฮลป์เดสก์ถ้าคุณลืมรหัสผ่าน"
+   },
+   {
+    "en": "The helpdesk is open from eight until six.",
+    "th": "ฝ่ายช่วยเหลือเปิดตั้งแต่แปดโมงถึงหกโมงเย็น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-251",
+  "word": "courier",
+  "ipa": "/ˈkʊriɚ/",
+  "pos": "noun",
+  "th": "บริการรับส่งด่วน, พนักงานส่งของ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We'll send the documents by courier today.",
+    "th": "วันนี้เราจะส่งเอกสารทางบริการส่งด่วน"
+   },
+   {
+    "en": "The courier arrived with the package at noon.",
+    "th": "พนักงานส่งของมาถึงพร้อมพัสดุตอนเที่ยง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-252",
+  "word": "stationery",
+  "ipa": "/ˈsteɪʃənɛri/",
+  "pos": "noun",
+  "th": "เครื่องเขียน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We order stationery for the office once a month.",
+    "th": "เราสั่งเครื่องเขียนสำหรับออฟฟิศเดือนละครั้ง"
+   },
+   {
+    "en": "The stationery cupboard is next to the printer.",
+    "th": "ตู้เครื่องเขียนอยู่ข้างเครื่องพิมพ์"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-253",
+  "word": "in person",
+  "ipa": "/ɪn ˈpɝsən/",
+  "pos": "phrase",
+  "th": "ด้วยตัวเอง, ตัวต่อตัว",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'd prefer to discuss this in person, not by email.",
+    "th": "ฉันอยากคุยเรื่องนี้ต่อหน้ามากกว่าทางอีเมล"
+   },
+   {
+    "en": "You need to sign the contract in person.",
+    "th": "คุณต้องมาเซ็นสัญญาด้วยตัวเอง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-254",
+  "word": "networking",
+  "ipa": "/ˈnɛtwɝkɪŋ/",
+  "pos": "noun",
+  "th": "การสร้างเครือข่าย",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Networking events are a great way to meet new clients.",
+    "th": "งานสร้างเครือข่ายเป็นวิธีที่ดีในการพบลูกค้าใหม่"
+   },
+   {
+    "en": "She found her job through networking.",
+    "th": "เธอได้งานนี้ผ่านการสร้างเครือข่ายคนรู้จัก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-255",
+  "word": "small talk",
+  "ipa": "/smɔl tɔk/",
+  "pos": "noun",
+  "th": "การคุยเล่น, การชวนคุยทั่วไป",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We made small talk before the meeting started.",
+    "th": "เราคุยเล่นกันก่อนการประชุมจะเริ่ม"
+   },
+   {
+    "en": "I find small talk with new clients quite difficult.",
+    "th": "ฉันว่าการชวนลูกค้าใหม่คุยเล่นค่อนข้างยาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-256",
+  "word": "team building",
+  "ipa": "/tim ˈbɪldɪŋ/",
+  "pos": "noun",
+  "th": "การสร้างทีม, กิจกรรมสร้างทีม",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We're going to the beach for a team building weekend.",
+    "th": "เราจะไปทะเลเพื่อทำกิจกรรมสร้างทีมช่วงสุดสัปดาห์"
+   },
+   {
+    "en": "Team building activities help people work better together.",
+    "th": "กิจกรรมสร้างทีมช่วยให้คนทำงานร่วมกันได้ดีขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-257",
+  "word": "overdue",
+  "ipa": "/ˌoʊvɚˈdu/",
+  "pos": "adjective",
+  "th": "เลยกำหนด, ค้างชำระ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This invoice is two weeks overdue.",
+    "th": "ใบแจ้งหนี้นี้เลยกำหนดชำระมาสองสัปดาห์แล้ว"
+   },
+   {
+    "en": "The report is overdue, so please finish it today.",
+    "th": "รายงานเลยกำหนดส่งแล้ว ช่วยทำให้เสร็จวันนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-258",
+  "word": "run late",
+  "ipa": "/rʌn leɪt/",
+  "pos": "phrase",
+  "th": "ช้ากว่ากำหนด, ล่าช้า",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sorry, I'm running late because of the traffic.",
+    "th": "ขอโทษ ฉันจะไปช้าหน่อยเพราะรถติด"
+   },
+   {
+    "en": "The meeting ran late, so I missed my train.",
+    "th": "การประชุมเลิกช้า ฉันเลยตกรถไฟ"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-259",
+  "word": "stay late",
+  "ipa": "/steɪ leɪt/",
+  "pos": "phrase",
+  "th": "อยู่ทำงานดึก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I had to stay late to finish the presentation.",
+    "th": "ฉันต้องอยู่ดึกเพื่อทำการนำเสนอให้เสร็จ"
+   },
+   {
+    "en": "Nobody likes to stay late on a Friday.",
+    "th": "ไม่มีใครชอบอยู่ทำงานดึกในวันศุกร์"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-260",
+  "word": "stressful",
+  "ipa": "/ˈstrɛsfəl/",
+  "pos": "adjective",
+  "th": "เครียด, ทำให้เครียด",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Working in sales can be very stressful.",
+    "th": "การทำงานฝ่ายขายอาจเครียดมาก"
+   },
+   {
+    "en": "It was a stressful week with three deadlines.",
+    "th": "เป็นสัปดาห์ที่เครียดเพราะมีงานต้องส่งสามชิ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-261",
+  "word": "overworked",
+  "ipa": "/ˌoʊvɚˈwɝkt/",
+  "pos": "adjective",
+  "th": "ทำงานหนักเกินไป",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Many nurses feel tired and overworked.",
+    "th": "พยาบาลหลายคนรู้สึกเหนื่อยและทำงานหนักเกินไป"
+   },
+   {
+    "en": "The team is overworked and needs more help.",
+    "th": "ทีมทำงานหนักเกินไปและต้องการคนช่วยเพิ่ม"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-262",
+  "word": "work-life balance",
+  "ipa": "/ˈwɝk laɪf ˈbæləns/",
+  "pos": "noun",
+  "th": "สมดุลชีวิตกับการทำงาน",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Flexible hours help staff have a better work-life balance.",
+    "th": "เวลาทำงานที่ยืดหยุ่นช่วยให้พนักงานมีสมดุลชีวิตที่ดีขึ้น"
+   },
+   {
+    "en": "A good work-life balance is important to me.",
+    "th": "สมดุลระหว่างงานกับชีวิตส่วนตัวสำคัญสำหรับฉัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-263",
+  "word": "fire drill",
+  "ipa": "/faɪɚ drɪl/",
+  "pos": "noun",
+  "th": "การซ้อมหนีไฟ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have a fire drill at ten o'clock this morning.",
+    "th": "เช้านี้เรามีการซ้อมหนีไฟตอนสิบโมง"
+   },
+   {
+    "en": "During the fire drill, everyone left the building quickly.",
+    "th": "ระหว่างซ้อมหนีไฟ ทุกคนออกจากอาคารอย่างรวดเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-264",
+  "word": "inspect",
+  "ipa": "/ɪnˈspɛkt/",
+  "pos": "verb",
+  "th": "ตรวจสอบ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Someone will inspect the kitchen next week.",
+    "th": "จะมีคนมาตรวจห้องครัวสัปดาห์หน้า"
+   },
+   {
+    "en": "We inspect every product before it leaves the factory.",
+    "th": "เราตรวจสอบสินค้าทุกชิ้นก่อนออกจากโรงงาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-265",
+  "word": "supervise",
+  "ipa": "/ˈsupɚvaɪz/",
+  "pos": "verb",
+  "th": "ควบคุมดูแล",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She supervises a team of ten workers.",
+    "th": "เธอควบคุมดูแลคนงานสิบคน"
+   },
+   {
+    "en": "New staff are supervised closely for the first month.",
+    "th": "พนักงานใหม่จะได้รับการดูแลอย่างใกล้ชิดในเดือนแรก"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-266",
+  "word": "report to",
+  "ipa": "/rɪˈpɔrt tu/",
+  "pos": "phrase",
+  "th": "ขึ้นตรงต่อ, รายงานต่อ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "In this job, you will report to the sales director.",
+    "th": "ในงานนี้ คุณจะขึ้นตรงต่อผู้อำนวยการฝ่ายขาย"
+   },
+   {
+    "en": "Who do you report to in your department?",
+    "th": "ในแผนกของคุณ คุณขึ้นตรงกับใคร"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-267",
+  "word": "sign off",
+  "ipa": "/saɪn ɔf/",
+  "pos": "phrase",
+  "th": "อนุมัติ, เซ็นอนุมัติ",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The manager has to sign off on all big orders.",
+    "th": "ผู้จัดการต้องเซ็นอนุมัติคำสั่งซื้อใหญ่ทุกรายการ"
+   },
+   {
+    "en": "Has the director signed off on the budget yet?",
+    "th": "ผู้อำนวยการอนุมัติงบประมาณแล้วหรือยัง"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-268",
+  "word": "concern",
+  "ipa": "/kənˈsɝn/",
+  "pos": "noun",
+  "th": "ความกังวล",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "If you have any concerns, please talk to HR.",
+    "th": "ถ้าคุณมีข้อกังวลใด ๆ โปรดคุยกับฝ่ายบุคคล"
+   },
+   {
+    "en": "Staff raised concerns about the new working hours.",
+    "th": "พนักงานแสดงความกังวลเรื่องเวลาทำงานใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-269",
+  "word": "according to",
+  "ipa": "/əˈkɔrdɪŋ tu/",
+  "pos": "preposition",
+  "th": "ตามที่, อ้างอิงจาก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "According to the report, sales fell by ten percent.",
+    "th": "ตามรายงาน ยอดขายลดลงสิบเปอร์เซ็นต์"
+   },
+   {
+    "en": "Everything on the project went according to plan.",
+    "th": "ทุกอย่างในโครงการเป็นไปตามแผน"
+   }
+  ]
+ },
+ {
+  "id": "b1-work-270",
+  "word": "due to",
+  "ipa": "/du tu/",
+  "pos": "preposition",
+  "th": "เนื่องจาก",
+  "level": "B1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The flight was canceled due to bad weather.",
+    "th": "เที่ยวบินถูกยกเลิกเนื่องจากสภาพอากาศไม่ดี"
+   },
+   {
+    "en": "Due to high demand, delivery may take longer.",
+    "th": "เนื่องจากมีความต้องการสูง การจัดส่งอาจใช้เวลานานขึ้น"
+   }
+  ]
+ }
+]

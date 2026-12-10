@@ -1,0 +1,3802 @@
+[
+ {
+  "id": "a2-daily-001",
+  "word": "shoulder",
+  "ipa": "/ˈʃoʊldɚ/",
+  "pos": "noun",
+  "th": "ไหล่",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My shoulder hurts after the long swim.",
+    "th": "ไหล่ฉันเจ็บหลังจากว่ายน้ำนาน"
+   },
+   {
+    "en": "He carried his son on his shoulders.",
+    "th": "เขาให้ลูกชายขี่คอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-002",
+  "word": "knee",
+  "ipa": "/ni/",
+  "pos": "noun",
+  "th": "เข่า",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I hurt my knee when I fell.",
+    "th": "ฉันเจ็บเข่าตอนหกล้ม"
+   },
+   {
+    "en": "Bend your knees when you lift heavy boxes.",
+    "th": "งอเข่าเวลายกกล่องหนัก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-003",
+  "word": "stomach",
+  "ipa": "/ˈstʌmək/",
+  "pos": "noun",
+  "th": "ท้อง, กระเพาะอาหาร",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My stomach feels strange after that soup.",
+    "th": "ท้องฉันรู้สึกแปลก ๆ หลังกินซุปนั้น"
+   },
+   {
+    "en": "Don't swim right after eating; your stomach is full.",
+    "th": "อย่าว่ายน้ำทันทีหลังกินข้าว ท้องยังอิ่มอยู่"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-004",
+  "word": "throat",
+  "ipa": "/θroʊt/",
+  "pos": "noun",
+  "th": "คอ, ลำคอ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a sore throat this morning.",
+    "th": "เช้านี้ฉันเจ็บคอ"
+   },
+   {
+    "en": "Drink warm water if your throat feels dry.",
+    "th": "ดื่มน้ำอุ่นถ้ารู้สึกคอแห้ง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-005",
+  "word": "neck",
+  "ipa": "/nɛk/",
+  "pos": "noun",
+  "th": "คอ (ส่วนนอก)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She wears a gold chain around her neck.",
+    "th": "เธอใส่สร้อยทองที่คอ"
+   },
+   {
+    "en": "My neck hurts from looking at my phone.",
+    "th": "คอฉันปวดเพราะก้มดูโทรศัพท์"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-006",
+  "word": "skin",
+  "ipa": "/skɪn/",
+  "pos": "noun",
+  "th": "ผิว, ผิวหนัง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Use sun cream to protect your skin.",
+    "th": "ทาครีมกันแดดเพื่อปกป้องผิว"
+   },
+   {
+    "en": "Her skin gets dry in the cold season.",
+    "th": "ผิวเธอแห้งในหน้าหนาว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-007",
+  "word": "blood",
+  "ipa": "/blʌd/",
+  "pos": "noun",
+  "th": "เลือด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There was blood on his shirt after the fall.",
+    "th": "มีเลือดติดเสื้อเขาหลังจากหกล้ม"
+   },
+   {
+    "en": "The nurse took some blood for a test.",
+    "th": "พยาบาลเจาะเลือดไปตรวจ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-008",
+  "word": "bone",
+  "ipa": "/boʊn/",
+  "pos": "noun",
+  "th": "กระดูก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He broke a bone in his arm.",
+    "th": "เขากระดูกแขนหัก"
+   },
+   {
+    "en": "Milk is good for your bones.",
+    "th": "นมดีต่อกระดูก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-009",
+  "word": "sneeze",
+  "ipa": "/sniz/",
+  "pos": "verb",
+  "th": "จาม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Cover your mouth when you sneeze.",
+    "th": "ปิดปากเวลาจาม"
+   },
+   {
+    "en": "Dust always makes me sneeze.",
+    "th": "ฝุ่นทำให้ฉันจามทุกที"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-010",
+  "word": "flu",
+  "ipa": "/flu/",
+  "pos": "noun",
+  "th": "ไข้หวัดใหญ่",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I stayed home all week with the flu.",
+    "th": "ฉันเป็นไข้หวัดใหญ่ อยู่บ้านทั้งสัปดาห์"
+   },
+   {
+    "en": "Many children get the flu in winter.",
+    "th": "เด็กหลายคนเป็นไข้หวัดใหญ่ในหน้าหนาว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-011",
+  "word": "ill",
+  "ipa": "/ɪl/",
+  "pos": "adjective",
+  "th": "ป่วย, ไม่สบาย",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She was ill, so she missed the party.",
+    "th": "เธอป่วยเลยไม่ได้ไปงานปาร์ตี้"
+   },
+   {
+    "en": "My grandfather has been ill for two weeks.",
+    "th": "คุณตาป่วยมาสองสัปดาห์แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-012",
+  "word": "pain",
+  "ipa": "/peɪn/",
+  "pos": "noun",
+  "th": "ความเจ็บปวด, อาการปวด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a pain in my back.",
+    "th": "ฉันปวดหลัง"
+   },
+   {
+    "en": "Take this pill if the pain gets worse.",
+    "th": "กินยาเม็ดนี้ถ้าปวดมากขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-013",
+  "word": "pill",
+  "ipa": "/pɪl/",
+  "pos": "noun",
+  "th": "ยาเม็ด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Take one pill after each meal.",
+    "th": "กินยาครั้งละหนึ่งเม็ดหลังอาหารทุกมื้อ"
+   },
+   {
+    "en": "I forgot to take my pills this morning.",
+    "th": "เช้านี้ฉันลืมกินยา"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-014",
+  "word": "rest",
+  "ipa": "/rɛst/",
+  "pos": "verb",
+  "th": "พัก, พักผ่อน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You should rest for a few days.",
+    "th": "คุณควรพักสักสองสามวัน"
+   },
+   {
+    "en": "Let's stop and rest under that tree.",
+    "th": "หยุดพักใต้ต้นไม้นั้นกันเถอะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-015",
+  "word": "fit",
+  "ipa": "/fɪt/",
+  "pos": "adjective",
+  "th": "ฟิต, แข็งแรง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She runs every morning to stay fit.",
+    "th": "เธอวิ่งทุกเช้าเพื่อให้ร่างกายแข็งแรง"
+   },
+   {
+    "en": "I want to get fit before summer.",
+    "th": "ฉันอยากฟิตหุ่นก่อนหน้าร้อน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-016",
+  "word": "lose weight",
+  "ipa": "/luz weɪt/",
+  "pos": "phrase",
+  "th": "ลดน้ำหนัก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He wants to lose weight this year.",
+    "th": "ปีนี้เขาอยากลดน้ำหนัก"
+   },
+   {
+    "en": "I lost weight by walking every day.",
+    "th": "ฉันน้ำหนักลดเพราะเดินทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-017",
+  "word": "catch a cold",
+  "ipa": "/kætʃ ə koʊld/",
+  "pos": "phrase",
+  "th": "เป็นหวัด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Wear a jacket, or you'll catch a cold.",
+    "th": "ใส่เสื้อแจ็กเก็ตนะ ไม่งั้นจะเป็นหวัด"
+   },
+   {
+    "en": "I caught a cold after the rainy trip.",
+    "th": "ฉันเป็นหวัดหลังจากไปเที่ยวตอนฝนตก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-018",
+  "word": "stomachache",
+  "ipa": "/ˈstʌməkeɪk/",
+  "pos": "noun",
+  "th": "ปวดท้อง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a stomachache after eating too much.",
+    "th": "ฉันปวดท้องเพราะกินเยอะเกินไป"
+   },
+   {
+    "en": "The spicy food gave him a stomachache.",
+    "th": "อาหารเผ็ดทำให้เขาปวดท้อง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-019",
+  "word": "painful",
+  "ipa": "/ˈpeɪnfəl/",
+  "pos": "adjective",
+  "th": "เจ็บ, เจ็บปวด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My tooth is very painful today.",
+    "th": "วันนี้ฟันฉันปวดมาก"
+   },
+   {
+    "en": "Walking was painful after the accident.",
+    "th": "หลังอุบัติเหตุ เดินแล้วเจ็บ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-020",
+  "word": "clinic",
+  "ipa": "/ˈklɪnɪk/",
+  "pos": "noun",
+  "th": "คลินิก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There is a small clinic near my house.",
+    "th": "มีคลินิกเล็ก ๆ ใกล้บ้านฉัน"
+   },
+   {
+    "en": "I went to the clinic for a checkup.",
+    "th": "ฉันไปคลินิกเพื่อตรวจสุขภาพ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-021",
+  "word": "cut",
+  "ipa": "/kʌt/",
+  "pos": "verb",
+  "th": "บาด, ตัด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I cut my finger while making dinner.",
+    "th": "ฉันทำมีดบาดนิ้วตอนทำอาหารเย็น"
+   },
+   {
+    "en": "Can you cut the bread for me?",
+    "th": "ช่วยหั่นขนมปังให้หน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-022",
+  "word": "toothbrush",
+  "ipa": "/ˈtuθbrʌʃ/",
+  "pos": "noun",
+  "th": "แปรงสีฟัน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I need a new toothbrush.",
+    "th": "ฉันต้องการแปรงสีฟันอันใหม่"
+   },
+   {
+    "en": "Don't forget to pack your toothbrush.",
+    "th": "อย่าลืมเก็บแปรงสีฟันใส่กระเป๋า"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-023",
+  "word": "toothpaste",
+  "ipa": "/ˈtuθpeɪst/",
+  "pos": "noun",
+  "th": "ยาสีฟัน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We have run out of toothpaste again.",
+    "th": "ยาสีฟันหมดอีกแล้ว"
+   },
+   {
+    "en": "Put a little toothpaste on your toothbrush.",
+    "th": "บีบยาสีฟันใส่แปรงนิดเดียว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-024",
+  "word": "shampoo",
+  "ipa": "/ʃæmˈpu/",
+  "pos": "noun",
+  "th": "แชมพู",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This shampoo smells really nice.",
+    "th": "แชมพูนี้หอมมาก"
+   },
+   {
+    "en": "I wash my hair with shampoo every day.",
+    "th": "ฉันสระผมด้วยแชมพูทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-025",
+  "word": "soap",
+  "ipa": "/soʊp/",
+  "pos": "noun",
+  "th": "สบู่",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Wash your hands with soap and water.",
+    "th": "ล้างมือด้วยสบู่และน้ำ"
+   },
+   {
+    "en": "There is no soap in the bathroom.",
+    "th": "ในห้องน้ำไม่มีสบู่"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-026",
+  "word": "sink",
+  "ipa": "/sɪŋk/",
+  "pos": "noun",
+  "th": "อ่างล้างจาน, อ่างล้างหน้า",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Put the dirty cups in the sink.",
+    "th": "เอาแก้วสกปรกไปไว้ในซิงก์"
+   },
+   {
+    "en": "The kitchen sink is full of dishes.",
+    "th": "ซิงก์ในครัวเต็มไปด้วยจาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-027",
+  "word": "mirror",
+  "ipa": "/ˈmɪrɚ/",
+  "pos": "noun",
+  "th": "กระจกเงา",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She looked at herself in the mirror.",
+    "th": "เธอส่องกระจกดูตัวเอง"
+   },
+   {
+    "en": "There is a big mirror in the hall.",
+    "th": "มีกระจกบานใหญ่อยู่ที่โถงทางเดิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-028",
+  "word": "carpet",
+  "ipa": "/ˈkɑrpɪt/",
+  "pos": "noun",
+  "th": "พรม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please take off your shoes on the carpet.",
+    "th": "กรุณาถอดรองเท้าก่อนเหยียบพรม"
+   },
+   {
+    "en": "I spilled coffee on the new carpet.",
+    "th": "ฉันทำกาแฟหกใส่พรมผืนใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-029",
+  "word": "curtain",
+  "ipa": "/ˈkɝtn/",
+  "pos": "noun",
+  "th": "ผ้าม่าน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Open the curtains and let the sun in.",
+    "th": "เปิดม่านให้แดดส่องเข้ามา"
+   },
+   {
+    "en": "We bought new curtains for the bedroom.",
+    "th": "เราซื้อผ้าม่านใหม่สำหรับห้องนอน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-030",
+  "word": "roof",
+  "ipa": "/ruf/",
+  "pos": "noun",
+  "th": "หลังคา",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Water is coming through the roof.",
+    "th": "น้ำรั่วจากหลังคา"
+   },
+   {
+    "en": "The cat is sitting on the roof again.",
+    "th": "แมวขึ้นไปนั่งบนหลังคาอีกแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-031",
+  "word": "garage",
+  "ipa": "/ɡəˈrɑʒ/",
+  "pos": "noun",
+  "th": "โรงรถ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My dad keeps his bike in the garage.",
+    "th": "พ่อเก็บจักรยานไว้ในโรงรถ"
+   },
+   {
+    "en": "The car is in the garage.",
+    "th": "รถอยู่ในโรงรถ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-032",
+  "word": "furniture",
+  "ipa": "/ˈfɝnɪtʃɚ/",
+  "pos": "noun",
+  "th": "เฟอร์นิเจอร์",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We need some new furniture for the living room.",
+    "th": "เราต้องการเฟอร์นิเจอร์ใหม่สำหรับห้องนั่งเล่น"
+   },
+   {
+    "en": "The furniture in this apartment is very old.",
+    "th": "เฟอร์นิเจอร์ในห้องนี้เก่ามาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-033",
+  "word": "iron",
+  "ipa": "/ˈaɪɚn/",
+  "pos": "verb",
+  "th": "รีดผ้า",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I iron my shirts on Sunday evening.",
+    "th": "ฉันรีดเสื้อเชิ้ตตอนเย็นวันอาทิตย์"
+   },
+   {
+    "en": "Can you iron this dress for me?",
+    "th": "ช่วยรีดชุดนี้ให้หน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-034",
+  "word": "sweep",
+  "ipa": "/swip/",
+  "pos": "verb",
+  "th": "กวาด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please sweep the floor after dinner.",
+    "th": "ช่วยกวาดพื้นหลังกินข้าวเย็นด้วย"
+   },
+   {
+    "en": "He swept the leaves from the front yard.",
+    "th": "เขากวาดใบไม้ที่สนามหน้าบ้าน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-035",
+  "word": "mop",
+  "ipa": "/mɑp/",
+  "pos": "verb",
+  "th": "ถูพื้น",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I mop the kitchen floor every weekend.",
+    "th": "ฉันถูพื้นครัวทุกสุดสัปดาห์"
+   },
+   {
+    "en": "Don't walk there; I just mopped it.",
+    "th": "อย่าเดินตรงนั้น ฉันเพิ่งถูพื้นเสร็จ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-036",
+  "word": "dust",
+  "ipa": "/dʌst/",
+  "pos": "verb",
+  "th": "ปัดฝุ่น",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Can you dust the shelves in the living room?",
+    "th": "ช่วยปัดฝุ่นชั้นวางในห้องนั่งเล่นหน่อย"
+   },
+   {
+    "en": "She dusts the furniture once a week.",
+    "th": "เธอปัดฝุ่นเฟอร์นิเจอร์สัปดาห์ละครั้ง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-037",
+  "word": "wipe",
+  "ipa": "/waɪp/",
+  "pos": "verb",
+  "th": "เช็ด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Wipe the table before we eat.",
+    "th": "เช็ดโต๊ะก่อนกินข้าว"
+   },
+   {
+    "en": "He wiped his hands on a towel.",
+    "th": "เขาเช็ดมือด้วยผ้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-038",
+  "word": "fold",
+  "ipa": "/foʊld/",
+  "pos": "verb",
+  "th": "พับ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please fold the clothes and put them away.",
+    "th": "ช่วยพับผ้าแล้วเก็บเข้าที่ด้วย"
+   },
+   {
+    "en": "She folded the letter and put it in her bag.",
+    "th": "เธอพับจดหมายใส่กระเป๋า"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-039",
+  "word": "hang up",
+  "ipa": "/hæŋ ʌp/",
+  "pos": "phrase",
+  "th": "แขวน, วางสาย",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Hang up your coat when you come in.",
+    "th": "แขวนเสื้อโค้ทด้วยเวลาเข้ามา"
+   },
+   {
+    "en": "Don't hang up; I have one more question.",
+    "th": "อย่าเพิ่งวางสาย ฉันมีอีกคำถามหนึ่ง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-040",
+  "word": "put away",
+  "ipa": "/pʊt əˈweɪ/",
+  "pos": "phrase",
+  "th": "เก็บเข้าที่",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Put away your toys before bedtime.",
+    "th": "เก็บของเล่นให้เรียบร้อยก่อนนอน"
+   },
+   {
+    "en": "I put the dishes away after dinner.",
+    "th": "ฉันเก็บจานเข้าที่หลังมื้อเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-041",
+  "word": "throw away",
+  "ipa": "/θroʊ əˈweɪ/",
+  "pos": "phrase",
+  "th": "ทิ้ง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Don't throw away that box; I need it.",
+    "th": "อย่าทิ้งกล่องนั้นนะ ฉันต้องใช้"
+   },
+   {
+    "en": "We threw away the old sofa last week.",
+    "th": "เราทิ้งโซฟาเก่าไปเมื่อสัปดาห์ที่แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-042",
+  "word": "make the bed",
+  "ipa": "/meɪk ðə bɛd/",
+  "pos": "phrase",
+  "th": "ปูที่นอน, เก็บที่นอน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I make the bed every morning.",
+    "th": "ฉันเก็บที่นอนทุกเช้า"
+   },
+   {
+    "en": "Did you make the bed before school?",
+    "th": "ก่อนไปโรงเรียนเก็บที่นอนแล้วหรือยัง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-043",
+  "word": "do the dishes",
+  "ipa": "/du ðə ˈdɪʃɪz/",
+  "pos": "phrase",
+  "th": "ล้างจาน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It's your turn to do the dishes tonight.",
+    "th": "คืนนี้ถึงตาเธอล้างจาน"
+   },
+   {
+    "en": "I did the dishes while she cooked.",
+    "th": "ฉันล้างจานตอนที่เธอทำอาหาร"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-044",
+  "word": "dishwasher",
+  "ipa": "/ˈdɪʃwɑʃɚ/",
+  "pos": "noun",
+  "th": "เครื่องล้างจาน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Put the plates in the dishwasher, please.",
+    "th": "เอาจานใส่เครื่องล้างจานหน่อย"
+   },
+   {
+    "en": "Our dishwasher is broken again.",
+    "th": "เครื่องล้างจานที่บ้านเสียอีกแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-045",
+  "word": "washing machine",
+  "ipa": "/ˈwɑʃɪŋ məˈʃin/",
+  "pos": "noun",
+  "th": "เครื่องซักผ้า",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The washing machine is very noisy.",
+    "th": "เครื่องซักผ้าเสียงดังมาก"
+   },
+   {
+    "en": "Put your dirty clothes in the washing machine.",
+    "th": "เอาเสื้อผ้าสกปรกใส่เครื่องซักผ้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-046",
+  "word": "fridge",
+  "ipa": "/frɪdʒ/",
+  "pos": "noun",
+  "th": "ตู้เย็น",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There is some cold juice in the fridge.",
+    "th": "มีน้ำผลไม้เย็น ๆ ในตู้เย็น"
+   },
+   {
+    "en": "Put the milk back in the fridge.",
+    "th": "เอานมกลับไปใส่ตู้เย็น"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-047",
+  "word": "oven",
+  "ipa": "/ˈʌvən/",
+  "pos": "noun",
+  "th": "เตาอบ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The cake is still in the oven.",
+    "th": "เค้กยังอยู่ในเตาอบ"
+   },
+   {
+    "en": "Turn on the oven before you start cooking.",
+    "th": "เปิดเตาอบก่อนเริ่มทำอาหาร"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-048",
+  "word": "microwave",
+  "ipa": "/ˈmaɪkroʊweɪv/",
+  "pos": "noun",
+  "th": "ไมโครเวฟ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Heat the soup in the microwave.",
+    "th": "อุ่นซุปในไมโครเวฟ"
+   },
+   {
+    "en": "Our microwave makes a strange sound.",
+    "th": "ไมโครเวฟที่บ้านมีเสียงแปลก ๆ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-049",
+  "word": "freezer",
+  "ipa": "/ˈfrizɚ/",
+  "pos": "noun",
+  "th": "ช่องแช่แข็ง, ตู้แช่แข็ง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There is ice cream in the freezer.",
+    "th": "มีไอศกรีมอยู่ในช่องแช่แข็ง"
+   },
+   {
+    "en": "I keep fish and meat in the freezer.",
+    "th": "ฉันเก็บปลาและเนื้อไว้ในช่องแช่แข็ง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-050",
+  "word": "light bulb",
+  "ipa": "/laɪt bʌlb/",
+  "pos": "noun",
+  "th": "หลอดไฟ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The light bulb in the bathroom is broken.",
+    "th": "หลอดไฟในห้องน้ำขาด"
+   },
+   {
+    "en": "Can you change the light bulb for me?",
+    "th": "ช่วยเปลี่ยนหลอดไฟให้หน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-051",
+  "word": "bake",
+  "ipa": "/beɪk/",
+  "pos": "verb",
+  "th": "อบ (ขนม)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My mom bakes bread every Saturday.",
+    "th": "แม่อบขนมปังทุกวันเสาร์"
+   },
+   {
+    "en": "Let's bake a cake for his birthday.",
+    "th": "อบเค้กวันเกิดให้เขากันเถอะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-052",
+  "word": "roast",
+  "ipa": "/roʊst/",
+  "pos": "verb",
+  "th": "อบ, ย่าง (เนื้อ ผัก)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We roasted a chicken for dinner.",
+    "th": "เราอบไก่ทั้งตัวเป็นมื้อเย็น"
+   },
+   {
+    "en": "Roast the vegetables for thirty minutes.",
+    "th": "อบผักประมาณสามสิบนาที"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-053",
+  "word": "chop",
+  "ipa": "/tʃɑp/",
+  "pos": "verb",
+  "th": "สับ, หั่น",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Chop the onions into small pieces.",
+    "th": "หั่นหัวหอมเป็นชิ้นเล็ก ๆ"
+   },
+   {
+    "en": "He is chopping vegetables for the soup.",
+    "th": "เขากำลังหั่นผักใส่ซุป"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-054",
+  "word": "slice",
+  "ipa": "/slaɪs/",
+  "pos": "noun",
+  "th": "ชิ้น, แผ่น",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Would you like a slice of cake?",
+    "th": "อยากได้เค้กสักชิ้นไหม"
+   },
+   {
+    "en": "I had two slices of toast for breakfast.",
+    "th": "มื้อเช้าฉันกินขนมปังปิ้งสองแผ่น"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-055",
+  "word": "mix",
+  "ipa": "/mɪks/",
+  "pos": "verb",
+  "th": "ผสม, คลุก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Mix the eggs and the flour together.",
+    "th": "ผสมไข่กับแป้งให้เข้ากัน"
+   },
+   {
+    "en": "She mixed some sugar into her coffee.",
+    "th": "เธอใส่น้ำตาลคนลงในกาแฟ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-056",
+  "word": "pour",
+  "ipa": "/pɔr/",
+  "pos": "verb",
+  "th": "เท, ริน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Can you pour me a glass of water?",
+    "th": "ช่วยรินน้ำให้ฉันแก้วหนึ่งได้ไหม"
+   },
+   {
+    "en": "Pour the sauce over the rice.",
+    "th": "ราดซอสลงบนข้าว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-057",
+  "word": "peel",
+  "ipa": "/pil/",
+  "pos": "verb",
+  "th": "ปอกเปลือก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Peel the potatoes before you cook them.",
+    "th": "ปอกมันฝรั่งก่อนเอาไปทำอาหาร"
+   },
+   {
+    "en": "She peeled an orange for her son.",
+    "th": "เธอปอกส้มให้ลูกชาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-058",
+  "word": "grill",
+  "ipa": "/ɡrɪl/",
+  "pos": "verb",
+  "th": "ย่าง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We grilled fish on the beach.",
+    "th": "เราย่างปลากันที่ชายหาด"
+   },
+   {
+    "en": "Dad likes to grill meat on Sundays.",
+    "th": "พ่อชอบย่างเนื้อวันอาทิตย์"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-059",
+  "word": "flour",
+  "ipa": "/ˈflaʊɚ/",
+  "pos": "noun",
+  "th": "แป้ง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You need flour, eggs, and milk for pancakes.",
+    "th": "ทำแพนเค้กต้องใช้แป้ง ไข่ และนม"
+   },
+   {
+    "en": "We have no flour left in the kitchen.",
+    "th": "ในครัวไม่มีแป้งเหลือแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-060",
+  "word": "pepper",
+  "ipa": "/ˈpɛpɚ/",
+  "pos": "noun",
+  "th": "พริกไทย, พริกหยวก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Add some salt and pepper to the soup.",
+    "th": "เติมเกลือกับพริกไทยลงในซุปนิดหน่อย"
+   },
+   {
+    "en": "I put red peppers in the salad.",
+    "th": "ฉันใส่พริกหยวกแดงในสลัด"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-061",
+  "word": "garlic",
+  "ipa": "/ˈɡɑrlɪk/",
+  "pos": "noun",
+  "th": "กระเทียม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Thai food often has a lot of garlic.",
+    "th": "อาหารไทยมักใส่กระเทียมเยอะ"
+   },
+   {
+    "en": "Fry the garlic until it turns brown.",
+    "th": "ผัดกระเทียมจนเป็นสีน้ำตาล"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-062",
+  "word": "onion",
+  "ipa": "/ˈʌnjən/",
+  "pos": "noun",
+  "th": "หัวหอม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Cutting onions always makes me cry.",
+    "th": "หั่นหัวหอมทีไรน้ำตาไหลทุกที"
+   },
+   {
+    "en": "Add one onion and two tomatoes.",
+    "th": "ใส่หัวหอมหนึ่งหัวกับมะเขือเทศสองลูก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-063",
+  "word": "mushroom",
+  "ipa": "/ˈmʌʃrum/",
+  "pos": "noun",
+  "th": "เห็ด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'd like a pizza with mushrooms, please.",
+    "th": "ขอพิซซ่าหน้าเห็ด"
+   },
+   {
+    "en": "She doesn't eat mushrooms at all.",
+    "th": "เธอไม่กินเห็ดเลย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-064",
+  "word": "sauce",
+  "ipa": "/sɔs/",
+  "pos": "noun",
+  "th": "ซอส, น้ำจิ้ม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This sauce is sweet and a little sour.",
+    "th": "ซอสนี้หวานและเปรี้ยวนิดหน่อย"
+   },
+   {
+    "en": "Can I have more chili sauce, please?",
+    "th": "ขอซอสพริกเพิ่มหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-065",
+  "word": "meal",
+  "ipa": "/mil/",
+  "pos": "noun",
+  "th": "มื้ออาหาร",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Dinner is my favorite meal of the day.",
+    "th": "มื้อเย็นเป็นมื้อโปรดของฉัน"
+   },
+   {
+    "en": "We had a nice meal at a small cafe.",
+    "th": "เรากินอาหารอร่อย ๆ ที่คาเฟ่เล็ก ๆ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-066",
+  "word": "bitter",
+  "ipa": "/ˈbɪtɚ/",
+  "pos": "adjective",
+  "th": "ขม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This coffee is too bitter for me.",
+    "th": "กาแฟนี้ขมเกินไปสำหรับฉัน"
+   },
+   {
+    "en": "Some vegetables taste bitter to children.",
+    "th": "ผักบางอย่างมีรสขมสำหรับเด็ก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-067",
+  "word": "raw",
+  "ipa": "/rɔ/",
+  "pos": "adjective",
+  "th": "ดิบ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Never eat raw chicken or raw eggs.",
+    "th": "อย่ากินไก่ดิบ"
+   },
+   {
+    "en": "I like raw carrots in my salad.",
+    "th": "ฉันชอบแครอตดิบในสลัด"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-068",
+  "word": "fresh",
+  "ipa": "/frɛʃ/",
+  "pos": "adjective",
+  "th": "สด, สดใหม่",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We buy fresh vegetables at the market.",
+    "th": "เราซื้อผักสดที่ตลาด"
+   },
+   {
+    "en": "This bread is fresh from the oven.",
+    "th": "ขนมปังนี้เพิ่งออกจากเตาอบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-069",
+  "word": "frozen",
+  "ipa": "/ˈfroʊzən/",
+  "pos": "adjective",
+  "th": "แช่แข็ง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I bought some frozen pizza for tonight.",
+    "th": "ฉันซื้อพิซซ่าแช่แข็งไว้กินคืนนี้"
+   },
+   {
+    "en": "Frozen vegetables are cheap and easy to cook.",
+    "th": "ผักแช่แข็งราคาถูกและทำง่าย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-070",
+  "word": "bowl",
+  "ipa": "/boʊl/",
+  "pos": "noun",
+  "th": "ชาม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I had a bowl of soup for lunch.",
+    "th": "มื้อกลางวันฉันกินซุปหนึ่งชาม"
+   },
+   {
+    "en": "Put the salad in a big bowl.",
+    "th": "ใส่สลัดในชามใบใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-071",
+  "word": "pan",
+  "ipa": "/pæn/",
+  "pos": "noun",
+  "th": "กระทะ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Heat some oil in a pan.",
+    "th": "ตั้งกระทะใส่น้ำมันนิดหน่อย"
+   },
+   {
+    "en": "The pan is very hot, so be careful.",
+    "th": "กระทะร้อนมาก ระวังด้วย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-072",
+  "word": "jar",
+  "ipa": "/dʒɑr/",
+  "pos": "noun",
+  "th": "ขวดโหล, กระปุก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Can you open this jar for me?",
+    "th": "ช่วยเปิดกระปุกนี้ให้หน่อยได้ไหม"
+   },
+   {
+    "en": "She keeps cookies in a glass jar.",
+    "th": "เธอเก็บคุกกี้ไว้ในโหลแก้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-073",
+  "word": "purse",
+  "ipa": "/pɝs/",
+  "pos": "noun",
+  "th": "กระเป๋าถือ (ผู้หญิง)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She put her phone in her purse.",
+    "th": "เธอใส่โทรศัพท์ไว้ในกระเป๋าถือ"
+   },
+   {
+    "en": "My purse is too small for this book.",
+    "th": "กระเป๋าถือของฉันเล็กเกินจะใส่หนังสือเล่มนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-074",
+  "word": "checkout",
+  "ipa": "/ˈtʃɛkaʊt/",
+  "pos": "noun",
+  "th": "จุดชำระเงิน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There is a long line at the checkout.",
+    "th": "ที่จุดชำระเงินคิวยาวมาก"
+   },
+   {
+    "en": "Please pay at the checkout near the door.",
+    "th": "กรุณาชำระเงินที่เคาน์เตอร์ใกล้ประตู"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-075",
+  "word": "shopping cart",
+  "ipa": "/ˈʃɑpɪŋ kɑrt/",
+  "pos": "noun",
+  "th": "รถเข็นซื้อของ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Let's get a shopping cart; we need a lot.",
+    "th": "เอารถเข็นมาเถอะ เราต้องซื้อเยอะ"
+   },
+   {
+    "en": "My shopping cart is already full.",
+    "th": "รถเข็นของฉันเต็มแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-076",
+  "word": "wait in line",
+  "ipa": "/weɪt ɪn laɪn/",
+  "pos": "phrase",
+  "th": "เข้าคิว, ต่อแถว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We waited in line for twenty minutes.",
+    "th": "เราต่อแถวรอยี่สิบนาที"
+   },
+   {
+    "en": "Please wait in line like everyone else.",
+    "th": "กรุณาเข้าคิวเหมือนคนอื่น"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-077",
+  "word": "brand",
+  "ipa": "/brænd/",
+  "pos": "noun",
+  "th": "ยี่ห้อ, แบรนด์",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Which brand of shampoo do you use?",
+    "th": "คุณใช้แชมพูยี่ห้ออะไร"
+   },
+   {
+    "en": "This brand is cheaper but just as good.",
+    "th": "ยี่ห้อนี้ถูกกว่าแต่ดีพอ ๆ กัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-078",
+  "word": "spend",
+  "ipa": "/spɛnd/",
+  "pos": "verb",
+  "th": "ใช้ (เงิน เวลา)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I spent too much money on clothes.",
+    "th": "ฉันใช้เงินซื้อเสื้อผ้ามากเกินไป"
+   },
+   {
+    "en": "She spends her weekends with her family.",
+    "th": "เธอใช้เวลาวันหยุดสุดสัปดาห์กับครอบครัว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-079",
+  "word": "waste",
+  "ipa": "/weɪst/",
+  "pos": "verb",
+  "th": "เปลืองเปล่า, เสีย (เวลา เงิน)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Don't waste food; eat everything on your plate.",
+    "th": "อย่าทิ้งขว้างอาหาร กินให้หมดจาน"
+   },
+   {
+    "en": "I wasted the whole afternoon on my phone.",
+    "th": "ฉันเสียเวลาทั้งบ่ายไปกับโทรศัพท์"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-080",
+  "word": "owe",
+  "ipa": "/oʊ/",
+  "pos": "verb",
+  "th": "เป็นหนี้, ติดเงิน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I owe you ten dollars for lunch.",
+    "th": "ฉันติดเงินค่าข้าวกลางวันคุณสิบดอลลาร์"
+   },
+   {
+    "en": "How much do I owe you?",
+    "th": "ฉันต้องจ่ายคืนคุณเท่าไร"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-081",
+  "word": "pay back",
+  "ipa": "/peɪ bæk/",
+  "pos": "phrase",
+  "th": "จ่ายคืน, ใช้คืน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'll pay you back next week.",
+    "th": "ฉันจะคืนเงินให้สัปดาห์หน้า"
+   },
+   {
+    "en": "Did he pay back the money he borrowed?",
+    "th": "เขาคืนเงินที่ยืมไปหรือยัง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-082",
+  "word": "shopping list",
+  "ipa": "/ˈʃɑpɪŋ lɪst/",
+  "pos": "noun",
+  "th": "รายการซื้อของ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Add milk to the shopping list.",
+    "th": "เพิ่มนมลงในรายการซื้อของ"
+   },
+   {
+    "en": "I forgot my shopping list at home.",
+    "th": "ฉันลืมรายการซื้อของไว้ที่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-083",
+  "word": "sold out",
+  "ipa": "/soʊld aʊt/",
+  "pos": "phrase",
+  "th": "ขายหมด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Sorry, the concert tickets are sold out.",
+    "th": "ขอโทษ ตั๋วคอนเสิร์ตขายหมดแล้ว"
+   },
+   {
+    "en": "The bread was sold out by noon.",
+    "th": "ขนมปังขายหมดตั้งแต่เที่ยง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-084",
+  "word": "return",
+  "ipa": "/rɪˈtɝn/",
+  "pos": "verb",
+  "th": "คืน (สินค้า), กลับ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I want to return this shirt; it's too small.",
+    "th": "ฉันอยากคืนเสื้อตัวนี้ มันเล็กเกินไป"
+   },
+   {
+    "en": "Please return the book by Friday.",
+    "th": "กรุณาคืนหนังสือภายในวันศุกร์"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-085",
+  "word": "match",
+  "ipa": "/mætʃ/",
+  "pos": "noun",
+  "th": "การแข่งขัน, แมตช์",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Did you watch the football match last night?",
+    "th": "เมื่อคืนดูฟุตบอลหรือเปล่า"
+   },
+   {
+    "en": "Our team won the match two to one.",
+    "th": "ทีมเราชนะสองต่อหนึ่ง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-086",
+  "word": "score",
+  "ipa": "/skɔr/",
+  "pos": "verb",
+  "th": "ทำคะแนน, ยิงประตู",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He scored two goals in the game.",
+    "th": "เขายิงได้สองประตูในเกมนั้น"
+   },
+   {
+    "en": "What was the final score?",
+    "th": "ผลคะแนนสุดท้ายเป็นเท่าไร"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-087",
+  "word": "win",
+  "ipa": "/wɪn/",
+  "pos": "verb",
+  "th": "ชนะ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I hope our team wins today.",
+    "th": "หวังว่าทีมเราจะชนะวันนี้"
+   },
+   {
+    "en": "She won first prize in the race.",
+    "th": "เธอได้ที่หนึ่งในการแข่งวิ่ง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-088",
+  "word": "player",
+  "ipa": "/ˈpleɪɚ/",
+  "pos": "noun",
+  "th": "ผู้เล่น, นักกีฬา",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He is the best player on the team.",
+    "th": "เขาเป็นผู้เล่นที่เก่งที่สุดในทีม"
+   },
+   {
+    "en": "A football team has eleven players.",
+    "th": "ทีมฟุตบอลมีผู้เล่นสิบเอ็ดคน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-089",
+  "word": "coach",
+  "ipa": "/koʊtʃ/",
+  "pos": "noun",
+  "th": "โค้ช, ผู้ฝึกสอน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Our coach makes us run every morning.",
+    "th": "โค้ชให้เราวิ่งทุกเช้า"
+   },
+   {
+    "en": "The coach was happy with the team.",
+    "th": "โค้ชพอใจกับทีม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-090",
+  "word": "jog",
+  "ipa": "/dʒɑɡ/",
+  "pos": "verb",
+  "th": "วิ่งเหยาะ ๆ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I jog in the park before work.",
+    "th": "ฉันวิ่งเหยาะ ๆ ในสวนก่อนไปทำงาน"
+   },
+   {
+    "en": "She goes jogging with her dog.",
+    "th": "เธอไปวิ่งกับสุนัขของเธอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-091",
+  "word": "cycling",
+  "ipa": "/ˈsaɪklɪŋ/",
+  "pos": "noun",
+  "th": "การปั่นจักรยาน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Cycling is a great way to stay fit.",
+    "th": "การปั่นจักรยานเป็นวิธีดีในการรักษาหุ่น"
+   },
+   {
+    "en": "We go cycling by the river on Sundays.",
+    "th": "วันอาทิตย์เราไปปั่นจักรยานริมแม่น้ำ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-092",
+  "word": "fishing",
+  "ipa": "/ˈfɪʃɪŋ/",
+  "pos": "noun",
+  "th": "การตกปลา",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My grandfather goes fishing every Sunday.",
+    "th": "คุณตาไปตกปลาทุกวันอาทิตย์"
+   },
+   {
+    "en": "Fishing is a quiet and relaxing hobby.",
+    "th": "การตกปลาเป็นงานอดิเรกที่เงียบและผ่อนคลาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-093",
+  "word": "gym",
+  "ipa": "/dʒɪm/",
+  "pos": "noun",
+  "th": "ยิม, โรงยิม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I go to the gym three times a week.",
+    "th": "ฉันไปยิมสัปดาห์ละสามครั้ง"
+   },
+   {
+    "en": "The gym near my office opens at six.",
+    "th": "ยิมใกล้ออฟฟิศเปิดหกโมงเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-094",
+  "word": "yoga",
+  "ipa": "/ˈjoʊɡə/",
+  "pos": "noun",
+  "th": "โย",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She does yoga every morning before breakfast.",
+    "th": "เธอเล่นโยคะทุกเช้าก่อนกินข้าว"
+   },
+   {
+    "en": "Yoga helps me sleep better.",
+    "th": "โยคะช่วยให้ฉันนอนหลับดีขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-095",
+  "word": "race",
+  "ipa": "/reɪs/",
+  "pos": "noun",
+  "th": "การแข่งขัน (ความเร็ว)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He finished the race in second place.",
+    "th": "เขาเข้าเส้นชัยเป็นอันดับสอง"
+   },
+   {
+    "en": "Let's have a race to the end of the beach.",
+    "th": "มาแข่งวิ่งไปถึงสุดชายหาดกัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-096",
+  "word": "competition",
+  "ipa": "/ˌkɑmpəˈtɪʃən/",
+  "pos": "noun",
+  "th": "การแข่งขัน, การประกวด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She won a singing competition at school.",
+    "th": "เธอชนะการประกวดร้องเพลงที่โรงเรียน"
+   },
+   {
+    "en": "There is a cooking competition on TV tonight.",
+    "th": "คืนนี้มีรายการแข่งทำอาหารทางทีวี"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-097",
+  "word": "fan",
+  "ipa": "/fæn/",
+  "pos": "noun",
+  "th": "แฟน (ผู้ชื่นชอบ), พัดลม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm a big fan of this singer.",
+    "th": "ฉันเป็นแฟนตัวยงของนักร้องคนนี้"
+   },
+   {
+    "en": "Turn on the fan; it's really hot.",
+    "th": "เปิดพัดลมหน่อย ร้อนมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-098",
+  "word": "concert",
+  "ipa": "/ˈkɑnsɚt/",
+  "pos": "noun",
+  "th": "คอนเสิร์ต",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We are going to a concert on Saturday.",
+    "th": "วันเสาร์เราจะไปดูคอนเสิร์ต"
+   },
+   {
+    "en": "The concert was loud but really fun.",
+    "th": "คอนเสิร์ตเสียงดังแต่สนุกมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-099",
+  "word": "picnic",
+  "ipa": "/ˈpɪknɪk/",
+  "pos": "noun",
+  "th": "ปิกนิก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Let's have a picnic in the park.",
+    "th": "ไปปิกนิกในสวนกันเถอะ"
+   },
+   {
+    "en": "We brought sandwiches for the picnic.",
+    "th": "เราเอาแซนด์วิชไปปิกนิก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-100",
+  "word": "chess",
+  "ipa": "/tʃɛs/",
+  "pos": "noun",
+  "th": "หมากรุก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My brother taught me how to play chess.",
+    "th": "พี่ชายสอนฉันเล่นหมากรุก"
+   },
+   {
+    "en": "They play chess in the park every evening.",
+    "th": "พวกเขาเล่นหมากรุกในสวนทุกเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-101",
+  "word": "board game",
+  "ipa": "/bɔrd ɡeɪm/",
+  "pos": "noun",
+  "th": "เกมกระดาน, บอร์ดเกม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We played board games all evening.",
+    "th": "เราเล่นบอร์ดเกมกันทั้งเย็น"
+   },
+   {
+    "en": "This board game is fun for the whole family.",
+    "th": "บอร์ดเกมนี้สนุกสำหรับทั้งครอบครัว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-102",
+  "word": "hang out",
+  "ipa": "/hæŋ aʊt/",
+  "pos": "phrase",
+  "th": "ไปเที่ยวเล่น, ใช้เวลาด้วยกัน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I usually hang out with friends on Saturdays.",
+    "th": "วันเสาร์ฉันมักไปเที่ยวกับเพื่อน"
+   },
+   {
+    "en": "Do you want to hang out after work?",
+    "th": "เลิกงานแล้วไปเที่ยวด้วยกันไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-103",
+  "word": "join",
+  "ipa": "/dʒɔɪn/",
+  "pos": "verb",
+  "th": "เข้าร่วม, สมัครเป็นสมาชิก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I want to join a swimming club.",
+    "th": "ฉันอยากสมัครเข้าชมรมว่ายน้ำ"
+   },
+   {
+    "en": "Would you like to join us for dinner?",
+    "th": "อยากมากินข้าวเย็นด้วยกันไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-104",
+  "word": "practice",
+  "ipa": "/ˈpræktɪs/",
+  "pos": "verb",
+  "th": "ฝึก, ซ้อม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I practice the guitar every evening.",
+    "th": "ฉันซ้อมกีตาร์ทุกเย็น"
+   },
+   {
+    "en": "She practices English with her roommate.",
+    "th": "เธอฝึกภาษาอังกฤษกับเพื่อนร่วมห้อง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-105",
+  "word": "stadium",
+  "ipa": "/ˈsteɪdiəm/",
+  "pos": "noun",
+  "th": "สนามกีฬา",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The stadium was full of happy fans.",
+    "th": "สนามกีฬาเต็มไปด้วยแฟน ๆ ที่มีความสุข"
+   },
+   {
+    "en": "We took a bus to the stadium.",
+    "th": "เรานั่งรถบัสไปสนามกีฬา"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-106",
+  "word": "friendly",
+  "ipa": "/ˈfrɛndli/",
+  "pos": "adjective",
+  "th": "เป็นมิตร, อัธยาศัยดี",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Our new neighbors are very friendly.",
+    "th": "เพื่อนบ้านใหม่ของเราเป็นมิตรมาก"
+   },
+   {
+    "en": "The staff at the hotel were friendly.",
+    "th": "พนักงานที่โรงแรมอัธยาศัยดี"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-107",
+  "word": "rude",
+  "ipa": "/rud/",
+  "pos": "adjective",
+  "th": "หยาบคาย, ไม่สุภาพ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Don't be rude to the waiter.",
+    "th": "อย่าพูดจาหยาบคายกับพนักงานเสิร์ฟ"
+   },
+   {
+    "en": "It's rude to look at your phone at dinner.",
+    "th": "เล่นโทรศัพท์ตอนกินข้าวถือว่าเสียมารยาท"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-108",
+  "word": "shy",
+  "ipa": "/ʃaɪ/",
+  "pos": "adjective",
+  "th": "ขี้อาย",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He is shy, so he doesn't talk much.",
+    "th": "เขาขี้อาย เลยไม่ค่อยพูด"
+   },
+   {
+    "en": "My daughter is shy with new people.",
+    "th": "ลูกสาวฉันขี้อายเวลาเจอคนใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-109",
+  "word": "lazy",
+  "ipa": "/ˈleɪzi/",
+  "pos": "adjective",
+  "th": "ขี้เกียจ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I feel lazy on rainy Sundays.",
+    "th": "วันอาทิตย์ที่ฝนตกฉันรู้สึกขี้เกียจ"
+   },
+   {
+    "en": "My brother is too lazy to wash the dishes.",
+    "th": "น้องชายขี้เกียจเกินกว่าจะล้างจาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-110",
+  "word": "honest",
+  "ipa": "/ˈɑnɪst/",
+  "pos": "adjective",
+  "th": "ซื่อสัตย์, ตรงไปตรงมา",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She is an honest and kind person.",
+    "th": "เธอเป็นคนซื่อสัตย์และใจดี"
+   },
+   {
+    "en": "To be honest, I don't like this color.",
+    "th": "พูดตรง ๆ ฉันไม่ชอบสีนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-111",
+  "word": "generous",
+  "ipa": "/ˈdʒɛnərəs/",
+  "pos": "adjective",
+  "th": "ใจกว้าง, มีน้ำใจ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My uncle is very generous with his time.",
+    "th": "ลุงของฉันมีน้ำใจ สละเวลาให้เสมอ"
+   },
+   {
+    "en": "Thank you for your generous gift.",
+    "th": "ขอบคุณสำหรับของขวัญที่มีน้ำใจ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-112",
+  "word": "clever",
+  "ipa": "/ˈklɛvɚ/",
+  "pos": "adjective",
+  "th": "ฉลาด, หัวไว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "That's a really clever idea, thank you!",
+    "th": "เป็นความคิดที่ฉลาดมาก"
+   },
+   {
+    "en": "My little sister is very clever at math.",
+    "th": "น้องสาวฉันเก่งคณิตศาสตร์มาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-113",
+  "word": "curly",
+  "ipa": "/ˈkɝli/",
+  "pos": "adjective",
+  "th": "หยิก (ผม)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She has long, curly hair.",
+    "th": "เธอผมยาวหยิก"
+   },
+   {
+    "en": "His hair gets curly when it rains.",
+    "th": "ผมเขาหยิกขึ้นเวลาฝนตก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-114",
+  "word": "bald",
+  "ipa": "/bɔld/",
+  "pos": "adjective",
+  "th": "หัวล้าน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My father is a little bald now.",
+    "th": "ตอนนี้พ่อฉันหัวล้านนิดหน่อย"
+   },
+   {
+    "en": "The man with the bald head is my teacher.",
+    "th": "ผู้ชายหัวล้านคนนั้นเป็นครูของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-115",
+  "word": "beard",
+  "ipa": "/bɪrd/",
+  "pos": "noun",
+  "th": "เครา",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My brother is growing a beard.",
+    "th": "พี่ชายฉันกำลังไว้เครา"
+   },
+   {
+    "en": "The old man had a long white beard.",
+    "th": "ชายแก่คนนั้นมีเคราขาวยาว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-116",
+  "word": "slim",
+  "ipa": "/slɪm/",
+  "pos": "adjective",
+  "th": "ผอมเพรียว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She is tall and slim.",
+    "th": "เธอสูงและผอมเพรียว"
+   },
+   {
+    "en": "He became slim after a year of cycling.",
+    "th": "เขาหุ่นผอมลงหลังปั่นจักรยานมาหนึ่งปี"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-117",
+  "word": "handsome",
+  "ipa": "/ˈhænsəm/",
+  "pos": "adjective",
+  "th": "หล่อ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Her boyfriend is very handsome.",
+    "th": "แฟนของเธอหล่อมาก"
+   },
+   {
+    "en": "You look handsome in that suit.",
+    "th": "คุณดูหล่อในชุดสูทนั้น"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-118",
+  "word": "grandparents",
+  "ipa": "/ˈɡrænperənts/",
+  "pos": "noun",
+  "th": "ปู่ย่าตายาย",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My grandparents live in the countryside.",
+    "th": "ปู่ย่าของฉันอยู่ต่างจังหวัด"
+   },
+   {
+    "en": "We visit our grandparents every Sunday.",
+    "th": "เราไปเยี่ยมตายายทุกวันอาทิตย์"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-119",
+  "word": "couple",
+  "ipa": "/ˈkʌpəl/",
+  "pos": "noun",
+  "th": "คู่รัก, คู่สามีภรรยา, สอง-สาม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "They are a lovely couple.",
+    "th": "พวกเขาเป็นคู่รักที่น่ารัก"
+   },
+   {
+    "en": "I'll be ready in a couple of minutes.",
+    "th": "อีกสองสามนาทีฉันจะพร้อม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-120",
+  "word": "married",
+  "ipa": "/ˈmærid/",
+  "pos": "adjective",
+  "th": "แต่งงานแล้ว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Are you married or single?",
+    "th": "คุณแต่งงานแล้วหรือยังโสด"
+   },
+   {
+    "en": "My sister has been married for five years.",
+    "th": "พี่สาวแต่งงานมาห้าปีแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-121",
+  "word": "divorced",
+  "ipa": "/dɪˈvɔrst/",
+  "pos": "adjective",
+  "th": "หย่าแล้ว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Her parents are divorced, but they are friends.",
+    "th": "พ่อแม่ของเธอหย่ากันแล้ว"
+   },
+   {
+    "en": "He got divorced two years ago.",
+    "th": "เขาหย่าเมื่อสองปีก่อน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-122",
+  "word": "get married",
+  "ipa": "/ɡɛt ˈmærid/",
+  "pos": "phrase",
+  "th": "แต่งงาน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "They are getting married in June.",
+    "th": "พวกเขาจะแต่งงานกันเดือนมิถุนายน"
+   },
+   {
+    "en": "When did your parents get married?",
+    "th": "พ่อแม่คุณแต่งงานกันเมื่อไร"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-123",
+  "word": "fall in love",
+  "ipa": "/fɔl ɪn lʌv/",
+  "pos": "phrase",
+  "th": "ตกหลุมรัก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "They fell in love at university.",
+    "th": "พวกเขาตกหลุมรักกันตอนเรียนมหาวิทยาลัย"
+   },
+   {
+    "en": "I fell in love with this small town.",
+    "th": "ฉันหลงรักเมืองเล็ก ๆ แห่งนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-124",
+  "word": "best friend",
+  "ipa": "/bɛst frɛnd/",
+  "pos": "noun",
+  "th": "เพื่อนสนิท",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She has been my best friend since school.",
+    "th": "เธอเป็นเพื่อนสนิทของฉันตั้งแต่สมัยเรียน"
+   },
+   {
+    "en": "I tell my best friend everything.",
+    "th": "ฉันเล่าทุกอย่างให้เพื่อนสนิทฟัง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-125",
+  "word": "stranger",
+  "ipa": "/ˈstreɪndʒɚ/",
+  "pos": "noun",
+  "th": "คนแปลกหน้า",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Don't open the door to strangers.",
+    "th": "อย่าเปิดประตูให้คนแปลกหน้า"
+   },
+   {
+    "en": "A stranger helped me find the station.",
+    "th": "คนแปลกหน้าช่วยฉันหาสถานี"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-126",
+  "word": "roommate",
+  "ipa": "/ˈrummeɪt/",
+  "pos": "noun",
+  "th": "เพื่อนร่วมห้อง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My roommate is very quiet and tidy.",
+    "th": "เพื่อนร่วมห้องของฉันเงียบและเรียบร้อยมาก"
+   },
+   {
+    "en": "I share an apartment with two roommates.",
+    "th": "ฉันอยู่อพาร์ตเมนต์กับเพื่อนร่วมห้องสองคน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-127",
+  "word": "grow up",
+  "ipa": "/ɡroʊ ʌp/",
+  "pos": "phrase",
+  "th": "เติบโต, โตขึ้น",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I grew up in a small village.",
+    "th": "ฉันโตมาในหมู่บ้านเล็ก ๆ"
+   },
+   {
+    "en": "What do you want to be when you grow up?",
+    "th": "โตขึ้นอยากเป็นอะไร"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-128",
+  "word": "look like",
+  "ipa": "/lʊk laɪk/",
+  "pos": "phrase",
+  "th": "ดูเหมือน, หน้าตาเหมือน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You look like your mother.",
+    "th": "คุณหน้าตาเหมือนแม่"
+   },
+   {
+    "en": "It looks like it's going to rain.",
+    "th": "ดูท่าฝนจะตก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-129",
+  "word": "upset",
+  "ipa": "/ʌpˈsɛt/",
+  "pos": "adjective",
+  "th": "ไม่สบายใจ, เสียใจ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She was upset about the bad news.",
+    "th": "เธอเสียใจกับข่าวร้าย"
+   },
+   {
+    "en": "He gets upset when people are late.",
+    "th": "เขาหงุดหงิดเวลาคนมาสาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-130",
+  "word": "worried",
+  "ipa": "/ˈwɝid/",
+  "pos": "adjective",
+  "th": "กังวล, เป็นห่วง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm worried about my exam tomorrow.",
+    "th": "ฉันกังวลเรื่องสอบพรุ่งนี้"
+   },
+   {
+    "en": "Mom gets worried when I don't call.",
+    "th": "แม่เป็นห่วงเวลาฉันไม่โทรหา"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-131",
+  "word": "nervous",
+  "ipa": "/ˈnɝvəs/",
+  "pos": "adjective",
+  "th": "ประหม่า, ตื่นเต้น (กังวล)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I always feel nervous before a test.",
+    "th": "ฉันรู้สึกประหม่าทุกครั้งก่อนสอบ"
+   },
+   {
+    "en": "He was nervous on his first day.",
+    "th": "วันแรกเขาตื่นเต้นมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-132",
+  "word": "excited",
+  "ipa": "/ɪkˈsaɪtɪd/",
+  "pos": "adjective",
+  "th": "ตื่นเต้น (ดีใจ)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The kids are excited about the trip.",
+    "th": "เด็ก ๆ ตื่นเต้นกับการไปเที่ยว"
+   },
+   {
+    "en": "I'm so excited to see you again!",
+    "th": "ฉันตื่นเต้นมากที่จะได้เจอคุณอีก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-133",
+  "word": "surprised",
+  "ipa": "/sɚˈpraɪzd/",
+  "pos": "adjective",
+  "th": "ประหลาดใจ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I was surprised to see him at the party.",
+    "th": "ฉันประหลาดใจที่เห็นเขาในงานปาร์ตี้"
+   },
+   {
+    "en": "She looked surprised when she opened the gift.",
+    "th": "เธอดูประหลาดใจตอนเปิดของขวัญ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-134",
+  "word": "afraid",
+  "ipa": "/əˈfreɪd/",
+  "pos": "adjective",
+  "th": "กลัว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My son is afraid of the dark.",
+    "th": "ลูกชายฉันกลัวความมืด"
+   },
+   {
+    "en": "I'm afraid of big dogs.",
+    "th": "ฉันกลัวหมาตัวใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-135",
+  "word": "proud",
+  "ipa": "/praʊd/",
+  "pos": "adjective",
+  "th": "ภูมิใจ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My parents are proud of me.",
+    "th": "พ่อแม่ภูมิใจในตัวฉัน"
+   },
+   {
+    "en": "I'm proud that I finished the race.",
+    "th": "ฉันภูมิใจที่วิ่งจนจบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-136",
+  "word": "lonely",
+  "ipa": "/ˈloʊnli/",
+  "pos": "adjective",
+  "th": "เหงา",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She feels lonely when her family is away.",
+    "th": "เธอรู้สึกเหงาเวลาครอบครัวไม่อยู่"
+   },
+   {
+    "en": "Living alone can be lonely sometimes.",
+    "th": "การอยู่คนเดียวบางครั้งก็เหงา"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-137",
+  "word": "disappointed",
+  "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+  "pos": "adjective",
+  "th": "ผิดหวัง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I was disappointed with the food there.",
+    "th": "ฉันผิดหวังกับอาหารที่ร้านนั้น"
+   },
+   {
+    "en": "He was disappointed when his team lost.",
+    "th": "เขาผิดหวังตอนทีมแพ้"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-138",
+  "word": "embarrassed",
+  "ipa": "/ɪmˈbærəst/",
+  "pos": "adjective",
+  "th": "อาย, เขิน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I felt embarrassed when I fell in the street.",
+    "th": "ฉันรู้สึกอายตอนล้มกลางถนน"
+   },
+   {
+    "en": "She was embarrassed about her bad singing.",
+    "th": "เธออายที่ร้องเพลงไม่เพราะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-139",
+  "word": "glad",
+  "ipa": "/ɡlæd/",
+  "pos": "adjective",
+  "th": "ดีใจ, ยินดี",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm glad you came to my party.",
+    "th": "ดีใจที่คุณมางานปาร์ตี้ของฉัน"
+   },
+   {
+    "en": "We're glad the rain finally stopped.",
+    "th": "เราดีใจที่ฝนหยุดตกเสียที"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-140",
+  "word": "calm",
+  "ipa": "/kɑm/",
+  "pos": "adjective",
+  "th": "สงบ, ใจเย็น",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Stay calm and listen to me.",
+    "th": "ใจเย็น ๆ แล้วฟังฉันก่อน"
+   },
+   {
+    "en": "The sea is calm this morning.",
+    "th": "เช้านี้ทะเลสงบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-141",
+  "word": "awful",
+  "ipa": "/ˈɔfəl/",
+  "pos": "adjective",
+  "th": "แย่มาก, น่ากลัว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The weather was awful all weekend.",
+    "th": "อากาศแย่มากตลอดสุดสัปดาห์"
+   },
+   {
+    "en": "I feel awful; I think I have the flu.",
+    "th": "ฉันรู้สึกแย่มาก คิดว่าเป็นไข้หวัดใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-142",
+  "word": "terrible",
+  "ipa": "/ˈtɛrəbəl/",
+  "pos": "adjective",
+  "th": "แย่มาก, เลวร้าย",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The traffic this morning was terrible.",
+    "th": "เช้านี้รถติดหนักมาก"
+   },
+   {
+    "en": "I'm terrible at cooking, so I eat out.",
+    "th": "ฉันทำอาหารแย่มาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-143",
+  "word": "prefer",
+  "ipa": "/prɪˈfɝ/",
+  "pos": "verb",
+  "th": "ชอบมากกว่า",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I prefer tea to coffee.",
+    "th": "ฉันชอบชามากกว่ากาแฟ"
+   },
+   {
+    "en": "Do you prefer the beach or the mountains?",
+    "th": "คุณชอบทะเลหรือภูเขามากกว่า"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-144",
+  "word": "actually",
+  "ipa": "/ˈæktʃuəli/",
+  "pos": "adverb",
+  "th": "ที่จริงแล้ว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Actually, I don't like spicy food.",
+    "th": "ที่จริงแล้วฉันไม่ชอบอาหารเผ็ด"
+   },
+   {
+    "en": "He looks young, but he is actually forty.",
+    "th": "เขาดูเด็ก แต่ที่จริงอายุสี่สิบแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-145",
+  "word": "probably",
+  "ipa": "/ˈprɑbəbli/",
+  "pos": "adverb",
+  "th": "น่าจะ, คงจะ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It will probably rain this afternoon.",
+    "th": "บ่ายนี้ฝนน่าจะตก"
+   },
+   {
+    "en": "She's probably at home now.",
+    "th": "ตอนนี้เธอคงอยู่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-146",
+  "word": "battery",
+  "ipa": "/ˈbætəri/",
+  "pos": "noun",
+  "th": "แบตเตอรี่",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My phone battery is almost dead.",
+    "th": "แบตโทรศัพท์ฉันใกล้หมดแล้ว"
+   },
+   {
+    "en": "The remote needs new batteries.",
+    "th": "รีโมตต้องเปลี่ยนถ่านใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-147",
+  "word": "Wi-Fi",
+  "ipa": "/ˈwaɪ faɪ/",
+  "pos": "noun",
+  "th": "ไวไฟ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The Wi-Fi in this cafe is very slow.",
+    "th": "ไวไฟในคาเฟ่นี้ช้ามาก"
+   },
+   {
+    "en": "Do you have Wi-Fi at home?",
+    "th": "ที่บ้านคุณมีไวไฟไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-148",
+  "word": "charge",
+  "ipa": "/tʃɑrdʒ/",
+  "pos": "verb",
+  "th": "ชาร์จ (ไฟ), คิดเงิน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I need to charge my phone.",
+    "th": "ฉันต้องชาร์จโทรศัพท์"
+   },
+   {
+    "en": "They charged us extra for the bags.",
+    "th": "เขาคิดเงินค่ากระเป๋าเพิ่ม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-149",
+  "word": "remote control",
+  "ipa": "/rɪˈmoʊt kənˈtroʊl/",
+  "pos": "noun",
+  "th": "รีโมตคอนโทรล",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Where is the remote control for the TV?",
+    "th": "รีโมตทีวีอยู่ไหน"
+   },
+   {
+    "en": "The dog is chewing the remote control!",
+    "th": "หมากำลังกัดรีโมตอยู่"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-150",
+  "word": "headphones",
+  "ipa": "/ˈhɛdfoʊnz/",
+  "pos": "noun",
+  "th": "หูฟัง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I listen to music with my headphones on the bus.",
+    "th": "ฉันใส่หูฟังฟังเพลงบนรถบัส"
+   },
+   {
+    "en": "Please use headphones in the library.",
+    "th": "กรุณาใช้หูฟังในห้องสมุด"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-151",
+  "word": "speaker",
+  "ipa": "/ˈspikɚ/",
+  "pos": "noun",
+  "th": "ลำโพง, ผู้พูด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This small speaker is really loud.",
+    "th": "ลำโพงเล็ก ๆ นี้เสียงดังมาก"
+   },
+   {
+    "en": "Connect your phone to the speaker.",
+    "th": "เชื่อมโทรศัพท์กับลำโพง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-152",
+  "word": "library",
+  "ipa": "/ˈlaɪbrɛri/",
+  "pos": "noun",
+  "th": "ห้องสมุด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I borrowed three books from the library.",
+    "th": "ฉันยืมหนังสือสามเล่มจากห้องสมุด"
+   },
+   {
+    "en": "The library is quiet and cool.",
+    "th": "ห้องสมุดเงียบและเย็นสบาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-153",
+  "word": "bakery",
+  "ipa": "/ˈbeɪkəri/",
+  "pos": "noun",
+  "th": "ร้านเบเกอรี่",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The bakery on the corner sells great bread.",
+    "th": "ร้านเบเกอรี่ตรงหัวมุมขายขนมปังอร่อย"
+   },
+   {
+    "en": "I buy a cake from the bakery every Friday.",
+    "th": "ฉันซื้อเค้กจากร้านเบเกอรี่ทุกวันศุกร์"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-154",
+  "word": "hairdresser",
+  "ipa": "/ˈhɛrdrɛsɚ/",
+  "pos": "noun",
+  "th": "ช่างทำผม, ร้านทำผม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm going to the hairdresser on Saturday.",
+    "th": "วันเสาร์ฉันจะไปร้านทำผม"
+   },
+   {
+    "en": "My hairdresser always gives me good advice.",
+    "th": "ช่างทำผมของฉันแนะนำดีเสมอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-155",
+  "word": "haircut",
+  "ipa": "/ˈhɛrkʌt/",
+  "pos": "noun",
+  "th": "การตัดผม, ทรงผม",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I need a haircut; my hair is too long.",
+    "th": "ฉันต้องตัดผมแล้ว ผมยาวเกินไป"
+   },
+   {
+    "en": "I like your new haircut!",
+    "th": "ชอบทรงผมใหม่ของคุณจัง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-156",
+  "word": "sidewalk",
+  "ipa": "/ˈsaɪdwɔk/",
+  "pos": "noun",
+  "th": "ทางเท้า, ฟุตปาท",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please ride your bike on the road, not the sidewalk.",
+    "th": "ขี่จักรยานบนถนน ไม่ใช่บนทางเท้า"
+   },
+   {
+    "en": "The sidewalk is wet after the rain.",
+    "th": "ทางเท้าเปียกหลังฝนตก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-157",
+  "word": "crosswalk",
+  "ipa": "/ˈkrɔswɔk/",
+  "pos": "noun",
+  "th": "ทางม้าลาย",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Always cross the street at the crosswalk.",
+    "th": "ข้ามถนนที่ทางม้าลายเสมอ"
+   },
+   {
+    "en": "Cars must stop at the crosswalk.",
+    "th": "รถต้องหยุดที่ทางม้าลาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-158",
+  "word": "traffic light",
+  "ipa": "/ˈtræfɪk laɪt/",
+  "pos": "noun",
+  "th": "สัญญาณไฟจราจร",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Turn left at the next traffic light.",
+    "th": "เลี้ยวซ้ายที่ไฟแดงข้างหน้า"
+   },
+   {
+    "en": "Wait until the traffic light turns green.",
+    "th": "รอจนไฟจราจรเป็นสีเขียว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-159",
+  "word": "downtown",
+  "ipa": "/ˌdaʊnˈtaʊn/",
+  "pos": "adverb",
+  "th": "ในตัวเมือง, ใจกลางเมือง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I work downtown, near the main station.",
+    "th": "ฉันทำงานในเมือง ใกล้สถานีหลัก"
+   },
+   {
+    "en": "Let's take the bus downtown on Saturday.",
+    "th": "วันเสาร์นั่งรถบัสเข้าเมืองกัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-160",
+  "word": "neighborhood",
+  "ipa": "/ˈneɪbɚhʊd/",
+  "pos": "noun",
+  "th": "ละแวกบ้าน, ย่าน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Our neighborhood is quiet and safe.",
+    "th": "ละแวกบ้านเราเงียบและปลอดภัย"
+   },
+   {
+    "en": "There are many good restaurants in this neighborhood.",
+    "th": "ย่านนี้มีร้านอาหารดี ๆ เยอะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-161",
+  "word": "mailbox",
+  "ipa": "/ˈmeɪlbɑks/",
+  "pos": "noun",
+  "th": "ตู้จดหมาย",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I check the mailbox every evening.",
+    "th": "ฉันเช็กตู้จดหมายทุกเย็น"
+   },
+   {
+    "en": "There's a letter for you in the mailbox.",
+    "th": "มีจดหมายถึงคุณในตู้จดหมาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-162",
+  "word": "put on",
+  "ipa": "/pʊt ɑn/",
+  "pos": "phrase",
+  "th": "สวม, ใส่",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Put on your coat; it's cold outside.",
+    "th": "ใส่เสื้อโค้ทด้วย ข้างนอกหนาว"
+   },
+   {
+    "en": "She put on some music while she cooked.",
+    "th": "เธอเปิดเพลงระหว่างทำอาหาร"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-163",
+  "word": "take out",
+  "ipa": "/teɪk aʊt/",
+  "pos": "phrase",
+  "th": "เอาออก, นำออกไป",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Can you take out the trash tonight?",
+    "th": "คืนนี้ช่วยเอาขยะไปทิ้งหน่อยได้ไหม"
+   },
+   {
+    "en": "He took out his wallet to pay.",
+    "th": "เขาหยิบกระเป๋าสตางค์ออกมาจ่ายเงิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-164",
+  "word": "wake up",
+  "ipa": "/weɪk ʌp/",
+  "pos": "phrase",
+  "th": "ตื่นนอน, ปลุก",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I wake up at six every day.",
+    "th": "ฉันตื่นหกโมงทุกวัน"
+   },
+   {
+    "en": "Please wake me up at seven.",
+    "th": "ช่วยปลุกฉันตอนเจ็ดโมงด้วย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-165",
+  "word": "go out",
+  "ipa": "/ɡoʊ aʊt/",
+  "pos": "phrase",
+  "th": "ออกไปข้างนอก, ไปเที่ยว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Do you want to go out tonight?",
+    "th": "คืนนี้อยากออกไปข้างนอกไหม"
+   },
+   {
+    "en": "We went out for dinner on Friday.",
+    "th": "วันศุกร์เราออกไปกินข้าวเย็นข้างนอก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-166",
+  "word": "give back",
+  "ipa": "/ɡɪv bæk/",
+  "pos": "phrase",
+  "th": "คืนให้",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please give back my pen after class.",
+    "th": "เลิกเรียนแล้วคืนปากกาฉันด้วย"
+   },
+   {
+    "en": "I gave the book back to my friend.",
+    "th": "ฉันคืนหนังสือให้เพื่อนแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-167",
+  "word": "eat out",
+  "ipa": "/it aʊt/",
+  "pos": "phrase",
+  "th": "กินข้าวนอกบ้าน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We eat out every Saturday night.",
+    "th": "เราไปกินข้าวนอกบ้านทุกคืนวันเสาร์"
+   },
+   {
+    "en": "Eating out is expensive in this city.",
+    "th": "การกินข้าวนอกบ้านในเมืองนี้แพง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-168",
+  "word": "calm down",
+  "ipa": "/kɑm daʊn/",
+  "pos": "phrase",
+  "th": "ใจเย็นลง, สงบลง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Calm down and tell me what happened.",
+    "th": "ใจเย็น ๆ แล้วเล่าให้ฟังว่าเกิดอะไรขึ้น"
+   },
+   {
+    "en": "The baby calmed down after some milk.",
+    "th": "เด็กสงบลงหลังจากกินนม"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-169",
+  "word": "turn down",
+  "ipa": "/tɝn daʊn/",
+  "pos": "phrase",
+  "th": "ลดเสียง, ปฏิเสธ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please turn down the music; the baby is sleeping.",
+    "th": "ช่วยลดเสียงเพลงหน่อย เด็กหลับอยู่"
+   },
+   {
+    "en": "She turned down his invitation to dinner.",
+    "th": "เธอปฏิเสธคำชวนไปกินข้าวของเขา"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-170",
+  "word": "stay up",
+  "ipa": "/steɪ ʌp/",
+  "pos": "phrase",
+  "th": "อยู่ดึก, ไม่นอน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I stayed up late to watch the game.",
+    "th": "ฉันอยู่ดึกดูการแข่งขัน"
+   },
+   {
+    "en": "Don't stay up too late on school nights.",
+    "th": "อย่านอนดึกเกินไปในคืนที่ต้องไปโรงเรียน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-171",
+  "word": "lie down",
+  "ipa": "/laɪ daʊn/",
+  "pos": "phrase",
+  "th": "นอนลง, เอนตัว",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I need to lie down for a while.",
+    "th": "ฉันต้องนอนพักสักครู่"
+   },
+   {
+    "en": "Lie down if you feel dizzy.",
+    "th": "นอนลงถ้ารู้สึกเวียนหัว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-172",
+  "word": "dizzy",
+  "ipa": "/ˈdɪzi/",
+  "pos": "adjective",
+  "th": "เวียนหัว, มึนงง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I feel dizzy when I stand up too fast.",
+    "th": "ฉันเวียนหัวเวลาลุกเร็วเกินไป"
+   },
+   {
+    "en": "The hot sun made her feel dizzy.",
+    "th": "แดดร้อนทำให้เธอรู้สึกเวียนหัว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-173",
+  "word": "bandage",
+  "ipa": "/ˈbændɪdʒ/",
+  "pos": "noun",
+  "th": "ผ้าพันแผล, พลาสเตอร์ปิดแผล",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Put a bandage on that cut.",
+    "th": "เอาพลาสเตอร์ปิดแผลนั้นไว้"
+   },
+   {
+    "en": "The nurse changed the bandage on my arm.",
+    "th": "พยาบาลเปลี่ยนผ้าพันแผลที่แขนให้ฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-174",
+  "word": "vitamin",
+  "ipa": "/ˈvaɪtəmɪn/",
+  "pos": "noun",
+  "th": "วิตามิน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Oranges have a lot of vitamin C.",
+    "th": "ส้มมีวิตามินซีเยอะ"
+   },
+   {
+    "en": "I take vitamins every morning.",
+    "th": "ฉันกินวิตามินทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-175",
+  "word": "checkup",
+  "ipa": "/ˈtʃɛkʌp/",
+  "pos": "noun",
+  "th": "การตรวจสุขภาพ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I go to the doctor for a checkup every year.",
+    "th": "ฉันไปตรวจสุขภาพกับหมอทุกปี"
+   },
+   {
+    "en": "The dentist said my checkup was fine.",
+    "th": "หมอฟันบอกว่าผลตรวจปกติดี"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-176",
+  "word": "breathe",
+  "ipa": "/brið/",
+  "pos": "verb",
+  "th": "หายใจ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Breathe slowly and try to relax.",
+    "th": "หายใจช้า ๆ แล้วพยายามผ่อนคลาย"
+   },
+   {
+    "en": "It's hard to breathe in this hot room.",
+    "th": "ห้องร้อนแบบนี้หายใจลำบาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-177",
+  "word": "lock",
+  "ipa": "/lɑk/",
+  "pos": "verb",
+  "th": "ล็อก, ใส่กุญแจ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Did you lock the front door?",
+    "th": "คุณล็อกประตูหน้าบ้านหรือยัง"
+   },
+   {
+    "en": "Always lock your bike outside the shop.",
+    "th": "ล็อกจักรยานทุกครั้งที่จอดหน้าร้าน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-178",
+  "word": "doorbell",
+  "ipa": "/ˈdɔrbɛl/",
+  "pos": "noun",
+  "th": "กริ่งประตู",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Someone is ringing the doorbell.",
+    "th": "มีคนกดกริ่งหน้าประตู"
+   },
+   {
+    "en": "Our doorbell doesn't work, so please knock.",
+    "th": "กริ่งบ้านเราเสีย ช่วยเคาะประตูแทนนะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-179",
+  "word": "ladder",
+  "ipa": "/ˈlædɚ/",
+  "pos": "noun",
+  "th": "บันไดพาด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I need a ladder to clean the windows.",
+    "th": "ฉันต้องใช้บันไดพาดเพื่อเช็ดหน้าต่าง"
+   },
+   {
+    "en": "Hold the ladder while I change the bulb.",
+    "th": "จับบันไดไว้ตอนฉันเปลี่ยนหลอดไฟ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-180",
+  "word": "faucet",
+  "ipa": "/ˈfɔsɪt/",
+  "pos": "noun",
+  "th": "ก๊อกน้ำ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Turn off the faucet when you brush your teeth.",
+    "th": "ปิดก๊อกน้ำตอนแปรงฟัน"
+   },
+   {
+    "en": "The kitchen faucet is dripping again.",
+    "th": "ก๊อกน้ำในครัวน้ำหยดอีกแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-181",
+  "word": "heater",
+  "ipa": "/ˈhitɚ/",
+  "pos": "noun",
+  "th": "เครื่องทำความร้อน, เครื่องทำน้ำอุ่น",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The water heater in the bathroom is broken.",
+    "th": "เครื่องทำน้ำอุ่นในห้องน้ำเสีย"
+   },
+   {
+    "en": "Turn on the heater; the room is cold.",
+    "th": "เปิดฮีตเตอร์หน่อย ห้องหนาว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-182",
+  "word": "bucket",
+  "ipa": "/ˈbʌkɪt/",
+  "pos": "noun",
+  "th": "ถัง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Fill the bucket with water and soap.",
+    "th": "เติมน้ำกับสบู่ใส่ถัง"
+   },
+   {
+    "en": "The kids carried a bucket to the beach.",
+    "th": "เด็ก ๆ หิ้วถังไปที่ชายหาด"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-183",
+  "word": "broom",
+  "ipa": "/brum/",
+  "pos": "noun",
+  "th": "ไม้กวาด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The broom is behind the kitchen door.",
+    "th": "ไม้กวาดอยู่หลังประตูห้องครัว"
+   },
+   {
+    "en": "Can you pass me the broom, please?",
+    "th": "ช่วยส่งไม้กวาดให้หน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-184",
+  "word": "kettle",
+  "ipa": "/ˈkɛtl/",
+  "pos": "noun",
+  "th": "กาต้มน้ำ",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Put the kettle on; let's have some tea.",
+    "th": "ต้มน้ำหน่อย มาดื่มชากัน"
+   },
+   {
+    "en": "The kettle is too hot to touch.",
+    "th": "กาต้มน้ำร้อนเกินจะจับ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-185",
+  "word": "lid",
+  "ipa": "/lɪd/",
+  "pos": "noun",
+  "th": "ฝา (หม้อ กล่อง)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Put the lid on the pot.",
+    "th": "ปิดฝาหม้อด้วย"
+   },
+   {
+    "en": "I can't open the lid of this jar.",
+    "th": "ฉันเปิดฝากระปุกนี้ไม่ออก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-186",
+  "word": "cereal",
+  "ipa": "/ˈsɪriəl/",
+  "pos": "noun",
+  "th": "ซีเรียล, ธัญพืช",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My kids eat cereal with milk every morning.",
+    "th": "ลูก ๆ กินซีเรียลกับนมทุกเช้า"
+   },
+   {
+    "en": "We have run out of cereal.",
+    "th": "ซีเรียลหมดแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-187",
+  "word": "honey",
+  "ipa": "/ˈhʌni/",
+  "pos": "noun",
+  "th": "น้ำผึ้ง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I put honey in my tea.",
+    "th": "ฉันใส่น้ำผึ้งในชา"
+   },
+   {
+    "en": "Warm water with honey is good for a sore throat.",
+    "th": "น้ำอุ่นผสมน้ำผึ้งช่วยแก้เจ็บคอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-188",
+  "word": "lemon",
+  "ipa": "/ˈlɛmən/",
+  "pos": "noun",
+  "th": "มะนาว (เลมอน)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Add some lemon juice to the fish.",
+    "th": "บีบน้ำเลมอนใส่ปลานิดหน่อย"
+   },
+   {
+    "en": "I drink hot water with lemon.",
+    "th": "ฉันดื่มน้ำร้อนใส่มะนาว"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-189",
+  "word": "secondhand",
+  "ipa": "/ˌsɛkəndˈhænd/",
+  "pos": "adjective",
+  "th": "มือสอง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I bought a secondhand bike for my son.",
+    "th": "ฉันซื้อจักรยานมือสองให้ลูกชาย"
+   },
+   {
+    "en": "This shop sells secondhand books.",
+    "th": "ร้านนี้ขายหนังสือมือสอง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-190",
+  "word": "guitar",
+  "ipa": "/ɡɪˈtɑr/",
+  "pos": "noun",
+  "th": "กีตาร์",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He plays the guitar in a band.",
+    "th": "เขาเล่นกีตาร์ในวงดนตรี"
+   },
+   {
+    "en": "I want to learn the guitar this year.",
+    "th": "ปีนี้ฉันอยากหัดเล่นกีตาร์"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-191",
+  "word": "cartoon",
+  "ipa": "/kɑrˈtun/",
+  "pos": "noun",
+  "th": "การ์ตูน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My son watches cartoons on Saturday morning.",
+    "th": "ลูกชายดูการ์ตูนทุกเช้าวันเสาร์"
+   },
+   {
+    "en": "This cartoon is funny for adults too.",
+    "th": "การ์ตูนเรื่องนี้ผู้ใหญ่ดูก็ตลก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-192",
+  "word": "audience",
+  "ipa": "/ˈɔdiəns/",
+  "pos": "noun",
+  "th": "ผู้ชม, ผู้ฟัง",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The audience clapped at the end of the show.",
+    "th": "ผู้ชมปรบมือตอนการแสดงจบ"
+   },
+   {
+    "en": "There was a big audience at the concert.",
+    "th": "คอนเสิร์ตมีผู้ชมเยอะมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-193",
+  "word": "gardening",
+  "ipa": "/ˈɡɑrdnɪŋ/",
+  "pos": "noun",
+  "th": "การทำสวน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My mother loves gardening on weekends.",
+    "th": "แม่ชอบทำสวนช่วงสุดสัปดาห์"
+   },
+   {
+    "en": "Gardening helps me relax after work.",
+    "th": "การทำสวนช่วยให้ฉันผ่อนคลายหลังเลิกงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-194",
+  "word": "badminton",
+  "ipa": "/ˈbædmɪntən/",
+  "pos": "noun",
+  "th": "แบดมินตัน",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We play badminton after school.",
+    "th": "เราเล่นแบดมินตันหลังเลิกเรียน"
+   },
+   {
+    "en": "Badminton is very popular in Thailand.",
+    "th": "แบดมินตันเป็นที่นิยมมากในไทย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-195",
+  "word": "nephew",
+  "ipa": "/ˈnɛfju/",
+  "pos": "noun",
+  "th": "หลานชาย (ลูกของพี่น้อง)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My nephew is five years old.",
+    "th": "หลานชายของฉันอายุห้าขวบ"
+   },
+   {
+    "en": "I bought a toy car for my nephew.",
+    "th": "ฉันซื้อรถของเล่นให้หลานชาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-196",
+  "word": "niece",
+  "ipa": "/nis/",
+  "pos": "noun",
+  "th": "หลานสาว (ลูกของพี่น้อง)",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My niece just started school.",
+    "th": "หลานสาวเพิ่งเริ่มไปโรงเรียน"
+   },
+   {
+    "en": "I often take my niece to the park.",
+    "th": "ฉันพาหลานสาวไปสวนบ่อย ๆ"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-197",
+  "word": "teenager",
+  "ipa": "/ˈtinˌeɪdʒɚ/",
+  "pos": "noun",
+  "th": "วัยรุ่น",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My two children are teenagers now.",
+    "th": "ลูกสองคนของฉันเป็นวัยรุ่นแล้ว"
+   },
+   {
+    "en": "Many teenagers spend hours on their phones.",
+    "th": "วัยรุ่นหลายคนเล่นโทรศัพท์หลายชั่วโมง"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-198",
+  "word": "cheerful",
+  "ipa": "/ˈtʃɪrfəl/",
+  "pos": "adjective",
+  "th": "ร่าเริง, สดใส",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She is always cheerful in the morning.",
+    "th": "เธอร่าเริงเสมอในตอนเช้า"
+   },
+   {
+    "en": "The new cafe has a bright and cheerful room.",
+    "th": "คาเฟ่ใหม่มีห้องที่สว่างและดูสดใส"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-199",
+  "word": "annoyed",
+  "ipa": "/əˈnɔɪd/",
+  "pos": "adjective",
+  "th": "รำคาญ, หงุดหงิด",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I get annoyed when people talk in movies.",
+    "th": "ฉันหงุดหงิดเวลาคนคุยกันในโรงหนัง"
+   },
+   {
+    "en": "She was annoyed because the bus was late.",
+    "th": "เธอหงุดหงิดเพราะรถบัสมาสาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-daily-200",
+  "word": "mind",
+  "ipa": "/maɪnd/",
+  "pos": "verb",
+  "th": "รังเกียจ, ถือสา",
+  "level": "A2",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Do you mind if I open the window?",
+    "th": "คุณจะว่าอะไรไหมถ้าฉันเปิดหน้าต่าง"
+   },
+   {
+    "en": "I don't mind cooking tonight.",
+    "th": "คืนนี้ฉันทำอาหารเองได้ไม่เป็นไร"
+   }
+  ]
+ }
+]

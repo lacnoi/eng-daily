@@ -1,0 +1,2472 @@
+[
+ {
+  "id": "a1-work-001",
+  "word": "pencil",
+  "ipa": "/ˈpɛnsəl/",
+  "pos": "noun",
+  "th": "ดินสอ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can I use your pencil, please?",
+    "th": "ขอยืมดินสอของคุณหน่อยได้ไหม"
+   },
+   {
+    "en": "I write notes with a pencil.",
+    "th": "ฉันจดโน้ตด้วยดินสอ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-002",
+  "word": "notebook",
+  "ipa": "/ˈnoʊtˌbʊk/",
+  "pos": "noun",
+  "th": "สมุดจด, สมุดบันทึก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I write my tasks in a notebook.",
+    "th": "ฉันจดงานที่ต้องทำลงในสมุด"
+   },
+   {
+    "en": "Where is my blue notebook?",
+    "th": "สมุดสีฟ้าของฉันอยู่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-003",
+  "word": "file",
+  "ipa": "/faɪl/",
+  "pos": "noun",
+  "th": "แฟ้ม, ไฟล์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please open the file on your computer.",
+    "th": "เปิดไฟล์ในคอมพิวเตอร์ของคุณหน่อย"
+   },
+   {
+    "en": "The file is in my bag.",
+    "th": "แฟ้มอยู่ในกระเป๋าของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-004",
+  "word": "folder",
+  "ipa": "/ˈfoʊldər/",
+  "pos": "noun",
+  "th": "แฟ้ม, โฟลเดอร์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Put the papers in the red folder.",
+    "th": "ใส่เอกสารไว้ในแฟ้มสีแดง"
+   },
+   {
+    "en": "The photos are in this folder.",
+    "th": "รูปอยู่ในโฟลเดอร์นี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-005",
+  "word": "stapler",
+  "ipa": "/ˈsteɪplər/",
+  "pos": "noun",
+  "th": "ที่เย็บกระดาษ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Do you have a stapler?",
+    "th": "คุณมีที่เย็บกระดาษไหม"
+   },
+   {
+    "en": "The stapler is on my desk.",
+    "th": "ที่เย็บกระดาษอยู่บนโต๊ะทำงานของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-006",
+  "word": "scissors",
+  "ipa": "/ˈsɪzərz/",
+  "pos": "noun",
+  "th": "กรรไกร",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I need the scissors, please.",
+    "th": "ฉันขอกรรไกรหน่อย"
+   },
+   {
+    "en": "The scissors are in the drawer.",
+    "th": "กรรไกรอยู่ในลิ้นชัก"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-007",
+  "word": "calendar",
+  "ipa": "/ˈkæləndər/",
+  "pos": "noun",
+  "th": "ปฏิทิน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Look at the calendar on the wall.",
+    "th": "ดูปฏิทินที่อยู่บนผนังสิ"
+   },
+   {
+    "en": "I write meetings in my calendar.",
+    "th": "ฉันจดนัดประชุมไว้ในปฏิทิน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-008",
+  "word": "keyboard",
+  "ipa": "/ˈkiˌbɔrd/",
+  "pos": "noun",
+  "th": "คีย์บอร์ด, แป้นพิมพ์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My keyboard is very old.",
+    "th": "คีย์บอร์ดของฉันเก่ามาก"
+   },
+   {
+    "en": "I need a new keyboard.",
+    "th": "ฉันต้องการคีย์บอร์ดอันใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-009",
+  "word": "mouse",
+  "ipa": "/maʊs/",
+  "pos": "noun",
+  "th": "เมาส์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My mouse does not work.",
+    "th": "เมาส์ของฉันใช้ไม่ได้"
+   },
+   {
+    "en": "Click the button with your mouse.",
+    "th": "คลิกปุ่มด้วยเมาส์ของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-010",
+  "word": "screen",
+  "ipa": "/skrin/",
+  "pos": "noun",
+  "th": "หน้าจอ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Look at the screen, please.",
+    "th": "ดูที่หน้าจอหน่อย"
+   },
+   {
+    "en": "My computer screen is very big.",
+    "th": "หน้าจอคอมพิวเตอร์ของฉันใหญ่มาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-011",
+  "word": "laptop",
+  "ipa": "/ˈlæpˌtɑp/",
+  "pos": "noun",
+  "th": "แล็ปท็อป, คอมพิวเตอร์โน้ตบุ๊ก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I take my laptop to work.",
+    "th": "ฉันเอาแล็ปท็อปไปทำงาน"
+   },
+   {
+    "en": "Is this your laptop?",
+    "th": "นี่แล็ปท็อปของคุณใช่ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-012",
+  "word": "drawer",
+  "ipa": "/drɔr/",
+  "pos": "noun",
+  "th": "ลิ้นชัก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The pens are in the top drawer.",
+    "th": "ปากกาอยู่ในลิ้นชักบนสุด"
+   },
+   {
+    "en": "Please close the drawer.",
+    "th": "ช่วยปิดลิ้นชักด้วย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-013",
+  "word": "envelope",
+  "ipa": "/ˈɛnvəˌloʊp/",
+  "pos": "noun",
+  "th": "ซองจดหมาย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Put the letter in an envelope.",
+    "th": "ใส่จดหมายลงในซอง"
+   },
+   {
+    "en": "I need a big envelope.",
+    "th": "ฉันต้องการซองจดหมายใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-014",
+  "word": "letter",
+  "ipa": "/ˈlɛtər/",
+  "pos": "noun",
+  "th": "จดหมาย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I have a letter for the manager.",
+    "th": "ฉันมีจดหมายถึงผู้จัดการ"
+   },
+   {
+    "en": "She writes a letter every week.",
+    "th": "เธอเขียนจดหมายทุกสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-015",
+  "word": "box",
+  "ipa": "/bɑks/",
+  "pos": "noun",
+  "th": "กล่อง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Put the old files in this box.",
+    "th": "เอาแฟ้มเก่าใส่กล่องนี้"
+   },
+   {
+    "en": "The box is very heavy.",
+    "th": "กล่องหนักมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-016",
+  "word": "shelf",
+  "ipa": "/ʃɛlf/",
+  "pos": "noun",
+  "th": "ชั้นวาง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The books are on the shelf.",
+    "th": "หนังสืออยู่บนชั้นวาง"
+   },
+   {
+    "en": "Put the box on the top shelf.",
+    "th": "วางกล่องไว้บนชั้นบนสุด"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-017",
+  "word": "note",
+  "ipa": "/noʊt/",
+  "pos": "noun",
+  "th": "โน้ต, ข้อความสั้น ๆ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I left a note on your desk.",
+    "th": "ฉันทิ้งโน้ตไว้บนโต๊ะคุณ"
+   },
+   {
+    "en": "Please read my note.",
+    "th": "อ่านโน้ตของฉันหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-018",
+  "word": "list",
+  "ipa": "/lɪst/",
+  "pos": "noun",
+  "th": "รายการ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Here is my list for today.",
+    "th": "นี่คือรายการของฉันสำหรับวันนี้"
+   },
+   {
+    "en": "Your name is on the list.",
+    "th": "ชื่อของคุณอยู่ในรายชื่อ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-019",
+  "word": "number",
+  "ipa": "/ˈnʌmbər/",
+  "pos": "noun",
+  "th": "ตัวเลข, หมายเลข",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What is your room number?",
+    "th": "ห้องของคุณหมายเลขอะไร"
+   },
+   {
+    "en": "Please write the number here.",
+    "th": "กรุณาเขียนตัวเลขตรงนี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-020",
+  "word": "name",
+  "ipa": "/neɪm/",
+  "pos": "noun",
+  "th": "ชื่อ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What is your name, please?",
+    "th": "ขอทราบชื่อหน่อย"
+   },
+   {
+    "en": "Write your name on the paper.",
+    "th": "เขียนชื่อของคุณบนกระดาษ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-021",
+  "word": "password",
+  "ipa": "/ˈpæsˌwɝd/",
+  "pos": "noun",
+  "th": "รหัสผ่าน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I forgot my password again.",
+    "th": "ฉันลืมรหัสผ่านอีกแล้ว"
+   },
+   {
+    "en": "Type your password, please.",
+    "th": "กรุณาพิมพ์รหัสผ่าน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-022",
+  "word": "nurse",
+  "ipa": "/nɝs/",
+  "pos": "noun",
+  "th": "พยาบาล",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The nurse works at night.",
+    "th": "พยาบาลทำงานตอนกลางคืน"
+   },
+   {
+    "en": "She is a nurse in a big hospital.",
+    "th": "เธอเป็นพยาบาลในโรงพยาบาลใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-023",
+  "word": "teacher",
+  "ipa": "/ˈtitʃər/",
+  "pos": "noun",
+  "th": "ครู",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My mother is a teacher.",
+    "th": "แม่ของฉันเป็นครู"
+   },
+   {
+    "en": "The teacher starts work at eight.",
+    "th": "ครูเริ่มงานตอนแปดโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-024",
+  "word": "chef",
+  "ipa": "/ʃɛf/",
+  "pos": "noun",
+  "th": "พ่อครัว, เชฟ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The chef works in a hotel.",
+    "th": "เชฟทำงานในโรงแรม"
+   },
+   {
+    "en": "My brother wants to be a chef.",
+    "th": "น้องชายของฉันอยากเป็นเชฟ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-025",
+  "word": "do",
+  "ipa": "/du/",
+  "pos": "verb",
+  "th": "ทำ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What do you do at work?",
+    "th": "คุณทำอะไรที่ทำงาน"
+   },
+   {
+    "en": "I do my work at home on Fridays.",
+    "th": "วันศุกร์ฉันทำงานที่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-026",
+  "word": "farmer",
+  "ipa": "/ˈfɑrmər/",
+  "pos": "noun",
+  "th": "ชาวนา, เกษตรกร",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The farmer gets up very early.",
+    "th": "ชาวนาตื่นแต่เช้ามาก"
+   },
+   {
+    "en": "My uncle is a farmer.",
+    "th": "ลุงของฉันเป็นเกษตรกร"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-027",
+  "word": "engineer",
+  "ipa": "/ˌɛndʒəˈnɪr/",
+  "pos": "noun",
+  "th": "วิศวกร",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She is an engineer at a big company.",
+    "th": "เธอเป็นวิศวกรที่บริษัทใหญ่"
+   },
+   {
+    "en": "The engineer fixes the machine.",
+    "th": "วิศวกรซ่อมเครื่องจักร"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-028",
+  "word": "student",
+  "ipa": "/ˈstudənt/",
+  "pos": "noun",
+  "th": "นักเรียน, นักศึกษา",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I am a student, not a worker.",
+    "th": "ฉันเป็นนักศึกษา ไม่ได้ทำงาน"
+   },
+   {
+    "en": "The student works in a café.",
+    "th": "นักศึกษาคนนั้นทำงานในร้านกาแฟ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-029",
+  "word": "secretary",
+  "ipa": "/ˈsɛkrəˌtɛri/",
+  "pos": "noun",
+  "th": "เลขานุการ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The secretary answers the phone.",
+    "th": "เลขาเป็นคนรับโทรศัพท์"
+   },
+   {
+    "en": "Please give this to the secretary.",
+    "th": "ช่วยเอาอันนี้ไปให้เลขาหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-030",
+  "word": "cleaner",
+  "ipa": "/ˈklinər/",
+  "pos": "noun",
+  "th": "พนักงานทำความสะอาด, แม่บ้าน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The cleaner comes every evening.",
+    "th": "แม่บ้านมาทำความสะอาดทุกเย็น"
+   },
+   {
+    "en": "She works as a cleaner in an office.",
+    "th": "เธอทำงานเป็นแม่บ้านในออฟฟิศ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-031",
+  "word": "shop assistant",
+  "ipa": "/ʃɑp əˈsɪstənt/",
+  "pos": "noun",
+  "th": "พนักงานขาย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The shop assistant is very nice.",
+    "th": "พนักงานขายใจดีมาก"
+   },
+   {
+    "en": "I am a shop assistant.",
+    "th": "ฉันเป็นพนักงานขายของ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-032",
+  "word": "pilot",
+  "ipa": "/ˈpaɪlət/",
+  "pos": "noun",
+  "th": "นักบิน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My cousin is a pilot.",
+    "th": "ลูกพี่ลูกน้องของฉันเป็นนักบิน"
+   },
+   {
+    "en": "The pilot works long hours.",
+    "th": "นักบินทำงานหลายชั่วโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-033",
+  "word": "school",
+  "ipa": "/skul/",
+  "pos": "noun",
+  "th": "โรงเรียน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He teaches at a small school.",
+    "th": "เขาสอนที่โรงเรียนเล็ก ๆ แห่งหนึ่ง"
+   },
+   {
+    "en": "The school opens at seven.",
+    "th": "โรงเรียนเปิดตอนเจ็ดโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-034",
+  "word": "marker",
+  "ipa": "/ˈmɑrkər/",
+  "pos": "noun",
+  "th": "ปากกาเมจิก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Write it on the board with a marker.",
+    "th": "เขียนบนกระดานด้วยปากกาเมจิก"
+   },
+   {
+    "en": "This marker does not work.",
+    "th": "ปากกาเมจิกด้ามนี้เขียนไม่ติด"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-035",
+  "word": "check",
+  "ipa": "/tʃɛk/",
+  "pos": "verb",
+  "th": "ตรวจ, เช็ก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I check my emails every morning.",
+    "th": "ฉันเช็กอีเมลทุกเช้า"
+   },
+   {
+    "en": "Can you check this for me?",
+    "th": "ช่วยเช็กอันนี้ให้ฉันหน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-036",
+  "word": "type",
+  "ipa": "/taɪp/",
+  "pos": "verb",
+  "th": "พิมพ์ (บนแป้นพิมพ์)",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I type very fast.",
+    "th": "ฉันพิมพ์เร็วมาก"
+   },
+   {
+    "en": "Please type your name here.",
+    "th": "กรุณาพิมพ์ชื่อของคุณตรงนี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-037",
+  "word": "print",
+  "ipa": "/prɪnt/",
+  "pos": "verb",
+  "th": "พิมพ์ (ออกทางเครื่องพิมพ์), ปริ้นต์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you print this page, please?",
+    "th": "ช่วยปริ้นต์หน้านี้ให้หน่อยได้ไหม"
+   },
+   {
+    "en": "I print ten copies every day.",
+    "th": "ฉันปริ้นต์สิบชุดทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-038",
+  "word": "sit",
+  "ipa": "/sɪt/",
+  "pos": "verb",
+  "th": "นั่ง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I sit next to my boss.",
+    "th": "ฉันนั่งข้าง ๆ หัวหน้า"
+   },
+   {
+    "en": "Please sit down here.",
+    "th": "เชิญนั่งตรงนี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-039",
+  "word": "stand",
+  "ipa": "/stænd/",
+  "pos": "verb",
+  "th": "ยืน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I stand all day at work.",
+    "th": "ฉันยืนทั้งวันที่ทำงาน"
+   },
+   {
+    "en": "Please stand here and wait.",
+    "th": "กรุณายืนรอตรงนี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-040",
+  "word": "talk",
+  "ipa": "/tɔk/",
+  "pos": "verb",
+  "th": "พูดคุย, คุย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can we talk after lunch?",
+    "th": "เราคุยกันหลังข้าวเที่ยงได้ไหม"
+   },
+   {
+    "en": "I talk to customers every day.",
+    "th": "ฉันคุยกับลูกค้าทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-041",
+  "word": "tell",
+  "ipa": "/tɛl/",
+  "pos": "verb",
+  "th": "บอก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please tell me your name.",
+    "th": "บอกชื่อของคุณหน่อย"
+   },
+   {
+    "en": "I tell my boss about the problem.",
+    "th": "ฉันบอกหัวหน้าเรื่องปัญหานั้น"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-042",
+  "word": "give",
+  "ipa": "/gɪv/",
+  "pos": "verb",
+  "th": "ให้",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please give this file to Anna.",
+    "th": "ช่วยเอาแฟ้มนี้ให้แอนนาหน่อย"
+   },
+   {
+    "en": "My boss gives me a lot of work.",
+    "th": "หัวหน้าให้งานฉันเยอะมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-043",
+  "word": "take",
+  "ipa": "/teɪk/",
+  "pos": "verb",
+  "th": "เอาไป, หยิบ, ใช้เวลา",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I take the bus to work.",
+    "th": "ฉันนั่งรถเมล์ไปทำงาน"
+   },
+   {
+    "en": "Please take a seat.",
+    "th": "เชิญนั่ง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-044",
+  "word": "bring",
+  "ipa": "/brɪŋ/",
+  "pos": "verb",
+  "th": "นำมา, เอามา",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please bring your laptop tomorrow.",
+    "th": "พรุ่งนี้เอาแล็ปท็อปมาด้วยนะ"
+   },
+   {
+    "en": "I bring my lunch to work.",
+    "th": "ฉันห่อข้าวกลางวันมาที่ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-045",
+  "word": "need",
+  "ipa": "/nid/",
+  "pos": "verb",
+  "th": "ต้องการ, จำเป็นต้อง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I need a new pen.",
+    "th": "ฉันต้องการปากกาด้ามใหม่"
+   },
+   {
+    "en": "Do you need help?",
+    "th": "คุณต้องการความช่วยเหลือไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-046",
+  "word": "use",
+  "ipa": "/juz/",
+  "pos": "verb",
+  "th": "ใช้",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can I use your phone?",
+    "th": "ขอใช้โทรศัพท์ของคุณหน่อยได้ไหม"
+   },
+   {
+    "en": "I use a computer at work.",
+    "th": "ฉันใช้คอมพิวเตอร์ที่ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-047",
+  "word": "make",
+  "ipa": "/meɪk/",
+  "pos": "verb",
+  "th": "ทำ, สร้าง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I make coffee for the team.",
+    "th": "ฉันชงกาแฟให้ทีม"
+   },
+   {
+    "en": "Can you make ten copies?",
+    "th": "ช่วยถ่ายเอกสารสิบชุดได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-048",
+  "word": "put",
+  "ipa": "/pʊt/",
+  "pos": "verb",
+  "th": "วาง, ใส่",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Put the papers on my desk.",
+    "th": "วางเอกสารไว้บนโต๊ะฉัน"
+   },
+   {
+    "en": "Where do I put this box?",
+    "th": "ฉันควรวางกล่องนี้ไว้ที่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-049",
+  "word": "begin",
+  "ipa": "/bɪˈgɪn/",
+  "pos": "verb",
+  "th": "เริ่ม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The meeting begins at ten.",
+    "th": "การประชุมเริ่มตอนสิบโมง"
+   },
+   {
+    "en": "We begin work at eight thirty.",
+    "th": "เราเริ่มงานตอนแปดโมงครึ่ง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-050",
+  "word": "end",
+  "ipa": "/ɛnd/",
+  "pos": "verb",
+  "th": "จบ, สิ้นสุด",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The meeting ends at noon.",
+    "th": "การประชุมจบตอนเที่ยง"
+   },
+   {
+    "en": "My work day ends at five.",
+    "th": "งานของฉันเลิกตอนห้าโมงเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-051",
+  "word": "turn on",
+  "ipa": "/tɝn ˈɑn/",
+  "pos": "phrase",
+  "th": "เปิด (เครื่อง, ไฟ)",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please turn on the lights.",
+    "th": "ช่วยเปิดไฟหน่อย"
+   },
+   {
+    "en": "I turn on my computer at eight.",
+    "th": "ฉันเปิดคอมพิวเตอร์ตอนแปดโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-052",
+  "word": "turn off",
+  "ipa": "/tɝn ˈɔf/",
+  "pos": "phrase",
+  "th": "ปิด (เครื่อง, ไฟ)",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Turn off the lights, please.",
+    "th": "ช่วยปิดไฟด้วย"
+   },
+   {
+    "en": "I turn off my phone in meetings.",
+    "th": "ฉันปิดโทรศัพท์ตอนประชุม"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-053",
+  "word": "log in",
+  "ipa": "/lɔg ˈɪn/",
+  "pos": "phrase",
+  "th": "ล็อกอิน, เข้าสู่ระบบ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I can't log in to my computer.",
+    "th": "ฉันล็อกอินเข้าคอมพิวเตอร์ไม่ได้"
+   },
+   {
+    "en": "Log in with your name and password.",
+    "th": "ล็อกอินด้วยชื่อและรหัสผ่านของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-054",
+  "word": "fix",
+  "ipa": "/fɪks/",
+  "pos": "verb",
+  "th": "ซ่อม, แก้ไข",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you fix my computer?",
+    "th": "คุณช่วยซ่อมคอมพิวเตอร์ให้ฉันได้ไหม"
+   },
+   {
+    "en": "He fixes cars at work.",
+    "th": "เขาซ่อมรถที่ที่ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-055",
+  "word": "count",
+  "ipa": "/kaʊnt/",
+  "pos": "verb",
+  "th": "นับ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please count the boxes.",
+    "th": "ช่วยนับกล่องหน่อย"
+   },
+   {
+    "en": "I count the money every evening.",
+    "th": "ฉันนับเงินทุกเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-056",
+  "word": "carry",
+  "ipa": "/ˈkɛri/",
+  "pos": "verb",
+  "th": "ถือ, แบก, ขน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you carry this box?",
+    "th": "คุณช่วยยกกล่องนี้ได้ไหม"
+   },
+   {
+    "en": "I carry my laptop in a bag.",
+    "th": "ฉันใส่แล็ปท็อปในกระเป๋าถือไป"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-057",
+  "word": "show",
+  "ipa": "/ʃoʊ/",
+  "pos": "verb",
+  "th": "แสดง, พาดู, ให้ดู",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you show me the office?",
+    "th": "พาฉันดูออฟฟิศหน่อยได้ไหม"
+   },
+   {
+    "en": "Please show me your card.",
+    "th": "ขอดูบัตรของคุณหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-058",
+  "word": "forget",
+  "ipa": "/fərˈgɛt/",
+  "pos": "verb",
+  "th": "ลืม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Don't forget the meeting today.",
+    "th": "อย่าลืมประชุมวันนี้นะ"
+   },
+   {
+    "en": "I often forget my password.",
+    "th": "ฉันลืมรหัสผ่านบ่อย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-059",
+  "word": "remember",
+  "ipa": "/rɪˈmɛmbər/",
+  "pos": "verb",
+  "th": "จำ, จำได้",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I can't remember his name.",
+    "th": "ฉันจำชื่อเขาไม่ได้"
+   },
+   {
+    "en": "Please remember to call the client.",
+    "th": "อย่าลืมโทรหาลูกค้านะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-060",
+  "word": "know",
+  "ipa": "/noʊ/",
+  "pos": "verb",
+  "th": "รู้, รู้จัก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Do you know the new boss?",
+    "th": "คุณรู้จักหัวหน้าคนใหม่ไหม"
+   },
+   {
+    "en": "I don't know the answer.",
+    "th": "ฉันไม่รู้คำตอบ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-061",
+  "word": "o'clock",
+  "ipa": "/əˈklɑk/",
+  "pos": "adverb",
+  "th": "นาฬิกา, โมง (บอกเวลาเต็มชั่วโมง)",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I start work at nine o'clock.",
+    "th": "ฉันเริ่มงานตอนเก้าโมง"
+   },
+   {
+    "en": "The meeting is at two o'clock.",
+    "th": "การประชุมเริ่มตอนบ่ายสองโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-062",
+  "word": "half past",
+  "ipa": "/hæf ˈpæst/",
+  "pos": "phrase",
+  "th": "ครึ่ง (เวลา), ...โมงครึ่ง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Lunch is at half past twelve.",
+    "th": "พักกลางวันตอนเที่ยงครึ่ง"
+   },
+   {
+    "en": "I leave work at half past five.",
+    "th": "ฉันเลิกงานตอนห้าโมงครึ่ง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-063",
+  "word": "day",
+  "ipa": "/deɪ/",
+  "pos": "noun",
+  "th": "วัน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I work five days a week.",
+    "th": "ฉันทำงานสัปดาห์ละห้าวัน"
+   },
+   {
+    "en": "Have a nice day at work!",
+    "th": "ขอให้ทำงานวันนี้อย่างราบรื่นนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-064",
+  "word": "time",
+  "ipa": "/taɪm/",
+  "pos": "noun",
+  "th": "เวลา",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What time is the meeting?",
+    "th": "ประชุมกี่โมง"
+   },
+   {
+    "en": "I don't have time today.",
+    "th": "วันนี้ฉันไม่มีเวลา"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-065",
+  "word": "now",
+  "ipa": "/naʊ/",
+  "pos": "adverb",
+  "th": "ตอนนี้",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I am busy now.",
+    "th": "ตอนนี้ฉันยุ่งอยู่"
+   },
+   {
+    "en": "Can you come to my desk now?",
+    "th": "ตอนนี้มาที่โต๊ะฉันได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-066",
+  "word": "later",
+  "ipa": "/ˈleɪtər/",
+  "pos": "adverb",
+  "th": "ทีหลัง, ภายหลัง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I can call you later.",
+    "th": "เดี๋ยวฉันโทรหาคุณทีหลังนะ"
+   },
+   {
+    "en": "Let's talk about it later.",
+    "th": "เดี๋ยวค่อยคุยเรื่องนี้กันทีหลัง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-067",
+  "word": "soon",
+  "ipa": "/sun/",
+  "pos": "adverb",
+  "th": "เร็ว ๆ นี้, ในไม่ช้า",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The boss is coming soon.",
+    "th": "หัวหน้ากำลังจะมาในไม่ช้า"
+   },
+   {
+    "en": "I will see you very soon.",
+    "th": "แล้วเจอกันเร็ว ๆ นี้นะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-068",
+  "word": "every day",
+  "ipa": "/ˈɛvri ˈdeɪ/",
+  "pos": "phrase",
+  "th": "ทุกวัน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I drink coffee at work every day.",
+    "th": "ฉันดื่มกาแฟที่ทำงานทุกวัน"
+   },
+   {
+    "en": "She takes the train every day.",
+    "th": "เธอนั่งรถไฟทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-069",
+  "word": "noon",
+  "ipa": "/nun/",
+  "pos": "noun",
+  "th": "เที่ยงวัน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have lunch at noon.",
+    "th": "เรากินข้าวกลางวันตอนเที่ยง"
+   },
+   {
+    "en": "The store closes at noon today.",
+    "th": "วันนี้ร้านปิดตอนเที่ยง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-070",
+  "word": "first",
+  "ipa": "/fɝst/",
+  "pos": "adjective",
+  "th": "แรก, ที่หนึ่ง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Today is my first day at work.",
+    "th": "วันนี้เป็นวันแรกที่ฉันทำงาน"
+   },
+   {
+    "en": "Our office is on the first floor.",
+    "th": "ออฟฟิศของเราอยู่ชั้นหนึ่ง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-071",
+  "word": "hundred",
+  "ipa": "/ˈhʌndrəd/",
+  "pos": "noun",
+  "th": "ร้อย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have a hundred workers here.",
+    "th": "ที่นี่มีพนักงานหนึ่งร้อยคน"
+   },
+   {
+    "en": "It costs two hundred dollars.",
+    "th": "ราคาสองร้อยดอลลาร์"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-072",
+  "word": "thousand",
+  "ipa": "/ˈθaʊzənd/",
+  "pos": "noun",
+  "th": "พัน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company has a thousand customers.",
+    "th": "บริษัทมีลูกค้าหนึ่งพันราย"
+   },
+   {
+    "en": "I earn three thousand dollars a month.",
+    "th": "ฉันมีรายได้เดือนละสามพันดอลลาร์"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-073",
+  "word": "half",
+  "ipa": "/hæf/",
+  "pos": "noun",
+  "th": "ครึ่ง, ครึ่งหนึ่ง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Half of the team is here.",
+    "th": "ทีมมาครึ่งหนึ่งแล้ว"
+   },
+   {
+    "en": "I work half a day on Saturday.",
+    "th": "วันเสาร์ฉันทำงานครึ่งวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-074",
+  "word": "thanks",
+  "ipa": "/θæŋks/",
+  "pos": "interjection",
+  "th": "ขอบคุณ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Thanks for your help today.",
+    "th": "ขอบคุณที่ช่วยวันนี้นะ"
+   },
+   {
+    "en": "Thanks, see you tomorrow!",
+    "th": "ขอบคุณนะ เจอกันพรุ่งนี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-075",
+  "word": "of course",
+  "ipa": "/əv ˈkɔrs/",
+  "pos": "phrase",
+  "th": "แน่นอน, ได้เลย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Of course, I can help you.",
+    "th": "ได้เลย ฉันช่วยคุณได้"
+   },
+   {
+    "en": "Can I sit here? Of course.",
+    "th": "ฉันนั่งตรงนี้ได้ไหม ได้สิ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-076",
+  "word": "no problem",
+  "ipa": "/noʊ ˈprɑbləm/",
+  "pos": "phrase",
+  "th": "ไม่มีปัญหา, ได้เลย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "No problem, I can do it.",
+    "th": "ไม่มีปัญหา ฉันทำได้"
+   },
+   {
+    "en": "Can you help me? No problem!",
+    "th": "ช่วยฉันหน่อยได้ไหม ได้เลย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-077",
+  "word": "good morning",
+  "ipa": "/gʊd ˈmɔrnɪŋ/",
+  "pos": "phrase",
+  "th": "สวัสดีตอนเช้า",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Good morning, everyone! How are you?",
+    "th": "สวัสดีตอนเช้าทุกคน สบายดีไหม"
+   },
+   {
+    "en": "I say good morning to my team.",
+    "th": "ฉันทักทายทีมตอนเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-078",
+  "word": "see you",
+  "ipa": "/ˈsi ju/",
+  "pos": "phrase",
+  "th": "แล้วเจอกัน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "See you on Monday!",
+    "th": "แล้วเจอกันวันจันทร์นะ"
+   },
+   {
+    "en": "Bye, see you after lunch.",
+    "th": "บาย แล้วเจอกันหลังพักเที่ยง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-079",
+  "word": "phone number",
+  "ipa": "/ˈfoʊn ˌnʌmbər/",
+  "pos": "noun",
+  "th": "เบอร์โทรศัพท์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What is your phone number?",
+    "th": "เบอร์โทรศัพท์ของคุณคืออะไร"
+   },
+   {
+    "en": "Please write your phone number here.",
+    "th": "กรุณาเขียนเบอร์โทรศัพท์ของคุณตรงนี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-080",
+  "word": "email address",
+  "ipa": "/ˈiˌmeɪl ˌæˌdrɛs/",
+  "pos": "noun",
+  "th": "ที่อยู่อีเมล",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can I have your email address?",
+    "th": "ขออีเมลของคุณหน่อยได้ไหม"
+   },
+   {
+    "en": "My email address is on my card.",
+    "th": "อีเมลของฉันอยู่บนนามบัตร"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-081",
+  "word": "text",
+  "ipa": "/tɛkst/",
+  "pos": "verb",
+  "th": "ส่งข้อความ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I can text you the address.",
+    "th": "เดี๋ยวฉันส่งที่อยู่ให้ทางข้อความนะ"
+   },
+   {
+    "en": "Please text me after the meeting.",
+    "th": "ส่งข้อความหาฉันหลังประชุมนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-082",
+  "word": "people",
+  "ipa": "/ˈpipəl/",
+  "pos": "noun",
+  "th": "คน, ผู้คน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Ten people work in this office.",
+    "th": "มีคนทำงานในออฟฟิศนี้สิบคน"
+   },
+   {
+    "en": "The people here are very nice.",
+    "th": "คนที่นี่นิสัยดีมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-083",
+  "word": "group",
+  "ipa": "/grup/",
+  "pos": "noun",
+  "th": "กลุ่ม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We work in a small group.",
+    "th": "เราทำงานเป็นกลุ่มเล็ก ๆ"
+   },
+   {
+    "en": "The group has five people.",
+    "th": "กลุ่มนี้มีห้าคน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-084",
+  "word": "take a break",
+  "ipa": "/ˈteɪk ə ˈbreɪk/",
+  "pos": "phrase",
+  "th": "พักผ่อน, พักเบรก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Let's take a break now.",
+    "th": "พักกันก่อนเถอะ"
+   },
+   {
+    "en": "I take a break at three.",
+    "th": "ฉันพักเบรกตอนบ่ายสาม"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-085",
+  "word": "snack",
+  "ipa": "/snæk/",
+  "pos": "noun",
+  "th": "ขนม, ของว่าง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I eat a snack at my desk.",
+    "th": "ฉันกินขนมที่โต๊ะทำงาน"
+   },
+   {
+    "en": "There are snacks in the kitchen.",
+    "th": "มีขนมอยู่ในครัว"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-086",
+  "word": "cafeteria",
+  "ipa": "/ˌkæfəˈtɪriə/",
+  "pos": "noun",
+  "th": "โรงอาหาร",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We eat lunch in the cafeteria.",
+    "th": "เรากินข้าวกลางวันที่โรงอาหาร"
+   },
+   {
+    "en": "The cafeteria is on the second floor.",
+    "th": "โรงอาหารอยู่ชั้นสอง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-087",
+  "word": "bad",
+  "ipa": "/bæd/",
+  "pos": "adjective",
+  "th": "แย่, ไม่ดี",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Today was a bad day.",
+    "th": "วันนี้เป็นวันที่แย่"
+   },
+   {
+    "en": "The coffee here is bad.",
+    "th": "กาแฟที่นี่ไม่อร่อย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-088",
+  "word": "fast",
+  "ipa": "/fæst/",
+  "pos": "adjective",
+  "th": "เร็ว",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My new laptop is very fast.",
+    "th": "แล็ปท็อปใหม่ของฉันเร็วมาก"
+   },
+   {
+    "en": "He is a fast worker.",
+    "th": "เขาทำงานเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-089",
+  "word": "slow",
+  "ipa": "/sloʊ/",
+  "pos": "adjective",
+  "th": "ช้า",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The computer is very slow today.",
+    "th": "วันนี้คอมพิวเตอร์ช้ามาก"
+   },
+   {
+    "en": "The elevator is so slow.",
+    "th": "ลิฟต์ช้ามาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-090",
+  "word": "ready",
+  "ipa": "/ˈrɛdi/",
+  "pos": "adjective",
+  "th": "พร้อม, เสร็จ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Are you ready for the meeting?",
+    "th": "คุณพร้อมสำหรับการประชุมหรือยัง"
+   },
+   {
+    "en": "Your coffee is ready.",
+    "th": "กาแฟของคุณเสร็จแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-091",
+  "word": "wrong",
+  "ipa": "/rɔŋ/",
+  "pos": "adjective",
+  "th": "ผิด",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sorry, you have the wrong number.",
+    "th": "ขอโทษ คุณโทรผิดเบอร์"
+   },
+   {
+    "en": "This answer is wrong.",
+    "th": "คำตอบนี้ผิด"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-092",
+  "word": "quiet",
+  "ipa": "/ˈkwaɪət/",
+  "pos": "adjective",
+  "th": "เงียบ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please be quiet in the office.",
+    "th": "กรุณาเงียบในออฟฟิศ"
+   },
+   {
+    "en": "The office is quiet in the morning.",
+    "th": "ออฟฟิศเงียบตอนเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-093",
+  "word": "nice",
+  "ipa": "/naɪs/",
+  "pos": "adjective",
+  "th": "ดี, ใจดี, น่ารัก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My boss is very nice.",
+    "th": "หัวหน้าของฉันใจดีมาก"
+   },
+   {
+    "en": "We have a nice office.",
+    "th": "ออฟฟิศของเราสวยดี"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-094",
+  "word": "hard",
+  "ipa": "/hɑrd/",
+  "pos": "adverb",
+  "th": "หนัก, อย่างหนัก, ขยัน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She works very hard.",
+    "th": "เธอทำงานหนักมาก"
+   },
+   {
+    "en": "We work hard every day.",
+    "th": "เราทำงานหนักทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-095",
+  "word": "next",
+  "ipa": "/nɛkst/",
+  "pos": "adjective",
+  "th": "ถัดไป, หน้า",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The next meeting is on Friday.",
+    "th": "ประชุมครั้งหน้าคือวันศุกร์"
+   },
+   {
+    "en": "See you next week!",
+    "th": "เจอกันสัปดาห์หน้านะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-096",
+  "word": "last",
+  "ipa": "/læst/",
+  "pos": "adjective",
+  "th": "สุดท้าย, ที่แล้ว",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I was busy last week.",
+    "th": "สัปดาห์ที่แล้วฉันยุ่งมาก"
+   },
+   {
+    "en": "This is the last page.",
+    "th": "นี่คือหน้าสุดท้าย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-097",
+  "word": "always",
+  "ipa": "/ˈɔlweɪz/",
+  "pos": "adverb",
+  "th": "เสมอ, ตลอด",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I always start work at eight.",
+    "th": "ฉันเริ่มงานตอนแปดโมงเสมอ"
+   },
+   {
+    "en": "She is always on time.",
+    "th": "เธอตรงเวลาเสมอ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-098",
+  "word": "usually",
+  "ipa": "/ˈjuʒuəli/",
+  "pos": "adverb",
+  "th": "ปกติ, โดยปกติ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I usually eat lunch at noon.",
+    "th": "ปกติฉันกินข้าวกลางวันตอนเที่ยง"
+   },
+   {
+    "en": "We usually finish at five.",
+    "th": "ปกติเราเลิกงานตอนห้าโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-099",
+  "word": "sometimes",
+  "ipa": "/ˈsʌmˌtaɪmz/",
+  "pos": "adverb",
+  "th": "บางครั้ง",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I sometimes work on Saturday.",
+    "th": "บางครั้งฉันทำงานวันเสาร์"
+   },
+   {
+    "en": "Sometimes the train is late.",
+    "th": "บางครั้งรถไฟก็มาสาย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-100",
+  "word": "never",
+  "ipa": "/ˈnɛvər/",
+  "pos": "adverb",
+  "th": "ไม่เคย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He is never late for work.",
+    "th": "เขาไม่เคยมาทำงานสาย"
+   },
+   {
+    "en": "I never work on Sunday.",
+    "th": "ฉันไม่เคยทำงานวันอาทิตย์"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-101",
+  "word": "business card",
+  "ipa": "/ˈbɪznəs ˌkɑrd/",
+  "pos": "noun",
+  "th": "นามบัตร",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Here is my business card.",
+    "th": "นี่คือนามบัตรของฉัน"
+   },
+   {
+    "en": "My phone number is on my business card.",
+    "th": "เบอร์โทรของฉันอยู่บนนามบัตร"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-102",
+  "word": "ID card",
+  "ipa": "/ˌaɪˈdi ˌkɑrd/",
+  "pos": "noun",
+  "th": "บัตรประจำตัว, บัตรพนักงาน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please show your ID card at the door.",
+    "th": "กรุณาแสดงบัตรพนักงานที่ประตู"
+   },
+   {
+    "en": "I can't find my ID card.",
+    "th": "ฉันหาบัตรพนักงานไม่เจอ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-103",
+  "word": "day off",
+  "ipa": "/ˌdeɪ ˈɔf/",
+  "pos": "phrase",
+  "th": "วันหยุด, วันลา",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Tomorrow is my day off.",
+    "th": "พรุ่งนี้เป็นวันหยุดของฉัน"
+   },
+   {
+    "en": "Can I have a day off on Friday?",
+    "th": "ขอลาหยุดวันศุกร์ได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-104",
+  "word": "sick day",
+  "ipa": "/ˈsɪk ˌdeɪ/",
+  "pos": "noun",
+  "th": "วันลาป่วย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I need a sick day today.",
+    "th": "วันนี้ฉันต้องลาป่วย"
+   },
+   {
+    "en": "She has two sick days this month.",
+    "th": "เดือนนี้เธอลาป่วยไปสองวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-105",
+  "word": "go to work",
+  "ipa": "/ˌgoʊ tə ˈwɝk/",
+  "pos": "phrase",
+  "th": "ไปทำงาน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I go to work by bus.",
+    "th": "ฉันนั่งรถเมล์ไปทำงาน"
+   },
+   {
+    "en": "What time do you go to work?",
+    "th": "คุณไปทำงานกี่โมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-106",
+  "word": "assistant",
+  "ipa": "/əˈsɪstənt/",
+  "pos": "noun",
+  "th": "ผู้ช่วย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My assistant answers my emails.",
+    "th": "ผู้ช่วยของฉันเป็นคนตอบอีเมล"
+   },
+   {
+    "en": "She is the new assistant.",
+    "th": "เธอเป็นผู้ช่วยคนใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-107",
+  "word": "coworker",
+  "ipa": "/ˈkoʊˌwɝkər/",
+  "pos": "noun",
+  "th": "เพื่อนร่วมงาน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My coworkers are very nice.",
+    "th": "เพื่อนร่วมงานของฉันนิสัยดีมาก"
+   },
+   {
+    "en": "I have lunch with a coworker.",
+    "th": "ฉันกินข้าวกลางวันกับเพื่อนร่วมงาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-108",
+  "word": "lawyer",
+  "ipa": "/ˈlɔjər/",
+  "pos": "noun",
+  "th": "ทนายความ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My aunt is a lawyer.",
+    "th": "น้าของฉันเป็นทนายความ"
+   },
+   {
+    "en": "The lawyer works in a big office.",
+    "th": "ทนายความคนนั้นทำงานในออฟฟิศใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-109",
+  "word": "mechanic",
+  "ipa": "/məˈkænɪk/",
+  "pos": "noun",
+  "th": "ช่าง, ช่างซ่อมรถ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The mechanic fixes my car.",
+    "th": "ช่างซ่อมรถให้ฉัน"
+   },
+   {
+    "en": "He works as a mechanic.",
+    "th": "เขาทำงานเป็นช่างซ่อมรถ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-110",
+  "word": "salesperson",
+  "ipa": "/ˈseɪlzˌpɝsən/",
+  "pos": "noun",
+  "th": "พนักงานขาย",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She is a good salesperson.",
+    "th": "เธอเป็นพนักงานขายที่เก่ง"
+   },
+   {
+    "en": "The salesperson shows me a new phone.",
+    "th": "พนักงานขายให้ฉันดูโทรศัพท์รุ่นใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-111",
+  "word": "security guard",
+  "ipa": "/sɪˈkjʊrəti ˌgɑrd/",
+  "pos": "noun",
+  "th": "พนักงานรักษาความปลอดภัย, ยาม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The security guard works at night.",
+    "th": "ยามทำงานตอนกลางคืน"
+   },
+   {
+    "en": "Ask the security guard for help.",
+    "th": "ขอความช่วยเหลือจากยามสิ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-112",
+  "word": "office hours",
+  "ipa": "/ˈɔfəs ˌaʊərz/",
+  "pos": "noun",
+  "th": "เวลาทำการ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our office hours are nine to five.",
+    "th": "เวลาทำการของเราคือเก้าโมงถึงห้าโมงเย็น"
+   },
+   {
+    "en": "Please call during office hours.",
+    "th": "กรุณาโทรมาในเวลาทำการ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-113",
+  "word": "lunchtime",
+  "ipa": "/ˈlʌntʃˌtaɪm/",
+  "pos": "noun",
+  "th": "เวลาพักกลางวัน",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I go for a walk at lunchtime.",
+    "th": "ฉันออกไปเดินเล่นตอนพักกลางวัน"
+   },
+   {
+    "en": "The office is quiet at lunchtime.",
+    "th": "ออฟฟิศเงียบตอนพักกลางวัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-114",
+  "word": "quarter past",
+  "ipa": "/ˈkwɔrtər ˌpæst/",
+  "pos": "phrase",
+  "th": "...โมงสิบห้านาที",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The meeting starts at quarter past ten.",
+    "th": "การประชุมเริ่มตอนสิบโมงสิบห้า"
+   },
+   {
+    "en": "I get to work at quarter past eight.",
+    "th": "ฉันถึงที่ทำงานตอนแปดโมงสิบห้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-115",
+  "word": "date",
+  "ipa": "/deɪt/",
+  "pos": "noun",
+  "th": "วันที่",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What is the date today?",
+    "th": "วันนี้วันที่เท่าไร"
+   },
+   {
+    "en": "Write the date at the top.",
+    "th": "เขียนวันที่ไว้ด้านบน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-116",
+  "word": "write down",
+  "ipa": "/ˌraɪt ˈdaʊn/",
+  "pos": "phrase",
+  "th": "จดไว้, เขียนลงไป",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please write down my phone number.",
+    "th": "ช่วยจดเบอร์โทรของฉันไว้หน่อย"
+   },
+   {
+    "en": "I write down every task.",
+    "th": "ฉันจดงานทุกอย่างไว้"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-117",
+  "word": "call back",
+  "ipa": "/ˌkɔl ˈbæk/",
+  "pos": "phrase",
+  "th": "โทรกลับ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you call back later?",
+    "th": "คุณโทรกลับมาทีหลังได้ไหม"
+   },
+   {
+    "en": "I will call you back after lunch.",
+    "th": "ฉันจะโทรกลับหาคุณหลังพักเที่ยง"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-118",
+  "word": "leave a message",
+  "ipa": "/ˌliv ə ˈmɛsɪdʒ/",
+  "pos": "phrase",
+  "th": "ฝากข้อความ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can I leave a message for her?",
+    "th": "ฉันขอฝากข้อความถึงเธอได้ไหม"
+   },
+   {
+    "en": "He is not here. Please leave a message.",
+    "th": "เขาไม่อยู่ กรุณาฝากข้อความไว้"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-119",
+  "word": "internet",
+  "ipa": "/ˈɪntərˌnɛt/",
+  "pos": "noun",
+  "th": "อินเทอร์เน็ต",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The internet is slow today.",
+    "th": "วันนี้อินเทอร์เน็ตช้า"
+   },
+   {
+    "en": "I use the internet for my work.",
+    "th": "ฉันใช้อินเทอร์เน็ตในการทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-120",
+  "word": "website",
+  "ipa": "/ˈwɛbˌsaɪt/",
+  "pos": "noun",
+  "th": "เว็บไซต์",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Look at our company website.",
+    "th": "ลองดูเว็บไซต์บริษัทของเรา"
+   },
+   {
+    "en": "The website has our phone number.",
+    "th": "บนเว็บไซต์มีเบอร์โทรของเรา"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-121",
+  "word": "click",
+  "ipa": "/klɪk/",
+  "pos": "verb",
+  "th": "คลิก",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Click here to open the file.",
+    "th": "คลิกตรงนี้เพื่อเปิดไฟล์"
+   },
+   {
+    "en": "Please click the green button.",
+    "th": "กรุณาคลิกปุ่มสีเขียว"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-122",
+  "word": "save",
+  "ipa": "/seɪv/",
+  "pos": "verb",
+  "th": "บันทึก, เซฟ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please save the file now.",
+    "th": "กรุณาเซฟไฟล์ตอนนี้เลย"
+   },
+   {
+    "en": "I always save my work.",
+    "th": "ฉันเซฟงานไว้เสมอ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-123",
+  "word": "button",
+  "ipa": "/ˈbʌtən/",
+  "pos": "noun",
+  "th": "ปุ่ม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Press the red button.",
+    "th": "กดปุ่มสีแดง"
+   },
+   {
+    "en": "Which button do I click?",
+    "th": "ฉันต้องคลิกปุ่มไหน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-124",
+  "word": "page",
+  "ipa": "/peɪdʒ/",
+  "pos": "noun",
+  "th": "หน้า (กระดาษ, เอกสาร)",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please read page five.",
+    "th": "กรุณาอ่านหน้าห้า"
+   },
+   {
+    "en": "The report has ten pages.",
+    "th": "รายงานมีสิบหน้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-125",
+  "word": "meeting room",
+  "ipa": "/ˈmitɪŋ ˌrum/",
+  "pos": "noun",
+  "th": "ห้องประชุม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The meeting room is on the second floor.",
+    "th": "ห้องประชุมอยู่ชั้นสอง"
+   },
+   {
+    "en": "Is the meeting room free now?",
+    "th": "ตอนนี้ห้องประชุมว่างไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-126",
+  "word": "team leader",
+  "ipa": "/ˈtim ˌlidər/",
+  "pos": "noun",
+  "th": "หัวหน้าทีม",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She is our team leader.",
+    "th": "เธอเป็นหัวหน้าทีมของเรา"
+   },
+   {
+    "en": "Ask the team leader first.",
+    "th": "ถามหัวหน้าทีมก่อน"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-127",
+  "word": "full-time",
+  "ipa": "/ˌfʊlˈtaɪm/",
+  "pos": "adjective",
+  "th": "เต็มเวลา",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I have a full-time job.",
+    "th": "ฉันทำงานประจำเต็มเวลา"
+   },
+   {
+    "en": "She works full-time at a bank.",
+    "th": "เธอทำงานเต็มเวลาที่ธนาคาร"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-128",
+  "word": "hurry up",
+  "ipa": "/ˌhɝri ˈʌp/",
+  "pos": "phrase",
+  "th": "รีบหน่อย, เร็วเข้า",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Hurry up, the meeting is starting!",
+    "th": "รีบหน่อย ประชุมกำลังจะเริ่มแล้ว"
+   },
+   {
+    "en": "Please hurry up with the report.",
+    "th": "รีบทำรายงานหน่อยนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-129",
+  "word": "paper clip",
+  "ipa": "/ˈpeɪpər ˌklɪp/",
+  "pos": "noun",
+  "th": "คลิปหนีบกระดาษ",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Do you have a paper clip?",
+    "th": "คุณมีคลิปหนีบกระดาษไหม"
+   },
+   {
+    "en": "Put a paper clip on these pages.",
+    "th": "หนีบคลิปที่หน้าพวกนี้หน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a1-work-130",
+  "word": "whiteboard",
+  "ipa": "/ˈwaɪtˌbɔrd/",
+  "pos": "noun",
+  "th": "ไวท์บอร์ด, กระดานไวท์บอร์ด",
+  "level": "A1",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Write the plan on the whiteboard.",
+    "th": "เขียนแผนงานบนไวท์บอร์ด"
+   },
+   {
+    "en": "Please clean the whiteboard after the meeting.",
+    "th": "กรุณาลบไวท์บอร์ดหลังประชุม"
+   }
+  ]
+ }
+]

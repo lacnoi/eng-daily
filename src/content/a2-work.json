@@ -1,0 +1,3802 @@
+[
+ {
+  "id": "a2-work-001",
+  "word": "hand out",
+  "ipa": "/hænd ˈaʊt/",
+  "pos": "phrase",
+  "th": "แจก",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please hand out the papers before the meeting.",
+    "th": "ช่วยแจกเอกสารก่อนประชุมด้วย"
+   },
+   {
+    "en": "She handed out the new schedules to everyone.",
+    "th": "เธอแจกตารางงานใหม่ให้ทุกคน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-002",
+  "word": "reminder",
+  "ipa": "/rɪˈmaɪndər/",
+  "pos": "noun",
+  "th": "การเตือน, สิ่งเตือนความจำ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I set a reminder for the team meeting.",
+    "th": "ฉันตั้งการเตือนสำหรับประชุมทีมไว้แล้ว"
+   },
+   {
+    "en": "She sent everyone a reminder about the deadline.",
+    "th": "เธอส่งข้อความเตือนทุกคนเรื่องกำหนดส่งงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-003",
+  "word": "reschedule",
+  "ipa": "/riˈskɛdʒul/",
+  "pos": "verb",
+  "th": "เลื่อนนัด, เปลี่ยนเวลานัด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can we reschedule the meeting to Friday?",
+    "th": "เราเลื่อนประชุมไปวันศุกร์ได้ไหม"
+   },
+   {
+    "en": "The manager rescheduled the interview for next week.",
+    "th": "ผู้จัดการเลื่อนการสัมภาษณ์ไปสัปดาห์หน้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-004",
+  "word": "arrange",
+  "ipa": "/əˈreɪndʒ/",
+  "pos": "verb",
+  "th": "จัดเตรียม, นัดหมาย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I will arrange a meeting with the client.",
+    "th": "ฉันจะนัดประชุมกับลูกค้าให้"
+   },
+   {
+    "en": "She arranged the room for the training day.",
+    "th": "เธอจัดเตรียมห้องสำหรับวันอบรม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-005",
+  "word": "sign up",
+  "ipa": "/saɪn ˈʌp/",
+  "pos": "phrase",
+  "th": "ลงชื่อสมัคร, ลงทะเบียน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I signed up for an English course at work.",
+    "th": "ฉันลงทะเบียนเรียนคอร์สภาษาอังกฤษที่ทำงาน"
+   },
+   {
+    "en": "You can sign up for the training online.",
+    "th": "คุณลงทะเบียนอบรมทางออนไลน์ได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-006",
+  "word": "wages",
+  "ipa": "/ˈweɪdʒɪz/",
+  "pos": "noun",
+  "th": "ค่าจ้าง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The factory pays wages every Friday.",
+    "th": "โรงงานจ่ายค่าจ้างทุกวันศุกร์"
+   },
+   {
+    "en": "Their wages went up this year.",
+    "th": "ปีนี้ค่าจ้างของพวกเขาเพิ่มขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-007",
+  "word": "remind",
+  "ipa": "/rɪˈmaɪnd/",
+  "pos": "verb",
+  "th": "เตือน, ทำให้นึกถึง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please remind me to call the customer.",
+    "th": "ช่วยเตือนให้ฉันโทรหาลูกค้าด้วย"
+   },
+   {
+    "en": "My boss reminded us about the report.",
+    "th": "หัวหน้าเตือนพวกเราเรื่องรายงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-008",
+  "word": "attend",
+  "ipa": "/əˈtɛnd/",
+  "pos": "verb",
+  "th": "เข้าร่วม",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "All staff must attend the meeting on Monday.",
+    "th": "พนักงานทุกคนต้องเข้าประชุมวันจันทร์"
+   },
+   {
+    "en": "I can't attend the training this afternoon.",
+    "th": "บ่ายนี้ฉันเข้าอบรมไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-009",
+  "word": "absent",
+  "ipa": "/ˈæbsənt/",
+  "pos": "adjective",
+  "th": "ขาด, ไม่อยู่",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Two people were absent from work today.",
+    "th": "วันนี้มีคนขาดงานสองคน"
+   },
+   {
+    "en": "He was absent because he was sick.",
+    "th": "เขาไม่มาทำงานเพราะป่วย"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-010",
+  "word": "minutes",
+  "ipa": "/ˈmɪnɪts/",
+  "pos": "noun",
+  "th": "บันทึกการประชุม",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Who will write the minutes today?",
+    "th": "วันนี้ใครจะจดบันทึกการประชุม"
+   },
+   {
+    "en": "I sent the meeting minutes to the team.",
+    "th": "ฉันส่งบันทึกการประชุมให้ทีมแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-011",
+  "word": "take notes",
+  "ipa": "/teɪk noʊts/",
+  "pos": "phrase",
+  "th": "จดบันทึก, จดโน้ต",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I always take notes in meetings.",
+    "th": "ฉันจดโน้ตทุกครั้งที่ประชุม"
+   },
+   {
+    "en": "Can you take notes for me today?",
+    "th": "วันนี้ช่วยจดโน้ตให้ฉันหน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-012",
+  "word": "booking",
+  "ipa": "/ˈbʊkɪŋ/",
+  "pos": "noun",
+  "th": "การจอง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I made a booking for the meeting room.",
+    "th": "ฉันจองห้องประชุมไว้แล้ว"
+   },
+   {
+    "en": "There is a problem with our room booking.",
+    "th": "การจองห้องของเรามีปัญหา"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-013",
+  "word": "lunch break",
+  "ipa": "/ˈlʌntʃ breɪk/",
+  "pos": "noun",
+  "th": "พักกลางวัน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our lunch break is from twelve to one.",
+    "th": "เราพักกลางวันตั้งแต่เที่ยงถึงบ่ายโมง"
+   },
+   {
+    "en": "I usually take a short lunch break.",
+    "th": "ปกติฉันพักกลางวันแค่สั้นๆ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-014",
+  "word": "coffee break",
+  "ipa": "/ˈkɔfi breɪk/",
+  "pos": "noun",
+  "th": "ช่วงพักดื่มกาแฟ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Let's have a coffee break after this meeting.",
+    "th": "ประชุมเสร็จแล้วพักกินกาแฟกันเถอะ"
+   },
+   {
+    "en": "We talked about the project during the coffee break.",
+    "th": "เราคุยเรื่องโปรเจกต์กันตอนพักกินกาแฟ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-015",
+  "word": "working hours",
+  "ipa": "/ˈwɝkɪŋ ˌaʊərz/",
+  "pos": "noun",
+  "th": "เวลาทำงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our working hours are nine to six.",
+    "th": "เวลาทำงานของเราคือเก้าโมงถึงหกโมงเย็น"
+   },
+   {
+    "en": "Please don't call me outside working hours.",
+    "th": "อย่าโทรหาฉันนอกเวลางานนะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-016",
+  "word": "ink",
+  "ipa": "/ɪŋk/",
+  "pos": "noun",
+  "th": "หมึก",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The printer has no more ink.",
+    "th": "เครื่องพิมพ์หมึกหมดแล้ว"
+   },
+   {
+    "en": "Please order some black ink for the printer.",
+    "th": "ช่วยสั่งหมึกสีดำสำหรับเครื่องพิมพ์ด้วย"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-017",
+  "word": "due",
+  "ipa": "/du/",
+  "pos": "adjective",
+  "th": "ถึงกำหนด, ครบกำหนด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The report is due on Friday.",
+    "th": "รายงานต้องส่งวันศุกร์"
+   },
+   {
+    "en": "When is the payment due?",
+    "th": "ต้องจ่ายเงินภายในวันไหน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-018",
+  "word": "behind schedule",
+  "ipa": "/bɪˈhaɪnd ˈskɛdʒul/",
+  "pos": "phrase",
+  "th": "ล่าช้ากว่ากำหนด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The project is two weeks behind schedule.",
+    "th": "โปรเจกต์ล่าช้ากว่ากำหนดสองสัปดาห์"
+   },
+   {
+    "en": "We are behind schedule, so we must hurry.",
+    "th": "เราช้ากว่ากำหนด เลยต้องรีบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-019",
+  "word": "in time",
+  "ipa": "/ɪn taɪm/",
+  "pos": "phrase",
+  "th": "ทันเวลา",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I finished the report just in time.",
+    "th": "ฉันทำรายงานเสร็จทันเวลาพอดี"
+   },
+   {
+    "en": "Will the package arrive in time for the meeting?",
+    "th": "พัสดุจะมาถึงทันประชุมไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-020",
+  "word": "to-do list",
+  "ipa": "/təˈdu lɪst/",
+  "pos": "noun",
+  "th": "รายการสิ่งที่ต้องทำ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I write a to-do list every morning.",
+    "th": "ฉันเขียนรายการสิ่งที่ต้องทำทุกเช้า"
+   },
+   {
+    "en": "My to-do list is very long today.",
+    "th": "วันนี้รายการงานที่ต้องทำของฉันยาวมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-021",
+  "word": "label",
+  "ipa": "/ˈleɪbəl/",
+  "pos": "noun",
+  "th": "ฉลาก, ป้าย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Put a label on every box.",
+    "th": "ติดป้ายไว้บนทุกกล่อง"
+   },
+   {
+    "en": "The label shows the price and the size.",
+    "th": "ฉลากบอกราคาและขนาด"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-022",
+  "word": "announce",
+  "ipa": "/əˈnaʊns/",
+  "pos": "verb",
+  "th": "ประกาศ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The manager announced the new plan today.",
+    "th": "วันนี้ผู้จัดการประกาศแผนใหม่"
+   },
+   {
+    "en": "They will announce the winner at the meeting.",
+    "th": "พวกเขาจะประกาศผู้ชนะในที่ประชุม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-023",
+  "word": "plug in",
+  "ipa": "/plʌɡ ˈɪn/",
+  "pos": "phrase",
+  "th": "เสียบปลั๊ก",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Did you plug in the projector?",
+    "th": "คุณเสียบปลั๊กโปรเจกเตอร์หรือยัง"
+   },
+   {
+    "en": "Plug in your laptop before the battery dies.",
+    "th": "เสียบปลั๊กแล็ปท็อปก่อนแบตหมด"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-024",
+  "word": "notice",
+  "ipa": "/ˈnoʊtɪs/",
+  "pos": "noun",
+  "th": "ประกาศ, การแจ้งล่วงหน้า",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There is a notice about the holiday.",
+    "th": "มีประกาศเรื่องวันหยุด"
+   },
+   {
+    "en": "You must give one month's notice before you leave.",
+    "th": "ต้องแจ้งล่วงหน้าหนึ่งเดือนก่อนลาออก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-025",
+  "word": "inform",
+  "ipa": "/ɪnˈfɔrm/",
+  "pos": "verb",
+  "th": "แจ้ง, บอกให้ทราบ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please inform your manager if you are sick.",
+    "th": "ถ้าป่วยกรุณาแจ้งผู้จัดการ"
+   },
+   {
+    "en": "We will inform you about the result soon.",
+    "th": "เราจะแจ้งผลให้คุณทราบเร็วๆ นี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-026",
+  "word": "inbox",
+  "ipa": "/ˈɪnbɑks/",
+  "pos": "noun",
+  "th": "กล่องจดหมายเข้า",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I have fifty new emails in my inbox.",
+    "th": "ในกล่องจดหมายฉันมีอีเมลใหม่ห้าสิบฉบับ"
+   },
+   {
+    "en": "I check my inbox every morning.",
+    "th": "ฉันเช็กกล่องอีเมลทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-027",
+  "word": "reply",
+  "ipa": "/rɪˈplaɪ/",
+  "pos": "verb",
+  "th": "ตอบกลับ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please reply to my email today.",
+    "th": "ช่วยตอบอีเมลฉันภายในวันนี้ด้วย"
+   },
+   {
+    "en": "She replied to the customer very quickly.",
+    "th": "เธอตอบลูกค้ากลับเร็วมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-028",
+  "word": "subject",
+  "ipa": "/ˈsʌbdʒɪkt/",
+  "pos": "noun",
+  "th": "หัวเรื่อง, เรื่อง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Write a short subject for your email.",
+    "th": "เขียนหัวเรื่องอีเมลสั้นๆ"
+   },
+   {
+    "en": "The subject of the email was \"Meeting tomorrow.\"",
+    "th": "หัวเรื่องอีเมลคือ \"ประชุมพรุ่งนี้\""
+   }
+  ]
+ },
+ {
+  "id": "a2-work-029",
+  "word": "signature",
+  "ipa": "/ˈsɪɡnətʃər/",
+  "pos": "noun",
+  "th": "ลายเซ็น",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I need your signature on this form.",
+    "th": "ฉันต้องการลายเซ็นของคุณในแบบฟอร์มนี้"
+   },
+   {
+    "en": "My phone number is in my email signature.",
+    "th": "เบอร์โทรของฉันอยู่ในลายเซ็นท้ายอีเมล"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-030",
+  "word": "attachment",
+  "ipa": "/əˈtætʃmənt/",
+  "pos": "noun",
+  "th": "ไฟล์แนบ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please open the attachment in my email.",
+    "th": "ช่วยเปิดไฟล์แนบในอีเมลของฉันด้วย"
+   },
+   {
+    "en": "I forgot to add the attachment again.",
+    "th": "ฉันลืมแนบไฟล์อีกแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-031",
+  "word": "contact",
+  "ipa": "/ˈkɑntækt/",
+  "pos": "verb",
+  "th": "ติดต่อ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please contact me if you have any questions.",
+    "th": "ถ้ามีคำถามติดต่อฉันได้เลย"
+   },
+   {
+    "en": "I will contact the supplier this afternoon.",
+    "th": "บ่ายนี้ฉันจะติดต่อผู้ขายสินค้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-032",
+  "word": "voicemail",
+  "ipa": "/ˈvɔɪsmeɪl/",
+  "pos": "noun",
+  "th": "ข้อความเสียง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I left a voicemail for the customer.",
+    "th": "ฉันฝากข้อความเสียงไว้ให้ลูกค้า"
+   },
+   {
+    "en": "Please check your voicemail after lunch.",
+    "th": "หลังกินข้าวช่วยเช็กข้อความเสียงด้วย"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-033",
+  "word": "connect",
+  "ipa": "/kəˈnɛkt/",
+  "pos": "verb",
+  "th": "เชื่อมต่อ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I can't connect to the office Wi-Fi.",
+    "th": "ฉันเชื่อมต่อไวไฟของออฟฟิศไม่ได้"
+   },
+   {
+    "en": "Connect the printer to your laptop first.",
+    "th": "เชื่อมต่อเครื่องพิมพ์กับแล็ปท็อปก่อน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-034",
+  "word": "chat",
+  "ipa": "/tʃæt/",
+  "pos": "verb",
+  "th": "คุย, แชท",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We chat online with the team every day.",
+    "th": "เราแชทออนไลน์กับทีมทุกวัน"
+   },
+   {
+    "en": "Can we chat about the project later?",
+    "th": "เดี๋ยวเราคุยเรื่องโปรเจกต์กันได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-035",
+  "word": "video call",
+  "ipa": "/ˈvɪdioʊ ˌkɔl/",
+  "pos": "noun",
+  "th": "วิดีโอคอล",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have a video call with the client at ten.",
+    "th": "เรามีวิดีโอคอลกับลูกค้าตอนสิบโมง"
+   },
+   {
+    "en": "The video call was short but useful.",
+    "th": "วิดีโอคอลสั้นแต่มีประโยชน์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-036",
+  "word": "link",
+  "ipa": "/lɪŋk/",
+  "pos": "noun",
+  "th": "ลิงก์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I sent you the link to the video call.",
+    "th": "ฉันส่งลิงก์วิดีโอคอลไปให้แล้ว"
+   },
+   {
+    "en": "The link in the email doesn't work.",
+    "th": "ลิงก์ในอีเมลใช้ไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-037",
+  "word": "get back to",
+  "ipa": "/ɡɛt ˈbæk tu/",
+  "pos": "phrase",
+  "th": "ติดต่อกลับ, ตอบกลับ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'll get back to you tomorrow.",
+    "th": "พรุ่งนี้ฉันจะติดต่อกลับไป"
+   },
+   {
+    "en": "She didn't get back to me about the price.",
+    "th": "เธอยังไม่ตอบกลับฉันเรื่องราคา"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-038",
+  "word": "receive",
+  "ipa": "/rɪˈsiv/",
+  "pos": "verb",
+  "th": "ได้รับ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Did you receive my email this morning?",
+    "th": "เช้านี้คุณได้รับอีเมลของฉันไหม"
+   },
+   {
+    "en": "We received many orders last week.",
+    "th": "สัปดาห์ที่แล้วเราได้รับคำสั่งซื้อเยอะมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-039",
+  "word": "draft",
+  "ipa": "/dræft/",
+  "pos": "noun",
+  "th": "ร่าง, ฉบับร่าง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Here is the first draft of the report.",
+    "th": "นี่คือรายงานฉบับร่างแรก"
+   },
+   {
+    "en": "Can you read my draft before I send it?",
+    "th": "ช่วยอ่านร่างของฉันก่อนส่งได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-040",
+  "word": "package",
+  "ipa": "/ˈpækɪdʒ/",
+  "pos": "noun",
+  "th": "พัสดุ, กล่องพัสดุ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "A package arrived for you at reception.",
+    "th": "มีพัสดุมาถึงคุณที่แผนกต้อนรับ"
+   },
+   {
+    "en": "I need to send this package today.",
+    "th": "วันนี้ฉันต้องส่งพัสดุชิ้นนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-041",
+  "word": "delivery",
+  "ipa": "/dɪˈlɪvəri/",
+  "pos": "noun",
+  "th": "การส่งของ, การจัดส่ง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The delivery will arrive on Tuesday.",
+    "th": "ของจะมาส่งวันอังคาร"
+   },
+   {
+    "en": "Is delivery free for big orders?",
+    "th": "สั่งเยอะส่งฟรีไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-042",
+  "word": "hand in",
+  "ipa": "/hænd ˈɪn/",
+  "pos": "phrase",
+  "th": "ส่ง (งาน)",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please hand in your report by Friday.",
+    "th": "กรุณาส่งรายงานภายในวันศุกร์"
+   },
+   {
+    "en": "I handed in my work this morning.",
+    "th": "ฉันส่งงานไปเมื่อเช้านี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-043",
+  "word": "double-check",
+  "ipa": "/ˌdʌbəlˈtʃɛk/",
+  "pos": "verb",
+  "th": "ตรวจซ้ำ, เช็กอีกรอบ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Always double-check the numbers before you send it.",
+    "th": "ตรวจตัวเลขอีกรอบเสมอก่อนส่ง"
+   },
+   {
+    "en": "I double-checked the address on the package.",
+    "th": "ฉันเช็กที่อยู่บนพัสดุอีกรอบแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-044",
+  "word": "priority",
+  "ipa": "/praɪˈɔrəti/",
+  "pos": "noun",
+  "th": "สิ่งสำคัญอันดับแรก, ความสำคัญ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This task is our top priority today.",
+    "th": "งานนี้สำคัญที่สุดของเราวันนี้"
+   },
+   {
+    "en": "Customers are always our first priority.",
+    "th": "ลูกค้าคือสิ่งที่เราให้ความสำคัญอันดับแรกเสมอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-045",
+  "word": "urgent",
+  "ipa": "/ˈɝdʒənt/",
+  "pos": "adjective",
+  "th": "ด่วน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I have an urgent message for the manager.",
+    "th": "ฉันมีข้อความด่วนถึงผู้จัดการ"
+   },
+   {
+    "en": "Is this job urgent, or can it wait?",
+    "th": "งานนี้ด่วนไหม หรือรอได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-046",
+  "word": "goal",
+  "ipa": "/ɡoʊl/",
+  "pos": "noun",
+  "th": "เป้าหมาย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our goal is to finish the project in May.",
+    "th": "เป้าหมายของเราคือทำโปรเจกต์ให้เสร็จในเดือนพฤษภาคม"
+   },
+   {
+    "en": "What are your goals for this year?",
+    "th": "ปีนี้คุณมีเป้าหมายอะไรบ้าง"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-047",
+  "word": "target",
+  "ipa": "/ˈtɑrɡɪt/",
+  "pos": "noun",
+  "th": "เป้า, ยอดเป้าหมาย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We didn't reach our sales target this month.",
+    "th": "เดือนนี้เราทำยอดขายไม่ถึงเป้า"
+   },
+   {
+    "en": "The team has a new target for next year.",
+    "th": "ทีมมีเป้าใหม่สำหรับปีหน้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-048",
+  "word": "result",
+  "ipa": "/rɪˈzʌlt/",
+  "pos": "noun",
+  "th": "ผล, ผลลัพธ์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The results of the test were very good.",
+    "th": "ผลการทดสอบดีมาก"
+   },
+   {
+    "en": "The boss was happy with our results.",
+    "th": "หัวหน้าพอใจกับผลงานของเรา"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-049",
+  "word": "success",
+  "ipa": "/səkˈsɛs/",
+  "pos": "noun",
+  "th": "ความสำเร็จ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new product was a big success.",
+    "th": "สินค้าใหม่ประสบความสำเร็จมาก"
+   },
+   {
+    "en": "Teamwork is the key to our success.",
+    "th": "การทำงานเป็นทีมคือกุญแจสู่ความสำเร็จของเรา"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-050",
+  "word": "successful",
+  "ipa": "/səkˈsɛsfəl/",
+  "pos": "adjective",
+  "th": "ประสบความสำเร็จ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The meeting with the client was successful.",
+    "th": "การประชุมกับลูกค้าประสบความสำเร็จ"
+   },
+   {
+    "en": "She wants to be a successful manager.",
+    "th": "เธออยากเป็นผู้จัดการที่ประสบความสำเร็จ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-051",
+  "word": "fail",
+  "ipa": "/feɪl/",
+  "pos": "verb",
+  "th": "ล้มเหลว, ไม่สำเร็จ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The first plan failed, so we tried again.",
+    "th": "แผนแรกไม่สำเร็จ เราเลยลองใหม่"
+   },
+   {
+    "en": "The system failed during the presentation.",
+    "th": "ระบบล่มระหว่างการนำเสนอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-052",
+  "word": "improve",
+  "ipa": "/ɪmˈpruv/",
+  "pos": "verb",
+  "th": "ปรับปรุง, พัฒนา",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need to improve our customer service.",
+    "th": "เราต้องปรับปรุงการบริการลูกค้า"
+   },
+   {
+    "en": "My English improved a lot at this job.",
+    "th": "ภาษาอังกฤษของฉันดีขึ้นมากตอนทำงานนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-053",
+  "word": "increase",
+  "ipa": "/ɪnˈkris/",
+  "pos": "verb",
+  "th": "เพิ่มขึ้น, เพิ่ม",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our sales increased by ten percent.",
+    "th": "ยอดขายของเราเพิ่มขึ้นสิบเปอร์เซ็นต์"
+   },
+   {
+    "en": "The company wants to increase prices next year.",
+    "th": "บริษัทอยากขึ้นราคาปีหน้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-054",
+  "word": "decrease",
+  "ipa": "/dɪˈkris/",
+  "pos": "verb",
+  "th": "ลดลง, ลด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The number of complaints decreased this year.",
+    "th": "ปีนี้จำนวนข้อร้องเรียนลดลง"
+   },
+   {
+    "en": "We must decrease our costs.",
+    "th": "เราต้องลดค่าใช้จ่าย"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-055",
+  "word": "instruction",
+  "ipa": "/ɪnˈstrʌkʃən/",
+  "pos": "noun",
+  "th": "คำแนะนำ, คำสั่ง, วิธีใช้",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Read the instructions before you use the machine.",
+    "th": "อ่านวิธีใช้ก่อนใช้เครื่อง"
+   },
+   {
+    "en": "My manager gave me clear instructions.",
+    "th": "ผู้จัดการให้คำสั่งที่ชัดเจนกับฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-056",
+  "word": "decide",
+  "ipa": "/dɪˈsaɪd/",
+  "pos": "verb",
+  "th": "ตัดสินใจ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We decided to start the project in June.",
+    "th": "เราตัดสินใจเริ่มโปรเจกต์ในเดือนมิถุนายน"
+   },
+   {
+    "en": "The boss will decide tomorrow.",
+    "th": "หัวหน้าจะตัดสินใจพรุ่งนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-057",
+  "word": "decision",
+  "ipa": "/dɪˈsɪʒən/",
+  "pos": "noun",
+  "th": "การตัดสินใจ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "It was a difficult decision for the team.",
+    "th": "เป็นการตัดสินใจที่ยากสำหรับทีม"
+   },
+   {
+    "en": "We need to make a decision today.",
+    "th": "วันนี้เราต้องตัดสินใจ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-058",
+  "word": "suggest",
+  "ipa": "/səɡˈdʒɛst/",
+  "pos": "verb",
+  "th": "แนะนำ, เสนอ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I suggest we meet again next week.",
+    "th": "ฉันเสนอว่าเรานัดประชุมกันอีกทีสัปดาห์หน้า"
+   },
+   {
+    "en": "She suggested a new way to do the task.",
+    "th": "เธอเสนอวิธีใหม่ในการทำงานนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-059",
+  "word": "suggestion",
+  "ipa": "/səɡˈdʒɛstʃən/",
+  "pos": "noun",
+  "th": "ข้อเสนอแนะ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Do you have any suggestions for the plan?",
+    "th": "คุณมีข้อเสนอแนะอะไรสำหรับแผนนี้ไหม"
+   },
+   {
+    "en": "Thanks for your suggestion, it helped a lot.",
+    "th": "ขอบคุณสำหรับคำแนะนำ ช่วยได้มากเลย"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-060",
+  "word": "opinion",
+  "ipa": "/əˈpɪnjən/",
+  "pos": "noun",
+  "th": "ความคิดเห็น",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "What is your opinion about the new design?",
+    "th": "คุณคิดยังไงกับดีไซน์ใหม่"
+   },
+   {
+    "en": "In my opinion, we need more time.",
+    "th": "ในความเห็นของฉัน เราต้องการเวลาเพิ่ม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-061",
+  "word": "advice",
+  "ipa": "/ədˈvaɪs/",
+  "pos": "noun",
+  "th": "คำแนะนำ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I asked my manager for some advice.",
+    "th": "ฉันขอคำแนะนำจากผู้จัดการ"
+   },
+   {
+    "en": "She gave me good advice about my career.",
+    "th": "เธอให้คำแนะนำดีๆ เรื่องอาชีพการงานของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-062",
+  "word": "solve",
+  "ipa": "/sɑlv/",
+  "pos": "verb",
+  "th": "แก้ (ปัญหา)",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you help me solve this problem?",
+    "th": "ช่วยฉันแก้ปัญหานี้หน่อยได้ไหม"
+   },
+   {
+    "en": "The technician solved the problem quickly.",
+    "th": "ช่างเทคนิคแก้ปัญหาได้เร็ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-063",
+  "word": "solution",
+  "ipa": "/səˈluʃən/",
+  "pos": "noun",
+  "th": "ทางแก้, วิธีแก้ปัญหา",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need a solution before Friday.",
+    "th": "เราต้องหาทางแก้ก่อนวันศุกร์"
+   },
+   {
+    "en": "She found a simple solution to the problem.",
+    "th": "เธอหาวิธีแก้ปัญหาง่ายๆ ได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-064",
+  "word": "payment",
+  "ipa": "/ˈpeɪmənt/",
+  "pos": "noun",
+  "th": "การชำระเงิน, ค่าชำระ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We received your payment yesterday.",
+    "th": "เราได้รับเงินที่คุณชำระเมื่อวานแล้ว"
+   },
+   {
+    "en": "The customer's payment is two weeks late.",
+    "th": "ลูกค้าจ่ายเงินช้าไปสองสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-065",
+  "word": "error",
+  "ipa": "/ˈɛrər/",
+  "pos": "noun",
+  "th": "ข้อผิดพลาด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "There is an error in this spreadsheet.",
+    "th": "สเปรดชีตนี้มีข้อผิดพลาด"
+   },
+   {
+    "en": "The computer showed an error message.",
+    "th": "คอมพิวเตอร์ขึ้นข้อความแจ้งข้อผิดพลาด"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-066",
+  "word": "catalog",
+  "ipa": "/ˈkætəlɔɡ/",
+  "pos": "noun",
+  "th": "แคตตาล็อก, สมุดรายการสินค้า",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "All our products are in the new catalog.",
+    "th": "สินค้าทั้งหมดของเราอยู่ในแคตตาล็อกใหม่"
+   },
+   {
+    "en": "I sent the catalog to the customer.",
+    "th": "ฉันส่งแคตตาล็อกให้ลูกค้าแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-067",
+  "word": "sort out",
+  "ipa": "/sɔrt ˈaʊt/",
+  "pos": "phrase",
+  "th": "จัดการ, แก้ไข (ปัญหา)",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Don't worry, I will sort out the problem.",
+    "th": "ไม่ต้องห่วง ฉันจะจัดการปัญหานี้เอง"
+   },
+   {
+    "en": "We sorted out the order with the customer.",
+    "th": "เราจัดการเรื่องคำสั่งซื้อกับลูกค้าเรียบร้อยแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-068",
+  "word": "look into",
+  "ipa": "/lʊk ˈɪntu/",
+  "pos": "phrase",
+  "th": "ตรวจสอบ, ดูให้",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I will look into your complaint today.",
+    "th": "วันนี้ฉันจะตรวจสอบเรื่องที่คุณร้องเรียน"
+   },
+   {
+    "en": "The IT team is looking into the problem.",
+    "th": "ทีมไอทีกำลังตรวจสอบปัญหานี้อยู่"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-069",
+  "word": "come up with",
+  "ipa": "/kʌm ˈʌp wɪθ/",
+  "pos": "phrase",
+  "th": "คิดออก, เสนอ (ไอเดีย)",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She came up with a great idea.",
+    "th": "เธอคิดไอเดียเจ๋งๆ ออกมาได้"
+   },
+   {
+    "en": "We need to come up with a new plan.",
+    "th": "เราต้องคิดแผนใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-070",
+  "word": "find out",
+  "ipa": "/faɪnd ˈaʊt/",
+  "pos": "phrase",
+  "th": "หาคำตอบ, รู้, สืบหา",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I'll find out the price and call you.",
+    "th": "ฉันจะหาข้อมูลราคาแล้วโทรบอก"
+   },
+   {
+    "en": "Did you find out why the machine stopped?",
+    "th": "คุณรู้หรือยังว่าทำไมเครื่องหยุด"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-071",
+  "word": "carry on",
+  "ipa": "/ˈkæri ɑn/",
+  "pos": "phrase",
+  "th": "ทำต่อไป",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please carry on with your work.",
+    "th": "ทำงานของคุณต่อไปได้เลย"
+   },
+   {
+    "en": "We carried on after a short break.",
+    "th": "เราทำงานต่อหลังจากพักสั้นๆ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-072",
+  "word": "put off",
+  "ipa": "/pʊt ˈɔf/",
+  "pos": "phrase",
+  "th": "เลื่อนออกไป, ผัดวัน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Let's put off the meeting until Monday.",
+    "th": "เลื่อนประชุมไปวันจันทร์กันเถอะ"
+   },
+   {
+    "en": "Don't put off your work until tomorrow.",
+    "th": "อย่าผัดงานไปพรุ่งนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-073",
+  "word": "take over",
+  "ipa": "/teɪk ˈoʊvər/",
+  "pos": "phrase",
+  "th": "รับช่วงต่อ, เข้ามาดูแลแทน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you take over this task next week?",
+    "th": "สัปดาห์หน้าคุณช่วยรับงานนี้ต่อได้ไหม"
+   },
+   {
+    "en": "Tom took over the project from his manager.",
+    "th": "ทอมรับช่วงโปรเจกต์ต่อจากผู้จัดการ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-074",
+  "word": "teamwork",
+  "ipa": "/ˈtimwɝk/",
+  "pos": "noun",
+  "th": "การทำงานเป็นทีม",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Good teamwork makes the job easier.",
+    "th": "การทำงานเป็นทีมที่ดีทำให้งานง่ายขึ้น"
+   },
+   {
+    "en": "This project needs a lot of teamwork.",
+    "th": "โปรเจกต์นี้ต้องอาศัยการทำงานเป็นทีมมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-075",
+  "word": "share",
+  "ipa": "/ʃɛr/",
+  "pos": "verb",
+  "th": "แบ่งปัน, แชร์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I share an office with two colleagues.",
+    "th": "ฉันใช้ห้องทำงานร่วมกับเพื่อนร่วมงานสองคน"
+   },
+   {
+    "en": "Please share the file with the whole team.",
+    "th": "ช่วยแชร์ไฟล์ให้ทั้งทีมด้วย"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-076",
+  "word": "assist",
+  "ipa": "/əˈsɪst/",
+  "pos": "verb",
+  "th": "ช่วยเหลือ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "How can I assist you today?",
+    "th": "วันนี้ให้ฉันช่วยอะไรคุณได้บ้าง"
+   },
+   {
+    "en": "She assists the manager with his schedule.",
+    "th": "เธอช่วยผู้จัดการจัดตารางงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-077",
+  "word": "lead",
+  "ipa": "/lid/",
+  "pos": "verb",
+  "th": "นำ, เป็นผู้นำ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sarah will lead the meeting today.",
+    "th": "วันนี้ซาราห์จะเป็นคนนำประชุม"
+   },
+   {
+    "en": "He leads a team of ten people.",
+    "th": "เขาเป็นหัวหน้าทีมที่มีสิบคน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-078",
+  "word": "leader",
+  "ipa": "/ˈlidər/",
+  "pos": "noun",
+  "th": "ผู้นำ, หัวหน้า",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our team leader is very kind.",
+    "th": "หัวหน้าทีมของเราใจดีมาก"
+   },
+   {
+    "en": "A good leader listens to the team.",
+    "th": "ผู้นำที่ดีรับฟังทีม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-079",
+  "word": "detail",
+  "ipa": "/ˈditeɪl/",
+  "pos": "noun",
+  "th": "รายละเอียด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please send me the details by email.",
+    "th": "ช่วยส่งรายละเอียดให้ทางอีเมลด้วย"
+   },
+   {
+    "en": "She always checks every small detail.",
+    "th": "เธอตรวจทุกรายละเอียดเล็กๆ เสมอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-080",
+  "word": "information",
+  "ipa": "/ˌɪnfərˈmeɪʃən/",
+  "pos": "noun",
+  "th": "ข้อมูล",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I need more information about the product.",
+    "th": "ฉันต้องการข้อมูลเกี่ยวกับสินค้าเพิ่ม"
+   },
+   {
+    "en": "You can find the information on our website.",
+    "th": "คุณหาข้อมูลได้บนเว็บไซต์ของเรา"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-081",
+  "word": "data",
+  "ipa": "/ˈdeɪtə/",
+  "pos": "noun",
+  "th": "ข้อมูล",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We collect data from our customers.",
+    "th": "เราเก็บข้อมูลจากลูกค้า"
+   },
+   {
+    "en": "Please put the data into the spreadsheet.",
+    "th": "ช่วยใส่ข้อมูลลงในสเปรดชีตด้วย"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-082",
+  "word": "chart",
+  "ipa": "/tʃɑrt/",
+  "pos": "noun",
+  "th": "แผนภูมิ, กราฟ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This chart shows our sales this year.",
+    "th": "แผนภูมินี้แสดงยอดขายของเราปีนี้"
+   },
+   {
+    "en": "I made a chart for the presentation.",
+    "th": "ฉันทำกราฟสำหรับการนำเสนอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-083",
+  "word": "percent",
+  "ipa": "/pərˈsɛnt/",
+  "pos": "noun",
+  "th": "เปอร์เซ็นต์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sales went up by five percent.",
+    "th": "ยอดขายเพิ่มขึ้นห้าเปอร์เซ็นต์"
+   },
+   {
+    "en": "Eighty percent of our customers are happy.",
+    "th": "ลูกค้าแปดสิบเปอร์เซ็นต์ของเราพอใจ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-084",
+  "word": "total",
+  "ipa": "/ˈtoʊtəl/",
+  "pos": "noun",
+  "th": "ยอดรวม, ทั้งหมด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The total is two hundred dollars.",
+    "th": "ยอดรวมคือสองร้อยดอลลาร์"
+   },
+   {
+    "en": "We sold a total of five hundred bags.",
+    "th": "เราขายกระเป๋าได้ทั้งหมดห้าร้อยใบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-085",
+  "word": "sample",
+  "ipa": "/ˈsæmpəl/",
+  "pos": "noun",
+  "th": "ตัวอย่าง (สินค้า)",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you send us a free sample?",
+    "th": "คุณส่งตัวอย่างฟรีให้เราได้ไหม"
+   },
+   {
+    "en": "The client liked the samples very much.",
+    "th": "ลูกค้าชอบสินค้าตัวอย่างมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-086",
+  "word": "in stock",
+  "ipa": "/ɪn ˈstɑk/",
+  "pos": "phrase",
+  "th": "มีสินค้าในสต็อก",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Is this printer in stock right now?",
+    "th": "ตอนนี้เครื่องพิมพ์รุ่นนี้มีของไหม"
+   },
+   {
+    "en": "We have five hundred bags in stock.",
+    "th": "เรามีกระเป๋าในสต็อกห้าร้อยใบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-087",
+  "word": "out of stock",
+  "ipa": "/aʊt əv ˈstɑk/",
+  "pos": "phrase",
+  "th": "สินค้าหมด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Sorry, this item is out of stock.",
+    "th": "ขอโทษ สินค้านี้หมดแล้ว"
+   },
+   {
+    "en": "The blue shirts are out of stock until Monday.",
+    "th": "เสื้อสีฟ้าหมดจนถึงวันจันทร์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-088",
+  "word": "delete",
+  "ipa": "/dɪˈlit/",
+  "pos": "verb",
+  "th": "ลบ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I deleted the old emails from my inbox.",
+    "th": "ฉันลบอีเมลเก่าออกจากกล่องจดหมาย"
+   },
+   {
+    "en": "Please don't delete this file.",
+    "th": "อย่าลบไฟล์นี้นะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-089",
+  "word": "supplier",
+  "ipa": "/səˈplaɪər/",
+  "pos": "noun",
+  "th": "ผู้จัดหาสินค้า, ซัพพลายเออร์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our supplier delivers the paper every month.",
+    "th": "ซัพพลายเออร์ของเรามาส่งกระดาษทุกเดือน"
+   },
+   {
+    "en": "We need to find a cheaper supplier.",
+    "th": "เราต้องหาซัพพลายเออร์ที่ถูกกว่านี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-090",
+  "word": "print out",
+  "ipa": "/prɪnt ˈaʊt/",
+  "pos": "phrase",
+  "th": "พิมพ์ออกมา",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please print out the contract for me.",
+    "th": "ช่วยพิมพ์สัญญาออกมาให้หน่อย"
+   },
+   {
+    "en": "I printed out the schedule for everyone.",
+    "th": "ฉันพิมพ์ตารางงานออกมาให้ทุกคน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-091",
+  "word": "scan",
+  "ipa": "/skæn/",
+  "pos": "verb",
+  "th": "สแกน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you scan this document and email it?",
+    "th": "ช่วยสแกนเอกสารนี้แล้วส่งอีเมลได้ไหม"
+   },
+   {
+    "en": "I scanned my passport for the form.",
+    "th": "ฉันสแกนพาสปอร์ตเพื่อใช้กับแบบฟอร์ม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-092",
+  "word": "electrician",
+  "ipa": "/ɪˌlɛkˈtrɪʃən/",
+  "pos": "noun",
+  "th": "ช่างไฟฟ้า",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "An electrician will fix the lights today.",
+    "th": "วันนี้ช่างไฟจะมาซ่อมไฟ"
+   },
+   {
+    "en": "My uncle works as an electrician.",
+    "th": "ลุงของฉันทำงานเป็นช่างไฟฟ้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-093",
+  "word": "certificate",
+  "ipa": "/sərˈtɪfɪkət/",
+  "pos": "noun",
+  "th": "ใบรับรอง, ประกาศนียบัตร",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "You get a certificate after the training.",
+    "th": "หลังอบรมเสร็จคุณจะได้ใบประกาศ"
+   },
+   {
+    "en": "Please bring your certificates to the interview.",
+    "th": "กรุณานำใบประกาศนียบัตรมาวันสัมภาษณ์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-094",
+  "word": "reference",
+  "ipa": "/ˈrɛfərəns/",
+  "pos": "noun",
+  "th": "ผู้รับรอง, จดหมายรับรอง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My old boss wrote a reference for me.",
+    "th": "หัวหน้าเก่าเขียนจดหมายรับรองให้ฉัน"
+   },
+   {
+    "en": "Please give us the names of two references.",
+    "th": "กรุณาให้ชื่อบุคคลอ้างอิงสองคน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-095",
+  "word": "software",
+  "ipa": "/ˈsɔftwɛr/",
+  "pos": "noun",
+  "th": "ซอฟต์แวร์, โปรแกรม",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We use new software for our accounts.",
+    "th": "เราใช้ซอฟต์แวร์ใหม่ทำบัญชี"
+   },
+   {
+    "en": "Do you know how to use this software?",
+    "th": "คุณรู้วิธีใช้ซอฟต์แวร์นี้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-096",
+  "word": "spreadsheet",
+  "ipa": "/ˈsprɛdʃit/",
+  "pos": "noun",
+  "th": "สเปรดชีต, ตารางคำนวณ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I keep all the prices in a spreadsheet.",
+    "th": "ฉันเก็บราคาทั้งหมดไว้ในสเปรดชีต"
+   },
+   {
+    "en": "Can you send me the spreadsheet?",
+    "th": "ส่งสเปรดชีตมาให้ฉันได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-097",
+  "word": "photocopier",
+  "ipa": "/ˈfoʊtoʊˌkɑpiər/",
+  "pos": "noun",
+  "th": "เครื่องถ่ายเอกสาร",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The photocopier is broken again.",
+    "th": "เครื่องถ่ายเอกสารเสียอีกแล้ว"
+   },
+   {
+    "en": "The photocopier is next to the kitchen.",
+    "th": "เครื่องถ่ายเอกสารอยู่ข้างห้องครัว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-098",
+  "word": "team member",
+  "ipa": "/ˈtim ˌmɛmbər/",
+  "pos": "noun",
+  "th": "สมาชิกในทีม",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Every team member has a different task.",
+    "th": "สมาชิกในทีมแต่ละคนมีงานต่างกัน"
+   },
+   {
+    "en": "We have a new team member this week.",
+    "th": "สัปดาห์นี้เรามีสมาชิกใหม่ในทีม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-099",
+  "word": "partner",
+  "ipa": "/ˈpɑrtnər/",
+  "pos": "noun",
+  "th": "หุ้นส่วน, คู่ค้า",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My business partner lives in Japan.",
+    "th": "หุ้นส่วนธุรกิจของฉันอยู่ที่ญี่ปุ่น"
+   },
+   {
+    "en": "We work with partners in many countries.",
+    "th": "เราทำงานกับคู่ค้าในหลายประเทศ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-100",
+  "word": "projector",
+  "ipa": "/prəˈdʒɛktər/",
+  "pos": "noun",
+  "th": "โปรเจกเตอร์, เครื่องฉาย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The projector in room two doesn't work.",
+    "th": "โปรเจกเตอร์ในห้องสองใช้ไม่ได้"
+   },
+   {
+    "en": "I need a projector for my presentation.",
+    "th": "ฉันต้องใช้โปรเจกเตอร์สำหรับการนำเสนอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-101",
+  "word": "headset",
+  "ipa": "/ˈhɛdsɛt/",
+  "pos": "noun",
+  "th": "หูฟังพร้อมไมค์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I wear a headset for video calls.",
+    "th": "ฉันใส่หูฟังเวลาวิดีโอคอล"
+   },
+   {
+    "en": "Call center workers use a headset all day.",
+    "th": "พนักงานคอลเซ็นเตอร์ใส่หูฟังทั้งวัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-102",
+  "word": "charger",
+  "ipa": "/ˈtʃɑrdʒər/",
+  "pos": "noun",
+  "th": "ที่ชาร์จ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I forgot my laptop charger at home.",
+    "th": "ฉันลืมที่ชาร์จแล็ปท็อปไว้ที่บ้าน"
+   },
+   {
+    "en": "Does anyone have a phone charger?",
+    "th": "มีใครมีที่ชาร์จโทรศัพท์บ้างไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-103",
+  "word": "update",
+  "ipa": "/ʌpˈdeɪt/",
+  "pos": "verb",
+  "th": "อัปเดต, ปรับปรุงให้ทันสมัย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please update the customer list today.",
+    "th": "วันนี้ช่วยอัปเดตรายชื่อลูกค้าด้วย"
+   },
+   {
+    "en": "My computer is updating, so please wait.",
+    "th": "คอมพิวเตอร์ฉันกำลังอัปเดต รอแป๊บนะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-104",
+  "word": "download",
+  "ipa": "/ˈdaʊnloʊd/",
+  "pos": "verb",
+  "th": "ดาวน์โหลด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "You can download the form from our website.",
+    "th": "คุณดาวน์โหลดแบบฟอร์มได้จากเว็บไซต์ของเรา"
+   },
+   {
+    "en": "I downloaded the new app for work.",
+    "th": "ฉันดาวน์โหลดแอปใหม่สำหรับใช้ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-105",
+  "word": "upload",
+  "ipa": "/ˈʌploʊd/",
+  "pos": "verb",
+  "th": "อัปโหลด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please upload your photos to the shared folder.",
+    "th": "ช่วยอัปโหลดรูปลงโฟลเดอร์ที่แชร์ไว้"
+   },
+   {
+    "en": "I uploaded the report this morning.",
+    "th": "ฉันอัปโหลดรายงานไปเมื่อเช้านี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-106",
+  "word": "staff meeting",
+  "ipa": "/ˈstæf ˌmitɪŋ/",
+  "pos": "noun",
+  "th": "ประชุมพนักงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have a staff meeting every Monday morning.",
+    "th": "เรามีประชุมพนักงานทุกเช้าวันจันทร์"
+   },
+   {
+    "en": "The staff meeting was very long today.",
+    "th": "วันนี้ประชุมพนักงานนานมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-107",
+  "word": "account",
+  "ipa": "/əˈkaʊnt/",
+  "pos": "noun",
+  "th": "บัญชี",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Every new worker gets an email account.",
+    "th": "พนักงานใหม่ทุกคนจะได้บัญชีอีเมล"
+   },
+   {
+    "en": "I can't open my account today.",
+    "th": "วันนี้ฉันเข้าบัญชีของฉันไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-108",
+  "word": "notice board",
+  "ipa": "/ˈnoʊtɪs ˌbɔrd/",
+  "pos": "noun",
+  "th": "บอร์ดประกาศ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new schedule is on the notice board.",
+    "th": "ตารางงานใหม่อยู่บนบอร์ดประกาศ"
+   },
+   {
+    "en": "Please check the notice board every morning.",
+    "th": "กรุณาดูบอร์ดประกาศทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-109",
+  "word": "online",
+  "ipa": "/ˌɑnˈlaɪn/",
+  "pos": "adverb",
+  "th": "ออนไลน์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We had the meeting online today.",
+    "th": "วันนี้เราประชุมกันออนไลน์"
+   },
+   {
+    "en": "Many customers now shop online.",
+    "th": "ตอนนี้ลูกค้าหลายคนซื้อของออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-110",
+  "word": "offline",
+  "ipa": "/ˌɔfˈlaɪn/",
+  "pos": "adjective",
+  "th": "ออฟไลน์, ไม่ได้เชื่อมต่อ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The system is offline for an hour.",
+    "th": "ระบบออฟไลน์ไปหนึ่งชั่วโมง"
+   },
+   {
+    "en": "I can work offline on the train.",
+    "th": "ฉันทำงานแบบออฟไลน์บนรถไฟได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-111",
+  "word": "income",
+  "ipa": "/ˈɪnkʌm/",
+  "pos": "noun",
+  "th": "รายได้",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Her income is higher at her new job.",
+    "th": "รายได้ของเธอที่งานใหม่สูงขึ้น"
+   },
+   {
+    "en": "The company's income went down this year.",
+    "th": "รายได้ของบริษัทลดลงปีนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-112",
+  "word": "log out",
+  "ipa": "/lɔɡ ˈaʊt/",
+  "pos": "phrase",
+  "th": "ล็อกเอาต์, ออกจากระบบ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Always log out before you go home.",
+    "th": "ออกจากระบบทุกครั้งก่อนกลับบ้าน"
+   },
+   {
+    "en": "I logged out and closed my laptop.",
+    "th": "ฉันล็อกเอาต์แล้วปิดแล็ปท็อป"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-113",
+  "word": "back up",
+  "ipa": "/bæk ˈʌp/",
+  "pos": "phrase",
+  "th": "สำรองข้อมูล",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please back up your files every week.",
+    "th": "กรุณาสำรองไฟล์ทุกสัปดาห์"
+   },
+   {
+    "en": "I backed up all the photos yesterday.",
+    "th": "เมื่อวานฉันสำรองรูปทั้งหมดไว้แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-114",
+  "word": "photocopy",
+  "ipa": "/ˈfoʊtoʊˌkɑpi/",
+  "pos": "verb",
+  "th": "ถ่ายเอกสาร",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you photocopy this page for me?",
+    "th": "ช่วยถ่ายเอกสารหน้านี้ให้หน่อยได้ไหม"
+   },
+   {
+    "en": "I photocopied the contract for the client.",
+    "th": "ฉันถ่ายสำเนาสัญญาให้ลูกค้าแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-115",
+  "word": "search",
+  "ipa": "/sɝtʃ/",
+  "pos": "verb",
+  "th": "ค้นหา",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Search for the file on your computer.",
+    "th": "ค้นหาไฟล์ในคอมพิวเตอร์ของคุณ"
+   },
+   {
+    "en": "I searched online for the company address.",
+    "th": "ฉันค้นหาที่อยู่บริษัททางออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-116",
+  "word": "night shift",
+  "ipa": "/ˈnaɪt ˌʃɪft/",
+  "pos": "noun",
+  "th": "กะกลางคืน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He works the night shift at the hospital.",
+    "th": "เขาทำงานกะดึกที่โรงพยาบาล"
+   },
+   {
+    "en": "The night shift starts at ten.",
+    "th": "กะกลางคืนเริ่มสี่ทุ่ม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-117",
+  "word": "paste",
+  "ipa": "/peɪst/",
+  "pos": "verb",
+  "th": "วาง (ข้อความ)",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Copy the address and paste it here.",
+    "th": "คัดลอกที่อยู่แล้ววางตรงนี้"
+   },
+   {
+    "en": "I pasted the chart into my report.",
+    "th": "ฉันวางกราฟลงในรายงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-118",
+  "word": "app",
+  "ipa": "/æp/",
+  "pos": "noun",
+  "th": "แอป, แอปพลิเคชัน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We use an app to plan our tasks.",
+    "th": "เราใช้แอปวางแผนงาน"
+   },
+   {
+    "en": "Download the app to check your schedule.",
+    "th": "ดาวน์โหลดแอปเพื่อดูตารางงานของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-119",
+  "word": "program",
+  "ipa": "/ˈproʊɡræm/",
+  "pos": "noun",
+  "th": "โปรแกรม",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "This program helps me write reports.",
+    "th": "โปรแกรมนี้ช่วยฉันเขียนรายงาน"
+   },
+   {
+    "en": "Close all the programs before you restart.",
+    "th": "ปิดโปรแกรมทั้งหมดก่อนรีสตาร์ต"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-120",
+  "word": "network",
+  "ipa": "/ˈnɛtwɝk/",
+  "pos": "noun",
+  "th": "เครือข่าย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The office network is very slow today.",
+    "th": "วันนี้เครือข่ายในออฟฟิศช้ามาก"
+   },
+   {
+    "en": "Connect your laptop to the company network.",
+    "th": "เชื่อมต่อแล็ปท็อปกับเครือข่ายของบริษัท"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-121",
+  "word": "shut down",
+  "ipa": "/ʃʌt ˈdaʊn/",
+  "pos": "phrase",
+  "th": "ปิดเครื่อง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please shut down your computer at night.",
+    "th": "กรุณาปิดคอมพิวเตอร์ตอนกลางคืน"
+   },
+   {
+    "en": "My laptop shut down in the middle of the meeting.",
+    "th": "แล็ปท็อปของฉันดับกลางที่ประชุม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-122",
+  "word": "restart",
+  "ipa": "/riˈstɑrt/",
+  "pos": "verb",
+  "th": "รีสตาร์ต, เริ่มใหม่",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Try to restart your computer first.",
+    "th": "ลองรีสตาร์ตคอมพิวเตอร์ก่อน"
+   },
+   {
+    "en": "I restarted the printer and it worked.",
+    "th": "ฉันรีสตาร์ตเครื่องพิมพ์แล้วมันก็ใช้ได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-123",
+  "word": "crash",
+  "ipa": "/kræʃ/",
+  "pos": "verb",
+  "th": "ค้าง, ล่ม (คอมพิวเตอร์)",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My computer crashed and I lost my work.",
+    "th": "คอมพิวเตอร์ค้างแล้วงานฉันหายหมด"
+   },
+   {
+    "en": "The website crashed because of too many visitors.",
+    "th": "เว็บไซต์ล่มเพราะคนเข้าเยอะเกินไป"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-124",
+  "word": "agreement",
+  "ipa": "/əˈɡrimənt/",
+  "pos": "noun",
+  "th": "ข้อตกลง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We signed an agreement with the new supplier.",
+    "th": "เราเซ็นข้อตกลงกับซัพพลายเออร์รายใหม่"
+   },
+   {
+    "en": "Both teams came to an agreement.",
+    "th": "ทั้งสองทีมตกลงกันได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-125",
+  "word": "calculator",
+  "ipa": "/ˈkælkjəˌleɪtər/",
+  "pos": "noun",
+  "th": "เครื่องคิดเลข",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I use a calculator to check the bills.",
+    "th": "ฉันใช้เครื่องคิดเลขตรวจบิล"
+   },
+   {
+    "en": "Is there a calculator on your phone?",
+    "th": "ในโทรศัพท์ของคุณมีเครื่องคิดเลขไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-126",
+  "word": "application",
+  "ipa": "/ˌæplɪˈkeɪʃən/",
+  "pos": "noun",
+  "th": "ใบสมัคร, การสมัคร",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I sent my job application yesterday.",
+    "th": "เมื่อวานฉันส่งใบสมัครงานไปแล้ว"
+   },
+   {
+    "en": "They received over a hundred applications.",
+    "th": "พวกเขาได้รับใบสมัครมากกว่าร้อยใบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-127",
+  "word": "resume",
+  "ipa": "/ˈrɛzəˌmeɪ/",
+  "pos": "noun",
+  "th": "เรซูเม่, ประวัติย่อ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please send your resume by email.",
+    "th": "กรุณาส่งเรซูเม่ทางอีเมล"
+   },
+   {
+    "en": "I added my new job to my resume.",
+    "th": "ฉันเพิ่มงานใหม่ลงในเรซูเม่"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-128",
+  "word": "cover letter",
+  "ipa": "/ˈkʌvər ˌlɛtər/",
+  "pos": "noun",
+  "th": "จดหมายสมัครงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Write a short cover letter with your resume.",
+    "th": "เขียนจดหมายสมัครงานสั้นๆ แนบไปกับเรซูเม่"
+   },
+   {
+    "en": "My cover letter is only one page.",
+    "th": "จดหมายสมัครงานของฉันยาวแค่หน้าเดียว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-129",
+  "word": "advertisement",
+  "ipa": "/ˌædvərˈtaɪzmənt/",
+  "pos": "noun",
+  "th": "โฆษณา, ประกาศรับสมัคร",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I saw a job advertisement in the newspaper.",
+    "th": "ฉันเห็นประกาศรับสมัครงานในหนังสือพิมพ์"
+   },
+   {
+    "en": "The company put an advertisement online.",
+    "th": "บริษัทลงโฆษณาทางออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-130",
+  "word": "position",
+  "ipa": "/pəˈzɪʃən/",
+  "pos": "noun",
+  "th": "ตำแหน่ง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I am applying for the sales position.",
+    "th": "ฉันกำลังสมัครตำแหน่งฝ่ายขาย"
+   },
+   {
+    "en": "The position is still open.",
+    "th": "ตำแหน่งนี้ยังว่างอยู่"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-131",
+  "word": "career",
+  "ipa": "/kəˈrɪr/",
+  "pos": "noun",
+  "th": "อาชีพ, เส้นทางการงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She wants a career in marketing.",
+    "th": "เธออยากทำงานสายการตลาด"
+   },
+   {
+    "en": "He started his career as a waiter.",
+    "th": "เขาเริ่มต้นการทำงานด้วยการเป็นพนักงานเสิร์ฟ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-132",
+  "word": "hire",
+  "ipa": "/haɪər/",
+  "pos": "verb",
+  "th": "จ้าง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We want to hire two new designers.",
+    "th": "เราอยากจ้างนักออกแบบใหม่สองคน"
+   },
+   {
+    "en": "The company hired her last month.",
+    "th": "บริษัทจ้างเธอเมื่อเดือนที่แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-133",
+  "word": "fire",
+  "ipa": "/faɪər/",
+  "pos": "verb",
+  "th": "ไล่ออก",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He was fired because he was always late.",
+    "th": "เขาถูกไล่ออกเพราะมาสายตลอด"
+   },
+   {
+    "en": "The company doesn't want to fire anyone.",
+    "th": "บริษัทไม่อยากไล่ใครออก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-134",
+  "word": "retire",
+  "ipa": "/rɪˈtaɪər/",
+  "pos": "verb",
+  "th": "เกษียณ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "My father will retire next year.",
+    "th": "พ่อของฉันจะเกษียณปีหน้า"
+   },
+   {
+    "en": "She retired after thirty years at the bank.",
+    "th": "เธอเกษียณหลังทำงานที่ธนาคารมาสามสิบปี"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-135",
+  "word": "quit",
+  "ipa": "/kwɪt/",
+  "pos": "verb",
+  "th": "ลาออก, เลิก",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He quit his job to start a business.",
+    "th": "เขาลาออกจากงานเพื่อไปทำธุรกิจ"
+   },
+   {
+    "en": "I want to quit because the hours are too long.",
+    "th": "ฉันอยากลาออกเพราะทำงานนานเกินไป"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-136",
+  "word": "trainee",
+  "ipa": "/treɪˈni/",
+  "pos": "noun",
+  "th": "ผู้ฝึกงาน, พนักงานฝึกหัด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The new trainee starts on Monday.",
+    "th": "พนักงานฝึกหัดคนใหม่เริ่มงานวันจันทร์"
+   },
+   {
+    "en": "As a trainee, I learn something every day.",
+    "th": "ในฐานะพนักงานฝึกหัด ฉันได้เรียนรู้อะไรใหม่ทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-137",
+  "word": "intern",
+  "ipa": "/ˈɪntɝn/",
+  "pos": "noun",
+  "th": "นักศึกษาฝึกงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have three interns this summer.",
+    "th": "หน้าร้อนนี้เรามีนักศึกษาฝึกงานสามคน"
+   },
+   {
+    "en": "The intern helped me with the report.",
+    "th": "เด็กฝึกงานช่วยฉันทำรายงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-138",
+  "word": "internship",
+  "ipa": "/ˈɪntɝnʃɪp/",
+  "pos": "noun",
+  "th": "การฝึกงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I did an internship at a bank.",
+    "th": "ฉันเคยฝึกงานที่ธนาคาร"
+   },
+   {
+    "en": "The internship lasts three months.",
+    "th": "การฝึกงานใช้เวลาสามเดือน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-139",
+  "word": "training",
+  "ipa": "/ˈtreɪnɪŋ/",
+  "pos": "noun",
+  "th": "การฝึกอบรม",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "All new staff get two weeks of training.",
+    "th": "พนักงานใหม่ทุกคนได้รับการอบรมสองสัปดาห์"
+   },
+   {
+    "en": "The training was useful and interesting.",
+    "th": "การอบรมมีประโยชน์และน่าสนใจ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-140",
+  "word": "fill out",
+  "ipa": "/fɪl ˈaʊt/",
+  "pos": "phrase",
+  "th": "กรอก (แบบฟอร์ม)",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please fill out this form before the interview.",
+    "th": "กรุณากรอกแบบฟอร์มนี้ก่อนสัมภาษณ์"
+   },
+   {
+    "en": "I filled out the application online.",
+    "th": "ฉันกรอกใบสมัครทางออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-141",
+  "word": "hard-working",
+  "ipa": "/ˌhɑrdˈwɝkɪŋ/",
+  "pos": "adjective",
+  "th": "ขยัน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She is a very hard-working employee.",
+    "th": "เธอเป็นพนักงานที่ขยันมาก"
+   },
+   {
+    "en": "We are looking for hard-working people.",
+    "th": "เรากำลังหาคนที่ขยัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-142",
+  "word": "punctual",
+  "ipa": "/ˈpʌŋktʃuəl/",
+  "pos": "adjective",
+  "th": "ตรงเวลา",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He is always punctual for meetings.",
+    "th": "เขามาประชุมตรงเวลาเสมอ"
+   },
+   {
+    "en": "Please be punctual on your first day.",
+    "th": "วันแรกกรุณามาให้ตรงเวลา"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-143",
+  "word": "confident",
+  "ipa": "/ˈkɑnfɪdənt/",
+  "pos": "adjective",
+  "th": "มั่นใจ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She felt confident in the interview.",
+    "th": "เธอรู้สึกมั่นใจตอนสัมภาษณ์"
+   },
+   {
+    "en": "I'm confident we can finish on time.",
+    "th": "ฉันมั่นใจว่าเราทำเสร็จทันเวลา"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-144",
+  "word": "creative",
+  "ipa": "/kriˈeɪtɪv/",
+  "pos": "adjective",
+  "th": "มีความคิดสร้างสรรค์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We need a creative person for this job.",
+    "th": "งานนี้ต้องการคนที่มีความคิดสร้างสรรค์"
+   },
+   {
+    "en": "Her ideas are always very creative.",
+    "th": "ไอเดียของเธอสร้างสรรค์มากเสมอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-145",
+  "word": "organized",
+  "ipa": "/ˈɔrɡəˌnaɪzd/",
+  "pos": "adjective",
+  "th": "เป็นระเบียบ, มีระบบ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He is very organized with his work.",
+    "th": "เขาทำงานเป็นระบบมาก"
+   },
+   {
+    "en": "My desk is not very organized today.",
+    "th": "วันนี้โต๊ะทำงานฉันไม่ค่อยเป็นระเบียบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-146",
+  "word": "careful",
+  "ipa": "/ˈkɛrfəl/",
+  "pos": "adjective",
+  "th": "ระมัดระวัง, รอบคอบ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Be careful with the numbers in the report.",
+    "th": "ระวังตัวเลขในรายงานด้วย"
+   },
+   {
+    "en": "She is a careful and quiet worker.",
+    "th": "เธอเป็นคนทำงานที่รอบคอบและเงียบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-147",
+  "word": "careless",
+  "ipa": "/ˈkɛrləs/",
+  "pos": "adjective",
+  "th": "สะเพร่า, ไม่ระวัง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I made a careless mistake in the email.",
+    "th": "ฉันทำผิดเพราะสะเพร่าในอีเมล"
+   },
+   {
+    "en": "Don't be careless with customer information.",
+    "th": "อย่าสะเพร่ากับข้อมูลลูกค้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-148",
+  "word": "patient",
+  "ipa": "/ˈpeɪʃənt/",
+  "pos": "adjective",
+  "th": "อดทน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "You need to be patient with new customers.",
+    "th": "คุณต้องอดทนกับลูกค้าใหม่"
+   },
+   {
+    "en": "My trainer was very patient with me.",
+    "th": "ผู้ฝึกสอนของฉันอดทนกับฉันมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-149",
+  "word": "helpful",
+  "ipa": "/ˈhɛlpfəl/",
+  "pos": "adjective",
+  "th": "มีประโยชน์, ชอบช่วยเหลือ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The staff at the front desk are very helpful.",
+    "th": "พนักงานที่เคาน์เตอร์หน้าช่วยเหลือดีมาก"
+   },
+   {
+    "en": "Thank you, your advice was really helpful.",
+    "th": "ขอบคุณนะ คำแนะนำของคุณมีประโยชน์มาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-150",
+  "word": "professional",
+  "ipa": "/prəˈfɛʃənəl/",
+  "pos": "adjective",
+  "th": "มืออาชีพ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please wear professional clothes to the interview.",
+    "th": "กรุณาแต่งกายแบบมืออาชีพไปสัมภาษณ์"
+   },
+   {
+    "en": "Our team is friendly and professional.",
+    "th": "ทีมของเราเป็นกันเองและเป็นมืออาชีพ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-151",
+  "word": "product",
+  "ipa": "/ˈprɑdʌkt/",
+  "pos": "noun",
+  "th": "สินค้า, ผลิตภัณฑ์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our new product goes on sale in May.",
+    "th": "สินค้าใหม่ของเราเริ่มวางขายเดือนพฤษภาคม"
+   },
+   {
+    "en": "Customers like this product very much.",
+    "th": "ลูกค้าชอบสินค้านี้มาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-152",
+  "word": "service",
+  "ipa": "/ˈsɝvɪs/",
+  "pos": "noun",
+  "th": "บริการ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The service at this hotel is excellent.",
+    "th": "บริการของโรงแรมนี้ยอดเยี่ยม"
+   },
+   {
+    "en": "We offer a free delivery service.",
+    "th": "เรามีบริการส่งฟรี"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-153",
+  "word": "screenshot",
+  "ipa": "/ˈskrinʃɑt/",
+  "pos": "noun",
+  "th": "ภาพหน้าจอ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Send me a screenshot of the error.",
+    "th": "ส่งภาพหน้าจอที่ขึ้นข้อผิดพลาดมาให้ฉัน"
+   },
+   {
+    "en": "I took a screenshot of the chart.",
+    "th": "ฉันแคปหน้าจอกราฟไว้แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-154",
+  "word": "quality",
+  "ipa": "/ˈkwɑləti/",
+  "pos": "noun",
+  "th": "คุณภาพ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our products are of very high quality.",
+    "th": "สินค้าของเรามีคุณภาพสูงมาก"
+   },
+   {
+    "en": "The customer complained about the quality.",
+    "th": "ลูกค้าบ่นเรื่องคุณภาพ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-155",
+  "word": "serve",
+  "ipa": "/sɝv/",
+  "pos": "verb",
+  "th": "บริการ, เสิร์ฟ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We serve more than fifty customers a day.",
+    "th": "เราให้บริการลูกค้ามากกว่าห้าสิบคนต่อวัน"
+   },
+   {
+    "en": "She served the guests with a big smile.",
+    "th": "เธอบริการแขกด้วยรอยยิ้มกว้าง"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-156",
+  "word": "printout",
+  "ipa": "/ˈprɪntaʊt/",
+  "pos": "noun",
+  "th": "เอกสารที่พิมพ์ออกมา",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Give everyone a printout of the plan.",
+    "th": "แจกแผนงานที่พิมพ์ออกมาให้ทุกคน"
+   },
+   {
+    "en": "The printout is on the printer.",
+    "th": "เอกสารที่พิมพ์อยู่ที่เครื่องพิมพ์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-157",
+  "word": "satisfied",
+  "ipa": "/ˈsætɪsfaɪd/",
+  "pos": "adjective",
+  "th": "พอใจ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Most of our customers are satisfied.",
+    "th": "ลูกค้าส่วนใหญ่ของเราพอใจ"
+   },
+   {
+    "en": "The manager was not satisfied with the report.",
+    "th": "ผู้จัดการไม่พอใจกับรายงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-158",
+  "word": "support",
+  "ipa": "/səˈpɔrt/",
+  "pos": "noun",
+  "th": "การสนับสนุน, ฝ่ายช่วยเหลือ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Call customer support if you have a problem.",
+    "th": "ถ้ามีปัญหาโทรหาฝ่ายบริการลูกค้า"
+   },
+   {
+    "en": "Thank you for your support this year.",
+    "th": "ขอบคุณที่สนับสนุนกันมาตลอดปีนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-159",
+  "word": "staff room",
+  "ipa": "/ˈstæf ˌrum/",
+  "pos": "noun",
+  "th": "ห้องพักพนักงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We have lunch in the staff room.",
+    "th": "เรากินข้าวกลางวันในห้องพักพนักงาน"
+   },
+   {
+    "en": "There is a fridge in the staff room.",
+    "th": "ในห้องพักพนักงานมีตู้เย็น"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-160",
+  "word": "greet",
+  "ipa": "/ɡrit/",
+  "pos": "verb",
+  "th": "ทักทาย, ต้อนรับ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please greet customers when they come in.",
+    "th": "กรุณาทักทายลูกค้าเมื่อเข้ามา"
+   },
+   {
+    "en": "She greeted the visitors at the door.",
+    "th": "เธอต้อนรับแขกที่ประตู"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-161",
+  "word": "introduce",
+  "ipa": "/ˌɪntrəˈdus/",
+  "pos": "verb",
+  "th": "แนะนำ (ตัว)",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Let me introduce our new team member.",
+    "th": "ขอแนะนำสมาชิกใหม่ในทีมของเรา"
+   },
+   {
+    "en": "He introduced himself to the client.",
+    "th": "เขาแนะนำตัวกับลูกค้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-162",
+  "word": "promote",
+  "ipa": "/prəˈmoʊt/",
+  "pos": "verb",
+  "th": "เลื่อนตำแหน่ง, โปรโมต",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She was promoted to manager last year.",
+    "th": "เธอได้เลื่อนเป็นผู้จัดการเมื่อปีที่แล้ว"
+   },
+   {
+    "en": "We need to promote our new product online.",
+    "th": "เราต้องโปรโมตสินค้าใหม่ทางออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-163",
+  "word": "polite",
+  "ipa": "/pəˈlaɪt/",
+  "pos": "adjective",
+  "th": "สุภาพ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Always be polite to customers.",
+    "th": "สุภาพกับลูกค้าเสมอ"
+   },
+   {
+    "en": "She wrote a polite email to the client.",
+    "th": "เธอเขียนอีเมลสุภาพถึงลูกค้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-164",
+  "word": "sales",
+  "ipa": "/seɪlz/",
+  "pos": "noun",
+  "th": "ยอดขาย, ฝ่ายขาย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our sales were very good last month.",
+    "th": "ยอดขายของเราเดือนที่แล้วดีมาก"
+   },
+   {
+    "en": "She works in sales at a big company.",
+    "th": "เธอทำงานฝ่ายขายที่บริษัทใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-165",
+  "word": "marketing",
+  "ipa": "/ˈmɑrkɪtɪŋ/",
+  "pos": "noun",
+  "th": "การตลาด, ฝ่ายการตลาด",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He works in the marketing department.",
+    "th": "เขาทำงานในฝ่ายการตลาด"
+   },
+   {
+    "en": "We need more marketing for the new product.",
+    "th": "เราต้องทำการตลาดสินค้าใหม่ให้มากขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-166",
+  "word": "finance",
+  "ipa": "/ˈfaɪnæns/",
+  "pos": "noun",
+  "th": "การเงิน, ฝ่ายการเงิน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Send the invoice to the finance team.",
+    "th": "ส่งใบแจ้งหนี้ให้ทีมการเงิน"
+   },
+   {
+    "en": "She is the head of finance.",
+    "th": "เธอเป็นหัวหน้าฝ่ายการเงิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-167",
+  "word": "human resources",
+  "ipa": "/ˌhjumən ˈrisɔrsɪz/",
+  "pos": "noun",
+  "th": "ฝ่ายบุคคล",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Ask human resources about your vacation days.",
+    "th": "ถามฝ่ายบุคคลเรื่องวันลาพักร้อนของคุณ"
+   },
+   {
+    "en": "She works in human resources.",
+    "th": "เธอทำงานฝ่ายบุคคล"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-168",
+  "word": "technician",
+  "ipa": "/tɛkˈnɪʃən/",
+  "pos": "noun",
+  "th": "ช่างเทคนิค",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "A technician came to fix the computer.",
+    "th": "ช่างเทคนิคมาซ่อมคอมพิวเตอร์"
+   },
+   {
+    "en": "Call the technician if the machine stops.",
+    "th": "ถ้าเครื่องหยุดทำงานให้โทรเรียกช่าง"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-169",
+  "word": "accountant",
+  "ipa": "/əˈkaʊntənt/",
+  "pos": "noun",
+  "th": "นักบัญชี",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our accountant checks the bills every month.",
+    "th": "นักบัญชีของเราตรวจบิลทุกเดือน"
+   },
+   {
+    "en": "She wants to become an accountant.",
+    "th": "เธออยากเป็นนักบัญชี"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-170",
+  "word": "manage",
+  "ipa": "/ˈmænɪdʒ/",
+  "pos": "verb",
+  "th": "จัดการ, บริหาร, ดูแล",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He manages a small team of five people.",
+    "th": "เขาดูแลทีมเล็กๆ ห้าคน"
+   },
+   {
+    "en": "I can't manage all this work alone.",
+    "th": "ฉันจัดการงานทั้งหมดนี้คนเดียวไม่ไหว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-171",
+  "word": "designer",
+  "ipa": "/dɪˈzaɪnər/",
+  "pos": "noun",
+  "th": "นักออกแบบ, ดีไซเนอร์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our designer made a new logo.",
+    "th": "ดีไซเนอร์ของเราทำโลโก้ใหม่"
+   },
+   {
+    "en": "She works as a designer for a magazine.",
+    "th": "เธอทำงานเป็นนักออกแบบให้นิตยสาร"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-172",
+  "word": "translate",
+  "ipa": "/trænzˈleɪt/",
+  "pos": "verb",
+  "th": "แปล",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you translate this email into Thai?",
+    "th": "ช่วยแปลอีเมลนี้เป็นภาษาไทยได้ไหม"
+   },
+   {
+    "en": "She translated the contract for the client.",
+    "th": "เธอแปลสัญญาให้ลูกค้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-173",
+  "word": "describe",
+  "ipa": "/dɪˈskraɪb/",
+  "pos": "verb",
+  "th": "อธิบาย, บรรยาย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Can you describe the problem, please?",
+    "th": "ช่วยอธิบายปัญหาหน่อยได้ไหม"
+   },
+   {
+    "en": "Describe your last job in a few words.",
+    "th": "อธิบายงานล่าสุดของคุณสั้นๆ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-174",
+  "word": "estimate",
+  "ipa": "/ˈɛstɪmeɪt/",
+  "pos": "verb",
+  "th": "ประเมิน, ประมาณ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We estimate the project will take three months.",
+    "th": "เราประมาณว่าโปรเจกต์นี้จะใช้เวลาสามเดือน"
+   },
+   {
+    "en": "Can you estimate the cost for us?",
+    "th": "คุณช่วยประเมินค่าใช้จ่ายให้เราได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-175",
+  "word": "director",
+  "ipa": "/dəˈrɛktər/",
+  "pos": "noun",
+  "th": "ผู้อำนวยการ, กรรมการ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The sales director will visit our branch.",
+    "th": "ผู้อำนวยการฝ่ายขายจะมาเยี่ยมสาขาของเรา"
+   },
+   {
+    "en": "I sent the report to the director.",
+    "th": "ฉันส่งรายงานให้ผู้อำนวยการแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-176",
+  "word": "owner",
+  "ipa": "/ˈoʊnər/",
+  "pos": "noun",
+  "th": "เจ้าของ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The owner of the shop is very friendly.",
+    "th": "เจ้าของร้านเป็นกันเองมาก"
+   },
+   {
+    "en": "She is the owner of a small company.",
+    "th": "เธอเป็นเจ้าของบริษัทเล็กๆ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-177",
+  "word": "business",
+  "ipa": "/ˈbɪznəs/",
+  "pos": "noun",
+  "th": "ธุรกิจ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "He started his own business last year.",
+    "th": "เขาเริ่มทำธุรกิจของตัวเองเมื่อปีที่แล้ว"
+   },
+   {
+    "en": "Business is good this month.",
+    "th": "เดือนนี้ธุรกิจไปได้ดี"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-178",
+  "word": "workplace",
+  "ipa": "/ˈwɝkpleɪs/",
+  "pos": "noun",
+  "th": "ที่ทำงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our workplace is clean and quiet.",
+    "th": "ที่ทำงานของเราสะอาดและเงียบ"
+   },
+   {
+    "en": "Smoking is not allowed in the workplace.",
+    "th": "ห้ามสูบบุหรี่ในที่ทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-179",
+  "word": "applicant",
+  "ipa": "/ˈæplɪkənt/",
+  "pos": "noun",
+  "th": "ผู้สมัคร",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We interviewed five applicants for the job.",
+    "th": "เราสัมภาษณ์ผู้สมัครงานห้าคน"
+   },
+   {
+    "en": "Every applicant must send a resume.",
+    "th": "ผู้สมัครทุกคนต้องส่งเรซูเม่"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-180",
+  "word": "head office",
+  "ipa": "/ˌhɛd ˈɔfɪs/",
+  "pos": "noun",
+  "th": "สำนักงานใหญ่",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Our head office is in Bangkok.",
+    "th": "สำนักงานใหญ่ของเราอยู่ที่กรุงเทพฯ"
+   },
+   {
+    "en": "I have a meeting at the head office tomorrow.",
+    "th": "พรุ่งนี้ฉันมีประชุมที่สำนักงานใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-181",
+  "word": "branch",
+  "ipa": "/bræntʃ/",
+  "pos": "noun",
+  "th": "สาขา",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The bank has a branch near my house.",
+    "th": "ธนาคารมีสาขาใกล้บ้านฉัน"
+   },
+   {
+    "en": "She manages our branch in Chiang Mai.",
+    "th": "เธอดูแลสาขาของเราที่เชียงใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-182",
+  "word": "headquarters",
+  "ipa": "/ˈhɛdˌkwɔrtərz/",
+  "pos": "noun",
+  "th": "สำนักงานใหญ่",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company headquarters is in Singapore.",
+    "th": "สำนักงานใหญ่ของบริษัทอยู่ที่สิงคโปร์"
+   },
+   {
+    "en": "He works at headquarters now.",
+    "th": "ตอนนี้เขาทำงานที่สำนักงานใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-183",
+  "word": "warehouse",
+  "ipa": "/ˈwɛrhaʊs/",
+  "pos": "noun",
+  "th": "โกดัง, คลังสินค้า",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We keep all our products in the warehouse.",
+    "th": "เราเก็บสินค้าทั้งหมดไว้ในโกดัง"
+   },
+   {
+    "en": "He works in a warehouse near the airport.",
+    "th": "เขาทำงานในโกดังใกล้สนามบิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-184",
+  "word": "interviewer",
+  "ipa": "/ˈɪntərvjuər/",
+  "pos": "noun",
+  "th": "ผู้สัมภาษณ์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The interviewer asked me about my last job.",
+    "th": "ผู้สัมภาษณ์ถามฉันเรื่องงานล่าสุด"
+   },
+   {
+    "en": "Look at the interviewer when you answer.",
+    "th": "มองผู้สัมภาษณ์ตอนตอบคำถาม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-185",
+  "word": "slide",
+  "ipa": "/slaɪd/",
+  "pos": "noun",
+  "th": "สไลด์",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I have ten slides for my presentation.",
+    "th": "ฉันมีสไลด์สิบหน้าสำหรับการนำเสนอ"
+   },
+   {
+    "en": "Please go back to the last slide.",
+    "th": "ช่วยย้อนกลับไปสไลด์ก่อนหน้าหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-186",
+  "word": "mute",
+  "ipa": "/mjut/",
+  "pos": "verb",
+  "th": "ปิดเสียง",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please mute your microphone during the call.",
+    "th": "กรุณาปิดไมค์ระหว่างคอล"
+   },
+   {
+    "en": "I forgot to mute myself in the meeting.",
+    "th": "ฉันลืมปิดเสียงตัวเองในที่ประชุม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-187",
+  "word": "sticky note",
+  "ipa": "/ˈstɪki ˌnoʊt/",
+  "pos": "noun",
+  "th": "กระดาษโน้ตแบบมีกาว, โพสต์อิท",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I left a sticky note on your screen.",
+    "th": "ฉันแปะโน้ตไว้ที่จอของคุณ"
+   },
+   {
+    "en": "She writes her tasks on sticky notes.",
+    "th": "เธอเขียนงานที่ต้องทำลงบนโพสต์อิท"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-188",
+  "word": "raise",
+  "ipa": "/reɪz/",
+  "pos": "noun",
+  "th": "การขึ้นเงินเดือน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I asked my boss for a raise.",
+    "th": "ฉันขอขึ้นเงินเดือนกับหัวหน้า"
+   },
+   {
+    "en": "Everyone got a small raise this year.",
+    "th": "ปีนี้ทุกคนได้ขึ้นเงินเดือนนิดหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-189",
+  "word": "bonus",
+  "ipa": "/ˈboʊnəs/",
+  "pos": "noun",
+  "th": "โบนัส, เงินพิเศษ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We get a bonus at the end of the year.",
+    "th": "เราได้โบนัสตอนสิ้นปี"
+   },
+   {
+    "en": "She used her bonus to buy a car.",
+    "th": "เธอเอาโบนัสไปซื้อรถ"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-190",
+  "word": "paycheck",
+  "ipa": "/ˈpeɪtʃɛk/",
+  "pos": "noun",
+  "th": "เงินเดือน, เช็คเงินเดือน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I get my paycheck on the last Friday.",
+    "th": "ฉันได้เงินเดือนวันศุกร์สุดท้ายของเดือน"
+   },
+   {
+    "en": "My first paycheck was very small.",
+    "th": "เงินเดือนแรกของฉันน้อยมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-191",
+  "word": "timesheet",
+  "ipa": "/ˈtaɪmʃit/",
+  "pos": "noun",
+  "th": "ใบบันทึกเวลาทำงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please send your timesheet every Friday.",
+    "th": "กรุณาส่งใบลงเวลาทำงานทุกวันศุกร์"
+   },
+   {
+    "en": "I forgot to fill in my timesheet.",
+    "th": "ฉันลืมกรอกใบลงเวลาทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-192",
+  "word": "profit",
+  "ipa": "/ˈprɑfɪt/",
+  "pos": "noun",
+  "th": "กำไร",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The company made a big profit this year.",
+    "th": "ปีนี้บริษัทได้กำไรเยอะ"
+   },
+   {
+    "en": "We make a small profit on each item.",
+    "th": "เราได้กำไรนิดหน่อยจากสินค้าแต่ละชิ้น"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-193",
+  "word": "office supplies",
+  "ipa": "/ˈɔfɪs səˌplaɪz/",
+  "pos": "noun",
+  "th": "อุปกรณ์สำนักงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We keep office supplies in the cupboard.",
+    "th": "เราเก็บอุปกรณ์สำนักงานไว้ในตู้"
+   },
+   {
+    "en": "I need to order more office supplies.",
+    "th": "ฉันต้องสั่งอุปกรณ์สำนักงานเพิ่ม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-194",
+  "word": "scanner",
+  "ipa": "/ˈskænər/",
+  "pos": "noun",
+  "th": "เครื่องสแกน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "The scanner is next to the printer.",
+    "th": "เครื่องสแกนอยู่ข้างเครื่องพิมพ์"
+   },
+   {
+    "en": "Can I use your scanner for a minute?",
+    "th": "ขอใช้เครื่องสแกนของคุณแป๊บหนึ่งได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-195",
+  "word": "sick leave",
+  "ipa": "/ˈsɪk ˌliv/",
+  "pos": "noun",
+  "th": "ลาป่วย",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "She is on sick leave this week.",
+    "th": "สัปดาห์นี้เธอลาป่วย"
+   },
+   {
+    "en": "How many days of sick leave do we get?",
+    "th": "เราลาป่วยได้กี่วัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-196",
+  "word": "time off",
+  "ipa": "/ˌtaɪm ˈɔf/",
+  "pos": "noun",
+  "th": "วันหยุด, เวลาพักงาน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I need some time off after this project.",
+    "th": "หลังจบโปรเจกต์นี้ฉันต้องการหยุดพักบ้าง"
+   },
+   {
+    "en": "He asked for time off to visit his family.",
+    "th": "เขาขอลาไปเยี่ยมครอบครัว"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-197",
+  "word": "work from home",
+  "ipa": "/ˌwɝk frəm ˈhoʊm/",
+  "pos": "phrase",
+  "th": "ทำงานจากที่บ้าน",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "I work from home on Fridays.",
+    "th": "ฉันทำงานจากที่บ้านทุกวันศุกร์"
+   },
+   {
+    "en": "Can I work from home tomorrow?",
+    "th": "พรุ่งนี้ฉันขอทำงานที่บ้านได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-198",
+  "word": "permission",
+  "ipa": "/pərˈmɪʃən/",
+  "pos": "noun",
+  "th": "การอนุญาต",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "You need permission to use this room.",
+    "th": "ต้องได้รับอนุญาตก่อนใช้ห้องนี้"
+   },
+   {
+    "en": "I asked my manager for permission to leave early.",
+    "th": "ฉันขออนุญาตผู้จัดการกลับก่อน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-199",
+  "word": "rule",
+  "ipa": "/rul/",
+  "pos": "noun",
+  "th": "กฎ, ระเบียบ",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "Please follow the rules of the office.",
+    "th": "กรุณาปฏิบัติตามระเบียบของสำนักงาน"
+   },
+   {
+    "en": "There is a new rule about lunch breaks.",
+    "th": "มีกฎใหม่เรื่องเวลาพักกลางวัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-work-200",
+  "word": "allow",
+  "ipa": "/əˈlaʊ/",
+  "pos": "verb",
+  "th": "อนุญาต",
+  "level": "A2",
+  "cat": "work",
+  "ex": [
+   {
+    "en": "We are not allowed to eat at our desks.",
+    "th": "เราไม่ได้รับอนุญาตให้กินที่โต๊ะทำงาน"
+   },
+   {
+    "en": "My boss allowed me to go home early.",
+    "th": "หัวหน้าอนุญาตให้ฉันกลับบ้านก่อน"
+   }
+  ]
+ }
+]

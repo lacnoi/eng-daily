@@ -1,0 +1,2472 @@
+[
+ {
+  "id": "a1-daily-001",
+  "word": "son",
+  "ipa": "/sʌn/",
+  "pos": "noun",
+  "th": "ลูกชาย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My son is six years old.",
+    "th": "ลูกชายของฉันอายุหกขวบ"
+   },
+   {
+    "en": "Their son goes to school by bus.",
+    "th": "ลูกชายของพวกเขานั่งรถบัสไปโรงเรียน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-002",
+  "word": "daughter",
+  "ipa": "/ˈdɔtɚ/",
+  "pos": "noun",
+  "th": "ลูกสาว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have one daughter.",
+    "th": "ฉันมีลูกสาวหนึ่งคน"
+   },
+   {
+    "en": "His daughter likes cats.",
+    "th": "ลูกสาวของเขาชอบแมว"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-003",
+  "word": "wife",
+  "ipa": "/waɪf/",
+  "pos": "noun",
+  "th": "ภรรยา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This is my wife, Nok.",
+    "th": "นี่คือนก ภรรยาของผม"
+   },
+   {
+    "en": "His wife is a teacher.",
+    "th": "ภรรยาของเขาเป็นครู"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-004",
+  "word": "husband",
+  "ipa": "/ˈhʌzbənd/",
+  "pos": "noun",
+  "th": "สามี",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My husband cooks dinner every day.",
+    "th": "สามีของฉันทำอาหารเย็นทุกวัน"
+   },
+   {
+    "en": "Her husband is very tall.",
+    "th": "สามีของเธอตัวสูงมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-005",
+  "word": "parents",
+  "ipa": "/ˈpɛrənts/",
+  "pos": "noun",
+  "th": "พ่อแม่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My parents live in Chiang Mai.",
+    "th": "พ่อแม่ของฉันอยู่ที่เชียงใหม่"
+   },
+   {
+    "en": "I call my parents every Sunday.",
+    "th": "ฉันโทรหาพ่อแม่ทุกวันอาทิตย์"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-006",
+  "word": "grandmother",
+  "ipa": "/ˈɡrænˌmʌðɚ/",
+  "pos": "noun",
+  "th": "ยาย, ย่า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My grandmother is eighty years old.",
+    "th": "ยายของฉันอายุแปดสิบปี"
+   },
+   {
+    "en": "I visit my grandmother on weekends.",
+    "th": "ฉันไปเยี่ยมย่าทุกสุดสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-007",
+  "word": "grandfather",
+  "ipa": "/ˈɡrænˌfɑðɚ/",
+  "pos": "noun",
+  "th": "ตา, ปู่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My grandfather reads the newspaper every morning.",
+    "th": "ตาของฉันอ่านหนังสือพิมพ์ทุกเช้า"
+   },
+   {
+    "en": "Her grandfather has a small garden.",
+    "th": "ปู่ของเธอมีสวนเล็ก ๆ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-008",
+  "word": "child",
+  "ipa": "/tʃaɪld/",
+  "pos": "noun",
+  "th": "เด็ก, ลูก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The child is playing outside.",
+    "th": "เด็กกำลังเล่นอยู่ข้างนอก"
+   },
+   {
+    "en": "They have three children.",
+    "th": "พวกเขามีลูกสามคน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-009",
+  "word": "friend",
+  "ipa": "/frɛnd/",
+  "pos": "noun",
+  "th": "เพื่อน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She is my best friend.",
+    "th": "เธอเป็นเพื่อนสนิทของฉัน"
+   },
+   {
+    "en": "I eat lunch with my friends.",
+    "th": "ฉันกินข้าวกลางวันกับเพื่อน ๆ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-010",
+  "word": "man",
+  "ipa": "/mæn/",
+  "pos": "noun",
+  "th": "ผู้ชาย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "That man is my uncle.",
+    "th": "ผู้ชายคนนั้นเป็นลุงของฉัน"
+   },
+   {
+    "en": "A man is waiting at the door.",
+    "th": "มีผู้ชายคนหนึ่งรออยู่ที่ประตู"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-011",
+  "word": "woman",
+  "ipa": "/ˈwʊmən/",
+  "pos": "noun",
+  "th": "ผู้หญิง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The woman in red is my aunt.",
+    "th": "ผู้หญิงที่ใส่ชุดแดงเป็นป้าของฉัน"
+   },
+   {
+    "en": "Two women are talking in the kitchen.",
+    "th": "ผู้หญิงสองคนกำลังคุยกันในครัว"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-012",
+  "word": "boy",
+  "ipa": "/bɔɪ/",
+  "pos": "noun",
+  "th": "เด็กผู้ชาย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The boy has a red ball.",
+    "th": "เด็กผู้ชายมีลูกบอลสีแดง"
+   },
+   {
+    "en": "Those boys are my cousins.",
+    "th": "เด็กผู้ชายพวกนั้นเป็นลูกพี่ลูกน้องของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-013",
+  "word": "girl",
+  "ipa": "/ɡɝl/",
+  "pos": "noun",
+  "th": "เด็กผู้หญิง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The little girl is very happy.",
+    "th": "เด็กผู้หญิงตัวเล็ก ๆ มีความสุขมาก"
+   },
+   {
+    "en": "That girl is my sister's friend.",
+    "th": "เด็กผู้หญิงคนนั้นเป็นเพื่อนของน้องสาวฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-014",
+  "word": "aunt",
+  "ipa": "/ænt/",
+  "pos": "noun",
+  "th": "ป้า, น้า, อา (ผู้หญิง)",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My aunt lives near my house.",
+    "th": "ป้าของฉันอยู่ใกล้บ้านฉัน"
+   },
+   {
+    "en": "I love my aunt's cooking.",
+    "th": "ฉันชอบอาหารฝีมือน้าของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-015",
+  "word": "uncle",
+  "ipa": "/ˈʌŋkəl/",
+  "pos": "noun",
+  "th": "ลุง, น้า, อา (ผู้ชาย)",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My uncle has a big dog.",
+    "th": "ลุงของฉันมีหมาตัวใหญ่"
+   },
+   {
+    "en": "We visit our uncle every summer.",
+    "th": "เราไปเยี่ยมอาของเราทุกหน้าร้อน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-016",
+  "word": "cousin",
+  "ipa": "/ˈkʌzən/",
+  "pos": "noun",
+  "th": "ลูกพี่ลูกน้อง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My cousin is ten years old.",
+    "th": "ลูกพี่ลูกน้องของฉันอายุสิบขวบ"
+   },
+   {
+    "en": "I play games with my cousins.",
+    "th": "ฉันเล่นเกมกับลูกพี่ลูกน้อง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-017",
+  "word": "bedroom",
+  "ipa": "/ˈbɛdˌrum/",
+  "pos": "noun",
+  "th": "ห้องนอน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My bedroom is small but nice.",
+    "th": "ห้องนอนของฉันเล็กแต่น่าอยู่"
+   },
+   {
+    "en": "The house has three bedrooms.",
+    "th": "บ้านหลังนี้มีสามห้องนอน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-018",
+  "word": "bathroom",
+  "ipa": "/ˈbæθˌrum/",
+  "pos": "noun",
+  "th": "ห้องน้ำ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Where is the bathroom?",
+    "th": "ห้องน้ำอยู่ที่ไหน"
+   },
+   {
+    "en": "The bathroom is next to my bedroom.",
+    "th": "ห้องน้ำอยู่ข้างห้องนอนของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-019",
+  "word": "living room",
+  "ipa": "/ˈlɪvɪŋ ˌrum/",
+  "pos": "noun",
+  "th": "ห้องนั่งเล่น",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We watch TV in the living room.",
+    "th": "เราดูทีวีในห้องนั่งเล่น"
+   },
+   {
+    "en": "The living room is very big.",
+    "th": "ห้องนั่งเล่นใหญ่มาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-020",
+  "word": "window",
+  "ipa": "/ˈwɪndoʊ/",
+  "pos": "noun",
+  "th": "หน้าต่าง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please open the window.",
+    "th": "ช่วยเปิดหน้าต่างหน่อย"
+   },
+   {
+    "en": "My room has two big windows.",
+    "th": "ห้องของฉันมีหน้าต่างใหญ่สองบาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-021",
+  "word": "table",
+  "ipa": "/ˈteɪbəl/",
+  "pos": "noun",
+  "th": "โต๊ะ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The food is on the table.",
+    "th": "อาหารอยู่บนโต๊ะ"
+   },
+   {
+    "en": "We eat dinner at this table.",
+    "th": "เรากินข้าวเย็นที่โต๊ะตัวนี้"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-022",
+  "word": "chair",
+  "ipa": "/tʃɛr/",
+  "pos": "noun",
+  "th": "เก้าอี้",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please sit on this chair.",
+    "th": "เชิญนั่งเก้าอี้ตัวนี้"
+   },
+   {
+    "en": "We need two more chairs.",
+    "th": "เราต้องการเก้าอี้อีกสองตัว"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-023",
+  "word": "sofa",
+  "ipa": "/ˈsoʊfə/",
+  "pos": "noun",
+  "th": "โซฟา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The cat is sleeping on the sofa.",
+    "th": "แมวกำลังนอนอยู่บนโซฟา"
+   },
+   {
+    "en": "I like our new blue sofa.",
+    "th": "ฉันชอบโซฟาสีฟ้าตัวใหม่ของเรา"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-024",
+  "word": "garden",
+  "ipa": "/ˈɡɑrdən/",
+  "pos": "noun",
+  "th": "สวน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My mother has a small garden.",
+    "th": "แม่ของฉันมีสวนเล็ก ๆ"
+   },
+   {
+    "en": "The children play in the garden.",
+    "th": "เด็ก ๆ เล่นอยู่ในสวน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-025",
+  "word": "floor",
+  "ipa": "/flɔr/",
+  "pos": "noun",
+  "th": "พื้น, ชั้น",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Your bag is on the floor.",
+    "th": "กระเป๋าของคุณอยู่บนพื้น"
+   },
+   {
+    "en": "I live on the third floor.",
+    "th": "ฉันอยู่ชั้นสาม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-026",
+  "word": "wall",
+  "ipa": "/wɔl/",
+  "pos": "noun",
+  "th": "กำแพง, ผนัง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The walls in my room are white.",
+    "th": "ผนังห้องของฉันเป็นสีขาว"
+   },
+   {
+    "en": "There is a clock on the wall.",
+    "th": "มีนาฬิกาอยู่บนผนัง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-027",
+  "word": "lamp",
+  "ipa": "/læmp/",
+  "pos": "noun",
+  "th": "โคมไฟ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There is a lamp next to my bed.",
+    "th": "มีโคมไฟอยู่ข้างเตียงของฉัน"
+   },
+   {
+    "en": "Please turn on the lamp.",
+    "th": "ช่วยเปิดโคมไฟหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-028",
+  "word": "shower",
+  "ipa": "/ˈʃaʊɚ/",
+  "pos": "noun",
+  "th": "ฝักบัว, การอาบน้ำ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The shower is in the bathroom.",
+    "th": "ฝักบัวอยู่ในห้องน้ำ"
+   },
+   {
+    "en": "The water in the shower is cold.",
+    "th": "น้ำจากฝักบัวเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-029",
+  "word": "apple",
+  "ipa": "/ˈæpəl/",
+  "pos": "noun",
+  "th": "แอปเปิล",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I eat an apple every day.",
+    "th": "ฉันกินแอปเปิลทุกวัน"
+   },
+   {
+    "en": "These apples are red and sweet.",
+    "th": "แอปเปิลพวกนี้สีแดงและหวาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-030",
+  "word": "banana",
+  "ipa": "/bəˈnænə/",
+  "pos": "noun",
+  "th": "กล้วย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Monkeys like to eat bananas.",
+    "th": "ลิงชอบกินกล้วย"
+   },
+   {
+    "en": "I have a banana for breakfast.",
+    "th": "ฉันกินกล้วยเป็นอาหารเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-031",
+  "word": "chicken",
+  "ipa": "/ˈtʃɪkən/",
+  "pos": "noun",
+  "th": "ไก่, เนื้อไก่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I want chicken and rice.",
+    "th": "ฉันอยากกินข้าวกับไก่"
+   },
+   {
+    "en": "My mother cooks chicken soup.",
+    "th": "แม่ของฉันทำซุปไก่"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-032",
+  "word": "fish",
+  "ipa": "/fɪʃ/",
+  "pos": "noun",
+  "th": "ปลา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We eat fish on Fridays.",
+    "th": "เรากินปลาทุกวันศุกร์"
+   },
+   {
+    "en": "There are many fish in the river.",
+    "th": "มีปลาเยอะมากในแม่น้ำ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-033",
+  "word": "meat",
+  "ipa": "/mit/",
+  "pos": "noun",
+  "th": "เนื้อสัตว์",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I don't eat meat.",
+    "th": "ฉันไม่กินเนื้อสัตว์"
+   },
+   {
+    "en": "We buy meat at the market.",
+    "th": "เราซื้อเนื้อที่ตลาด"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-034",
+  "word": "vegetable",
+  "ipa": "/ˈvɛdʒtəbəl/",
+  "pos": "noun",
+  "th": "ผัก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Eat your vegetables, please.",
+    "th": "กินผักด้วยนะ"
+   },
+   {
+    "en": "Carrots are my favorite vegetable.",
+    "th": "แครอตเป็นผักที่ฉันชอบที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-035",
+  "word": "soup",
+  "ipa": "/sup/",
+  "pos": "noun",
+  "th": "ซุป, แกงจืด",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This soup is very hot.",
+    "th": "ซุปนี้ร้อนมาก"
+   },
+   {
+    "en": "I like tomato soup.",
+    "th": "ฉันชอบซุปมะเขือเทศ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-036",
+  "word": "tea",
+  "ipa": "/ti/",
+  "pos": "noun",
+  "th": "ชา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Would you like some tea?",
+    "th": "คุณอยากดื่มชาไหม"
+   },
+   {
+    "en": "My father drinks tea every morning.",
+    "th": "พ่อของฉันดื่มชาทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-037",
+  "word": "juice",
+  "ipa": "/dʒus/",
+  "pos": "noun",
+  "th": "น้ำผลไม้",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I drink orange juice for breakfast.",
+    "th": "ฉันดื่มน้ำส้มตอนเช้า"
+   },
+   {
+    "en": "Can I have apple juice, please?",
+    "th": "ขอน้ำแอปเปิลหน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-038",
+  "word": "sugar",
+  "ipa": "/ˈʃʊɡɚ/",
+  "pos": "noun",
+  "th": "น้ำตาล",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Do you want sugar in your coffee?",
+    "th": "คุณใส่น้ำตาลในกาแฟไหม"
+   },
+   {
+    "en": "No sugar for me, thanks.",
+    "th": "ไม่ใส่น้ำตาลนะ ขอบคุณ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-039",
+  "word": "cake",
+  "ipa": "/keɪk/",
+  "pos": "noun",
+  "th": "เค้ก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We have a big birthday cake.",
+    "th": "เรามีเค้กวันเกิดก้อนใหญ่"
+   },
+   {
+    "en": "This chocolate cake is very good.",
+    "th": "เค้กช็อกโกแลตนี้อร่อยมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-040",
+  "word": "noodles",
+  "ipa": "/ˈnudəlz/",
+  "pos": "noun",
+  "th": "ก๋วยเตี๋ยว, เส้นบะหมี่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I eat noodles for lunch.",
+    "th": "ฉันกินก๋วยเตี๋ยวเป็นมื้อกลางวัน"
+   },
+   {
+    "en": "These noodles are too hot.",
+    "th": "ก๋วยเตี๋ยวนี้เผ็ดเกินไป"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-041",
+  "word": "sandwich",
+  "ipa": "/ˈsænwɪtʃ/",
+  "pos": "noun",
+  "th": "แซนด์วิช",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I make a sandwich every morning.",
+    "th": "ฉันทำแซนด์วิชทุกเช้า"
+   },
+   {
+    "en": "She wants a cheese sandwich.",
+    "th": "เธออยากได้แซนด์วิชชีส"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-042",
+  "word": "ice cream",
+  "ipa": "/ˈaɪs ˌkrim/",
+  "pos": "noun",
+  "th": "ไอศกรีม",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Children love ice cream.",
+    "th": "เด็ก ๆ ชอบไอศกรีม"
+   },
+   {
+    "en": "I want chocolate ice cream, please.",
+    "th": "ขอไอศกรีมช็อกโกแลตหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-043",
+  "word": "shirt",
+  "ipa": "/ʃɝt/",
+  "pos": "noun",
+  "th": "เสื้อเชิ้ต, เสื้อ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He is wearing a white shirt.",
+    "th": "เขาใส่เสื้อเชิ้ตสีขาว"
+   },
+   {
+    "en": "I need a new shirt.",
+    "th": "ฉันต้องการเสื้อเชิ้ตตัวใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-044",
+  "word": "T-shirt",
+  "ipa": "/ˈti ˌʃɝt/",
+  "pos": "noun",
+  "th": "เสื้อยืด",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I wear a T-shirt at home.",
+    "th": "ฉันใส่เสื้อยืดอยู่บ้าน"
+   },
+   {
+    "en": "This T-shirt is too big.",
+    "th": "เสื้อยืดตัวนี้ใหญ่เกินไป"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-045",
+  "word": "pants",
+  "ipa": "/pænts/",
+  "pos": "noun",
+  "th": "กางเกงขายาว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "These pants are too long.",
+    "th": "กางเกงตัวนี้ยาวเกินไป"
+   },
+   {
+    "en": "He has black pants for work.",
+    "th": "เขามีกางเกงสีดำไว้ใส่ไปทำงาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-046",
+  "word": "dress",
+  "ipa": "/drɛs/",
+  "pos": "noun",
+  "th": "ชุดกระโปรง, ชุดเดรส",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She has a beautiful red dress.",
+    "th": "เธอมีชุดเดรสสีแดงที่สวยมาก"
+   },
+   {
+    "en": "I want to buy a new dress.",
+    "th": "ฉันอยากซื้อชุดเดรสตัวใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-047",
+  "word": "shoes",
+  "ipa": "/ʃuz/",
+  "pos": "noun",
+  "th": "รองเท้า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please take off your shoes.",
+    "th": "กรุณาถอดรองเท้า"
+   },
+   {
+    "en": "My new shoes are black.",
+    "th": "รองเท้าคู่ใหม่ของฉันสีดำ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-048",
+  "word": "socks",
+  "ipa": "/sɑks/",
+  "pos": "noun",
+  "th": "ถุงเท้า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I need clean socks.",
+    "th": "ฉันต้องการถุงเท้าสะอาด"
+   },
+   {
+    "en": "His socks are under the bed.",
+    "th": "ถุงเท้าของเขาอยู่ใต้เตียง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-049",
+  "word": "hat",
+  "ipa": "/hæt/",
+  "pos": "noun",
+  "th": "หมวก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Wear a hat in the sun.",
+    "th": "ใส่หมวกเวลาออกแดดนะ"
+   },
+   {
+    "en": "I like your new hat.",
+    "th": "ฉันชอบหมวกใบใหม่ของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-050",
+  "word": "jacket",
+  "ipa": "/ˈdʒækɪt/",
+  "pos": "noun",
+  "th": "เสื้อแจ็กเก็ต",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It is cold, so wear a jacket.",
+    "th": "อากาศหนาว ใส่แจ็กเก็ตด้วยนะ"
+   },
+   {
+    "en": "My jacket is in the car.",
+    "th": "แจ็กเก็ตของฉันอยู่ในรถ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-051",
+  "word": "skirt",
+  "ipa": "/skɝt/",
+  "pos": "noun",
+  "th": "กระโปรง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She wears a blue skirt to school.",
+    "th": "เธอใส่กระโปรงสีน้ำเงินไปโรงเรียน"
+   },
+   {
+    "en": "This skirt is very short.",
+    "th": "กระโปรงตัวนี้สั้นมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-052",
+  "word": "wear",
+  "ipa": "/wɛr/",
+  "pos": "verb",
+  "th": "สวม, ใส่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I wear glasses every day.",
+    "th": "ฉันใส่แว่นตาทุกวัน"
+   },
+   {
+    "en": "What are you wearing today?",
+    "th": "วันนี้คุณใส่ชุดอะไร"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-053",
+  "word": "head",
+  "ipa": "/hɛd/",
+  "pos": "noun",
+  "th": "ศีรษะ, หัว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My head hurts a lot today.",
+    "th": "วันนี้ฉันปวดหัวมาก"
+   },
+   {
+    "en": "Put the hat on your head.",
+    "th": "ใส่หมวกบนหัวของคุณ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-054",
+  "word": "hand",
+  "ipa": "/hænd/",
+  "pos": "noun",
+  "th": "มือ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Wash your hands before dinner.",
+    "th": "ล้างมือก่อนกินข้าวเย็น"
+   },
+   {
+    "en": "She has a book in her hand.",
+    "th": "เธอถือหนังสืออยู่ในมือ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-055",
+  "word": "eye",
+  "ipa": "/aɪ/",
+  "pos": "noun",
+  "th": "ตา, ดวงตา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She has big brown eyes.",
+    "th": "เธอมีดวงตาสีน้ำตาลกลมโต"
+   },
+   {
+    "en": "Close your eyes and sleep.",
+    "th": "หลับตาแล้วนอนได้แล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-056",
+  "word": "ear",
+  "ipa": "/ɪr/",
+  "pos": "noun",
+  "th": "หู",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My ear hurts today.",
+    "th": "วันนี้ฉันเจ็บหู"
+   },
+   {
+    "en": "Dogs have good ears.",
+    "th": "หมามีหูที่ดี"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-057",
+  "word": "mouth",
+  "ipa": "/maʊθ/",
+  "pos": "noun",
+  "th": "ปาก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Open your mouth, please.",
+    "th": "อ้าปากหน่อย"
+   },
+   {
+    "en": "Don't talk with food in your mouth.",
+    "th": "อย่าพูดตอนที่มีอาหารอยู่ในปาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-058",
+  "word": "foot",
+  "ipa": "/fʊt/",
+  "pos": "noun",
+  "th": "เท้า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My left foot hurts a little.",
+    "th": "เท้าซ้ายของฉันเจ็บนิดหน่อย"
+   },
+   {
+    "en": "I go to school on foot.",
+    "th": "ฉันเดินไปโรงเรียน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-059",
+  "word": "leg",
+  "ipa": "/lɛɡ/",
+  "pos": "noun",
+  "th": "ขา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My legs are tired.",
+    "th": "ขาของฉันเมื่อย"
+   },
+   {
+    "en": "A dog has four legs.",
+    "th": "หมามีสี่ขา"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-060",
+  "word": "arm",
+  "ipa": "/ɑrm/",
+  "pos": "noun",
+  "th": "แขน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He has strong arms.",
+    "th": "เขามีแขนที่แข็งแรง"
+   },
+   {
+    "en": "My arm hurts after tennis.",
+    "th": "ฉันเจ็บแขนหลังเล่นเทนนิส"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-061",
+  "word": "sick",
+  "ipa": "/sɪk/",
+  "pos": "adjective",
+  "th": "ป่วย, ไม่สบาย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I am sick today.",
+    "th": "วันนี้ฉันไม่สบาย"
+   },
+   {
+    "en": "My son is sick in bed.",
+    "th": "ลูกชายของฉันป่วยนอนอยู่บนเตียง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-062",
+  "word": "doctor",
+  "ipa": "/ˈdɑktɚ/",
+  "pos": "noun",
+  "th": "หมอ, แพทย์",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You need to see a doctor.",
+    "th": "คุณต้องไปหาหมอ"
+   },
+   {
+    "en": "My sister is a doctor.",
+    "th": "พี่สาวของฉันเป็นหมอ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-063",
+  "word": "hospital",
+  "ipa": "/ˈhɑspɪtəl/",
+  "pos": "noun",
+  "th": "โรงพยาบาล",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The hospital is near my house.",
+    "th": "โรงพยาบาลอยู่ใกล้บ้านฉัน"
+   },
+   {
+    "en": "My grandfather is in the hospital.",
+    "th": "ตาของฉันอยู่โรงพยาบาล"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-064",
+  "word": "hurt",
+  "ipa": "/hɝt/",
+  "pos": "verb",
+  "th": "เจ็บ, ปวด",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My back hurts after work.",
+    "th": "ฉันปวดหลังหลังเลิกงาน"
+   },
+   {
+    "en": "Does your leg hurt?",
+    "th": "ขาของคุณเจ็บไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-065",
+  "word": "Monday",
+  "ipa": "/ˈmʌndeɪ/",
+  "pos": "noun",
+  "th": "วันจันทร์",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I go back to work on Monday.",
+    "th": "ฉันกลับไปทำงานวันจันทร์"
+   },
+   {
+    "en": "Monday is a busy day for me.",
+    "th": "วันจันทร์เป็นวันที่ฉันยุ่ง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-066",
+  "word": "Tuesday",
+  "ipa": "/ˈtuzdeɪ/",
+  "pos": "noun",
+  "th": "วันอังคาร",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have English class on Tuesday.",
+    "th": "ฉันมีเรียนภาษาอังกฤษวันอังคาร"
+   },
+   {
+    "en": "See you next Tuesday.",
+    "th": "เจอกันวันอังคารหน้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-067",
+  "word": "Wednesday",
+  "ipa": "/ˈwɛnzdeɪ/",
+  "pos": "noun",
+  "th": "วันพุธ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Today is Wednesday, not Tuesday.",
+    "th": "วันนี้วันพุธ ไม่ใช่วันอังคาร"
+   },
+   {
+    "en": "I swim every Wednesday evening.",
+    "th": "ฉันว่ายน้ำทุกเย็นวันพุธ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-068",
+  "word": "Thursday",
+  "ipa": "/ˈθɝzdeɪ/",
+  "pos": "noun",
+  "th": "วันพฤหัสบดี",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The shop is closed on Thursday.",
+    "th": "ร้านปิดวันพฤหัสบดี"
+   },
+   {
+    "en": "My birthday is on Thursday.",
+    "th": "วันเกิดของฉันตรงกับวันพฤหัสบดี"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-069",
+  "word": "Friday",
+  "ipa": "/ˈfraɪdeɪ/",
+  "pos": "noun",
+  "th": "วันศุกร์",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I love Friday nights.",
+    "th": "ฉันชอบคืนวันศุกร์"
+   },
+   {
+    "en": "We eat out every Friday.",
+    "th": "เราออกไปกินข้าวนอกบ้านทุกวันศุกร์"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-070",
+  "word": "Saturday",
+  "ipa": "/ˈsætɚdeɪ/",
+  "pos": "noun",
+  "th": "วันเสาร์",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I clean my room on Saturday.",
+    "th": "ฉันทำความสะอาดห้องวันเสาร์"
+   },
+   {
+    "en": "Are you free on Saturday?",
+    "th": "วันเสาร์คุณว่างไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-071",
+  "word": "Sunday",
+  "ipa": "/ˈsʌndeɪ/",
+  "pos": "noun",
+  "th": "วันอาทิตย์",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We visit my grandmother on Sunday.",
+    "th": "เราไปเยี่ยมยายวันอาทิตย์"
+   },
+   {
+    "en": "I sleep late on Sundays.",
+    "th": "ฉันนอนตื่นสายทุกวันอาทิตย์"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-072",
+  "word": "weekend",
+  "ipa": "/ˈwikˌɛnd/",
+  "pos": "noun",
+  "th": "สุดสัปดาห์, วันหยุดเสาร์อาทิตย์",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "What do you do on the weekend?",
+    "th": "สุดสัปดาห์คุณทำอะไร"
+   },
+   {
+    "en": "Have a nice weekend!",
+    "th": "ขอให้มีความสุขในวันหยุดสุดสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-073",
+  "word": "tomorrow",
+  "ipa": "/təˈmɑroʊ/",
+  "pos": "adverb",
+  "th": "พรุ่งนี้",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "See you tomorrow at school.",
+    "th": "เจอกันพรุ่งนี้ที่โรงเรียน"
+   },
+   {
+    "en": "Tomorrow is my day off.",
+    "th": "พรุ่งนี้เป็นวันหยุดของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-074",
+  "word": "yesterday",
+  "ipa": "/ˈjɛstɚdeɪ/",
+  "pos": "adverb",
+  "th": "เมื่อวาน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I was at home yesterday.",
+    "th": "เมื่อวานฉันอยู่บ้าน"
+   },
+   {
+    "en": "Yesterday was very hot.",
+    "th": "เมื่อวานอากาศร้อนมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-075",
+  "word": "month",
+  "ipa": "/mʌnθ/",
+  "pos": "noun",
+  "th": "เดือน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My birthday is next month.",
+    "th": "วันเกิดของฉันคือเดือนหน้า"
+   },
+   {
+    "en": "I go to the dentist every six months.",
+    "th": "ฉันไปหาหมอฟันทุกหกเดือน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-076",
+  "word": "year",
+  "ipa": "/jɪr/",
+  "pos": "noun",
+  "th": "ปี",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I am twenty-five years old.",
+    "th": "ฉันอายุยี่สิบห้าปี"
+   },
+   {
+    "en": "We go to the beach every year.",
+    "th": "เราไปทะเลทุกปี"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-077",
+  "word": "hour",
+  "ipa": "/ˈaʊɚ/",
+  "pos": "noun",
+  "th": "ชั่วโมง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I sleep eight hours a night.",
+    "th": "ฉันนอนคืนละแปดชั่วโมง"
+   },
+   {
+    "en": "The movie is two hours long.",
+    "th": "หนังเรื่องนี้ยาวสองชั่วโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-078",
+  "word": "minute",
+  "ipa": "/ˈmɪnɪt/",
+  "pos": "noun",
+  "th": "นาที",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Wait a minute, please.",
+    "th": "รอสักครู่นะ"
+   },
+   {
+    "en": "The bus comes in ten minutes.",
+    "th": "รถบัสจะมาในอีกสิบนาที"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-079",
+  "word": "afternoon",
+  "ipa": "/ˌæftɚˈnun/",
+  "pos": "noun",
+  "th": "ตอนบ่าย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a nap in the afternoon.",
+    "th": "ฉันงีบหลับตอนบ่าย"
+   },
+   {
+    "en": "I drink tea in the afternoon.",
+    "th": "ฉันดื่มชาตอนบ่าย"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-080",
+  "word": "evening",
+  "ipa": "/ˈivnɪŋ/",
+  "pos": "noun",
+  "th": "ตอนเย็น",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I watch TV in the evening.",
+    "th": "ฉันดูทีวีตอนเย็น"
+   },
+   {
+    "en": "Good evening! How are you?",
+    "th": "สวัสดีตอนเย็น สบายดีไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-081",
+  "word": "birthday",
+  "ipa": "/ˈbɝθˌdeɪ/",
+  "pos": "noun",
+  "th": "วันเกิด",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Happy birthday to you!",
+    "th": "สุขสันต์วันเกิด"
+   },
+   {
+    "en": "When is your birthday?",
+    "th": "วันเกิดของคุณคือวันไหน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-082",
+  "word": "red",
+  "ipa": "/rɛd/",
+  "pos": "adjective",
+  "th": "สีแดง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a red car.",
+    "th": "ฉันมีรถสีแดง"
+   },
+   {
+    "en": "Her favorite color is red.",
+    "th": "สีที่เธอชอบที่สุดคือสีแดง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-083",
+  "word": "blue",
+  "ipa": "/blu/",
+  "pos": "adjective",
+  "th": "สีน้ำเงิน, สีฟ้า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The sky is blue today.",
+    "th": "วันนี้ท้องฟ้าเป็นสีฟ้า"
+   },
+   {
+    "en": "He is wearing blue jeans.",
+    "th": "เขาใส่กางเกงยีนส์สีน้ำเงิน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-084",
+  "word": "green",
+  "ipa": "/ɡrin/",
+  "pos": "adjective",
+  "th": "สีเขียว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I like green tea.",
+    "th": "ฉันชอบชาเขียว"
+   },
+   {
+    "en": "The leaves are green.",
+    "th": "ใบไม้เป็นสีเขียว"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-085",
+  "word": "yellow",
+  "ipa": "/ˈjɛloʊ/",
+  "pos": "adjective",
+  "th": "สีเหลือง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Ripe bananas are yellow.",
+    "th": "กล้วยสุกเป็นสีเหลือง"
+   },
+   {
+    "en": "She has a yellow bag.",
+    "th": "เธอมีกระเป๋าสีเหลือง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-086",
+  "word": "black",
+  "ipa": "/blæk/",
+  "pos": "adjective",
+  "th": "สีดำ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a black cat.",
+    "th": "ฉันมีแมวสีดำ"
+   },
+   {
+    "en": "He drinks black coffee.",
+    "th": "เขาดื่มกาแฟดำ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-087",
+  "word": "white",
+  "ipa": "/waɪt/",
+  "pos": "adjective",
+  "th": "สีขาว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My shirt is white.",
+    "th": "เสื้อของฉันสีขาว"
+   },
+   {
+    "en": "We have a white house.",
+    "th": "เรามีบ้านสีขาว"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-088",
+  "word": "big",
+  "ipa": "/bɪɡ/",
+  "pos": "adjective",
+  "th": "ใหญ่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "They live in a big house.",
+    "th": "พวกเขาอยู่ในบ้านหลังใหญ่"
+   },
+   {
+    "en": "This shirt is too big for me.",
+    "th": "เสื้อตัวนี้ใหญ่เกินไปสำหรับฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-089",
+  "word": "small",
+  "ipa": "/smɔl/",
+  "pos": "adjective",
+  "th": "เล็ก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a small dog.",
+    "th": "ฉันมีหมาตัวเล็ก"
+   },
+   {
+    "en": "My kitchen is very small.",
+    "th": "ครัวของฉันเล็กมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-090",
+  "word": "new",
+  "ipa": "/nu/",
+  "pos": "adjective",
+  "th": "ใหม่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a new phone.",
+    "th": "ฉันมีโทรศัพท์เครื่องใหม่"
+   },
+   {
+    "en": "Do you like my new shoes?",
+    "th": "คุณชอบรองเท้าคู่ใหม่ของฉันไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-091",
+  "word": "old",
+  "ipa": "/oʊld/",
+  "pos": "adjective",
+  "th": "เก่า, แก่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This is a very old house.",
+    "th": "นี่เป็นบ้านที่เก่ามาก"
+   },
+   {
+    "en": "How old are you?",
+    "th": "คุณอายุเท่าไร"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-092",
+  "word": "hot",
+  "ipa": "/hɑt/",
+  "pos": "adjective",
+  "th": "ร้อน, เผ็ด",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It is very hot today.",
+    "th": "วันนี้อากาศร้อนมาก"
+   },
+   {
+    "en": "Be careful, the tea is hot.",
+    "th": "ระวังนะ ชาร้อน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-093",
+  "word": "cold",
+  "ipa": "/koʊld/",
+  "pos": "adjective",
+  "th": "หนาว, เย็น",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I want a cold drink.",
+    "th": "ฉันอยากได้เครื่องดื่มเย็น ๆ"
+   },
+   {
+    "en": "It is cold in the morning.",
+    "th": "ตอนเช้าอากาศหนาว"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-094",
+  "word": "good",
+  "ipa": "/ɡʊd/",
+  "pos": "adjective",
+  "th": "ดี, อร่อย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This soup is very good.",
+    "th": "ซุปนี้อร่อยมาก"
+   },
+   {
+    "en": "Have a good day!",
+    "th": "ขอให้เป็นวันที่ดีนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-095",
+  "word": "sad",
+  "ipa": "/sæd/",
+  "pos": "adjective",
+  "th": "เศร้า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Why are you sad?",
+    "th": "ทำไมคุณถึงเศร้า"
+   },
+   {
+    "en": "I feel sad today.",
+    "th": "วันนี้ฉันรู้สึกเศร้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-096",
+  "word": "angry",
+  "ipa": "/ˈæŋɡri/",
+  "pos": "adjective",
+  "th": "โกรธ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My mother is angry with me.",
+    "th": "แม่โกรธฉัน"
+   },
+   {
+    "en": "Please don't be angry.",
+    "th": "อย่าโกรธเลยนะ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-097",
+  "word": "go to bed",
+  "ipa": "/ˌɡoʊ tə ˈbɛd/",
+  "pos": "phrase",
+  "th": "เข้านอน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I go to bed at ten o'clock.",
+    "th": "ฉันเข้านอนตอนสี่ทุ่ม"
+   },
+   {
+    "en": "The children go to bed early.",
+    "th": "เด็ก ๆ เข้านอนเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-098",
+  "word": "take a shower",
+  "ipa": "/ˌteɪk ə ˈʃaʊɚ/",
+  "pos": "phrase",
+  "th": "อาบน้ำ (ฝักบัว)",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I take a shower every morning.",
+    "th": "ฉันอาบน้ำทุกเช้า"
+   },
+   {
+    "en": "She takes a shower after work.",
+    "th": "เธออาบน้ำหลังเลิกงาน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-099",
+  "word": "brush",
+  "ipa": "/brʌʃ/",
+  "pos": "verb",
+  "th": "แปรง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I brush my teeth twice a day.",
+    "th": "ฉันแปรงฟันวันละสองครั้ง"
+   },
+   {
+    "en": "She brushes her hair every morning.",
+    "th": "เธอแปรงผมทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-100",
+  "word": "watch",
+  "ipa": "/wɑtʃ/",
+  "pos": "verb",
+  "th": "ดู",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We watch TV after dinner.",
+    "th": "เราดูทีวีหลังกินข้าวเย็น"
+   },
+   {
+    "en": "I like to watch movies.",
+    "th": "ฉันชอบดูหนัง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-101",
+  "word": "listen",
+  "ipa": "/ˈlɪsən/",
+  "pos": "verb",
+  "th": "ฟัง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I listen to music every day.",
+    "th": "ฉันฟังเพลงทุกวัน"
+   },
+   {
+    "en": "Please listen to me.",
+    "th": "ช่วยฟังฉันหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-102",
+  "word": "walk",
+  "ipa": "/wɔk/",
+  "pos": "verb",
+  "th": "เดิน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I walk to work every day.",
+    "th": "ฉันเดินไปทำงานทุกวัน"
+   },
+   {
+    "en": "We walk the dog after dinner.",
+    "th": "เราพาหมาไปเดินเล่นหลังมื้อเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-103",
+  "word": "play",
+  "ipa": "/pleɪ/",
+  "pos": "verb",
+  "th": "เล่น",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The children play in the park.",
+    "th": "เด็ก ๆ เล่นอยู่ในสวนสาธารณะ"
+   },
+   {
+    "en": "Do you play the guitar?",
+    "th": "คุณเล่นกีตาร์เป็นไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-104",
+  "word": "like",
+  "ipa": "/laɪk/",
+  "pos": "verb",
+  "th": "ชอบ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I like cats and dogs.",
+    "th": "ฉันชอบแมวและหมา"
+   },
+   {
+    "en": "Do you like Thai food?",
+    "th": "คุณชอบอาหารไทยไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-105",
+  "word": "want",
+  "ipa": "/wɑnt/",
+  "pos": "verb",
+  "th": "ต้องการ, อยาก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I want a glass of water.",
+    "th": "ฉันอยากได้น้ำหนึ่งแก้ว"
+   },
+   {
+    "en": "What do you want for dinner?",
+    "th": "มื้อเย็นคุณอยากกินอะไร"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-106",
+  "word": "open",
+  "ipa": "/ˈoʊpən/",
+  "pos": "verb",
+  "th": "เปิด",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please open the door.",
+    "th": "ช่วยเปิดประตูหน่อย"
+   },
+   {
+    "en": "The shop opens at nine.",
+    "th": "ร้านเปิดตอนเก้าโมง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-107",
+  "word": "come",
+  "ipa": "/kʌm/",
+  "pos": "verb",
+  "th": "มา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please come to my party.",
+    "th": "มางานปาร์ตี้ของฉันนะ"
+   },
+   {
+    "en": "My friends come to my house today.",
+    "th": "วันนี้เพื่อน ๆ มาบ้านฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-108",
+  "word": "live",
+  "ipa": "/lɪv/",
+  "pos": "verb",
+  "th": "อาศัยอยู่",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I live in Bangkok.",
+    "th": "ฉันอาศัยอยู่ที่กรุงเทพฯ"
+   },
+   {
+    "en": "Where do you live?",
+    "th": "คุณอยู่ที่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-109",
+  "word": "money",
+  "ipa": "/ˈmʌni/",
+  "pos": "noun",
+  "th": "เงิน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I don't have much money.",
+    "th": "ฉันมีเงินไม่มาก"
+   },
+   {
+    "en": "How much money do you need?",
+    "th": "คุณต้องการเงินเท่าไร"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-110",
+  "word": "price",
+  "ipa": "/praɪs/",
+  "pos": "noun",
+  "th": "ราคา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "What is the price of this shirt?",
+    "th": "เสื้อตัวนี้ราคาเท่าไร"
+   },
+   {
+    "en": "The price is too high.",
+    "th": "ราคาสูงเกินไป"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-111",
+  "word": "store",
+  "ipa": "/stɔr/",
+  "pos": "noun",
+  "th": "ร้านค้า",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The store is closed today.",
+    "th": "วันนี้ร้านปิด"
+   },
+   {
+    "en": "I buy milk at the store.",
+    "th": "ฉันซื้อนมที่ร้าน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-112",
+  "word": "market",
+  "ipa": "/ˈmɑrkɪt/",
+  "pos": "noun",
+  "th": "ตลาด",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We buy fruit at the market.",
+    "th": "เราซื้อผลไม้ที่ตลาด"
+   },
+   {
+    "en": "The market opens early in the morning.",
+    "th": "ตลาดเปิดแต่เช้า"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-113",
+  "word": "pay",
+  "ipa": "/peɪ/",
+  "pos": "verb",
+  "th": "จ่าย, ชำระเงิน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Can I pay by card?",
+    "th": "จ่ายด้วยบัตรได้ไหม"
+   },
+   {
+    "en": "I pay for lunch today.",
+    "th": "วันนี้ฉันจ่ายค่าข้าวกลางวันเอง"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-114",
+  "word": "sell",
+  "ipa": "/sɛl/",
+  "pos": "verb",
+  "th": "ขาย",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "They sell fruit and vegetables.",
+    "th": "พวกเขาขายผักและผลไม้"
+   },
+   {
+    "en": "Do you sell shoes here?",
+    "th": "ที่นี่ขายรองเท้าไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-115",
+  "word": "music",
+  "ipa": "/ˈmjuzɪk/",
+  "pos": "noun",
+  "th": "ดนตรี, เพลง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I listen to music on the bus.",
+    "th": "ฉันฟังเพลงบนรถบัส"
+   },
+   {
+    "en": "What music do you like?",
+    "th": "คุณชอบเพลงแนวไหน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-116",
+  "word": "movie",
+  "ipa": "/ˈmuvi/",
+  "pos": "noun",
+  "th": "ภาพยนตร์, หนัง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Let's watch a movie tonight.",
+    "th": "คืนนี้ไปดูหนังกันเถอะ"
+   },
+   {
+    "en": "This movie is very funny.",
+    "th": "หนังเรื่องนี้ตลกมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-117",
+  "word": "book",
+  "ipa": "/bʊk/",
+  "pos": "noun",
+  "th": "หนังสือ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I read a book before bed.",
+    "th": "ฉันอ่านหนังสือก่อนนอน"
+   },
+   {
+    "en": "This is my favorite book.",
+    "th": "นี่คือหนังสือเล่มโปรดของฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-118",
+  "word": "sport",
+  "ipa": "/spɔrt/",
+  "pos": "noun",
+  "th": "กีฬา",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Soccer is my favorite sport.",
+    "th": "ฟุตบอลเป็นกีฬาที่ฉันชอบที่สุด"
+   },
+   {
+    "en": "Do you play any sports?",
+    "th": "คุณเล่นกีฬาอะไรบ้างไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-119",
+  "word": "game",
+  "ipa": "/ɡeɪm/",
+  "pos": "noun",
+  "th": "เกม, การแข่งขัน",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Let's play a game.",
+    "th": "มาเล่นเกมกันเถอะ"
+   },
+   {
+    "en": "My brother plays computer games.",
+    "th": "พี่ชายของฉันเล่นเกมคอมพิวเตอร์"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-120",
+  "word": "dance",
+  "ipa": "/dæns/",
+  "pos": "verb",
+  "th": "เต้นรำ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She dances very well.",
+    "th": "เธอเต้นเก่งมาก"
+   },
+   {
+    "en": "Do you want to dance?",
+    "th": "คุณอยากเต้นไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-121",
+  "word": "sing",
+  "ipa": "/sɪŋ/",
+  "pos": "verb",
+  "th": "ร้องเพลง",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I sing in the shower.",
+    "th": "ฉันร้องเพลงตอนอาบน้ำ"
+   },
+   {
+    "en": "My sister can sing very well.",
+    "th": "น้องสาวของฉันร้องเพลงเพราะมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-122",
+  "word": "swim",
+  "ipa": "/swɪm/",
+  "pos": "verb",
+  "th": "ว่ายน้ำ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Can you swim in the sea?",
+    "th": "คุณว่ายน้ำในทะเลเป็นไหม"
+   },
+   {
+    "en": "I swim on Saturday mornings.",
+    "th": "ฉันว่ายน้ำทุกเช้าวันเสาร์"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-123",
+  "word": "draw",
+  "ipa": "/drɔ/",
+  "pos": "verb",
+  "th": "วาดรูป",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My son likes to draw cats.",
+    "th": "ลูกชายของฉันชอบวาดรูปแมว"
+   },
+   {
+    "en": "Can you draw a house?",
+    "th": "คุณวาดรูปบ้านได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-124",
+  "word": "love",
+  "ipa": "/lʌv/",
+  "pos": "verb",
+  "th": "รัก, ชอบมาก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I love my family.",
+    "th": "ฉันรักครอบครัวของฉัน"
+   },
+   {
+    "en": "She loves chocolate ice cream.",
+    "th": "เธอชอบไอศกรีมช็อกโกแลตมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-125",
+  "word": "feel",
+  "ipa": "/fil/",
+  "pos": "verb",
+  "th": "รู้สึก",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "How do you feel today?",
+    "th": "วันนี้คุณรู้สึกยังไงบ้าง"
+   },
+   {
+    "en": "I feel much better now.",
+    "th": "ตอนนี้ฉันรู้สึกดีขึ้นมาก"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-126",
+  "word": "thirsty",
+  "ipa": "/ˈθɝsti/",
+  "pos": "adjective",
+  "th": "กระหายน้ำ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I am very thirsty.",
+    "th": "ฉันหิวน้ำมาก"
+   },
+   {
+    "en": "Are you thirsty? Have some water.",
+    "th": "หิวน้ำไหม ดื่มน้ำหน่อยสิ"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-127",
+  "word": "scared",
+  "ipa": "/skɛrd/",
+  "pos": "adjective",
+  "th": "กลัว",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I am scared of dogs.",
+    "th": "ฉันกลัวหมา"
+   },
+   {
+    "en": "The little boy is scared.",
+    "th": "เด็กผู้ชายตัวเล็กกลัว"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-128",
+  "word": "fine",
+  "ipa": "/faɪn/",
+  "pos": "adjective",
+  "th": "สบายดี, ไม่เป็นไร",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm fine, thank you.",
+    "th": "ฉันสบายดี ขอบคุณ"
+   },
+   {
+    "en": "Don't worry, I am fine.",
+    "th": "ไม่ต้องห่วง ฉันไม่เป็นไร"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-129",
+  "word": "pink",
+  "ipa": "/pɪŋk/",
+  "pos": "adjective",
+  "th": "สีชมพู",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My daughter has a pink dress.",
+    "th": "ลูกสาวของฉันมีชุดเดรสสีชมพู"
+   },
+   {
+    "en": "I don't like pink shoes.",
+    "th": "ฉันไม่ชอบรองเท้าสีชมพู"
+   }
+  ]
+ },
+ {
+  "id": "a1-daily-130",
+  "word": "sorry",
+  "ipa": "/ˈsɑri/",
+  "pos": "adjective",
+  "th": "ขอโทษ, เสียใจ",
+  "level": "A1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm sorry, I am late.",
+    "th": "ขอโทษที่มาสาย"
+   },
+   {
+    "en": "I am sorry about your cat.",
+    "th": "ฉันเสียใจเรื่องแมวของคุณด้วย"
+   }
+  ]
+ }
+]

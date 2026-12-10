@@ -576,3 +576,25 @@ button.big-bottom {
 .dictation .ghost {
   flex: none;
 }
+
+/* Dialogue listening */
+.question {
+  margin: 0;
+  font-weight: 600;
+}
+
+.transcript .line {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  padding: 8px 12px;
+  min-height: 0;
+  background: var(--bg);
+}
+
+.transcript .line.on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}

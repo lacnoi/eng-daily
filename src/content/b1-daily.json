@@ -1,0 +1,5132 @@
+[
+ {
+  "id": "b1-daily-001",
+  "word": "ache",
+  "ipa": "/eɪk/",
+  "pos": "noun",
+  "th": "อาการปวด, ปวด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a dull ache in my lower back.",
+    "th": "ฉันปวดหลังส่วนล่างตื้อ ๆ"
+   },
+   {
+    "en": "After the long run, my legs were full of aches.",
+    "th": "หลังวิ่งไกล ขาฉันปวดไปหมด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-002",
+  "word": "blood pressure",
+  "ipa": "/ˈblʌd ˌprɛʃər/",
+  "pos": "noun",
+  "th": "ความดันโลหิต",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The doctor checked my blood pressure before the test.",
+    "th": "หมอวัดความดันให้ฉันก่อนตรวจ"
+   },
+   {
+    "en": "Too much salt can raise your blood pressure.",
+    "th": "กินเค็มมากเกินไปทำให้ความดันขึ้นได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-003",
+  "word": "bruise",
+  "ipa": "/bruz/",
+  "pos": "noun",
+  "th": "รอยฟกช้ำ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I got a big bruise when I hit the table.",
+    "th": "ฉันชนโต๊ะจนมีรอยช้ำใหญ่"
+   },
+   {
+    "en": "The bruise on his knee turned purple the next day.",
+    "th": "รอยช้ำที่เข่าเขากลายเป็นสีม่วงในวันรุ่งขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-004",
+  "word": "cure",
+  "ipa": "/kjʊr/",
+  "pos": "noun",
+  "th": "วิธีรักษา, การรักษาให้หาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There is still no cure for the common cold.",
+    "th": "ยังไม่มีวิธีรักษาหวัดธรรมดาให้หายขาด"
+   },
+   {
+    "en": "Scientists are working hard to find a cure.",
+    "th": "นักวิทยาศาสตร์กำลังพยายามหาวิธีรักษาอย่างหนัก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-005",
+  "word": "disease",
+  "ipa": "/dɪˈziz/",
+  "pos": "noun",
+  "th": "โรค",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Washing your hands helps stop the spread of disease.",
+    "th": "การล้างมือช่วยหยุดการแพร่ของโรค"
+   },
+   {
+    "en": "Heart disease is common among older people.",
+    "th": "โรคหัวใจพบบ่อยในผู้สูงอายุ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-006",
+  "word": "heal",
+  "ipa": "/hil/",
+  "pos": "verb",
+  "th": "หาย, สมาน (แผล)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It took six weeks for my broken arm to heal.",
+    "th": "แขนที่หักของฉันใช้เวลาหกสัปดาห์กว่าจะหาย"
+   },
+   {
+    "en": "Small cuts usually heal quickly without any treatment.",
+    "th": "แผลเล็ก ๆ มักหายเร็วโดยไม่ต้องรักษาอะไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-007",
+  "word": "illness",
+  "ipa": "/ˈɪlnəs/",
+  "pos": "noun",
+  "th": "ความเจ็บป่วย, โรค",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He missed two weeks of work because of illness.",
+    "th": "เขาไม่ได้มาทำงานสองสัปดาห์เพราะป่วย"
+   },
+   {
+    "en": "Stress can sometimes lead to serious illness.",
+    "th": "ความเครียดบางครั้งอาจนำไปสู่การเจ็บป่วยร้ายแรง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-008",
+  "word": "operation",
+  "ipa": "/ˌɑpəˈreɪʃən/",
+  "pos": "noun",
+  "th": "การผ่าตัด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My grandfather had an operation on his knee last month.",
+    "th": "คุณตาของฉันผ่าตัดเข่าเมื่อเดือนที่แล้ว"
+   },
+   {
+    "en": "The operation was a success, and she is recovering well.",
+    "th": "การผ่าตัดสำเร็จด้วยดีและเธอกำลังฟื้นตัวได้ดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-009",
+  "word": "sprain",
+  "ipa": "/spreɪn/",
+  "pos": "verb",
+  "th": "แพลง, เคล็ด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I sprained my ankle while playing basketball.",
+    "th": "ฉันข้อเท้าแพลงตอนเล่นบาสเกตบอล"
+   },
+   {
+    "en": "Be careful on the stairs, or you'll sprain your wrist.",
+    "th": "ระวังบันไดนะ ไม่งั้นข้อมือจะเคล็ด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-010",
+  "word": "treatment",
+  "ipa": "/ˈtritmənt/",
+  "pos": "noun",
+  "th": "การรักษา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The treatment for this problem is quite simple.",
+    "th": "การรักษาปัญหานี้ค่อนข้างง่าย"
+   },
+   {
+    "en": "He is getting treatment at the local hospital.",
+    "th": "เขากำลังรับการรักษาที่โรงพยาบาลใกล้บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-011",
+  "word": "vaccine",
+  "ipa": "/vækˈsin/",
+  "pos": "noun",
+  "th": "วัคซีน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Children get several vaccines before they start school.",
+    "th": "เด็ก ๆ ได้รับวัคซีนหลายเข็มก่อนเข้าโรงเรียน"
+   },
+   {
+    "en": "The flu vaccine is free for older people here.",
+    "th": "ที่นี่ผู้สูงอายุฉีดวัคซีนไข้หวัดใหญ่ฟรี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-012",
+  "word": "wound",
+  "ipa": "/wund/",
+  "pos": "noun",
+  "th": "บาดแผล",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Clean the wound carefully before you cover it.",
+    "th": "ทำความสะอาดแผลให้ดีก่อนปิดแผล"
+   },
+   {
+    "en": "The wound on his hand needed five stitches.",
+    "th": "แผลที่มือเขาต้องเย็บห้าเข็ม"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-013",
+  "word": "nutrition",
+  "ipa": "/nuˈtrɪʃən/",
+  "pos": "noun",
+  "th": "โภชนาการ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Good nutrition is important for growing children.",
+    "th": "โภชนาการที่ดีสำคัญมากสำหรับเด็กที่กำลังโต"
+   },
+   {
+    "en": "She read a book about sports nutrition.",
+    "th": "เธออ่านหนังสือเกี่ยวกับโภชนาการสำหรับนักกีฬา"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-014",
+  "word": "workout",
+  "ipa": "/ˈwɝkˌaʊt/",
+  "pos": "noun",
+  "th": "การออกกำลังกาย (แต่ละครั้ง)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I do a short workout before breakfast every day.",
+    "th": "ฉันออกกำลังกายสั้น ๆ ก่อนกินข้าวเช้าทุกวัน"
+   },
+   {
+    "en": "That workout was hard, but I feel great now.",
+    "th": "ออกกำลังกายรอบนี้หนักมาก แต่ตอนนี้รู้สึกดีสุด ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-015",
+  "word": "membership",
+  "ipa": "/ˈmɛmbərˌʃɪp/",
+  "pos": "noun",
+  "th": "การเป็นสมาชิก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My gym membership costs forty dollars a month.",
+    "th": "ค่าสมาชิกฟิตเนสของฉันเดือนละสี่สิบดอลลาร์"
+   },
+   {
+    "en": "You need a membership card to use the pool.",
+    "th": "ต้องมีบัตรสมาชิกถึงจะใช้สระว่ายน้ำได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-016",
+  "word": "stretch",
+  "ipa": "/strɛtʃ/",
+  "pos": "verb",
+  "th": "ยืดเส้นยืดสาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Always stretch your legs before you go running.",
+    "th": "ยืดขาทุกครั้งก่อนออกไปวิ่ง"
+   },
+   {
+    "en": "I stood up and stretched after sitting for hours.",
+    "th": "ฉันลุกขึ้นยืดเส้นยืดสายหลังนั่งมาหลายชั่วโมง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-017",
+  "word": "muscle",
+  "ipa": "/ˈmʌsəl/",
+  "pos": "noun",
+  "th": "กล้ามเนื้อ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Swimming is good for almost every muscle in your body.",
+    "th": "การว่ายน้ำดีต่อกล้ามเนื้อเกือบทุกส่วนในร่างกาย"
+   },
+   {
+    "en": "My muscles hurt after my first day at the gym.",
+    "th": "กล้ามเนื้อฉันปวดไปหมดหลังเข้ายิมวันแรก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-018",
+  "word": "calorie",
+  "ipa": "/ˈkæləri/",
+  "pos": "noun",
+  "th": "แคลอรี",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "This drink has more calories than a whole meal.",
+    "th": "เครื่องดื่มนี้มีแคลอรีมากกว่าอาหารทั้งมื้อ"
+   },
+   {
+    "en": "Walking fast for an hour burns a lot of calories.",
+    "th": "เดินเร็วหนึ่งชั่วโมงเผาผลาญแคลอรีได้เยอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-019",
+  "word": "put on weight",
+  "ipa": "/pʊt ɑn ˈweɪt/",
+  "pos": "phrase",
+  "th": "น้ำหนักขึ้น, อ้วนขึ้น",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I put on weight during the long holiday.",
+    "th": "ช่วงวันหยุดยาวฉันน้ำหนักขึ้น"
+   },
+   {
+    "en": "Eating late at night can make you put on weight.",
+    "th": "กินดึก ๆ อาจทำให้อ้วนขึ้นได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-020",
+  "word": "come down with",
+  "ipa": "/kʌm ˈdaʊn wɪð/",
+  "pos": "verb",
+  "th": "ล้มป่วยเป็น",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I think I'm coming down with a cold.",
+    "th": "ฉันว่าฉันกำลังจะเป็นหวัด"
+   },
+   {
+    "en": "Half the class came down with the flu last week.",
+    "th": "สัปดาห์ที่แล้วเด็กในห้องเป็นไข้หวัดใหญ่ไปครึ่งห้อง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-021",
+  "word": "get over",
+  "ipa": "/ɡɛt ˈoʊvər/",
+  "pos": "verb",
+  "th": "หายจาก (ป่วย), ทำใจได้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It took me two weeks to get over the flu.",
+    "th": "ฉันใช้เวลาสองสัปดาห์กว่าจะหายไข้หวัดใหญ่"
+   },
+   {
+    "en": "She still hasn't gotten over her breakup.",
+    "th": "เธอยังทำใจเรื่องเลิกกับแฟนไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-022",
+  "word": "pass out",
+  "ipa": "/pæs ˈaʊt/",
+  "pos": "verb",
+  "th": "เป็นลม, หมดสติ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He passed out because of the heat.",
+    "th": "เขาเป็นลมเพราะอากาศร้อน"
+   },
+   {
+    "en": "Some people pass out when they see blood.",
+    "th": "บางคนเป็นลมเวลาเห็นเลือด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-023",
+  "word": "throw up",
+  "ipa": "/θroʊ ˈʌp/",
+  "pos": "verb",
+  "th": "อาเจียน, อ้วก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The boat moved so much that I threw up.",
+    "th": "เรือโคลงมากจนฉันอ้วก"
+   },
+   {
+    "en": "If you throw up again, we'll go to the clinic.",
+    "th": "ถ้าอาเจียนอีก เราจะไปคลินิกกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-024",
+  "word": "cut down on",
+  "ipa": "/kʌt ˈdaʊn ɑn/",
+  "pos": "verb",
+  "th": "ลดปริมาณ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm trying to cut down on sugar this year.",
+    "th": "ปีนี้ฉันพยายามลดน้ำตาล"
+   },
+   {
+    "en": "The doctor told him to cut down on coffee.",
+    "th": "หมอบอกให้เขาลดกาแฟลง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-025",
+  "word": "give up",
+  "ipa": "/ɡɪv ˈʌp/",
+  "pos": "verb",
+  "th": "เลิก, ยอมแพ้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My father gave up smoking ten years ago.",
+    "th": "พ่อฉันเลิกบุหรี่ได้สิบปีแล้ว"
+   },
+   {
+    "en": "Don't give up just because the first week is hard.",
+    "th": "อย่าเพิ่งยอมแพ้แค่เพราะสัปดาห์แรกมันยาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-026",
+  "word": "check-up",
+  "ipa": "/ˈtʃɛkˌʌp/",
+  "pos": "noun",
+  "th": "การตรวจสุขภาพ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You should have a check-up at least once a year.",
+    "th": "คุณควรตรวจสุขภาพอย่างน้อยปีละครั้ง"
+   },
+   {
+    "en": "I have a dental check-up next Tuesday.",
+    "th": "วันอังคารหน้าฉันมีนัดตรวจฟัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-027",
+  "word": "surgeon",
+  "ipa": "/ˈsɝdʒən/",
+  "pos": "noun",
+  "th": "ศัลยแพทย์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The surgeon explained the operation to my mother.",
+    "th": "ศัลยแพทย์อธิบายเรื่องการผ่าตัดให้แม่ฉันฟัง"
+   },
+   {
+    "en": "She studied for many years to become a surgeon.",
+    "th": "เธอเรียนอยู่หลายปีกว่าจะได้เป็นศัลยแพทย์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-028",
+  "word": "stress",
+  "ipa": "/strɛs/",
+  "pos": "noun",
+  "th": "ความเครียด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Exercise is a good way to deal with stress.",
+    "th": "การออกกำลังกายเป็นวิธีที่ดีในการรับมือกับความเครียด"
+   },
+   {
+    "en": "Money problems cause a lot of stress in families.",
+    "th": "ปัญหาเงินทำให้ครอบครัวเครียดมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-029",
+  "word": "mental health",
+  "ipa": "/ˈmɛntəl ˈhɛlθ/",
+  "pos": "noun",
+  "th": "สุขภาพจิต",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Talking to friends is good for your mental health.",
+    "th": "การคุยกับเพื่อนดีต่อสุขภาพจิต"
+   },
+   {
+    "en": "More people are talking openly about mental health.",
+    "th": "มีคนพูดถึงสุขภาพจิตอย่างเปิดเผยมากขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-030",
+  "word": "lifestyle",
+  "ipa": "/ˈlaɪfˌstaɪl/",
+  "pos": "noun",
+  "th": "วิถีชีวิต, ไลฟ์สไตล์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She changed her lifestyle and feels much healthier.",
+    "th": "เธอเปลี่ยนวิถีชีวิตและรู้สึกแข็งแรงขึ้นมาก"
+   },
+   {
+    "en": "A busy city lifestyle can be very tiring.",
+    "th": "การใช้ชีวิตแบบวุ่นวายในเมืองอาจเหนื่อยมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-031",
+  "word": "swollen",
+  "ipa": "/ˈswoʊlən/",
+  "pos": "adjective",
+  "th": "บวม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My ankle is still swollen after the fall.",
+    "th": "ข้อเท้าฉันยังบวมอยู่หลังจากล้ม"
+   },
+   {
+    "en": "Her eyes were swollen from crying all night.",
+    "th": "ตาเธอบวมเพราะร้องไห้ทั้งคืน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-032",
+  "word": "heart attack",
+  "ipa": "/ˈhɑrt əˌtæk/",
+  "pos": "noun",
+  "th": "หัวใจวาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My uncle had a heart attack but survived.",
+    "th": "ลุงของฉันหัวใจวายแต่รอดมาได้"
+   },
+   {
+    "en": "Regular exercise lowers the risk of a heart attack.",
+    "th": "การออกกำลังกายสม่ำเสมอช่วยลดความเสี่ยงหัวใจวาย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-033",
+  "word": "pale",
+  "ipa": "/peɪl/",
+  "pos": "adjective",
+  "th": "ซีด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You look pale. Are you feeling okay?",
+    "th": "หน้าคุณดูซีด ๆ นะ รู้สึกโอเคไหม"
+   },
+   {
+    "en": "His face went pale when he heard the news.",
+    "th": "หน้าเขาซีดเผือดเมื่อได้ยินข่าว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-034",
+  "word": "energetic",
+  "ipa": "/ˌɛnərˈdʒɛtɪk/",
+  "pos": "adjective",
+  "th": "กระฉับกระเฉง, มีพลัง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I feel more energetic since I started jogging.",
+    "th": "ตั้งแต่เริ่มวิ่งเหยาะ ฉันรู้สึกกระฉับกระเฉงขึ้น"
+   },
+   {
+    "en": "The children are always energetic in the morning.",
+    "th": "เด็ก ๆ มีพลังเหลือเฟือทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-035",
+  "word": "balance",
+  "ipa": "/ˈbæləns/",
+  "pos": "noun",
+  "th": "ยอดเงินคงเหลือ, ความสมดุล",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I checked my balance on my phone after shopping.",
+    "th": "ฉันเช็กยอดเงินในมือถือหลังช็อปปิ้ง"
+   },
+   {
+    "en": "It's hard to find a balance between work and family.",
+    "th": "การหาความสมดุลระหว่างงานกับครอบครัวเป็นเรื่องยาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-036",
+  "word": "interest",
+  "ipa": "/ˈɪntrəst/",
+  "pos": "noun",
+  "th": "ดอกเบี้ย, ความสนใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The bank pays very little interest on savings.",
+    "th": "ธนาคารให้ดอกเบี้ยเงินฝากน้อยมาก"
+   },
+   {
+    "en": "If you pay late, you will have to pay interest.",
+    "th": "ถ้าจ่ายช้า คุณจะต้องเสียดอกเบี้ย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-037",
+  "word": "save up",
+  "ipa": "/seɪv ˈʌp/",
+  "pos": "verb",
+  "th": "เก็บเงิน (เพื่อซื้อบางอย่าง)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm saving up for a new laptop.",
+    "th": "ฉันกำลังเก็บเงินซื้อแล็ปท็อปเครื่องใหม่"
+   },
+   {
+    "en": "They saved up for two years to travel to Japan.",
+    "th": "พวกเขาเก็บเงินสองปีเพื่อไปเที่ยวญี่ปุ่น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-038",
+  "word": "expense",
+  "ipa": "/ɪkˈspɛns/",
+  "pos": "noun",
+  "th": "ค่าใช้จ่าย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Rent is my biggest expense every month.",
+    "th": "ค่าเช่าเป็นค่าใช้จ่ายก้อนใหญ่ที่สุดของฉันทุกเดือน"
+   },
+   {
+    "en": "Write down all your expenses for one week.",
+    "th": "จดค่าใช้จ่ายทั้งหมดไว้หนึ่งสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-039",
+  "word": "cost of living",
+  "ipa": "/ˈkɔst əv ˈlɪvɪŋ/",
+  "pos": "noun",
+  "th": "ค่าครองชีพ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The cost of living in big cities keeps going up.",
+    "th": "ค่าครองชีพในเมืองใหญ่สูงขึ้นเรื่อย ๆ"
+   },
+   {
+    "en": "We moved to a town with a lower cost of living.",
+    "th": "เราย้ายไปอยู่เมืองที่ค่าครองชีพต่ำกว่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-040",
+  "word": "wealthy",
+  "ipa": "/ˈwɛlθi/",
+  "pos": "adjective",
+  "th": "ร่ำรวย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He comes from a wealthy family.",
+    "th": "เขามาจากครอบครัวที่ร่ำรวย"
+   },
+   {
+    "en": "Only wealthy people can afford houses in that area.",
+    "th": "มีแต่คนรวยเท่านั้นที่ซื้อบ้านแถวนั้นได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-041",
+  "word": "broke",
+  "ipa": "/broʊk/",
+  "pos": "adjective",
+  "th": "ถังแตก, ไม่มีเงิน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I can't go out tonight because I'm broke.",
+    "th": "คืนนี้ไปเที่ยวไม่ได้ เพราะถังแตก"
+   },
+   {
+    "en": "Students are often broke at the end of the month.",
+    "th": "นักศึกษามักไม่มีเงินช่วงปลายเดือน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-042",
+  "word": "pocket money",
+  "ipa": "/ˈpɑkɪt ˌmʌni/",
+  "pos": "noun",
+  "th": "ค่าขนม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My parents gave me pocket money every week.",
+    "th": "พ่อแม่ให้ค่าขนมฉันทุกสัปดาห์"
+   },
+   {
+    "en": "She saved her pocket money to buy a bike.",
+    "th": "เธอเก็บค่าขนมไว้ซื้อจักรยาน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-043",
+  "word": "bank statement",
+  "ipa": "/ˈbæŋk ˌsteɪtmənt/",
+  "pos": "noun",
+  "th": "รายการเดินบัญชี, สเตทเมนต์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Check your bank statement for any strange payments.",
+    "th": "ตรวจดูสเตทเมนต์ว่ามีรายการจ่ายแปลก ๆ ไหม"
+   },
+   {
+    "en": "The embassy asked for three months of bank statements.",
+    "th": "สถานทูตขอรายการเดินบัญชีย้อนหลังสามเดือน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-044",
+  "word": "on sale",
+  "ipa": "/ɑn ˈseɪl/",
+  "pos": "phrase",
+  "th": "ลดราคา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "These shoes are on sale for half price.",
+    "th": "รองเท้าคู่นี้ลดราคาครึ่งหนึ่ง"
+   },
+   {
+    "en": "I always wait until winter coats are on sale.",
+    "th": "ฉันรอให้เสื้อโค้ทลดราคาก่อนทุกครั้ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-045",
+  "word": "second-hand",
+  "ipa": "/ˌsɛkəndˈhænd/",
+  "pos": "adjective",
+  "th": "มือสอง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I bought a second-hand bike for my son.",
+    "th": "ฉันซื้อจักรยานมือสองให้ลูกชาย"
+   },
+   {
+    "en": "Second-hand books are much cheaper than new ones.",
+    "th": "หนังสือมือสองถูกกว่าหนังสือใหม่มาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-046",
+  "word": "pay off",
+  "ipa": "/peɪ ˈɔf/",
+  "pos": "verb",
+  "th": "ใช้หนี้หมด, ได้ผลคุ้มค่า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It took us ten years to pay off the car.",
+    "th": "เราใช้เวลาสิบปีกว่าจะผ่อนรถหมด"
+   },
+   {
+    "en": "All her hard work finally paid off.",
+    "th": "ความพยายามทั้งหมดของเธอได้ผลในที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-047",
+  "word": "purchase",
+  "ipa": "/ˈpɝtʃəs/",
+  "pos": "noun",
+  "th": "การซื้อ, สินค้าที่ซื้อ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Keep your receipt in case you want to return the purchase.",
+    "th": "เก็บใบเสร็จไว้เผื่ออยากคืนของที่ซื้อ"
+   },
+   {
+    "en": "You get a free bag with every purchase today.",
+    "th": "วันนี้ซื้ออะไรก็ได้ถุงฟรี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-048",
+  "word": "financial",
+  "ipa": "/fəˈnænʃəl/",
+  "pos": "adjective",
+  "th": "ทางการเงิน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The company is having financial problems this year.",
+    "th": "ปีนี้บริษัทมีปัญหาทางการเงิน"
+   },
+   {
+    "en": "She asked her father for some financial help.",
+    "th": "เธอขอให้พ่อช่วยเรื่องเงินนิดหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-049",
+  "word": "insurance",
+  "ipa": "/ɪnˈʃʊrəns/",
+  "pos": "noun",
+  "th": "ประกัน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Does your insurance cover dental treatment?",
+    "th": "ประกันของคุณคุ้มครองการทำฟันไหม"
+   },
+   {
+    "en": "We pay for car insurance once a year.",
+    "th": "เราจ่ายค่าประกันรถปีละครั้ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-050",
+  "word": "get by",
+  "ipa": "/ɡɛt ˈbaɪ/",
+  "pos": "verb",
+  "th": "พอเอาตัวรอด, พอใช้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We don't earn much, but we get by.",
+    "th": "เราไม่ได้มีรายได้มาก แต่ก็พออยู่ได้"
+   },
+   {
+    "en": "I can get by in Spanish, but I'm not fluent.",
+    "th": "ฉันพูดสเปนพอเอาตัวรอดได้ แต่ไม่คล่อง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-051",
+  "word": "tenant",
+  "ipa": "/ˈtɛnənt/",
+  "pos": "noun",
+  "th": "ผู้เช่า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The new tenant will move in next month.",
+    "th": "ผู้เช่าคนใหม่จะย้ายเข้ามาเดือนหน้า"
+   },
+   {
+    "en": "Tenants must not keep pets in this building.",
+    "th": "ผู้เช่าห้ามเลี้ยงสัตว์ในตึกนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-052",
+  "word": "lease",
+  "ipa": "/lis/",
+  "pos": "noun",
+  "th": "สัญญาเช่า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I signed a one-year lease for the apartment.",
+    "th": "ฉันเซ็นสัญญาเช่าอพาร์ตเมนต์หนึ่งปี"
+   },
+   {
+    "en": "Read the lease carefully before you sign it.",
+    "th": "อ่านสัญญาเช่าให้ละเอียดก่อนเซ็น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-053",
+  "word": "furnished",
+  "ipa": "/ˈfɝnɪʃt/",
+  "pos": "adjective",
+  "th": "มีเฟอร์นิเจอร์พร้อม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We're looking for a furnished room near the city center.",
+    "th": "เรากำลังหาห้องที่มีเฟอร์นิเจอร์ใกล้ใจกลางเมือง"
+   },
+   {
+    "en": "The apartment is fully furnished, so you only need clothes.",
+    "th": "ห้องมีเฟอร์นิเจอร์ครบ แค่เอาเสื้อผ้ามาก็พอ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-054",
+  "word": "utilities",
+  "ipa": "/juˈtɪlətiz/",
+  "pos": "noun",
+  "th": "ค่าน้ำค่าไฟ, สาธารณูปโภค",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The rent is five hundred dollars, including utilities.",
+    "th": "ค่าเช่าห้าร้อยดอลลาร์ รวมค่าน้ำค่าไฟแล้ว"
+   },
+   {
+    "en": "Our utilities bill was very high this summer.",
+    "th": "หน้าร้อนนี้ค่าน้ำค่าไฟของเราแพงมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-055",
+  "word": "move in",
+  "ipa": "/muv ˈɪn/",
+  "pos": "verb",
+  "th": "ย้ายเข้า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "When can we move in to the new place?",
+    "th": "เราย้ายเข้าที่ใหม่ได้เมื่อไร"
+   },
+   {
+    "en": "My cousin moved in with us for a few months.",
+    "th": "ลูกพี่ลูกน้องย้ายมาอยู่กับเราสองสามเดือน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-056",
+  "word": "move out",
+  "ipa": "/muv ˈaʊt/",
+  "pos": "verb",
+  "th": "ย้ายออก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have to move out by the end of the month.",
+    "th": "ฉันต้องย้ายออกภายในสิ้นเดือน"
+   },
+   {
+    "en": "He moved out of his parents' house at twenty.",
+    "th": "เขาย้ายออกจากบ้านพ่อแม่ตอนอายุยี่สิบ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-057",
+  "word": "fix up",
+  "ipa": "/fɪks ˈʌp/",
+  "pos": "verb",
+  "th": "ซ่อมแซมปรับปรุง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "They bought an old house and fixed it up.",
+    "th": "พวกเขาซื้อบ้านเก่ามาแล้วซ่อมแซมใหม่"
+   },
+   {
+    "en": "We're fixing up the spare room for my mother.",
+    "th": "เรากำลังปรับปรุงห้องว่างไว้ให้แม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-058",
+  "word": "decorate",
+  "ipa": "/ˈdɛkəˌreɪt/",
+  "pos": "verb",
+  "th": "ตกแต่ง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We decorated the living room with plants and photos.",
+    "th": "เราแต่งห้องนั่งเล่นด้วยต้นไม้และรูปถ่าย"
+   },
+   {
+    "en": "She likes to decorate the house before New Year.",
+    "th": "เธอชอบแต่งบ้านก่อนปีใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-059",
+  "word": "ceiling",
+  "ipa": "/ˈsilɪŋ/",
+  "pos": "noun",
+  "th": "เพดาน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There is a crack in the bathroom ceiling.",
+    "th": "เพดานห้องน้ำมีรอยร้าว"
+   },
+   {
+    "en": "The fan on the ceiling makes a strange noise.",
+    "th": "พัดลมเพดานมีเสียงแปลก ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-060",
+  "word": "basement",
+  "ipa": "/ˈbeɪsmənt/",
+  "pos": "noun",
+  "th": "ชั้นใต้ดิน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We keep old boxes in the basement.",
+    "th": "เราเก็บกล่องเก่า ๆ ไว้ที่ชั้นใต้ดิน"
+   },
+   {
+    "en": "The washing machine is down in the basement.",
+    "th": "เครื่องซักผ้าอยู่ข้างล่างที่ชั้นใต้ดิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-061",
+  "word": "pipe",
+  "ipa": "/paɪp/",
+  "pos": "noun",
+  "th": "ท่อ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "A pipe burst and flooded the kitchen floor.",
+    "th": "ท่อแตกจนน้ำท่วมพื้นครัว"
+   },
+   {
+    "en": "The plumber replaced the old pipes under the house.",
+    "th": "ช่างประปาเปลี่ยนท่อเก่าใต้บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-062",
+  "word": "drain",
+  "ipa": "/dreɪn/",
+  "pos": "noun",
+  "th": "ท่อระบายน้ำ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Hair is blocking the drain in the shower.",
+    "th": "เส้นผมอุดท่อระบายน้ำในที่อาบน้ำ"
+   },
+   {
+    "en": "Don't pour cooking oil down the drain.",
+    "th": "อย่าเทน้ำมันทำอาหารลงท่อ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-063",
+  "word": "tool",
+  "ipa": "/tul/",
+  "pos": "noun",
+  "th": "เครื่องมือ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Do you have the right tools to fix the door?",
+    "th": "คุณมีเครื่องมือที่จะซ่อมประตูไหม"
+   },
+   {
+    "en": "My father keeps all his tools in the garage.",
+    "th": "พ่อเก็บเครื่องมือทั้งหมดไว้ในโรงรถ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-064",
+  "word": "hammer",
+  "ipa": "/ˈhæmər/",
+  "pos": "noun",
+  "th": "ค้อน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Can you pass me the hammer and some nails?",
+    "th": "ช่วยส่งค้อนกับตะปูให้หน่อย"
+   },
+   {
+    "en": "I hit my finger with the hammer by mistake.",
+    "th": "ฉันเผลอเอาค้อนทุบนิ้วตัวเอง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-065",
+  "word": "property",
+  "ipa": "/ˈprɑpərti/",
+  "pos": "noun",
+  "th": "ทรัพย์สิน, อสังหาริมทรัพย์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Property prices in this city are very high.",
+    "th": "ราคาอสังหาฯ ในเมืองนี้สูงมาก"
+   },
+   {
+    "en": "Please don't leave your personal property in the hallway.",
+    "th": "กรุณาอย่าวางของส่วนตัวไว้ที่ทางเดิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-066",
+  "word": "switch off",
+  "ipa": "/swɪtʃ ˈɔf/",
+  "pos": "verb",
+  "th": "ปิด (สวิตช์)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please switch off the lights when you leave.",
+    "th": "ปิดไฟด้วยตอนออกจากห้อง"
+   },
+   {
+    "en": "I switched off my phone during the movie.",
+    "th": "ฉันปิดโทรศัพท์ตอนดูหนัง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-067",
+  "word": "mess",
+  "ipa": "/mɛs/",
+  "pos": "noun",
+  "th": "ความรก, ความยุ่งเหยิง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Sorry about the mess. I'm moving next week.",
+    "th": "ขอโทษที่รกนะ สัปดาห์หน้าจะย้ายแล้ว"
+   },
+   {
+    "en": "The kids made a big mess in the kitchen.",
+    "th": "เด็ก ๆ ทำครัวเละเทะไปหมด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-068",
+  "word": "lawn",
+  "ipa": "/lɔn/",
+  "pos": "noun",
+  "th": "สนามหญ้า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My father cuts the lawn every Saturday.",
+    "th": "พ่อตัดหญ้าทุกวันเสาร์"
+   },
+   {
+    "en": "The children are playing on the lawn.",
+    "th": "เด็ก ๆ กำลังเล่นอยู่บนสนามหญ้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-069",
+  "word": "mortgage",
+  "ipa": "/ˈmɔrɡɪdʒ/",
+  "pos": "noun",
+  "th": "เงินกู้ซื้อบ้าน, การจำนอง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We got a mortgage to buy our first house.",
+    "th": "เรากู้เงินซื้อบ้านหลังแรก"
+   },
+   {
+    "en": "They pay their mortgage on the first of each month.",
+    "th": "พวกเขาผ่อนบ้านทุกวันที่หนึ่งของเดือน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-070",
+  "word": "housework",
+  "ipa": "/ˈhaʊsˌwɝk/",
+  "pos": "noun",
+  "th": "งานบ้าน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We share the housework equally in our family.",
+    "th": "บ้านเราแบ่งงานบ้านกันเท่า ๆ กัน"
+   },
+   {
+    "en": "I do most of the housework on weekends.",
+    "th": "ฉันทำงานบ้านส่วนใหญ่ช่วงสุดสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-071",
+  "word": "fall out",
+  "ipa": "/fɔl ˈaʊt/",
+  "pos": "verb",
+  "th": "ทะเลาะ, ผิดใจกัน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I fell out with my best friend over money.",
+    "th": "ฉันผิดใจกับเพื่อนสนิทเรื่องเงิน"
+   },
+   {
+    "en": "The brothers fell out and didn't speak for years.",
+    "th": "พี่น้องคู่นั้นทะเลาะกันจนไม่พูดกันหลายปี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-072",
+  "word": "break up",
+  "ipa": "/breɪk ˈʌp/",
+  "pos": "verb",
+  "th": "เลิกกัน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "They broke up after three years together.",
+    "th": "พวกเขาเลิกกันหลังคบกันสามปี"
+   },
+   {
+    "en": "Why did you break up with him?",
+    "th": "ทำไมถึงเลิกกับเขาล่ะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-073",
+  "word": "make up",
+  "ipa": "/meɪk ˈʌp/",
+  "pos": "verb",
+  "th": "คืนดีกัน, แต่งเรื่อง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "They had a fight but made up the next day.",
+    "th": "พวกเขาทะเลาะกันแต่คืนดีกันในวันรุ่งขึ้น"
+   },
+   {
+    "en": "He made up a story about why he was late.",
+    "th": "เขาแต่งเรื่องว่าทำไมถึงมาสาย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-074",
+  "word": "go out with",
+  "ipa": "/ɡoʊ ˈaʊt wɪð/",
+  "pos": "verb",
+  "th": "คบ (เป็นแฟน), ไปเที่ยวกับ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She's been going out with Tom for six months.",
+    "th": "เธอคบกับทอมมาหกเดือนแล้ว"
+   },
+   {
+    "en": "Will you go out with me on Saturday?",
+    "th": "วันเสาร์ไปเที่ยวกับผมไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-075",
+  "word": "divorce",
+  "ipa": "/dɪˈvɔrs/",
+  "pos": "noun",
+  "th": "การหย่าร้าง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Her parents got a divorce when she was ten.",
+    "th": "พ่อแม่ของเธอหย่ากันตอนเธออายุสิบขวบ"
+   },
+   {
+    "en": "A divorce can be very hard on children.",
+    "th": "การหย่าร้างอาจส่งผลหนักต่อเด็ก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-076",
+  "word": "engaged",
+  "ipa": "/ɪnˈɡeɪdʒd/",
+  "pos": "adjective",
+  "th": "หมั้นแล้ว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We got engaged during our trip to Chiang Mai.",
+    "th": "เราหมั้นกันระหว่างไปเที่ยวเชียงใหม่"
+   },
+   {
+    "en": "Did you know that Lisa is engaged?",
+    "th": "รู้ไหมว่าลิซ่าหมั้นแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-077",
+  "word": "relative",
+  "ipa": "/ˈrɛlətɪv/",
+  "pos": "noun",
+  "th": "ญาติ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We visit our relatives during the New Year holiday.",
+    "th": "เราไปเยี่ยมญาติช่วงวันหยุดปีใหม่"
+   },
+   {
+    "en": "Most of my relatives live in the countryside.",
+    "th": "ญาติส่วนใหญ่ของฉันอยู่ต่างจังหวัด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-078",
+  "word": "trust",
+  "ipa": "/trʌst/",
+  "pos": "verb",
+  "th": "ไว้ใจ, เชื่อใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I trust her because she always tells the truth.",
+    "th": "ฉันไว้ใจเธอเพราะเธอพูดความจริงเสมอ"
+   },
+   {
+    "en": "It takes time to trust a new colleague.",
+    "th": "ต้องใช้เวลากว่าจะไว้ใจเพื่อนร่วมงานใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-079",
+  "word": "rely on",
+  "ipa": "/rɪˈlaɪ ɑn/",
+  "pos": "verb",
+  "th": "พึ่งพา, ไว้ใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You can always rely on me for help.",
+    "th": "คุณพึ่งฉันได้เสมอ"
+   },
+   {
+    "en": "Many old people rely on their children for money.",
+    "th": "ผู้สูงอายุหลายคนพึ่งเงินจากลูก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-080",
+  "word": "look up to",
+  "ipa": "/lʊk ˈʌp tu/",
+  "pos": "verb",
+  "th": "ชื่นชม, นับถือ, ยึดเป็นแบบอย่าง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I've always looked up to my older brother.",
+    "th": "ฉันชื่นชมพี่ชายมาตลอด"
+   },
+   {
+    "en": "Young players look up to famous athletes.",
+    "th": "นักกีฬารุ่นเยาว์ยึดนักกีฬาดังเป็นแบบอย่าง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-081",
+  "word": "bring up",
+  "ipa": "/brɪŋ ˈʌp/",
+  "pos": "verb",
+  "th": "เลี้ยงดู, ยกเรื่องขึ้นมาพูด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She was brought up by her grandparents.",
+    "th": "เธอถูกเลี้ยงดูมาโดยปู่ย่า"
+   },
+   {
+    "en": "Please don't bring up that topic at dinner.",
+    "th": "อย่ายกเรื่องนั้นขึ้นมาพูดตอนกินข้าวนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-082",
+  "word": "take after",
+  "ipa": "/teɪk ˈæftər/",
+  "pos": "verb",
+  "th": "เหมือน (พ่อแม่ญาติ)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She takes after her mother. They're both very funny.",
+    "th": "เธอเหมือนแม่ ตลกทั้งคู่"
+   },
+   {
+    "en": "Which of your parents do you take after?",
+    "th": "คุณเหมือนพ่อหรือแม่มากกว่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-083",
+  "word": "get to know",
+  "ipa": "/ɡɛt tə ˈnoʊ/",
+  "pos": "phrase",
+  "th": "ทำความรู้จัก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'd like to get to know my neighbors better.",
+    "th": "ฉันอยากทำความรู้จักเพื่อนบ้านให้มากขึ้น"
+   },
+   {
+    "en": "It took a while to get to know my new classmates.",
+    "th": "ใช้เวลาสักพักกว่าจะรู้จักเพื่อนร่วมชั้นใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-084",
+  "word": "keep in touch",
+  "ipa": "/kip ɪn ˈtʌtʃ/",
+  "pos": "phrase",
+  "th": "ติดต่อกันไว้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Let's keep in touch after you move abroad.",
+    "th": "ย้ายไปต่างประเทศแล้วติดต่อกันไว้นะ"
+   },
+   {
+    "en": "We keep in touch by video call every week.",
+    "th": "เราติดต่อกันทางวิดีโอคอลทุกสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-085",
+  "word": "lose touch",
+  "ipa": "/luz ˈtʌtʃ/",
+  "pos": "phrase",
+  "th": "ขาดการติดต่อ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I lost touch with most of my school friends.",
+    "th": "ฉันขาดการติดต่อกับเพื่อนสมัยเรียนเกือบหมด"
+   },
+   {
+    "en": "We lost touch after she changed her number.",
+    "th": "เราขาดการติดต่อกันหลังเธอเปลี่ยนเบอร์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-086",
+  "word": "personality",
+  "ipa": "/ˌpɝsəˈnæləti/",
+  "pos": "noun",
+  "th": "บุคลิกภาพ, นิสัย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He has a warm and friendly personality.",
+    "th": "เขามีนิสัยอบอุ่นและเป็นมิตร"
+   },
+   {
+    "en": "The twins look the same but have different personalities.",
+    "th": "แฝดคู่นี้หน้าตาเหมือนกันแต่นิสัยต่างกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-087",
+  "word": "character",
+  "ipa": "/ˈkærəktər/",
+  "pos": "noun",
+  "th": "นิสัย, ตัวละคร",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My favorite character in the story is the old teacher.",
+    "th": "ตัวละครที่ฉันชอบที่สุดในเรื่องคือครูแก่ ๆ คนนั้น"
+   },
+   {
+    "en": "Hard times can show a person's true character.",
+    "th": "ช่วงเวลายากลำบากจะเผยนิสัยที่แท้จริงของคน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-088",
+  "word": "selfish",
+  "ipa": "/ˈsɛlfɪʃ/",
+  "pos": "adjective",
+  "th": "เห็นแก่ตัว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It's selfish to play loud music late at night.",
+    "th": "เปิดเพลงดังตอนดึกมันเห็นแก่ตัวนะ"
+   },
+   {
+    "en": "Stop being so selfish and share your snacks.",
+    "th": "เลิกเห็นแก่ตัวแล้วแบ่งขนมกันบ้าง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-089",
+  "word": "impatient",
+  "ipa": "/ɪmˈpeɪʃənt/",
+  "pos": "adjective",
+  "th": "ใจร้อน, ไม่อดทน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Drivers get impatient when the traffic is slow.",
+    "th": "คนขับรถหงุดหงิดใจร้อนเวลารถติด"
+   },
+   {
+    "en": "Don't be so impatient. The food is almost ready.",
+    "th": "อย่าใจร้อนนักเลย อาหารใกล้เสร็จแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-090",
+  "word": "easygoing",
+  "ipa": "/ˈiziˌɡoʊɪŋ/",
+  "pos": "adjective",
+  "th": "สบาย ๆ, ไม่เรื่องมาก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My roommate is easygoing, so we rarely argue.",
+    "th": "รูมเมตฉันเป็นคนสบาย ๆ เราเลยไม่ค่อยทะเลาะกัน"
+   },
+   {
+    "en": "He's easygoing about where we eat.",
+    "th": "เขาไม่เรื่องมากว่าจะกินที่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-091",
+  "word": "sensible",
+  "ipa": "/ˈsɛnsəbəl/",
+  "pos": "adjective",
+  "th": "มีเหตุผล, รอบคอบ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It's sensible to save some money every month.",
+    "th": "การเก็บเงินทุกเดือนเป็นเรื่องที่ฉลาด"
+   },
+   {
+    "en": "Wear sensible shoes because we'll walk a lot.",
+    "th": "ใส่รองเท้าที่เหมาะ ๆ นะ เพราะเราจะเดินเยอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-092",
+  "word": "sensitive",
+  "ipa": "/ˈsɛnsətɪv/",
+  "pos": "adjective",
+  "th": "อ่อนไหว, แพ้ง่าย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He's very sensitive, so be careful what you say.",
+    "th": "เขาเป็นคนอ่อนไหวมาก ระวังคำพูดด้วย"
+   },
+   {
+    "en": "My skin is sensitive to strong sunlight.",
+    "th": "ผิวฉันแพ้แดดแรง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-093",
+  "word": "stubborn",
+  "ipa": "/ˈstʌbərn/",
+  "pos": "adjective",
+  "th": "ดื้อ, หัวรั้น",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My grandfather is too stubborn to see a doctor.",
+    "th": "คุณตาดื้อเกินกว่าจะยอมไปหาหมอ"
+   },
+   {
+    "en": "Don't be stubborn. Just ask someone for directions.",
+    "th": "อย่าดื้อเลย ถามทางใครสักคนเถอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-094",
+  "word": "ambitious",
+  "ipa": "/æmˈbɪʃəs/",
+  "pos": "adjective",
+  "th": "ทะเยอทะยาน, มีความมุ่งมั่นสูง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He's ambitious and wants to start his own business.",
+    "th": "เขาทะเยอทะยานและอยากเปิดธุรกิจของตัวเอง"
+   },
+   {
+    "en": "That's an ambitious plan for just one weekend.",
+    "th": "แผนนี้ทะเยอทะยานเกินไปสำหรับสุดสัปดาห์เดียว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-095",
+  "word": "jealous",
+  "ipa": "/ˈdʒɛləs/",
+  "pos": "adjective",
+  "th": "อิจฉา, หึง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I was a little jealous of her new car.",
+    "th": "ฉันอิจฉารถคันใหม่ของเธออยู่นิด ๆ"
+   },
+   {
+    "en": "He gets jealous when she talks to other men.",
+    "th": "เขาหึงเวลาเธอคุยกับผู้ชายคนอื่น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-096",
+  "word": "loyal",
+  "ipa": "/ˈlɔɪəl/",
+  "pos": "adjective",
+  "th": "ภักดี, ซื่อสัตย์ต่อ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Dogs are very loyal to their owners.",
+    "th": "สุนัขซื่อสัตย์ต่อเจ้าของมาก"
+   },
+   {
+    "en": "She has been a loyal friend for twenty years.",
+    "th": "เธอเป็นเพื่อนแท้มายี่สิบปีแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-097",
+  "word": "mean",
+  "ipa": "/min/",
+  "pos": "adjective",
+  "th": "ใจร้าย, ขี้เหนียว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It was mean of him to laugh at your mistake.",
+    "th": "เขาใจร้ายมากที่หัวเราะเยาะความผิดพลาดของคุณ"
+   },
+   {
+    "en": "Don't be mean to your little sister.",
+    "th": "อย่าแกล้งน้องสาวนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-098",
+  "word": "bossy",
+  "ipa": "/ˈbɔsi/",
+  "pos": "adjective",
+  "th": "ชอบสั่ง, ชอบบงการ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My older sister was very bossy when we were kids.",
+    "th": "ตอนเด็ก ๆ พี่สาวฉันชอบสั่งมาก"
+   },
+   {
+    "en": "Nobody likes working with a bossy person.",
+    "th": "ไม่มีใครชอบทำงานกับคนชอบสั่ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-099",
+  "word": "talkative",
+  "ipa": "/ˈtɔkətɪv/",
+  "pos": "adjective",
+  "th": "ช่างพูด, พูดเก่ง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My grandmother gets very talkative when guests visit.",
+    "th": "คุณยายพูดเก่งมากเวลามีแขกมา"
+   },
+   {
+    "en": "He's not very talkative in the morning.",
+    "th": "ตอนเช้าเขาไม่ค่อยพูด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-100",
+  "word": "caring",
+  "ipa": "/ˈkɛrɪŋ/",
+  "pos": "adjective",
+  "th": "เอาใจใส่, ห่วงใย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She is a caring mother who listens to her kids.",
+    "th": "เธอเป็นแม่ที่เอาใจใส่และรับฟังลูก"
+   },
+   {
+    "en": "Nurses need to be patient and caring.",
+    "th": "พยาบาลต้องอดทนและใส่ใจผู้อื่น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-101",
+  "word": "forgive",
+  "ipa": "/fərˈɡɪv/",
+  "pos": "verb",
+  "th": "ให้อภัย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please forgive me. I didn't mean to hurt you.",
+    "th": "ยกโทษให้ฉันเถอะ ฉันไม่ได้ตั้งใจทำร้ายคุณ"
+   },
+   {
+    "en": "It was hard, but she finally forgave him.",
+    "th": "มันยาก แต่ในที่สุดเธอก็ให้อภัยเขา"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-102",
+  "word": "blame",
+  "ipa": "/bleɪm/",
+  "pos": "verb",
+  "th": "โทษ, กล่าวโทษ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Don't blame me. It wasn't my idea.",
+    "th": "อย่ามาโทษฉัน ไม่ใช่ความคิดฉันนะ"
+   },
+   {
+    "en": "He blamed the traffic for being late again.",
+    "th": "เขาโทษว่ารถติดอีกแล้วที่มาสาย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-103",
+  "word": "compliment",
+  "ipa": "/ˈkɑmpləmənt/",
+  "pos": "noun",
+  "th": "คำชม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Thank you for the compliment about my cooking.",
+    "th": "ขอบคุณที่ชมฝีมือทำอาหารนะ"
+   },
+   {
+    "en": "She always gives people kind compliments.",
+    "th": "เธอชอบชมคนอื่นด้วยคำพูดดี ๆ เสมอ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-104",
+  "word": "gossip",
+  "ipa": "/ˈɡɑsɪp/",
+  "pos": "noun",
+  "th": "การนินทา, เรื่องซุบซิบ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I don't like listening to office gossip.",
+    "th": "ฉันไม่ชอบฟังเรื่องซุบซิบในออฟฟิศ"
+   },
+   {
+    "en": "Have you heard the latest gossip about our neighbors?",
+    "th": "ได้ยินเรื่องซุบซิบล่าสุดของเพื่อนบ้านหรือยัง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-105",
+  "word": "anxious",
+  "ipa": "/ˈæŋkʃəs/",
+  "pos": "adjective",
+  "th": "กังวล, กระวนกระวาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I always feel anxious before a big exam.",
+    "th": "ฉันรู้สึกกังวลทุกครั้งก่อนสอบใหญ่"
+   },
+   {
+    "en": "She was anxious about her mother's health.",
+    "th": "เธอเป็นห่วงสุขภาพของแม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-106",
+  "word": "frightened",
+  "ipa": "/ˈfraɪtənd/",
+  "pos": "adjective",
+  "th": "กลัว, ตกใจกลัว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The little girl was frightened of the big dog.",
+    "th": "เด็กหญิงตัวเล็กกลัวหมาตัวใหญ่"
+   },
+   {
+    "en": "I was frightened by the loud noise outside.",
+    "th": "ฉันตกใจกลัวเสียงดังข้างนอก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-107",
+  "word": "relieved",
+  "ipa": "/rɪˈlivd/",
+  "pos": "adjective",
+  "th": "โล่งใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I was relieved to hear that everyone was safe.",
+    "th": "ฉันโล่งใจที่ได้ยินว่าทุกคนปลอดภัย"
+   },
+   {
+    "en": "She felt relieved after she finished the exam.",
+    "th": "เธอรู้สึกโล่งใจหลังสอบเสร็จ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-108",
+  "word": "grateful",
+  "ipa": "/ˈɡreɪtfəl/",
+  "pos": "adjective",
+  "th": "ซาบซึ้ง, รู้สึกขอบคุณ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm grateful for all your help this year.",
+    "th": "ฉันซาบซึ้งในความช่วยเหลือของคุณตลอดปีนี้"
+   },
+   {
+    "en": "We were grateful to have a warm place to stay.",
+    "th": "เรารู้สึกขอบคุณที่มีที่พักอบอุ่น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-109",
+  "word": "confused",
+  "ipa": "/kənˈfjuzd/",
+  "pos": "adjective",
+  "th": "สับสน, งง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm confused. Which bus should I take?",
+    "th": "ฉันงงไปหมด ต้องขึ้นรถเมล์สายไหน"
+   },
+   {
+    "en": "The instructions were so long that everyone got confused.",
+    "th": "คำแนะนำยาวมากจนทุกคนงง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-110",
+  "word": "amazed",
+  "ipa": "/əˈmeɪzd/",
+  "pos": "adjective",
+  "th": "ทึ่ง, ประหลาดใจมาก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I was amazed by how quickly she learned Thai.",
+    "th": "ฉันทึ่งที่เธอเรียนภาษาไทยได้เร็วมาก"
+   },
+   {
+    "en": "We were amazed at the size of the old temple.",
+    "th": "เราทึ่งกับขนาดของวัดเก่าแห่งนั้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-111",
+  "word": "furious",
+  "ipa": "/ˈfjʊriəs/",
+  "pos": "adjective",
+  "th": "โกรธจัด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My father was furious when he saw the broken window.",
+    "th": "พ่อโกรธจัดเมื่อเห็นหน้าต่างแตก"
+   },
+   {
+    "en": "She was furious that nobody told her the truth.",
+    "th": "เธอโกรธมากที่ไม่มีใครบอกความจริง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-112",
+  "word": "mood",
+  "ipa": "/mud/",
+  "pos": "noun",
+  "th": "อารมณ์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He's in a good mood because it's Friday.",
+    "th": "เขาอารมณ์ดีเพราะเป็นวันศุกร์"
+   },
+   {
+    "en": "I'm not in the mood for a party tonight.",
+    "th": "คืนนี้ฉันไม่มีอารมณ์ไปปาร์ตี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-113",
+  "word": "emotion",
+  "ipa": "/ɪˈmoʊʃən/",
+  "pos": "noun",
+  "th": "อารมณ์, ความรู้สึก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It's not easy for him to show his emotions.",
+    "th": "การแสดงอารมณ์ไม่ใช่เรื่องง่ายสำหรับเขา"
+   },
+   {
+    "en": "Music can bring out strong emotions in people.",
+    "th": "ดนตรีกระตุ้นอารมณ์รุนแรงในตัวคนได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-114",
+  "word": "fear",
+  "ipa": "/fɪr/",
+  "pos": "noun",
+  "th": "ความกลัว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She has a fear of flying.",
+    "th": "เธอกลัวการขึ้นเครื่องบิน"
+   },
+   {
+    "en": "He couldn't hide his fear during the storm.",
+    "th": "เขาซ่อนความกลัวไว้ไม่ได้ตอนเกิดพายุ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-115",
+  "word": "point of view",
+  "ipa": "/ˌpɔɪnt əv ˈvju/",
+  "pos": "noun",
+  "th": "มุมมอง, ความคิดเห็น",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Try to understand the problem from her point of view.",
+    "th": "ลองมองปัญหาจากมุมของเธอดู"
+   },
+   {
+    "en": "From my point of view, the plan is too risky.",
+    "th": "ในมุมมองของฉัน แผนนี้เสี่ยงเกินไป"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-116",
+  "word": "as far as I know",
+  "ipa": "/æz ˈfɑr æz aɪ ˈnoʊ/",
+  "pos": "phrase",
+  "th": "เท่าที่รู้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "As far as I know, the shop opens at nine.",
+    "th": "เท่าที่รู้ ร้านเปิดเก้าโมง"
+   },
+   {
+    "en": "As far as I know, he still lives in Bangkok.",
+    "th": "เท่าที่รู้ เขายังอยู่กรุงเทพฯ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-117",
+  "word": "to be honest",
+  "ipa": "/tə bi ˈɑnɪst/",
+  "pos": "phrase",
+  "th": "พูดตามตรง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "To be honest, I didn't enjoy the movie much.",
+    "th": "พูดตามตรง ฉันไม่ค่อยชอบหนังเรื่องนั้นเท่าไร"
+   },
+   {
+    "en": "To be honest, I forgot about our meeting.",
+    "th": "บอกตามตรงนะ ฉันลืมนัดเราไปเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-118",
+  "word": "make up your mind",
+  "ipa": "/meɪk ʌp jʊr ˈmaɪnd/",
+  "pos": "phrase",
+  "th": "ตัดสินใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Make up your mind. Do you want tea or coffee?",
+    "th": "ตัดสินใจได้แล้ว จะเอาชาหรือกาแฟ"
+   },
+   {
+    "en": "I can't make up my mind about which phone to buy.",
+    "th": "ฉันตัดสินใจไม่ได้ว่าจะซื้อโทรศัพท์รุ่นไหน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-119",
+  "word": "change your mind",
+  "ipa": "/tʃeɪndʒ jʊr ˈmaɪnd/",
+  "pos": "phrase",
+  "th": "เปลี่ยนใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "If you change your mind, just call me.",
+    "th": "ถ้าเปลี่ยนใจก็โทรมาได้เลย"
+   },
+   {
+    "en": "She changed her mind and stayed home.",
+    "th": "เธอเปลี่ยนใจและอยู่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-120",
+  "word": "disagree",
+  "ipa": "/ˌdɪsəˈɡri/",
+  "pos": "verb",
+  "th": "ไม่เห็นด้วย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I disagree with you about the new plan.",
+    "th": "ฉันไม่เห็นด้วยกับคุณเรื่องแผนใหม่"
+   },
+   {
+    "en": "My parents often disagree about money.",
+    "th": "พ่อแม่ฉันมักเห็นไม่ตรงกันเรื่องเงิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-121",
+  "word": "admit",
+  "ipa": "/ədˈmɪt/",
+  "pos": "verb",
+  "th": "ยอมรับ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He admitted that he broke the glass.",
+    "th": "เขายอมรับว่าเป็นคนทำแก้วแตก"
+   },
+   {
+    "en": "I have to admit that your idea was better.",
+    "th": "ฉันต้องยอมรับว่าไอเดียของคุณดีกว่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-122",
+  "word": "doubt",
+  "ipa": "/daʊt/",
+  "pos": "noun",
+  "th": "ความสงสัย, ความไม่แน่ใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have some doubts about this plan.",
+    "th": "ฉันยังไม่ค่อยแน่ใจกับแผนนี้"
+   },
+   {
+    "en": "There's no doubt that she is the best player.",
+    "th": "ไม่ต้องสงสัยเลยว่าเธอเป็นผู้เล่นที่เก่งที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-123",
+  "word": "definitely",
+  "ipa": "/ˈdɛfənətli/",
+  "pos": "adverb",
+  "th": "แน่นอน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'll definitely come to your birthday party.",
+    "th": "ฉันไปงานวันเกิดคุณแน่นอน"
+   },
+   {
+    "en": "This is definitely the best pizza in town.",
+    "th": "นี่คือพิซซ่าที่อร่อยที่สุดในเมืองแน่นอน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-124",
+  "word": "obviously",
+  "ipa": "/ˈɑbviəsli/",
+  "pos": "adverb",
+  "th": "เห็นได้ชัด, แน่นอนอยู่แล้ว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She was obviously tired after the long trip.",
+    "th": "เห็นได้ชัดว่าเธอเหนื่อยหลังเดินทางไกล"
+   },
+   {
+    "en": "Obviously, you can't drive if you've been drinking.",
+    "th": "แน่นอนอยู่แล้วว่าดื่มแล้วห้ามขับ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-125",
+  "word": "especially",
+  "ipa": "/ɪˈspɛʃəli/",
+  "pos": "adverb",
+  "th": "โดยเฉพาะ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I love tropical fruit, especially mangoes from the south.",
+    "th": "ฉันชอบผลไม้เมืองร้อน โดยเฉพาะมะม่วงจากภาคใต้"
+   },
+   {
+    "en": "The roads are busy, especially on Friday evenings.",
+    "th": "ถนนรถเยอะ โดยเฉพาะเย็นวันศุกร์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-126",
+  "word": "unfortunately",
+  "ipa": "/ʌnˈfɔrtʃənətli/",
+  "pos": "adverb",
+  "th": "น่าเสียดายที่, โชคไม่ดีที่",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Unfortunately, the tickets were already sold out.",
+    "th": "น่าเสียดายที่ตั๋วขายหมดแล้ว"
+   },
+   {
+    "en": "Unfortunately, I can't come to the meeting tomorrow.",
+    "th": "น่าเสียดายที่พรุ่งนี้ฉันเข้าประชุมไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-127",
+  "word": "fed up",
+  "ipa": "/fɛd ˈʌp/",
+  "pos": "adjective",
+  "th": "เบื่อหน่าย, ทนไม่ไหว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm fed up with waiting for the bus every morning.",
+    "th": "ฉันเบื่อการรอรถเมล์ทุกเช้าเต็มทีแล้ว"
+   },
+   {
+    "en": "She got fed up with her job and quit.",
+    "th": "เธอเบื่องานจนลาออก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-128",
+  "word": "positive",
+  "ipa": "/ˈpɑzətɪv/",
+  "pos": "adjective",
+  "th": "ในแง่บวก, มั่นใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Try to stay positive, even on bad days.",
+    "th": "พยายามคิดบวกไว้ แม้ในวันที่แย่"
+   },
+   {
+    "en": "We got a lot of positive comments about the event.",
+    "th": "เราได้คำชมเชิงบวกเกี่ยวกับงานเยอะมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-129",
+  "word": "negative",
+  "ipa": "/ˈnɛɡətɪv/",
+  "pos": "adjective",
+  "th": "ในแง่ลบ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Don't listen to his negative comments.",
+    "th": "อย่าไปฟังคำพูดแง่ลบของเขา"
+   },
+   {
+    "en": "Too much social media can have a negative effect.",
+    "th": "ใช้โซเชียลมีเดียมากเกินไปอาจส่งผลเสียได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-130",
+  "word": "headline",
+  "ipa": "/ˈhɛdˌlaɪn/",
+  "pos": "noun",
+  "th": "พาดหัวข่าว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I only had time to read the headlines this morning.",
+    "th": "เช้านี้ฉันมีเวลาอ่านแค่พาดหัวข่าว"
+   },
+   {
+    "en": "The story was in the headlines all week.",
+    "th": "เรื่องนี้ขึ้นพาดหัวข่าวทั้งสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-131",
+  "word": "journalist",
+  "ipa": "/ˈdʒɝnəlɪst/",
+  "pos": "noun",
+  "th": "นักข่าว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She works as a journalist for a local newspaper.",
+    "th": "เธอเป็นนักข่าวของหนังสือพิมพ์ท้องถิ่น"
+   },
+   {
+    "en": "Journalists waited outside the hospital all night.",
+    "th": "นักข่าวรออยู่หน้าโรงพยาบาลทั้งคืน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-132",
+  "word": "article",
+  "ipa": "/ˈɑrtɪkəl/",
+  "pos": "noun",
+  "th": "บทความ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I read an interesting article about sleep.",
+    "th": "ฉันอ่านบทความน่าสนใจเกี่ยวกับการนอน"
+   },
+   {
+    "en": "She wrote an article for the school magazine.",
+    "th": "เธอเขียนบทความลงนิตยสารโรงเรียน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-133",
+  "word": "broadcast",
+  "ipa": "/ˈbrɔdˌkæst/",
+  "pos": "verb",
+  "th": "ออกอากาศ, ถ่ายทอด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The match will be broadcast live on TV.",
+    "th": "การแข่งขันจะถ่ายทอดสดทางทีวี"
+   },
+   {
+    "en": "The news is broadcast every evening at seven.",
+    "th": "ข่าวออกอากาศทุกเย็นตอนหนึ่งทุ่ม"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-134",
+  "word": "channel",
+  "ipa": "/ˈtʃænəl/",
+  "pos": "noun",
+  "th": "ช่อง (ทีวี, ยูทูบ)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "What channel is the game on tonight?",
+    "th": "คืนนี้ถ่ายทอดเกมช่องไหน"
+   },
+   {
+    "en": "He started a cooking channel last year.",
+    "th": "ปีที่แล้วเขาเปิดช่องสอนทำอาหาร"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-135",
+  "word": "documentary",
+  "ipa": "/ˌdɑkjəˈmɛntəri/",
+  "pos": "noun",
+  "th": "สารคดี",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We watched a documentary about ocean animals.",
+    "th": "เราดูสารคดีเกี่ยวกับสัตว์ทะเล"
+   },
+   {
+    "en": "This documentary changed the way I think about food.",
+    "th": "สารคดีเรื่องนี้เปลี่ยนมุมมองของฉันต่ออาหาร"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-136",
+  "word": "reporter",
+  "ipa": "/rɪˈpɔrtər/",
+  "pos": "noun",
+  "th": "ผู้สื่อข่าว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "A reporter asked the mayor about the floods.",
+    "th": "ผู้สื่อข่าวถามผู้ว่าฯ เรื่องน้ำท่วม"
+   },
+   {
+    "en": "The TV reporter was standing in the rain.",
+    "th": "นักข่าวทีวียืนรายงานกลางสายฝน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-137",
+  "word": "podcast",
+  "ipa": "/ˈpɑdˌkæst/",
+  "pos": "noun",
+  "th": "พอดแคสต์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I listen to English podcasts on the way to work.",
+    "th": "ฉันฟังพอดแคสต์ภาษาอังกฤษระหว่างไปทำงาน"
+   },
+   {
+    "en": "Her podcast about healthy living is very popular.",
+    "th": "พอดแคสต์เรื่องสุขภาพของเธอดังมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-138",
+  "word": "social media",
+  "ipa": "/ˌsoʊʃəl ˈmidiə/",
+  "pos": "noun",
+  "th": "โซเชียลมีเดีย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I spend too much time on social media.",
+    "th": "ฉันใช้เวลากับโซเชียลมีเดียมากเกินไป"
+   },
+   {
+    "en": "The news spread quickly on social media.",
+    "th": "ข่าวแพร่ไปอย่างรวดเร็วในโซเชียล"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-139",
+  "word": "post",
+  "ipa": "/poʊst/",
+  "pos": "verb",
+  "th": "โพสต์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She posted photos of her trip online.",
+    "th": "เธอโพสต์รูปทริปของเธอลงออนไลน์"
+   },
+   {
+    "en": "Think carefully before you post anything personal.",
+    "th": "คิดให้ดีก่อนโพสต์เรื่องส่วนตัว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-140",
+  "word": "comment",
+  "ipa": "/ˈkɑmɛnt/",
+  "pos": "noun",
+  "th": "ความคิดเห็น, คอมเมนต์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Her video got hundreds of comments in one day.",
+    "th": "คลิปของเธอมีคนคอมเมนต์หลายร้อยในวันเดียว"
+   },
+   {
+    "en": "Do you have any comments about my report?",
+    "th": "คุณมีความเห็นอะไรเกี่ยวกับรายงานของฉันไหม"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-141",
+  "word": "follower",
+  "ipa": "/ˈfɑloʊər/",
+  "pos": "noun",
+  "th": "ผู้ติดตาม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He has over ten thousand followers online.",
+    "th": "เขามีผู้ติดตามออนไลน์มากกว่าหนึ่งหมื่นคน"
+   },
+   {
+    "en": "She lost many followers after that post.",
+    "th": "เธอเสียผู้ติดตามไปเยอะหลังโพสต์นั้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-142",
+  "word": "fake news",
+  "ipa": "/ˌfeɪk ˈnuz/",
+  "pos": "noun",
+  "th": "ข่าวปลอม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Always check the source to avoid fake news.",
+    "th": "ตรวจสอบแหล่งที่มาทุกครั้งเพื่อเลี่ยงข่าวปลอม"
+   },
+   {
+    "en": "My uncle often shares fake news without knowing it.",
+    "th": "ลุงฉันชอบแชร์ข่าวปลอมโดยไม่รู้ตัว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-143",
+  "word": "device",
+  "ipa": "/dɪˈvaɪs/",
+  "pos": "noun",
+  "th": "อุปกรณ์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please turn off all devices during the exam.",
+    "th": "กรุณาปิดอุปกรณ์ทุกชนิดระหว่างสอบ"
+   },
+   {
+    "en": "You can watch the show on any device.",
+    "th": "ดูรายการนี้ได้บนทุกอุปกรณ์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-144",
+  "word": "browse",
+  "ipa": "/braʊz/",
+  "pos": "verb",
+  "th": "ท่องเว็บ, เลือกดู",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I browsed the internet for cheap flights.",
+    "th": "ฉันเปิดเว็บหาตั๋วเครื่องบินราคาถูก"
+   },
+   {
+    "en": "We just browsed in the bookstore for an hour.",
+    "th": "เราเดินดูในร้านหนังสือเฉย ๆ อยู่ชั่วโมงหนึ่ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-145",
+  "word": "signal",
+  "ipa": "/ˈsɪɡnəl/",
+  "pos": "noun",
+  "th": "สัญญาณ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There's no phone signal in the mountains.",
+    "th": "บนภูเขาไม่มีสัญญาณโทรศัพท์"
+   },
+   {
+    "en": "The Wi-Fi signal is weak in my bedroom.",
+    "th": "สัญญาณไวไฟในห้องนอนฉันอ่อน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-146",
+  "word": "settings",
+  "ipa": "/ˈsɛtɪŋz/",
+  "pos": "noun",
+  "th": "การตั้งค่า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You can change the language in the settings.",
+    "th": "เปลี่ยนภาษาได้ในการตั้งค่า"
+   },
+   {
+    "en": "Check your privacy settings on social media.",
+    "th": "ตรวจดูการตั้งค่าความเป็นส่วนตัวในโซเชียลมีเดีย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-147",
+  "word": "privacy",
+  "ipa": "/ˈpraɪvəsi/",
+  "pos": "noun",
+  "th": "ความเป็นส่วนตัว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I need more privacy, so I'm getting my own room.",
+    "th": "ฉันต้องการความเป็นส่วนตัวมากขึ้น เลยจะหาห้องของตัวเอง"
+   },
+   {
+    "en": "Many people worry about their privacy online.",
+    "th": "หลายคนกังวลเรื่องความเป็นส่วนตัวในโลกออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-148",
+  "word": "streaming",
+  "ipa": "/ˈstrimɪŋ/",
+  "pos": "noun",
+  "th": "การสตรีม, การดูออนไลน์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We watch most movies on streaming services now.",
+    "th": "ตอนนี้เราดูหนังส่วนใหญ่ผ่านบริการสตรีมมิ่ง"
+   },
+   {
+    "en": "Streaming uses a lot of mobile data.",
+    "th": "การสตรีมกินเน็ตมือถือเยอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-149",
+  "word": "virus",
+  "ipa": "/ˈvaɪrəs/",
+  "pos": "noun",
+  "th": "ไวรัส",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My laptop got a virus from a strange email.",
+    "th": "แล็ปท็อปฉันติดไวรัสจากอีเมลแปลก ๆ"
+   },
+   {
+    "en": "The virus spread quickly through the school.",
+    "th": "ไวรัสแพร่ไปทั่วโรงเรียนอย่างรวดเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-150",
+  "word": "technology",
+  "ipa": "/tɛkˈnɑlədʒi/",
+  "pos": "noun",
+  "th": "เทคโนโลยี",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Technology has changed the way we work.",
+    "th": "เทคโนโลยีเปลี่ยนวิธีทำงานของเรา"
+   },
+   {
+    "en": "My grandmother is not very good with technology.",
+    "th": "คุณยายไม่ค่อยถนัดเรื่องเทคโนโลยี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-151",
+  "word": "invention",
+  "ipa": "/ɪnˈvɛnʃən/",
+  "pos": "noun",
+  "th": "สิ่งประดิษฐ์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The phone is one of the most important inventions.",
+    "th": "โทรศัพท์เป็นหนึ่งในสิ่งประดิษฐ์ที่สำคัญที่สุด"
+   },
+   {
+    "en": "His new invention helps farmers save water.",
+    "th": "สิ่งประดิษฐ์ใหม่ของเขาช่วยเกษตรกรประหยัดน้ำ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-152",
+  "word": "go viral",
+  "ipa": "/ɡoʊ ˈvaɪrəl/",
+  "pos": "phrase",
+  "th": "เป็นกระแสในโลกออนไลน์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Her funny video went viral overnight.",
+    "th": "คลิปตลกของเธอกลายเป็นไวรัลในชั่วข้ามคืน"
+   },
+   {
+    "en": "Nobody expected the photo to go viral.",
+    "th": "ไม่มีใครคิดว่ารูปนั้นจะกลายเป็นกระแส"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-153",
+  "word": "event",
+  "ipa": "/ɪˈvɛnt/",
+  "pos": "noun",
+  "th": "เหตุการณ์, งาน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The concert was the biggest event of the year.",
+    "th": "คอนเสิร์ตนั้นเป็นงานที่ใหญ่ที่สุดของปี"
+   },
+   {
+    "en": "The news covered the main events of the week.",
+    "th": "ข่าวรายงานเหตุการณ์สำคัญของสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-154",
+  "word": "assignment",
+  "ipa": "/əˈsaɪnmənt/",
+  "pos": "noun",
+  "th": "งานที่ได้รับมอบหมาย, การบ้าน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have to finish my history assignment tonight.",
+    "th": "คืนนี้ฉันต้องทำงานวิชาประวัติศาสตร์ให้เสร็จ"
+   },
+   {
+    "en": "The teacher gave us a difficult assignment.",
+    "th": "ครูให้งานยาก ๆ กับเรา"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-155",
+  "word": "graduate",
+  "ipa": "/ˈɡrædʒuˌeɪt/",
+  "pos": "verb",
+  "th": "เรียนจบ, สำเร็จการศึกษา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He graduated from university last year.",
+    "th": "เขาเรียนจบมหาวิทยาลัยเมื่อปีที่แล้ว"
+   },
+   {
+    "en": "What do you want to do after you graduate?",
+    "th": "เรียนจบแล้วอยากทำอะไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-156",
+  "word": "semester",
+  "ipa": "/səˈmɛstər/",
+  "pos": "noun",
+  "th": "ภาคเรียน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The new semester starts in August.",
+    "th": "ภาคเรียนใหม่เริ่มเดือนสิงหาคม"
+   },
+   {
+    "en": "I'm taking five classes this semester.",
+    "th": "เทอมนี้ฉันลงเรียนห้าวิชา"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-157",
+  "word": "lecture",
+  "ipa": "/ˈlɛktʃər/",
+  "pos": "noun",
+  "th": "การบรรยาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The lecture was so boring that I fell asleep.",
+    "th": "การบรรยายน่าเบื่อจนฉันหลับ"
+   },
+   {
+    "en": "Our first lecture starts at eight in the morning.",
+    "th": "คาบบรรยายแรกของเราเริ่มแปดโมงเช้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-158",
+  "word": "tutor",
+  "ipa": "/ˈtutər/",
+  "pos": "noun",
+  "th": "ครูสอนพิเศษ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My parents hired a math tutor for me.",
+    "th": "พ่อแม่จ้างครูสอนพิเศษคณิตให้ฉัน"
+   },
+   {
+    "en": "She works as an English tutor on weekends.",
+    "th": "เธอเป็นติวเตอร์ภาษาอังกฤษช่วงสุดสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-159",
+  "word": "grade",
+  "ipa": "/ɡreɪd/",
+  "pos": "noun",
+  "th": "เกรด, ระดับชั้น",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I got a good grade on my science test.",
+    "th": "ฉันได้เกรดดีในการสอบวิทยาศาสตร์"
+   },
+   {
+    "en": "My son is in the third grade.",
+    "th": "ลูกชายฉันอยู่ ป.3"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-160",
+  "word": "essay",
+  "ipa": "/ˈɛseɪ/",
+  "pos": "noun",
+  "th": "เรียงความ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We have to write an essay about our hometown.",
+    "th": "เราต้องเขียนเรียงความเกี่ยวกับบ้านเกิด"
+   },
+   {
+    "en": "Her essay won first prize in the contest.",
+    "th": "เรียงความของเธอได้รางวัลที่หนึ่ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-161",
+  "word": "scholarship",
+  "ipa": "/ˈskɑlərˌʃɪp/",
+  "pos": "noun",
+  "th": "ทุนการศึกษา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She won a scholarship to study in Australia.",
+    "th": "เธอได้ทุนไปเรียนที่ออสเตรเลีย"
+   },
+   {
+    "en": "Without a scholarship, I couldn't pay for university.",
+    "th": "ถ้าไม่ได้ทุน ฉันคงไม่มีเงินเรียนมหาวิทยาลัย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-162",
+  "word": "knowledge",
+  "ipa": "/ˈnɑlɪdʒ/",
+  "pos": "noun",
+  "th": "ความรู้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Reading the news improves your general knowledge.",
+    "th": "การอ่านข่าวช่วยเพิ่มความรู้รอบตัว"
+   },
+   {
+    "en": "He has a good knowledge of Thai history.",
+    "th": "เขามีความรู้เรื่องประวัติศาสตร์ไทยดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-163",
+  "word": "memorize",
+  "ipa": "/ˈmɛməˌraɪz/",
+  "pos": "verb",
+  "th": "ท่องจำ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I memorize ten new words every morning.",
+    "th": "ฉันท่องศัพท์ใหม่สิบคำทุกเช้า"
+   },
+   {
+    "en": "It's hard to memorize long phone numbers.",
+    "th": "จำเบอร์โทรยาว ๆ เป็นเรื่องยาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-164",
+  "word": "concentrate",
+  "ipa": "/ˈkɑnsənˌtreɪt/",
+  "pos": "verb",
+  "th": "ตั้งสมาธิ, จดจ่อ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I can't concentrate with the TV on.",
+    "th": "เปิดทีวีอยู่ฉันไม่มีสมาธิ"
+   },
+   {
+    "en": "Turn off your phone so you can concentrate.",
+    "th": "ปิดโทรศัพท์จะได้มีสมาธิ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-165",
+  "word": "fluent",
+  "ipa": "/ˈfluənt/",
+  "pos": "adjective",
+  "th": "คล่อง (ภาษา)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She is fluent in English and Japanese.",
+    "th": "เธอพูดภาษาอังกฤษและญี่ปุ่นได้คล่อง"
+   },
+   {
+    "en": "I want to become fluent in English in two years.",
+    "th": "ฉันอยากพูดภาษาอังกฤษให้คล่องภายในสองปี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-166",
+  "word": "pronunciation",
+  "ipa": "/prəˌnʌnsiˈeɪʃən/",
+  "pos": "noun",
+  "th": "การออกเสียง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "His pronunciation has improved a lot this year.",
+    "th": "ปีนี้การออกเสียงของเขาดีขึ้นมาก"
+   },
+   {
+    "en": "This app helps you practice your pronunciation.",
+    "th": "แอปนี้ช่วยให้คุณฝึกออกเสียง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-167",
+  "word": "vocabulary",
+  "ipa": "/voʊˈkæbjəˌlɛri/",
+  "pos": "noun",
+  "th": "คำศัพท์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Reading every day helps build your vocabulary.",
+    "th": "การอ่านทุกวันช่วยเพิ่มคลังคำศัพท์"
+   },
+   {
+    "en": "I wrote the new vocabulary in my notebook.",
+    "th": "ฉันจดศัพท์ใหม่ลงในสมุด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-168",
+  "word": "catch up",
+  "ipa": "/kætʃ ˈʌp/",
+  "pos": "verb",
+  "th": "ตามให้ทัน, คุยอัปเดตกัน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I missed a week of class and need to catch up.",
+    "th": "ฉันขาดเรียนไปสัปดาห์หนึ่ง ต้องตามให้ทัน"
+   },
+   {
+    "en": "Let's meet for coffee and catch up.",
+    "th": "ไปนั่งกินกาแฟคุยอัปเดตกันหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-169",
+  "word": "look up",
+  "ipa": "/lʊk ˈʌp/",
+  "pos": "verb",
+  "th": "เปิดหา, ค้นหา (ข้อมูล, คำศัพท์)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Look up the word in your dictionary.",
+    "th": "เปิดหาคำนี้ในพจนานุกรม"
+   },
+   {
+    "en": "I looked up the bus times online.",
+    "th": "ฉันเช็กเวลารถเมล์ทางออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-170",
+  "word": "figure out",
+  "ipa": "/ˈfɪɡjər ˈaʊt/",
+  "pos": "verb",
+  "th": "คิดออก, หาวิธี",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I can't figure out how this machine works.",
+    "th": "ฉันคิดไม่ออกว่าเครื่องนี้ใช้ยังไง"
+   },
+   {
+    "en": "We need to figure out a way to save money.",
+    "th": "เราต้องหาวิธีประหยัดเงิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-171",
+  "word": "drop out",
+  "ipa": "/drɑp ˈaʊt/",
+  "pos": "verb",
+  "th": "ลาออกกลางคัน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He dropped out of college to start a business.",
+    "th": "เขาลาออกจากมหาวิทยาลัยกลางคันเพื่อเปิดธุรกิจ"
+   },
+   {
+    "en": "Many students drop out because of money problems.",
+    "th": "นักศึกษาหลายคนลาออกกลางคันเพราะปัญหาเงิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-172",
+  "word": "pay attention",
+  "ipa": "/peɪ əˈtɛnʃən/",
+  "pos": "phrase",
+  "th": "ตั้งใจ, ใส่ใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please pay attention. This will be on the test.",
+    "th": "ตั้งใจฟังนะ เรื่องนี้จะออกสอบ"
+   },
+   {
+    "en": "He wasn't paying attention and missed his stop.",
+    "th": "เขาไม่ได้สนใจจนเลยป้ายที่ต้องลง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-173",
+  "word": "pollution",
+  "ipa": "/pəˈluʃən/",
+  "pos": "noun",
+  "th": "มลพิษ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Air pollution is a big problem in many cities.",
+    "th": "มลพิษทางอากาศเป็นปัญหาใหญ่ในหลายเมือง"
+   },
+   {
+    "en": "Cars are a major cause of pollution.",
+    "th": "รถยนต์เป็นสาเหตุหลักของมลพิษ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-174",
+  "word": "recycle",
+  "ipa": "/riˈsaɪkəl/",
+  "pos": "verb",
+  "th": "รีไซเคิล",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We recycle all our plastic bottles.",
+    "th": "เรารีไซเคิลขวดพลาสติกทั้งหมด"
+   },
+   {
+    "en": "Old paper can be recycled into new boxes.",
+    "th": "กระดาษเก่าเอาไปรีไซเคิลเป็นกล่องใหม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-175",
+  "word": "environment",
+  "ipa": "/ɪnˈvaɪrənmənt/",
+  "pos": "noun",
+  "th": "สิ่งแวดล้อม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We should all do more to protect the environment.",
+    "th": "เราทุกคนควรช่วยปกป้องสิ่งแวดล้อมให้มากขึ้น"
+   },
+   {
+    "en": "A quiet environment helps me study better.",
+    "th": "สภาพแวดล้อมที่เงียบช่วยให้ฉันเรียนได้ดีขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-176",
+  "word": "energy",
+  "ipa": "/ˈɛnərdʒi/",
+  "pos": "noun",
+  "th": "พลังงาน, เรี่ยวแรง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Turn off the lights to save energy.",
+    "th": "ปิดไฟเพื่อประหยัดพลังงาน"
+   },
+   {
+    "en": "I don't have the energy to cook tonight.",
+    "th": "คืนนี้ไม่มีแรงทำกับข้าวแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-177",
+  "word": "flood",
+  "ipa": "/flʌd/",
+  "pos": "noun",
+  "th": "น้ำท่วม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The flood damaged many homes in the village.",
+    "th": "น้ำท่วมทำให้บ้านหลายหลังในหมู่บ้านเสียหาย"
+   },
+   {
+    "en": "Roads were closed because of the floods.",
+    "th": "ถนนถูกปิดเพราะน้ำท่วม"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-178",
+  "word": "protect",
+  "ipa": "/prəˈtɛkt/",
+  "pos": "verb",
+  "th": "ปกป้อง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Wear a hat to protect your face from the sun.",
+    "th": "สวมหมวกเพื่อกันแดดให้ใบหน้า"
+   },
+   {
+    "en": "We need new laws to protect wild animals.",
+    "th": "เราต้องมีกฎหมายใหม่เพื่อปกป้องสัตว์ป่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-179",
+  "word": "reusable",
+  "ipa": "/riˈjuzəbəl/",
+  "pos": "adjective",
+  "th": "ใช้ซ้ำได้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I always carry a reusable bag when I go shopping.",
+    "th": "ฉันพกถุงผ้าใช้ซ้ำทุกครั้งที่ไปซื้อของ"
+   },
+   {
+    "en": "Reusable water bottles help reduce plastic waste.",
+    "th": "ขวดน้ำแบบใช้ซ้ำช่วยลดขยะพลาสติก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-180",
+  "word": "run into",
+  "ipa": "/rʌn ˈɪntu/",
+  "pos": "verb",
+  "th": "บังเอิญเจอ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I ran into my old teacher at the market.",
+    "th": "ฉันบังเอิญเจอครูเก่าที่ตลาด"
+   },
+   {
+    "en": "Guess who I ran into at the airport today.",
+    "th": "ทายซิว่าวันนี้ฉันบังเอิญเจอใครที่สนามบิน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-181",
+  "word": "get rid of",
+  "ipa": "/ɡɛt ˈrɪd əv/",
+  "pos": "phrase",
+  "th": "กำจัด, ทิ้ง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We need to get rid of these old clothes.",
+    "th": "เราต้องเอาเสื้อผ้าเก่าพวกนี้ออกไป"
+   },
+   {
+    "en": "How can I get rid of the ants in my kitchen?",
+    "th": "จะกำจัดมดในครัวยังไงดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-182",
+  "word": "get used to",
+  "ipa": "/ɡɛt ˈjust tu/",
+  "pos": "phrase",
+  "th": "เคยชินกับ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It took me months to get used to the cold weather.",
+    "th": "ฉันใช้เวลาหลายเดือนกว่าจะชินกับอากาศหนาว"
+   },
+   {
+    "en": "You'll get used to waking up early.",
+    "th": "เดี๋ยวคุณก็ชินกับการตื่นเช้าเอง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-183",
+  "word": "routine",
+  "ipa": "/ruˈtin/",
+  "pos": "noun",
+  "th": "กิจวัตร",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Exercise is part of my morning routine.",
+    "th": "การออกกำลังกายเป็นส่วนหนึ่งของกิจวัตรตอนเช้าของฉัน"
+   },
+   {
+    "en": "I need a break from my daily routine.",
+    "th": "ฉันต้องการพักจากกิจวัตรประจำวัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-184",
+  "word": "habit",
+  "ipa": "/ˈhæbɪt/",
+  "pos": "noun",
+  "th": "นิสัย, ความเคยชิน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Biting your nails is a bad habit.",
+    "th": "การกัดเล็บเป็นนิสัยไม่ดี"
+   },
+   {
+    "en": "Reading before bed is a good habit.",
+    "th": "การอ่านหนังสือก่อนนอนเป็นนิสัยที่ดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-185",
+  "word": "global warming",
+  "ipa": "/ˌɡloʊbəl ˈwɔrmɪŋ/",
+  "pos": "noun",
+  "th": "ภาวะโลกร้อน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Global warming is making summers hotter every year.",
+    "th": "ภาวะโลกร้อนทำให้หน้าร้อนร้อนขึ้นทุกปี"
+   },
+   {
+    "en": "Planting trees can help slow down global warming.",
+    "th": "การปลูกต้นไม้ช่วยชะลอภาวะโลกร้อนได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-186",
+  "word": "plastic",
+  "ipa": "/ˈplæstɪk/",
+  "pos": "noun",
+  "th": "พลาสติก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Many shops no longer give out plastic bags.",
+    "th": "หลายร้านเลิกแจกถุงพลาสติกแล้ว"
+   },
+   {
+    "en": "A lot of plastic ends up in the ocean.",
+    "th": "พลาสติกจำนวนมากไปจบอยู่ในทะเล"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-187",
+  "word": "solar",
+  "ipa": "/ˈsoʊlər/",
+  "pos": "adjective",
+  "th": "เกี่ยวกับดวงอาทิตย์, พลังงานแสงอาทิตย์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We put solar panels on our roof last year.",
+    "th": "ปีที่แล้วเราติดแผงโซลาร์บนหลังคา"
+   },
+   {
+    "en": "Solar energy is cheap in sunny countries like Thailand.",
+    "th": "พลังงานแสงอาทิตย์ถูกในประเทศที่แดดจัดอย่างไทย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-188",
+  "word": "drought",
+  "ipa": "/draʊt/",
+  "pos": "noun",
+  "th": "ภัยแล้ง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The drought destroyed most of the rice this year.",
+    "th": "ภัยแล้งทำให้ข้าวปีนี้เสียหายเกือบหมด"
+   },
+   {
+    "en": "Farmers are worried about another long drought.",
+    "th": "เกษตรกรกังวลว่าจะเกิดภัยแล้งยาวอีกครั้ง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-189",
+  "word": "nature",
+  "ipa": "/ˈneɪtʃər/",
+  "pos": "noun",
+  "th": "ธรรมชาติ, นิสัยโดยกำเนิด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I feel relaxed when I spend time in nature.",
+    "th": "ฉันรู้สึกผ่อนคลายเวลาได้อยู่กับธรรมชาติ"
+   },
+   {
+    "en": "It's in her nature to help other people.",
+    "th": "การช่วยเหลือคนอื่นเป็นนิสัยของเธอ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-190",
+  "word": "garbage",
+  "ipa": "/ˈɡɑrbɪdʒ/",
+  "pos": "noun",
+  "th": "ขยะ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Please take out the garbage before you go to bed.",
+    "th": "เอาขยะไปทิ้งก่อนเข้านอนด้วย"
+   },
+   {
+    "en": "The garbage truck comes every Tuesday morning.",
+    "th": "รถขยะมาทุกเช้าวันอังคาร"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-191",
+  "word": "smoke",
+  "ipa": "/smoʊk/",
+  "pos": "noun",
+  "th": "ควัน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Smoke from the fires made the air very dirty.",
+    "th": "ควันจากไฟป่าทำให้อากาศสกปรกมาก"
+   },
+   {
+    "en": "I could smell smoke coming from the kitchen.",
+    "th": "ฉันได้กลิ่นควันลอยมาจากครัว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-192",
+  "word": "public transportation",
+  "ipa": "/ˈpʌblɪk ˌtrænspərˈteɪʃən/",
+  "pos": "noun",
+  "th": "ระบบขนส่งสาธารณะ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Using public transportation is better for the environment.",
+    "th": "การใช้ขนส่งสาธารณะดีต่อสิ่งแวดล้อมมากกว่า"
+   },
+   {
+    "en": "Public transportation in this city is cheap and fast.",
+    "th": "ขนส่งสาธารณะในเมืองนี้ถูกและเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-193",
+  "word": "litter",
+  "ipa": "/ˈlɪtər/",
+  "pos": "verb",
+  "th": "ทิ้งขยะเรี่ยราด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You can get a fine for littering in the park.",
+    "th": "ทิ้งขยะเรี่ยราดในสวนอาจโดนปรับ"
+   },
+   {
+    "en": "Please don't litter on the beach.",
+    "th": "กรุณาอย่าทิ้งขยะบนชายหาด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-194",
+  "word": "natural disaster",
+  "ipa": "/ˌnætʃərəl dɪˈzæstər/",
+  "pos": "noun",
+  "th": "ภัยธรรมชาติ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Floods are the most common natural disaster here.",
+    "th": "น้ำท่วมเป็นภัยธรรมชาติที่พบบ่อยที่สุดที่นี่"
+   },
+   {
+    "en": "Many people lost their homes in the natural disaster.",
+    "th": "หลายคนสูญเสียบ้านในภัยธรรมชาติครั้งนั้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-195",
+  "word": "environmentally friendly",
+  "ipa": "/ɪnˌvaɪrənˈmɛntəli ˈfrɛndli/",
+  "pos": "adjective",
+  "th": "เป็นมิตรกับสิ่งแวดล้อม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We try to buy environmentally friendly cleaning products.",
+    "th": "เราพยายามซื้อน้ำยาทำความสะอาดที่เป็นมิตรกับสิ่งแวดล้อม"
+   },
+   {
+    "en": "Cycling is an environmentally friendly way to get around.",
+    "th": "การปั่นจักรยานเป็นวิธีเดินทางที่เป็นมิตรกับสิ่งแวดล้อม"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-196",
+  "word": "endangered",
+  "ipa": "/ɪnˈdeɪndʒərd/",
+  "pos": "adjective",
+  "th": "ใกล้สูญพันธุ์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Tigers are an endangered animal in many countries.",
+    "th": "เสือเป็นสัตว์ใกล้สูญพันธุ์ในหลายประเทศ"
+   },
+   {
+    "en": "The center protects endangered birds and turtles.",
+    "th": "ศูนย์แห่งนี้ปกป้องนกและเต่าที่ใกล้สูญพันธุ์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-197",
+  "word": "organic",
+  "ipa": "/ɔrˈɡænɪk/",
+  "pos": "adjective",
+  "th": "ออร์แกนิก, ปลอดสารเคมี",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Organic vegetables are more expensive at the market.",
+    "th": "ผักออร์แกนิกที่ตลาดราคาแพงกว่า"
+   },
+   {
+    "en": "My aunt grows organic fruit on her farm.",
+    "th": "น้าของฉันปลูกผลไม้ออร์แกนิกในฟาร์ม"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-198",
+  "word": "series",
+  "ipa": "/ˈsɪriz/",
+  "pos": "noun",
+  "th": "ซีรีส์, ชุด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I watched the whole series in one weekend.",
+    "th": "ฉันดูซีรีส์จบทั้งเรื่องในสุดสัปดาห์เดียว"
+   },
+   {
+    "en": "Have you seen the new Korean series everyone is watching?",
+    "th": "ดูซีรีส์เกาหลีเรื่องใหม่ที่ทุกคนดูกันหรือยัง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-199",
+  "word": "episode",
+  "ipa": "/ˈɛpəˌsoʊd/",
+  "pos": "noun",
+  "th": "ตอน (ละคร, ซีรีส์)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "A new episode comes out every Friday night.",
+    "th": "ตอนใหม่ออกทุกคืนวันศุกร์"
+   },
+   {
+    "en": "I fell asleep before the end of the episode.",
+    "th": "ฉันหลับก่อนตอนนั้นจบ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-200",
+  "word": "plot",
+  "ipa": "/plɑt/",
+  "pos": "noun",
+  "th": "เนื้อเรื่อง, โครงเรื่อง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The plot of the movie was hard to follow.",
+    "th": "เนื้อเรื่องของหนังตามยาก"
+   },
+   {
+    "en": "Please don't tell me the plot. I haven't seen it.",
+    "th": "อย่าเล่าเนื้อเรื่องนะ ฉันยังไม่ได้ดู"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-201",
+  "word": "comedy",
+  "ipa": "/ˈkɑmədi/",
+  "pos": "noun",
+  "th": "ตลก, หนังตลก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Let's watch a comedy tonight. I need to laugh.",
+    "th": "คืนนี้ดูหนังตลกกันเถอะ ฉันอยากหัวเราะ"
+   },
+   {
+    "en": "She prefers comedy to serious dramas.",
+    "th": "เธอชอบหนังตลกมากกว่าละครเครียด ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-202",
+  "word": "horror",
+  "ipa": "/ˈhɔrər/",
+  "pos": "noun",
+  "th": "สยองขวัญ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I can't sleep after watching horror movies.",
+    "th": "ดูหนังสยองขวัญแล้วฉันนอนไม่หลับ"
+   },
+   {
+    "en": "My brother loves horror stories about ghosts.",
+    "th": "น้องชายชอบเรื่องผีสยองขวัญ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-203",
+  "word": "novel",
+  "ipa": "/ˈnɑvəl/",
+  "pos": "noun",
+  "th": "นวนิยาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm reading a novel about a family in Bangkok.",
+    "th": "ฉันกำลังอ่านนวนิยายเกี่ยวกับครอบครัวหนึ่งในกรุงเทพฯ"
+   },
+   {
+    "en": "Her first novel became a popular movie.",
+    "th": "นวนิยายเล่มแรกของเธอถูกทำเป็นหนังดัง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-204",
+  "word": "author",
+  "ipa": "/ˈɔθər/",
+  "pos": "noun",
+  "th": "ผู้แต่ง, นักเขียน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Who is the author of this book?",
+    "th": "ใครเป็นคนเขียนหนังสือเล่มนี้"
+   },
+   {
+    "en": "The author signed my copy of her new book.",
+    "th": "นักเขียนเซ็นหนังสือเล่มใหม่ของเธอให้ฉัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-205",
+  "word": "photography",
+  "ipa": "/fəˈtɑɡrəfi/",
+  "pos": "noun",
+  "th": "การถ่ายภาพ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He took a photography class to improve his pictures.",
+    "th": "เขาลงเรียนถ่ายภาพเพื่อให้ถ่ายรูปเก่งขึ้น"
+   },
+   {
+    "en": "Photography is a popular hobby among young people.",
+    "th": "การถ่ายภาพเป็นงานอดิเรกยอดฮิตในหมู่คนรุ่นใหม่"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-206",
+  "word": "knit",
+  "ipa": "/nɪt/",
+  "pos": "verb",
+  "th": "ถักไหมพรม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My grandmother knitted this scarf for me.",
+    "th": "คุณยายถักผ้าพันคอผืนนี้ให้ฉัน"
+   },
+   {
+    "en": "I'm learning to knit from online videos.",
+    "th": "ฉันกำลังหัดถักไหมพรมจากคลิปออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-207",
+  "word": "collect",
+  "ipa": "/kəˈlɛkt/",
+  "pos": "verb",
+  "th": "สะสม, เก็บรวบรวม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My son collects stamps from different countries.",
+    "th": "ลูกชายฉันสะสมแสตมป์จากหลายประเทศ"
+   },
+   {
+    "en": "We collected money to buy a gift for our teacher.",
+    "th": "เราเรี่ยไรเงินซื้อของขวัญให้ครู"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-208",
+  "word": "instrument",
+  "ipa": "/ˈɪnstrəmənt/",
+  "pos": "noun",
+  "th": "เครื่องดนตรี, เครื่องมือ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Do you play any musical instruments?",
+    "th": "คุณเล่นเครื่องดนตรีอะไรเป็นไหม"
+   },
+   {
+    "en": "The piano is a difficult instrument to learn.",
+    "th": "เปียโนเป็นเครื่องดนตรีที่เรียนยาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-209",
+  "word": "band",
+  "ipa": "/bænd/",
+  "pos": "noun",
+  "th": "วงดนตรี",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My cousin plays the drums in a rock band.",
+    "th": "ลูกพี่ลูกน้องฉันตีกลองในวงร็อก"
+   },
+   {
+    "en": "Which band are you going to see on Saturday?",
+    "th": "วันเสาร์จะไปดูวงไหน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-210",
+  "word": "spare time",
+  "ipa": "/ˈspɛr ˈtaɪm/",
+  "pos": "noun",
+  "th": "เวลาว่าง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "What do you like to do in your spare time?",
+    "th": "เวลาว่างคุณชอบทำอะไร"
+   },
+   {
+    "en": "I don't have much spare time during the week.",
+    "th": "ช่วงวันธรรมดาฉันไม่ค่อยมีเวลาว่าง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-211",
+  "word": "entertainment",
+  "ipa": "/ˌɛntərˈteɪnmənt/",
+  "pos": "noun",
+  "th": "ความบันเทิง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There isn't much entertainment in this small town.",
+    "th": "เมืองเล็ก ๆ นี้ไม่ค่อยมีอะไรให้บันเทิง"
+   },
+   {
+    "en": "The hotel has live music for entertainment at night.",
+    "th": "โรงแรมมีดนตรีสดให้ความบันเทิงตอนกลางคืน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-212",
+  "word": "amusement park",
+  "ipa": "/əˈmjuzmənt ˌpɑrk/",
+  "pos": "noun",
+  "th": "สวนสนุก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We took the kids to an amusement park for her birthday.",
+    "th": "เราพาเด็ก ๆ ไปสวนสนุกในวันเกิดเธอ"
+   },
+   {
+    "en": "The lines at the amusement park were very long.",
+    "th": "คิวที่สวนสนุกยาวมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-213",
+  "word": "get into",
+  "ipa": "/ɡɛt ˈɪntu/",
+  "pos": "verb",
+  "th": "เริ่มชอบ, หลงใหล, เข้า (มหาวิทยาลัย)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I got into running after I moved near the park.",
+    "th": "ฉันเริ่มติดการวิ่งหลังย้ายมาอยู่ใกล้สวน"
+   },
+   {
+    "en": "She got into a good university in Bangkok.",
+    "th": "เธอสอบติดมหาวิทยาลัยดี ๆ ในกรุงเทพฯ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-214",
+  "word": "craft",
+  "ipa": "/kræft/",
+  "pos": "noun",
+  "th": "งานฝีมือ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The kids made paper crafts for the festival.",
+    "th": "เด็ก ๆ ทำงานประดิษฐ์จากกระดาษสำหรับงานเทศกาล"
+   },
+   {
+    "en": "She sells her handmade crafts online.",
+    "th": "เธอขายงานฝีมือทำมือทางออนไลน์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-215",
+  "word": "puzzle",
+  "ipa": "/ˈpʌzəl/",
+  "pos": "noun",
+  "th": "ปริศนา, จิ๊กซอว์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We spent the rainy afternoon doing a big puzzle.",
+    "th": "เราใช้บ่ายวันฝนตกต่อจิ๊กซอว์ชิ้นใหญ่"
+   },
+   {
+    "en": "My father does the newspaper puzzle every morning.",
+    "th": "พ่อทำเกมปริศนาในหนังสือพิมพ์ทุกเช้า"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-216",
+  "word": "talent",
+  "ipa": "/ˈtælənt/",
+  "pos": "noun",
+  "th": "พรสวรรค์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She has a real talent for singing.",
+    "th": "เธอมีพรสวรรค์ด้านการร้องเพลงจริง ๆ"
+   },
+   {
+    "en": "The school holds a talent show every December.",
+    "th": "โรงเรียนจัดประกวดความสามารถทุกเดือนธันวาคม"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-217",
+  "word": "movie theater",
+  "ipa": "/ˈmuvi ˌθiətər/",
+  "pos": "noun",
+  "th": "โรงภาพยนตร์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The movie theater near my house closed last year.",
+    "th": "โรงหนังใกล้บ้านฉันปิดไปเมื่อปีที่แล้ว"
+   },
+   {
+    "en": "It's cold inside the movie theater, so bring a jacket.",
+    "th": "ในโรงหนังหนาว เอาเสื้อแจ็กเก็ตไปด้วย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-218",
+  "word": "stage",
+  "ipa": "/steɪdʒ/",
+  "pos": "noun",
+  "th": "เวที, ขั้นตอน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The singer walked onto the stage and everyone cheered.",
+    "th": "นักร้องเดินขึ้นเวทีและทุกคนก็โห่ร้อง"
+   },
+   {
+    "en": "At this stage, we don't know who will win.",
+    "th": "ตอนนี้ยังไม่รู้ว่าใครจะชนะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-219",
+  "word": "clap",
+  "ipa": "/klæp/",
+  "pos": "verb",
+  "th": "ปรบมือ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Everyone clapped at the end of the show.",
+    "th": "ทุกคนปรบมือตอนการแสดงจบ"
+   },
+   {
+    "en": "The children clapped along to the music.",
+    "th": "เด็ก ๆ ปรบมือตามจังหวะเพลง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-220",
+  "word": "course",
+  "ipa": "/kɔrs/",
+  "pos": "noun",
+  "th": "หลักสูตร, คอร์ส",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm taking an online course in photography.",
+    "th": "ฉันกำลังเรียนคอร์สถ่ายภาพออนไลน์"
+   },
+   {
+    "en": "The cooking course lasts for six weeks.",
+    "th": "คอร์สทำอาหารใช้เวลาหกสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-221",
+  "word": "research",
+  "ipa": "/ˈriˌsɝtʃ/",
+  "pos": "noun",
+  "th": "การค้นคว้า, การวิจัย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Do some research before you buy a new phone.",
+    "th": "หาข้อมูลก่อนซื้อโทรศัพท์เครื่องใหม่"
+   },
+   {
+    "en": "Research shows that sleep helps us learn.",
+    "th": "งานวิจัยแสดงว่าการนอนช่วยให้เราเรียนรู้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-222",
+  "word": "review",
+  "ipa": "/rɪˈvju/",
+  "pos": "verb",
+  "th": "ทบทวน, รีวิว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Let's review the main points before the test.",
+    "th": "มาทบทวนประเด็นสำคัญก่อนสอบกัน"
+   },
+   {
+    "en": "I review my notes every evening after class.",
+    "th": "ฉันทบทวนโน้ตทุกเย็นหลังเลิกเรียน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-223",
+  "word": "grammar",
+  "ipa": "/ˈɡræmər/",
+  "pos": "noun",
+  "th": "ไวยากรณ์",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "English grammar is easier than I expected.",
+    "th": "ไวยากรณ์ภาษาอังกฤษง่ายกว่าที่คิด"
+   },
+   {
+    "en": "Check your grammar before you send the email.",
+    "th": "ตรวจไวยากรณ์ก่อนส่งอีเมล"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-224",
+  "word": "campus",
+  "ipa": "/ˈkæmpəs/",
+  "pos": "noun",
+  "th": "วิทยาเขต, บริเวณมหาวิทยาลัย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "There is a big library on campus.",
+    "th": "ในมหาวิทยาลัยมีห้องสมุดใหญ่"
+   },
+   {
+    "en": "Most first-year students live on campus.",
+    "th": "นักศึกษาปีหนึ่งส่วนใหญ่อยู่หอในมหาวิทยาลัย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-225",
+  "word": "tuition",
+  "ipa": "/tuˈɪʃən/",
+  "pos": "noun",
+  "th": "ค่าเล่าเรียน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Tuition at private universities is very expensive.",
+    "th": "ค่าเทอมมหาวิทยาลัยเอกชนแพงมาก"
+   },
+   {
+    "en": "She works part-time to help pay her tuition.",
+    "th": "เธอทำงานพาร์ตไทม์ช่วยจ่ายค่าเล่าเรียน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-226",
+  "word": "principal",
+  "ipa": "/ˈprɪnsəpəl/",
+  "pos": "noun",
+  "th": "ครูใหญ่, ผู้อำนวยการโรงเรียน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The principal gave a speech on the first day.",
+    "th": "ผู้อำนวยการกล่าวสุนทรพจน์ในวันแรก"
+   },
+   {
+    "en": "He was sent to the principal's office for fighting.",
+    "th": "เขาถูกส่งไปห้องผู้อำนวยการเพราะชกต่อย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-227",
+  "word": "by heart",
+  "ipa": "/baɪ ˈhɑrt/",
+  "pos": "phrase",
+  "th": "ขึ้นใจ, จำได้แม่น",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I know all the words to this song by heart.",
+    "th": "ฉันจำเนื้อเพลงนี้ได้ขึ้นใจ"
+   },
+   {
+    "en": "Students had to learn the poem by heart.",
+    "th": "นักเรียนต้องท่องกลอนให้ขึ้นใจ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-228",
+  "word": "textbook",
+  "ipa": "/ˈtɛkstˌbʊk/",
+  "pos": "noun",
+  "th": "หนังสือเรียน, ตำรา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Open your textbooks to page twenty, please.",
+    "th": "เปิดหนังสือเรียนหน้ายี่สิบ"
+   },
+   {
+    "en": "University textbooks can cost a lot of money.",
+    "th": "ตำรามหาวิทยาลัยราคาแพงมาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-229",
+  "word": "quiz",
+  "ipa": "/kwɪz/",
+  "pos": "noun",
+  "th": "แบบทดสอบสั้น ๆ, ควิซ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We have a short vocabulary quiz every Friday.",
+    "th": "เรามีควิซคำศัพท์สั้น ๆ ทุกวันศุกร์"
+   },
+   {
+    "en": "I got every question right on the quiz.",
+    "th": "ฉันตอบควิซถูกทุกข้อ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-230",
+  "word": "major",
+  "ipa": "/ˈmeɪdʒər/",
+  "pos": "noun",
+  "th": "วิชาเอก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My major is business, but I love art.",
+    "th": "วิชาเอกของฉันคือบริหารธุรกิจ แต่ฉันรักศิลปะ"
+   },
+   {
+    "en": "What was your major at university?",
+    "th": "ตอนมหาวิทยาลัยคุณเรียนวิชาเอกอะไร"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-231",
+  "word": "cheat",
+  "ipa": "/tʃit/",
+  "pos": "verb",
+  "th": "โกง, ลอก (ข้อสอบ)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He was caught cheating on the final exam.",
+    "th": "เขาถูกจับได้ว่าโกงข้อสอบปลายภาค"
+   },
+   {
+    "en": "Don't cheat. Do the work yourself.",
+    "th": "อย่าลอกเลย ทำเองเถอะ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-232",
+  "word": "turn up",
+  "ipa": "/tɝn ˈʌp/",
+  "pos": "verb",
+  "th": "ปรากฏตัว, เพิ่ม (เสียง)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Only five people turned up for the meeting.",
+    "th": "มีคนมาประชุมแค่ห้าคน"
+   },
+   {
+    "en": "Can you turn up the radio? I love this song.",
+    "th": "เปิดวิทยุดังขึ้นหน่อยได้ไหม ชอบเพลงนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-233",
+  "word": "keep up with",
+  "ipa": "/kip ˈʌp wɪð/",
+  "pos": "verb",
+  "th": "ตามให้ทัน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It's hard to keep up with all the news.",
+    "th": "ตามข่าวให้ทันทั้งหมดเป็นเรื่องยาก"
+   },
+   {
+    "en": "I walked fast to keep up with my friends.",
+    "th": "ฉันเดินเร็วเพื่อตามเพื่อนให้ทัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-234",
+  "word": "slow down",
+  "ipa": "/sloʊ ˈdaʊn/",
+  "pos": "verb",
+  "th": "ช้าลง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Slow down! You're driving too fast.",
+    "th": "ช้าลงหน่อย ขับเร็วเกินไปแล้ว"
+   },
+   {
+    "en": "The doctor told him to slow down and rest more.",
+    "th": "หมอบอกให้เขาลดจังหวะชีวิตลงและพักผ่อนมากขึ้น"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-235",
+  "word": "go through",
+  "ipa": "/ɡoʊ ˈθru/",
+  "pos": "verb",
+  "th": "ผ่าน (ช่วงยาก), ตรวจดู",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She's going through a difficult time at home.",
+    "th": "เธอกำลังเจอช่วงเวลายากลำบากที่บ้าน"
+   },
+   {
+    "en": "Let's go through the list one more time.",
+    "th": "มาไล่ดูรายการอีกรอบกัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-236",
+  "word": "point out",
+  "ipa": "/pɔɪnt ˈaʊt/",
+  "pos": "verb",
+  "th": "ชี้ให้เห็น",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "She pointed out a mistake in my essay.",
+    "th": "เธอชี้ให้เห็นข้อผิดพลาดในเรียงความของฉัน"
+   },
+   {
+    "en": "He pointed out that the shop was already closed.",
+    "th": "เขาบอกให้รู้ว่าร้านปิดไปแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-237",
+  "word": "take care of",
+  "ipa": "/teɪk ˈkɛr əv/",
+  "pos": "phrase",
+  "th": "ดูแล, จัดการ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Who will take care of your cat while you're away?",
+    "th": "ใครจะดูแลแมวตอนคุณไม่อยู่"
+   },
+   {
+    "en": "Don't worry about the bill. I'll take care of it.",
+    "th": "ไม่ต้องห่วงเรื่องบิล เดี๋ยวฉันจัดการเอง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-238",
+  "word": "make sure",
+  "ipa": "/meɪk ˈʃʊr/",
+  "pos": "phrase",
+  "th": "ทำให้แน่ใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Make sure you lock the door when you leave.",
+    "th": "ล็อกประตูให้เรียบร้อยก่อนออกไปนะ"
+   },
+   {
+    "en": "I called to make sure she got home safely.",
+    "th": "ฉันโทรไปเพื่อให้แน่ใจว่าเธอถึงบ้านปลอดภัย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-239",
+  "word": "do your best",
+  "ipa": "/du jʊr ˈbɛst/",
+  "pos": "phrase",
+  "th": "ทำให้ดีที่สุด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Just do your best and don't worry about the result.",
+    "th": "แค่ทำให้ดีที่สุด ไม่ต้องห่วงเรื่องผลลัพธ์"
+   },
+   {
+    "en": "I did my best, but I still missed the bus.",
+    "th": "ฉันพยายามเต็มที่แล้ว แต่ก็ยังตกรถเมล์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-240",
+  "word": "make friends",
+  "ipa": "/meɪk ˈfrɛndz/",
+  "pos": "phrase",
+  "th": "หาเพื่อน, ผูกมิตร",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "It's easy to make friends when you join a club.",
+    "th": "เข้าชมรมแล้วหาเพื่อนได้ง่าย"
+   },
+   {
+    "en": "She made friends with her new neighbor quickly.",
+    "th": "เธอสนิทกับเพื่อนบ้านใหม่ได้อย่างรวดเร็ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-241",
+  "word": "take part in",
+  "ipa": "/teɪk ˈpɑrt ɪn/",
+  "pos": "phrase",
+  "th": "เข้าร่วม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Over a thousand people took part in the fun run.",
+    "th": "มีคนเข้าร่วมงานวิ่งการกุศลกว่าหนึ่งพันคน"
+   },
+   {
+    "en": "Everyone should take part in cleaning the classroom.",
+    "th": "ทุกคนควรช่วยกันทำความสะอาดห้องเรียน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-242",
+  "word": "take place",
+  "ipa": "/teɪk ˈpleɪs/",
+  "pos": "phrase",
+  "th": "เกิดขึ้น, จัดขึ้น",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The wedding will take place in a small garden.",
+    "th": "งานแต่งจะจัดขึ้นในสวนเล็ก ๆ"
+   },
+   {
+    "en": "The festival takes place every year in November.",
+    "th": "เทศกาลนี้จัดขึ้นทุกปีในเดือนพฤศจิกายน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-243",
+  "word": "give it a try",
+  "ipa": "/ɡɪv ɪt ə ˈtraɪ/",
+  "pos": "phrase",
+  "th": "ลองดู",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I've never cooked Thai food, but I'll give it a try.",
+    "th": "ฉันไม่เคยทำอาหารไทย แต่จะลองดู"
+   },
+   {
+    "en": "The new yoga class is fun. You should give it a try.",
+    "th": "คลาสโยคะใหม่สนุกนะ คุณน่าจะลองดู"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-244",
+  "word": "in a hurry",
+  "ipa": "/ɪn ə ˈhɝi/",
+  "pos": "phrase",
+  "th": "รีบร้อน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Sorry, I can't talk now. I'm in a hurry.",
+    "th": "ขอโทษนะ ตอนนี้คุยไม่ได้ กำลังรีบ"
+   },
+   {
+    "en": "He left in a hurry and forgot his keys.",
+    "th": "เขาออกไปอย่างรีบร้อนจนลืมกุญแจ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-245",
+  "word": "on purpose",
+  "ipa": "/ɑn ˈpɝpəs/",
+  "pos": "phrase",
+  "th": "โดยตั้งใจ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'm sure he didn't break your phone on purpose.",
+    "th": "ฉันมั่นใจว่าเขาไม่ได้ตั้งใจทำโทรศัพท์คุณพัง"
+   },
+   {
+    "en": "Did you leave the door open on purpose?",
+    "th": "คุณตั้งใจเปิดประตูทิ้งไว้หรือเปล่า"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-246",
+  "word": "by mistake",
+  "ipa": "/baɪ mɪˈsteɪk/",
+  "pos": "phrase",
+  "th": "โดยไม่ได้ตั้งใจ, ผิดพลาด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I took your umbrella by mistake. Sorry!",
+    "th": "ฉันหยิบร่มคุณไปผิดคัน ขอโทษนะ"
+   },
+   {
+    "en": "She sent the message to her boss by mistake.",
+    "th": "เธอส่งข้อความไปหาเจ้านายโดยไม่ได้ตั้งใจ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-247",
+  "word": "from time to time",
+  "ipa": "/frəm ˈtaɪm tə ˈtaɪm/",
+  "pos": "phrase",
+  "th": "เป็นครั้งคราว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We still meet for dinner from time to time.",
+    "th": "เรายังนัดกินข้าวด้วยกันเป็นครั้งคราว"
+   },
+   {
+    "en": "From time to time, I like to cook something new.",
+    "th": "บางครั้งบางคราวฉันก็ชอบทำอาหารใหม่ ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-248",
+  "word": "in the end",
+  "ipa": "/ɪn ði ˈɛnd/",
+  "pos": "phrase",
+  "th": "ในที่สุด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We looked at many apartments, but in the end we chose this one.",
+    "th": "เราดูอพาร์ตเมนต์มาหลายที่ แต่สุดท้ายก็เลือกที่นี่"
+   },
+   {
+    "en": "In the end, everything worked out fine.",
+    "th": "ในที่สุดทุกอย่างก็เรียบร้อยดี"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-249",
+  "word": "at least",
+  "ipa": "/æt ˈlist/",
+  "pos": "phrase",
+  "th": "อย่างน้อย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You should drink at least two liters of water a day.",
+    "th": "คุณควรดื่มน้ำอย่างน้อยวันละสองลิตร"
+   },
+   {
+    "en": "It rained all day, but at least we had fun.",
+    "th": "ฝนตกทั้งวัน แต่อย่างน้อยเราก็สนุก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-250",
+  "word": "it's up to you",
+  "ipa": "/ɪts ˈʌp tə ju/",
+  "pos": "phrase",
+  "th": "แล้วแต่คุณ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Pizza or noodles? It's up to you.",
+    "th": "พิซซ่าหรือก๋วยเตี๋ยว แล้วแต่คุณเลย"
+   },
+   {
+    "en": "It's up to you whether you come with us or not.",
+    "th": "จะมากับเราหรือไม่ก็แล้วแต่คุณ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-251",
+  "word": "never mind",
+  "ipa": "/ˈnɛvər ˈmaɪnd/",
+  "pos": "phrase",
+  "th": "ไม่เป็นไร, ช่างเถอะ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Never mind, I'll ask someone else for help.",
+    "th": "ไม่เป็นไร เดี๋ยวฉันไปขอให้คนอื่นช่วย"
+   },
+   {
+    "en": "Oh, you forgot the milk? Never mind, I'll buy some later.",
+    "th": "อ้าว ลืมซื้อนมเหรอ ไม่เป็นไร เดี๋ยวซื้อทีหลัง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-252",
+  "word": "no wonder",
+  "ipa": "/noʊ ˈwʌndər/",
+  "pos": "phrase",
+  "th": "ไม่แปลกใจเลยที่",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "You didn't sleep last night? No wonder you look tired.",
+    "th": "เมื่อคืนไม่ได้นอนเหรอ มิน่าล่ะดูเหนื่อย"
+   },
+   {
+    "en": "No wonder the room is cold. The window is open.",
+    "th": "มิน่าล่ะห้องถึงหนาว หน้าต่างเปิดอยู่นี่เอง"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-253",
+  "word": "it depends",
+  "ipa": "/ɪt dɪˈpɛndz/",
+  "pos": "phrase",
+  "th": "แล้วแต่, ขึ้นอยู่กับ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Will you come tomorrow? It depends on the weather.",
+    "th": "พรุ่งนี้จะมาไหม ขึ้นอยู่กับอากาศ"
+   },
+   {
+    "en": "It depends how much time we have after lunch.",
+    "th": "ขึ้นอยู่กับว่าหลังมื้อเที่ยงเรามีเวลาแค่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-254",
+  "word": "sleep in",
+  "ipa": "/slip ˈɪn/",
+  "pos": "verb",
+  "th": "นอนตื่นสาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I like to sleep in on Sunday mornings.",
+    "th": "เช้าวันอาทิตย์ฉันชอบนอนตื่นสาย"
+   },
+   {
+    "en": "We slept in and missed breakfast at the hotel.",
+    "th": "เรานอนตื่นสายจนพลาดอาหารเช้าที่โรงแรม"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-255",
+  "word": "oversleep",
+  "ipa": "/ˌoʊvərˈslip/",
+  "pos": "verb",
+  "th": "นอนเพลิน, ตื่นสายเกินเวลา",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I overslept and was late for my first class.",
+    "th": "ฉันตื่นสายจนเข้าเรียนคาบแรกไม่ทัน"
+   },
+   {
+    "en": "Set two alarms so you don't oversleep.",
+    "th": "ตั้งนาฬิกาปลุกสองเรือนจะได้ไม่ตื่นสาย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-256",
+  "word": "errand",
+  "ipa": "/ˈɛrənd/",
+  "pos": "noun",
+  "th": "ธุระ, งานจิปาถะนอกบ้าน",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I have a few errands to run this afternoon.",
+    "th": "บ่ายนี้ฉันมีธุระต้องไปทำหลายอย่าง"
+   },
+   {
+    "en": "My mother sent me on an errand to the market.",
+    "th": "แม่ใช้ให้ฉันไปทำธุระที่ตลาด"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-257",
+  "word": "thrilled",
+  "ipa": "/θrɪld/",
+  "pos": "adjective",
+  "th": "ดีใจมาก, ตื่นเต้นสุด ๆ",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We were thrilled to hear about your new baby.",
+    "th": "เราดีใจมากที่ได้ข่าวเรื่องลูกคนใหม่ของคุณ"
+   },
+   {
+    "en": "She was thrilled with her exam results.",
+    "th": "เธอดีใจสุด ๆ กับผลสอบ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-258",
+  "word": "delighted",
+  "ipa": "/dɪˈlaɪtɪd/",
+  "pos": "adjective",
+  "th": "ยินดีมาก, ปลื้ม",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I'd be delighted to come to your wedding.",
+    "th": "ฉันยินดีมากที่จะไปงานแต่งของคุณ"
+   },
+   {
+    "en": "My grandmother was delighted with the flowers.",
+    "th": "คุณยายปลื้มกับดอกไม้มาก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-259",
+  "word": "depressed",
+  "ipa": "/dɪˈprɛst/",
+  "pos": "adjective",
+  "th": "หดหู่, ซึมเศร้า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "He felt depressed after losing his job.",
+    "th": "เขารู้สึกหดหู่หลังตกงาน"
+   },
+   {
+    "en": "Rainy weather makes me feel a bit depressed.",
+    "th": "อากาศฝนตกทำให้ฉันรู้สึกหดหู่นิด ๆ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-260",
+  "word": "miserable",
+  "ipa": "/ˈmɪzərəbəl/",
+  "pos": "adjective",
+  "th": "ทุกข์ใจ, แย่มาก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I was miserable with a cold all weekend.",
+    "th": "ฉันเป็นหวัดทรมานทั้งสุดสัปดาห์"
+   },
+   {
+    "en": "The weather was cold and miserable all week.",
+    "th": "อากาศหนาวและแย่มากทั้งสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-261",
+  "word": "terrified",
+  "ipa": "/ˈtɛrəˌfaɪd/",
+  "pos": "adjective",
+  "th": "กลัวมาก, หวาดกลัว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My sister is terrified of spiders.",
+    "th": "น้องสาวฉันกลัวแมงมุมมาก"
+   },
+   {
+    "en": "I was terrified during my first flight.",
+    "th": "ฉันกลัวสุด ๆ ตอนขึ้นเครื่องบินครั้งแรก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-262",
+  "word": "shocked",
+  "ipa": "/ʃɑkt/",
+  "pos": "adjective",
+  "th": "ตกใจ, ช็อก",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "We were shocked by the price of the tickets.",
+    "th": "เราตกใจกับราคาตั๋ว"
+   },
+   {
+    "en": "Everyone was shocked when he quit his job.",
+    "th": "ทุกคนช็อกตอนที่เขาลาออก"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-263",
+  "word": "guilty",
+  "ipa": "/ˈɡɪlti/",
+  "pos": "adjective",
+  "th": "รู้สึกผิด",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I feel guilty about forgetting her birthday.",
+    "th": "ฉันรู้สึกผิดที่ลืมวันเกิดเธอ"
+   },
+   {
+    "en": "Don't feel guilty about taking a day to rest.",
+    "th": "ไม่ต้องรู้สึกผิดที่หยุดพักสักวัน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-264",
+  "word": "pleased",
+  "ipa": "/plizd/",
+  "pos": "adjective",
+  "th": "พอใจ, ยินดี",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "My boss was pleased with my report.",
+    "th": "เจ้านายพอใจกับรายงานของฉัน"
+   },
+   {
+    "en": "I'm pleased to tell you that you passed the test.",
+    "th": "ยินดีด้วยที่จะบอกว่าคุณสอบผ่านแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-265",
+  "word": "regret",
+  "ipa": "/rɪˈɡrɛt/",
+  "pos": "verb",
+  "th": "เสียใจ (ภายหลัง), เสียดาย",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I regret not studying harder at school.",
+    "th": "ฉันเสียดายที่สมัยเรียนไม่ตั้งใจเรียนกว่านี้"
+   },
+   {
+    "en": "You won't regret visiting this beautiful island.",
+    "th": "คุณจะไม่เสียใจที่ได้มาเที่ยวเกาะสวยแห่งนี้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-266",
+  "word": "would rather",
+  "ipa": "/wʊd ˈræðər/",
+  "pos": "phrase",
+  "th": "อยากจะ...มากกว่า",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I would rather stay home than go to the party.",
+    "th": "ฉันอยากอยู่บ้านมากกว่าไปปาร์ตี้"
+   },
+   {
+    "en": "Would you rather eat now or wait until later?",
+    "th": "คุณอยากกินตอนนี้หรือรอไปก่อน"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-267",
+  "word": "make sense",
+  "ipa": "/meɪk ˈsɛns/",
+  "pos": "phrase",
+  "th": "สมเหตุสมผล, เข้าใจได้",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "Your idea makes sense to me.",
+    "th": "ไอเดียของคุณฟังขึ้นสำหรับฉัน"
+   },
+   {
+    "en": "This letter from the bank doesn't make sense.",
+    "th": "จดหมายจากธนาคารฉบับนี้อ่านไม่รู้เรื่องเลย"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-268",
+  "word": "on the other hand",
+  "ipa": "/ɑn ði ˈʌðər ˌhænd/",
+  "pos": "phrase",
+  "th": "ในทางกลับกัน, อีกด้านหนึ่ง",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "The city is exciting. On the other hand, it's very expensive.",
+    "th": "เมืองนี้น่าตื่นเต้น แต่อีกด้านหนึ่งก็ค่าครองชีพสูงมาก"
+   },
+   {
+    "en": "On the other hand, working from home can be lonely.",
+    "th": "ในทางกลับกัน การทำงานที่บ้านก็อาจเหงาได้"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-269",
+  "word": "in fact",
+  "ipa": "/ɪn ˈfækt/",
+  "pos": "phrase",
+  "th": "อันที่จริง, ที่จริงแล้ว",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "I don't mind cooking. In fact, I really enjoy it.",
+    "th": "ฉันไม่ว่าอะไรเรื่องทำอาหาร ที่จริงชอบมากด้วย"
+   },
+   {
+    "en": "He says he's busy, but in fact he's just lazy.",
+    "th": "เขาบอกว่ายุ่ง แต่จริง ๆ แค่ขี้เกียจ"
+   }
+  ]
+ },
+ {
+  "id": "b1-daily-270",
+  "word": "by the way",
+  "ipa": "/baɪ ðə ˈweɪ/",
+  "pos": "phrase",
+  "th": "อ้อ, นี่แน่ะ (ใช้เปลี่ยนเรื่อง)",
+  "level": "B1",
+  "cat": "daily",
+  "ex": [
+   {
+    "en": "By the way, did you call your mother back?",
+    "th": "อ้อ ว่าแต่โทรกลับหาแม่หรือยัง"
+   },
+   {
+    "en": "By the way, the party starts at eight, not seven.",
+    "th": "อ้อ ปาร์ตี้เริ่มสองทุ่มนะ ไม่ใช่หนึ่งทุ่ม"
+   }
+  ]
+ }
+]

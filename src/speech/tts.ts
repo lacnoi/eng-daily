@@ -32,7 +32,7 @@ export type SpeakResult = { started: boolean; ended: boolean; error?: string; ms
 
 export function speak(
   text: string,
-  opts: { voice?: SpeechSynthesisVoice | null; rate?: number } = {},
+  opts: { voice?: SpeechSynthesisVoice | null; rate?: number; pitch?: number } = {},
 ): Promise<SpeakResult> {
   return new Promise((resolve) => {
     const synth = window.speechSynthesis
@@ -41,6 +41,7 @@ export function speak(
     u.lang = opts.voice?.lang ?? 'en-US'
     if (opts.voice) u.voice = opts.voice
     u.rate = opts.rate ?? 1
+    u.pitch = opts.pitch ?? 1
     const t0 = performance.now()
     let started = false
     u.onstart = () => {

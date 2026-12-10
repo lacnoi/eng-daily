@@ -1,0 +1,3802 @@
+[
+ {
+  "id": "a2-travel-001",
+  "word": "upgrade",
+  "ipa": "/ˈʌpˌɡreɪd/",
+  "pos": "verb",
+  "th": "อัปเกรด, เปลี่ยนเป็นระดับที่ดีกว่า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The hotel upgraded our room for free.",
+    "th": "โรงแรมอัปเกรดห้องให้เราฟรี"
+   },
+   {
+    "en": "Can I upgrade to a room with a view?",
+    "th": "ขออัปเกรดเป็นห้องที่มีวิวได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-002",
+  "word": "housekeeping",
+  "ipa": "/ˈhaʊsˌkipɪŋ/",
+  "pos": "noun",
+  "th": "แม่บ้าน, ฝ่ายทำความสะอาดห้องพัก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Housekeeping cleans the rooms every morning.",
+    "th": "แม่บ้านทำความสะอาดห้องทุกเช้า"
+   },
+   {
+    "en": "I called housekeeping for more towels.",
+    "th": "ฉันโทรหาแม่บ้านเพื่อขอผ้าเช็ดตัวเพิ่ม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-003",
+  "word": "twin room",
+  "ipa": "/twɪn rum/",
+  "pos": "noun",
+  "th": "ห้องเตียงคู่",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "My friend and I booked a twin room.",
+    "th": "ฉันกับเพื่อนจองห้องเตียงคู่ไว้"
+   },
+   {
+    "en": "A twin room has two single beds.",
+    "th": "ห้องเตียงคู่มีเตียงเดี่ยวสองเตียง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-004",
+  "word": "lobby",
+  "ipa": "/ˈlɑbi/",
+  "pos": "noun",
+  "th": "ล็อบบี้, โถงต้อนรับ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Let's meet in the hotel lobby at eight.",
+    "th": "เจอกันที่ล็อบบี้โรงแรมตอนแปดโมงนะ"
+   },
+   {
+    "en": "There is free coffee in the lobby.",
+    "th": "ที่ล็อบบี้มีกาแฟให้ดื่มฟรี"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-005",
+  "word": "minibar",
+  "ipa": "/ˈmɪniˌbɑr/",
+  "pos": "noun",
+  "th": "มินิบาร์, ตู้เย็นในห้องพัก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The drinks in the minibar are very expensive.",
+    "th": "เครื่องดื่มในมินิบาร์แพงมาก"
+   },
+   {
+    "en": "I took a cold drink from the minibar.",
+    "th": "ฉันหยิบเครื่องดื่มเย็น ๆ จากมินิบาร์"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-006",
+  "word": "hair dryer",
+  "ipa": "/hɛr ˈdraɪɚ/",
+  "pos": "noun",
+  "th": "ไดร์เป่าผม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Is there a hair dryer in the room?",
+    "th": "ในห้องมีไดร์เป่าผมไหม"
+   },
+   {
+    "en": "The hair dryer in the bathroom doesn't work.",
+    "th": "ไดร์เป่าผมในห้องน้ำใช้ไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-007",
+  "word": "guesthouse",
+  "ipa": "/ˈɡɛstˌhaʊs/",
+  "pos": "noun",
+  "th": "เกสต์เฮาส์, บ้านพัก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The guesthouse is cheap and very clean.",
+    "th": "เกสต์เฮาส์นี้ราคาถูกและสะอาดมาก"
+   },
+   {
+    "en": "We found a nice guesthouse in the village.",
+    "th": "เราเจอเกสต์เฮาส์ดี ๆ ในหมู่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-008",
+  "word": "campsite",
+  "ipa": "/ˈkæmpˌsaɪt/",
+  "pos": "noun",
+  "th": "ที่ตั้งแคมป์, ลานกางเต็นท์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The campsite is next to a beautiful lake.",
+    "th": "ลานกางเต็นท์อยู่ติดกับทะเลสาบสวยงาม"
+   },
+   {
+    "en": "We arrived at the campsite before dark.",
+    "th": "เราไปถึงที่ตั้งแคมป์ก่อนมืด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-009",
+  "word": "tent",
+  "ipa": "/tɛnt/",
+  "pos": "noun",
+  "th": "เต็นท์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We slept in a tent by the river.",
+    "th": "เรานอนในเต็นท์ริมแม่น้ำ"
+   },
+   {
+    "en": "Can you help me put up the tent?",
+    "th": "ช่วยฉันกางเต็นท์หน่อยได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-010",
+  "word": "extend",
+  "ipa": "/ɪkˈstɛnd/",
+  "pos": "verb",
+  "th": "ขยาย, ต่อ (เวลาพัก)",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We want to extend our stay for two nights.",
+    "th": "เราอยากต่อเวลาพักอีกสองคืน"
+   },
+   {
+    "en": "Can I extend my visa here?",
+    "th": "ฉันต่อวีซ่าที่นี่ได้ไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-011",
+  "word": "pillow",
+  "ipa": "/ˈpɪloʊ/",
+  "pos": "noun",
+  "th": "หมอน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The pillows in this hotel are very soft.",
+    "th": "หมอนของโรงแรมนี้นุ่มมาก"
+   },
+   {
+    "en": "I always take a small pillow on long flights.",
+    "th": "ฉันพกหมอนใบเล็กไปทุกครั้งที่บินไกล"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-012",
+  "word": "blanket",
+  "ipa": "/ˈblæŋkɪt/",
+  "pos": "noun",
+  "th": "ผ้าห่ม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "It's cold, so I asked for another blanket.",
+    "th": "อากาศหนาว ฉันเลยขอผ้าห่มเพิ่มอีกผืน"
+   },
+   {
+    "en": "The flight attendant gave me a blanket.",
+    "th": "พนักงานต้อนรับบนเครื่องบินให้ผ้าห่มฉันมา"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-013",
+  "word": "air conditioning",
+  "ipa": "/ɛr kənˈdɪʃənɪŋ/",
+  "pos": "noun",
+  "th": "เครื่องปรับอากาศ, แอร์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Does the room have air conditioning?",
+    "th": "ห้องนี้มีแอร์ไหม"
+   },
+   {
+    "en": "The air conditioning in our room is too loud.",
+    "th": "แอร์ในห้องเราเสียงดังเกินไป"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-014",
+  "word": "room service",
+  "ipa": "/rum ˈsɝvɪs/",
+  "pos": "noun",
+  "th": "รูมเซอร์วิส, บริการอาหารถึงห้อง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We ordered room service because we were tired.",
+    "th": "เราสั่งอาหารมาที่ห้องเพราะเหนื่อยมาก"
+   },
+   {
+    "en": "Room service is open until midnight.",
+    "th": "รูมเซอร์วิสเปิดถึงเที่ยงคืน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-015",
+  "word": "key card",
+  "ipa": "/ki kɑrd/",
+  "pos": "noun",
+  "th": "คีย์การ์ด, บัตรเปิดห้อง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "My key card doesn't open the door.",
+    "th": "คีย์การ์ดของฉันเปิดประตูไม่ได้"
+   },
+   {
+    "en": "Please return your key card at the front desk.",
+    "th": "กรุณาคืนคีย์การ์ดที่เคาน์เตอร์ต้อนรับ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-016",
+  "word": "front desk",
+  "ipa": "/frʌnt dɛsk/",
+  "pos": "noun",
+  "th": "เคาน์เตอร์ต้อนรับ, แผนกต้อนรับ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "You can leave your bags at the front desk.",
+    "th": "คุณฝากกระเป๋าไว้ที่เคาน์เตอร์ต้อนรับได้"
+   },
+   {
+    "en": "I called the front desk for a taxi.",
+    "th": "ฉันโทรหาเคาน์เตอร์ต้อนรับให้เรียกแท็กซี่"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-017",
+  "word": "confirm",
+  "ipa": "/kənˈfɝm/",
+  "pos": "verb",
+  "th": "ยืนยัน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Please confirm your booking by email.",
+    "th": "กรุณายืนยันการจองทางอีเมล"
+   },
+   {
+    "en": "I called the hotel to confirm our room.",
+    "th": "ฉันโทรไปที่โรงแรมเพื่อยืนยันห้องพัก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-018",
+  "word": "confirmation",
+  "ipa": "/ˌkɑnfɚˈmeɪʃən/",
+  "pos": "noun",
+  "th": "การยืนยัน, ใบยืนยัน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I got a confirmation email from the airline.",
+    "th": "ฉันได้รับอีเมลยืนยันจากสายการบิน"
+   },
+   {
+    "en": "Please show your booking confirmation at check-in.",
+    "th": "กรุณาแสดงใบยืนยันการจองตอนเช็กอิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-019",
+  "word": "cancel",
+  "ipa": "/ˈkænsəl/",
+  "pos": "verb",
+  "th": "ยกเลิก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our flight was canceled because of the storm.",
+    "th": "เที่ยวบินของเราถูกยกเลิกเพราะพายุ"
+   },
+   {
+    "en": "Can I cancel my booking for free?",
+    "th": "ฉันยกเลิกการจองได้ฟรีไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-020",
+  "word": "included",
+  "ipa": "/ɪnˈkludɪd/",
+  "pos": "adjective",
+  "th": "รวมอยู่ด้วย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Is breakfast included in the price?",
+    "th": "ราคานี้รวมอาหารเช้าด้วยไหม"
+   },
+   {
+    "en": "Wi-Fi is included, but parking is extra.",
+    "th": "รวมไวไฟแล้ว แต่ค่าจอดรถต้องจ่ายเพิ่ม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-021",
+  "word": "balcony",
+  "ipa": "/ˈbælkəni/",
+  "pos": "noun",
+  "th": "ระเบียง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our room has a balcony with a sea view.",
+    "th": "ห้องของเรามีระเบียงที่มองเห็นทะเล"
+   },
+   {
+    "en": "We had breakfast on the balcony.",
+    "th": "เรากินอาหารเช้าที่ระเบียง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-022",
+  "word": "late checkout",
+  "ipa": "/leɪt ˈtʃɛkˌaʊt/",
+  "pos": "noun",
+  "th": "การเช็กเอาต์ช้า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can we have a late checkout at two?",
+    "th": "ขอเช็กเอาต์ช้าตอนบ่ายสองได้ไหม"
+   },
+   {
+    "en": "Late checkout costs twenty dollars extra.",
+    "th": "การเช็กเอาต์ช้าต้องจ่ายเพิ่มยี่สิบดอลลาร์"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-023",
+  "word": "scooter",
+  "ipa": "/ˈskutɚ/",
+  "pos": "noun",
+  "th": "สกูตเตอร์, รถจักรยานยนต์เล็ก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We rented a scooter to explore the island.",
+    "th": "เราเช่าสกูตเตอร์ไว้ขี่เที่ยวรอบเกาะ"
+   },
+   {
+    "en": "Riding a scooter in the city is dangerous.",
+    "th": "ขี่สกูตเตอร์ในเมืองอันตราย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-024",
+  "word": "wake-up call",
+  "ipa": "/ˈweɪk ʌp kɔl/",
+  "pos": "noun",
+  "th": "การโทรปลุก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can I have a wake-up call at six?",
+    "th": "ขอให้โทรปลุกตอนหกโมงได้ไหม"
+   },
+   {
+    "en": "I asked the hotel for a wake-up call.",
+    "th": "ฉันขอให้โรงแรมโทรปลุก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-025",
+  "word": "fully booked",
+  "ipa": "/ˈfʊli bʊkt/",
+  "pos": "adjective",
+  "th": "เต็ม, ถูกจองเต็มแล้ว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Sorry, the hotel is fully booked this weekend.",
+    "th": "ขอโทษด้วย โรงแรมเต็มแล้วสุดสัปดาห์นี้"
+   },
+   {
+    "en": "All the flights to Phuket were fully booked.",
+    "th": "เที่ยวบินไปภูเก็ตถูกจองเต็มหมดแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-026",
+  "word": "passenger",
+  "ipa": "/ˈpæsɪndʒɚ/",
+  "pos": "noun",
+  "th": "ผู้โดยสาร",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "All passengers must show their passports.",
+    "th": "ผู้โดยสารทุกคนต้องแสดงพาสปอร์ต"
+   },
+   {
+    "en": "The bus was full of passengers.",
+    "th": "รถบัสเต็มไปด้วยผู้โดยสาร"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-027",
+  "word": "helmet",
+  "ipa": "/ˈhɛlmɪt/",
+  "pos": "noun",
+  "th": "หมวกกันน็อก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Always wear a helmet on a motorbike.",
+    "th": "ใส่หมวกกันน็อกทุกครั้งที่ขี่มอเตอร์ไซค์"
+   },
+   {
+    "en": "The rental shop gave us two helmets.",
+    "th": "ร้านเช่ารถให้หมวกกันน็อกเรามาสองใบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-028",
+  "word": "flight attendant",
+  "ipa": "/flaɪt əˈtɛndənt/",
+  "pos": "noun",
+  "th": "พนักงานต้อนรับบนเครื่องบิน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The flight attendant brought us some water.",
+    "th": "พนักงานต้อนรับบนเครื่องบินนำน้ำมาให้เรา"
+   },
+   {
+    "en": "Ask the flight attendant for a blanket.",
+    "th": "ขอผ้าห่มจากพนักงานต้อนรับบนเครื่องบินสิ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-029",
+  "word": "seat belt",
+  "ipa": "/sit bɛlt/",
+  "pos": "noun",
+  "th": "เข็มขัดนิรภัย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Please fasten your seat belt now.",
+    "th": "กรุณารัดเข็มขัดนิรภัยตอนนี้"
+   },
+   {
+    "en": "Always wear a seat belt in the car.",
+    "th": "คาดเข็มขัดนิรภัยทุกครั้งเวลานั่งรถ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-030",
+  "word": "window seat",
+  "ipa": "/ˈwɪndoʊ sit/",
+  "pos": "noun",
+  "th": "ที่นั่งริมหน้าต่าง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can I have a window seat, please?",
+    "th": "ขอที่นั่งริมหน้าต่างได้ไหม"
+   },
+   {
+    "en": "I like the window seat because of the view.",
+    "th": "ฉันชอบที่นั่งริมหน้าต่างเพราะเห็นวิว"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-031",
+  "word": "lounge",
+  "ipa": "/laʊndʒ/",
+  "pos": "noun",
+  "th": "ห้องรับรอง, เลานจ์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We waited in the airport lounge for two hours.",
+    "th": "เรารอในห้องรับรองที่สนามบินสองชั่วโมง"
+   },
+   {
+    "en": "The hotel lounge is quiet in the morning.",
+    "th": "เลานจ์ของโรงแรมเงียบในตอนเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-032",
+  "word": "security",
+  "ipa": "/sɪˈkjʊrəti/",
+  "pos": "noun",
+  "th": "จุดตรวจความปลอดภัย, การรักษาความปลอดภัย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We waited in line at security for an hour.",
+    "th": "เรารอคิวที่จุดตรวจความปลอดภัยหนึ่งชั่วโมง"
+   },
+   {
+    "en": "You can't take water through security.",
+    "th": "คุณนำน้ำผ่านจุดตรวจความปลอดภัยไม่ได้"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-033",
+  "word": "passport control",
+  "ipa": "/ˈpæspɔrt kənˈtroʊl/",
+  "pos": "noun",
+  "th": "ด่านตรวจหนังสือเดินทาง, ตม.",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The line at passport control was very long.",
+    "th": "คิวที่ด่านตรวจหนังสือเดินทางยาวมาก"
+   },
+   {
+    "en": "Have your passport ready for passport control.",
+    "th": "เตรียมพาสปอร์ตไว้สำหรับด่านตรวจคนเข้าเมือง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-034",
+  "word": "domestic",
+  "ipa": "/dəˈmɛstɪk/",
+  "pos": "adjective",
+  "th": "ในประเทศ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Domestic flights leave from Terminal 1.",
+    "th": "เที่ยวบินในประเทศออกจากอาคารผู้โดยสาร 1"
+   },
+   {
+    "en": "We took a domestic flight to Chiang Mai.",
+    "th": "เรานั่งเที่ยวบินในประเทศไปเชียงใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-035",
+  "word": "international",
+  "ipa": "/ˌɪntɚˈnæʃənəl/",
+  "pos": "adjective",
+  "th": "ระหว่างประเทศ, นานาชาติ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "This is a big international airport.",
+    "th": "ที่นี่เป็นสนามบินนานาชาติขนาดใหญ่"
+   },
+   {
+    "en": "International flights need more time for check-in.",
+    "th": "เที่ยวบินระหว่างประเทศต้องใช้เวลาเช็กอินนานกว่า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-036",
+  "word": "direct",
+  "ipa": "/dəˈrɛkt/",
+  "pos": "adjective",
+  "th": "ตรง, ไม่ต่อ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Is there a direct flight to Tokyo?",
+    "th": "มีเที่ยวบินตรงไปโตเกียวไหม"
+   },
+   {
+    "en": "The direct train is faster but more expensive.",
+    "th": "รถไฟสายตรงเร็วกว่าแต่แพงกว่า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-037",
+  "word": "connecting flight",
+  "ipa": "/kəˈnɛktɪŋ flaɪt/",
+  "pos": "noun",
+  "th": "เที่ยวบินต่อ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I missed my connecting flight in Dubai.",
+    "th": "ฉันพลาดเที่ยวบินต่อที่ดูไบ"
+   },
+   {
+    "en": "Our connecting flight leaves in one hour.",
+    "th": "เที่ยวบินต่อของเราออกในอีกหนึ่งชั่วโมง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-038",
+  "word": "miss",
+  "ipa": "/mɪs/",
+  "pos": "verb",
+  "th": "พลาด, ไม่ทัน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Hurry up, or we will miss the train!",
+    "th": "รีบหน่อย ไม่งั้นเราจะไม่ทันรถไฟ"
+   },
+   {
+    "en": "She missed her flight because of the traffic.",
+    "th": "เธอตกเครื่องเพราะรถติด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-039",
+  "word": "catch",
+  "ipa": "/kætʃ/",
+  "pos": "verb",
+  "th": "ขึ้น (รถ เรือ เครื่องบิน) ให้ทัน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We need to catch the last bus home.",
+    "th": "เราต้องขึ้นรถเมล์เที่ยวสุดท้ายกลับบ้านให้ทัน"
+   },
+   {
+    "en": "I caught an early flight to Hanoi.",
+    "th": "ฉันขึ้นเครื่องเที่ยวเช้าไปฮานอย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-040",
+  "word": "duty-free",
+  "ipa": "/ˌduti ˈfri/",
+  "pos": "adjective",
+  "th": "ปลอดภาษี",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I bought some chocolate at the duty-free shop.",
+    "th": "ฉันซื้อช็อกโกแลตที่ร้านปลอดภาษี"
+   },
+   {
+    "en": "Duty-free prices are not always cheaper.",
+    "th": "ราคาสินค้าปลอดภาษีไม่ได้ถูกกว่าเสมอไป"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-041",
+  "word": "announcement",
+  "ipa": "/əˈnaʊnsmənt/",
+  "pos": "noun",
+  "th": "ประกาศ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Listen to the announcement about our gate.",
+    "th": "ฟังประกาศเรื่องประตูขึ้นเครื่องของเรานะ"
+   },
+   {
+    "en": "There was an announcement about the delay.",
+    "th": "มีประกาศเรื่องความล่าช้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-042",
+  "word": "cable car",
+  "ipa": "/ˈkeɪbəl kɑr/",
+  "pos": "noun",
+  "th": "กระเช้าลอยฟ้า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We took the cable car up the mountain.",
+    "th": "เรานั่งกระเช้าลอยฟ้าขึ้นภูเขา"
+   },
+   {
+    "en": "The view from the cable car was amazing.",
+    "th": "วิวจากกระเช้าลอยฟ้าสวยมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-043",
+  "word": "weigh",
+  "ipa": "/weɪ/",
+  "pos": "verb",
+  "th": "ชั่งน้ำหนัก, มีน้ำหนัก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "My suitcase weighs twenty kilos.",
+    "th": "กระเป๋าเดินทางของฉันหนักยี่สิบกิโล"
+   },
+   {
+    "en": "They weighed our bags at the check-in desk.",
+    "th": "เขาชั่งกระเป๋าเราที่เคาน์เตอร์เช็กอิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-044",
+  "word": "overweight",
+  "ipa": "/ˌoʊvɚˈweɪt/",
+  "pos": "adjective",
+  "th": "น้ำหนักเกิน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "My bag was overweight, so I paid extra.",
+    "th": "กระเป๋าฉันน้ำหนักเกิน เลยต้องจ่ายเพิ่ม"
+   },
+   {
+    "en": "Overweight bags cost a lot on this airline.",
+    "th": "กระเป๋าน้ำหนักเกินของสายการบินนี้แพงมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-045",
+  "word": "layover",
+  "ipa": "/ˈleɪˌoʊvɚ/",
+  "pos": "noun",
+  "th": "การแวะพักเปลี่ยนเครื่อง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We have a three-hour layover in Singapore.",
+    "th": "เราต้องแวะเปลี่ยนเครื่องที่สิงคโปร์สามชั่วโมง"
+   },
+   {
+    "en": "I slept at the airport during my layover.",
+    "th": "ฉันนอนที่สนามบินระหว่างรอเปลี่ยนเครื่อง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-046",
+  "word": "nonstop",
+  "ipa": "/ˌnɑnˈstɑp/",
+  "pos": "adjective",
+  "th": "บินตรง, ไม่แวะพัก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We took a nonstop flight to London.",
+    "th": "เรานั่งเที่ยวบินตรงไปลอนดอน"
+   },
+   {
+    "en": "Nonstop flights are usually more expensive.",
+    "th": "เที่ยวบินตรงมักจะแพงกว่า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-047",
+  "word": "runway",
+  "ipa": "/ˈrʌnˌweɪ/",
+  "pos": "noun",
+  "th": "รันเวย์, ทางวิ่งเครื่องบิน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The plane is waiting on the runway.",
+    "th": "เครื่องบินกำลังรออยู่บนรันเวย์"
+   },
+   {
+    "en": "We could see the runway from the window.",
+    "th": "เรามองเห็นรันเวย์จากหน้าต่าง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-048",
+  "word": "boat trip",
+  "ipa": "/boʊt trɪp/",
+  "pos": "noun",
+  "th": "การนั่งเรือเที่ยว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We went on a boat trip around the islands.",
+    "th": "เรานั่งเรือเที่ยวรอบเกาะต่าง ๆ"
+   },
+   {
+    "en": "The boat trip takes about three hours.",
+    "th": "การนั่งเรือเที่ยวใช้เวลาประมาณสามชั่วโมง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-049",
+  "word": "tram",
+  "ipa": "/træm/",
+  "pos": "noun",
+  "th": "รถราง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "You can take a tram to the old town.",
+    "th": "คุณนั่งรถรางไปเมืองเก่าได้"
+   },
+   {
+    "en": "The tram stops right in front of our hotel.",
+    "th": "รถรางจอดตรงหน้าโรงแรมเราเลย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-050",
+  "word": "ferry",
+  "ipa": "/ˈfɛri/",
+  "pos": "noun",
+  "th": "เรือข้ามฟาก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We took the ferry to the island.",
+    "th": "เรานั่งเรือข้ามฟากไปที่เกาะ"
+   },
+   {
+    "en": "The last ferry leaves at six o'clock.",
+    "th": "เรือข้ามฟากเที่ยวสุดท้ายออกตอนหกโมง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-051",
+  "word": "harbor",
+  "ipa": "/ˈhɑrbɚ/",
+  "pos": "noun",
+  "th": "ท่าเรือ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There are many small boats in the harbor.",
+    "th": "มีเรือเล็ก ๆ มากมายในท่าเรือ"
+   },
+   {
+    "en": "We ate fresh fish near the harbor.",
+    "th": "เรากินปลาสด ๆ ใกล้ท่าเรือ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-052",
+  "word": "railroad",
+  "ipa": "/ˈreɪlˌroʊd/",
+  "pos": "noun",
+  "th": "ทางรถไฟ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The old railroad goes through the mountains.",
+    "th": "ทางรถไฟสายเก่าผ่านภูเขา"
+   },
+   {
+    "en": "Our hotel is next to the railroad station.",
+    "th": "โรงแรมของเราอยู่ข้างสถานีรถไฟ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-053",
+  "word": "conductor",
+  "ipa": "/kənˈdʌktɚ/",
+  "pos": "noun",
+  "th": "พนักงานตรวจตั๋ว, กระเป๋ารถ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The conductor checked our tickets on the train.",
+    "th": "พนักงานตรวจตั๋วตรวจตั๋วของเราบนรถไฟ"
+   },
+   {
+    "en": "Ask the conductor where to get off.",
+    "th": "ถามพนักงานบนรถว่าต้องลงที่ไหน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-054",
+  "word": "ticket office",
+  "ipa": "/ˈtɪkɪt ˈɔfɪs/",
+  "pos": "noun",
+  "th": "ห้องขายตั๋ว, ช่องขายตั๋ว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The ticket office opens at seven.",
+    "th": "ช่องขายตั๋วเปิดตอนเจ็ดโมง"
+   },
+   {
+    "en": "You can buy a train pass at the ticket office.",
+    "th": "คุณซื้อบัตรโดยสารรถไฟได้ที่ห้องขายตั๋ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-055",
+  "word": "ticket machine",
+  "ipa": "/ˈtɪkɪt məˈʃin/",
+  "pos": "noun",
+  "th": "ตู้ขายตั๋ว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The ticket machine only takes coins.",
+    "th": "ตู้ขายตั๋วรับแต่เหรียญ"
+   },
+   {
+    "en": "I bought my subway ticket from the ticket machine.",
+    "th": "ฉันซื้อตั๋วรถไฟใต้ดินจากตู้ขายตั๋ว"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-056",
+  "word": "sail",
+  "ipa": "/seɪl/",
+  "pos": "verb",
+  "th": "แล่นเรือ, ล่องเรือ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The ship sails to the island every morning.",
+    "th": "เรือแล่นไปที่เกาะทุกเช้า"
+   },
+   {
+    "en": "We sailed along the coast for a week.",
+    "th": "เราล่องเรือเลียบชายฝั่งหนึ่งสัปดาห์"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-057",
+  "word": "canal",
+  "ipa": "/kəˈnæl/",
+  "pos": "noun",
+  "th": "คลอง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We took a boat along the canal.",
+    "th": "เรานั่งเรือไปตามคลอง"
+   },
+   {
+    "en": "There are many old houses next to the canal.",
+    "th": "มีบ้านเก่ามากมายอยู่ริมคลอง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-058",
+  "word": "transfer",
+  "ipa": "/trænsˈfɝ/",
+  "pos": "verb",
+  "th": "เปลี่ยน (สาย รถ เครื่อง), ต่อ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "You need to transfer to the blue line.",
+    "th": "คุณต้องเปลี่ยนไปสายสีน้ำเงิน"
+   },
+   {
+    "en": "We transferred to another plane in Doha.",
+    "th": "เราเปลี่ยนเครื่องที่โดฮา"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-059",
+  "word": "pier",
+  "ipa": "/pɪr/",
+  "pos": "noun",
+  "th": "ท่าเรือ, สะพานท่าเรือ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The boat leaves from the pier at nine.",
+    "th": "เรือออกจากท่าเรือตอนเก้าโมง"
+   },
+   {
+    "en": "We walked to the end of the pier.",
+    "th": "เราเดินไปจนสุดสะพานท่าเรือ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-060",
+  "word": "route",
+  "ipa": "/rut/",
+  "pos": "noun",
+  "th": "เส้นทาง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "This bus route goes to the beach.",
+    "th": "รถเมล์สายนี้ไปชายหาด"
+   },
+   {
+    "en": "We took a longer route to see the coast.",
+    "th": "เราใช้เส้นทางที่ไกลกว่าเพื่อดูชายฝั่ง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-061",
+  "word": "express",
+  "ipa": "/ɪkˈsprɛs/",
+  "pos": "adjective",
+  "th": "ด่วน, ด่วนพิเศษ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The express train doesn't stop at small stations.",
+    "th": "รถไฟด่วนไม่จอดสถานีเล็ก ๆ"
+   },
+   {
+    "en": "Take the express bus to the airport.",
+    "th": "นั่งรถบัสด่วนไปสนามบิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-062",
+  "word": "cruise",
+  "ipa": "/kruz/",
+  "pos": "noun",
+  "th": "การล่องเรือ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We went on a river cruise at night.",
+    "th": "เราไปล่องเรือในแม่น้ำตอนกลางคืน"
+   },
+   {
+    "en": "My parents want to take a cruise next year.",
+    "th": "พ่อแม่ฉันอยากไปล่องเรือสำราญปีหน้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-063",
+  "word": "rental",
+  "ipa": "/ˈrɛntəl/",
+  "pos": "adjective",
+  "th": "ให้เช่า, ที่เช่า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We picked up the rental car at the airport.",
+    "th": "เรารับรถเช่าที่สนามบิน"
+   },
+   {
+    "en": "The bike rental shop is near the beach.",
+    "th": "ร้านให้เช่าจักรยานอยู่ใกล้ชายหาด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-064",
+  "word": "driver's license",
+  "ipa": "/ˈdraɪvɚz ˈlaɪsəns/",
+  "pos": "noun",
+  "th": "ใบขับขี่",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "You need a driver's license to rent a car.",
+    "th": "คุณต้องมีใบขับขี่ถึงจะเช่ารถได้"
+   },
+   {
+    "en": "I forgot my driver's license at home.",
+    "th": "ฉันลืมใบขับขี่ไว้ที่บ้าน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-065",
+  "word": "gas station",
+  "ipa": "/ɡæs ˈsteɪʃən/",
+  "pos": "noun",
+  "th": "ปั๊มน้ำมัน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Let's stop at the next gas station.",
+    "th": "แวะปั๊มน้ำมันข้างหน้ากันเถอะ"
+   },
+   {
+    "en": "The gas station has a small store and restrooms.",
+    "th": "ปั๊มน้ำมันมีร้านเล็ก ๆ และห้องน้ำ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-066",
+  "word": "fill up",
+  "ipa": "/fɪl ʌp/",
+  "pos": "phrase",
+  "th": "เติม (น้ำมัน) ให้เต็ม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We need to fill up the car before the trip.",
+    "th": "เราต้องเติมน้ำมันให้เต็มก่อนออกเดินทาง"
+   },
+   {
+    "en": "I filled up the tank in the city.",
+    "th": "ฉันเติมน้ำมันเต็มถังในเมือง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-067",
+  "word": "fasten",
+  "ipa": "/ˈfæsən/",
+  "pos": "verb",
+  "th": "รัด, คาด, ติด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Please fasten your seat belt before takeoff.",
+    "th": "กรุณารัดเข็มขัดนิรภัยก่อนเครื่องขึ้น"
+   },
+   {
+    "en": "The children fastened their seat belts in the car.",
+    "th": "เด็ก ๆ คาดเข็มขัดนิรภัยในรถ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-068",
+  "word": "delayed",
+  "ipa": "/dɪˈleɪd/",
+  "pos": "adjective",
+  "th": "ล่าช้า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our flight is delayed by two hours.",
+    "th": "เที่ยวบินของเราล่าช้าสองชั่วโมง"
+   },
+   {
+    "en": "The train was delayed because of the rain.",
+    "th": "รถไฟล่าช้าเพราะฝนตก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-069",
+  "word": "on board",
+  "ipa": "/ɑn bɔrd/",
+  "pos": "phrase",
+  "th": "บนเครื่องบิน เรือ หรือรถไฟ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There are two hundred passengers on board.",
+    "th": "มีผู้โดยสารสองร้อยคนอยู่บนเครื่อง"
+   },
+   {
+    "en": "Food is not free on board this airline.",
+    "th": "อาหารบนเครื่องของสายการบินนี้ไม่ฟรี"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-070",
+  "word": "highway",
+  "ipa": "/ˈhaɪˌweɪ/",
+  "pos": "noun",
+  "th": "ทางหลวง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Take the highway to get there faster.",
+    "th": "ใช้ทางหลวงจะไปถึงเร็วกว่า"
+   },
+   {
+    "en": "There was an accident on the highway.",
+    "th": "มีอุบัติเหตุบนทางหลวง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-071",
+  "word": "speed limit",
+  "ipa": "/spid ˈlɪmɪt/",
+  "pos": "noun",
+  "th": "ความเร็วจำกัด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The speed limit here is fifty kilometers per hour.",
+    "th": "ที่นี่จำกัดความเร็วห้าสิบกิโลเมตรต่อชั่วโมง"
+   },
+   {
+    "en": "Please drive under the speed limit.",
+    "th": "กรุณาขับไม่ให้เกินความเร็วที่กำหนด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-072",
+  "word": "turn",
+  "ipa": "/tɝn/",
+  "pos": "verb",
+  "th": "เลี้ยว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Turn left at the traffic lights.",
+    "th": "เลี้ยวซ้ายที่ไฟแดง"
+   },
+   {
+    "en": "We turned right and found the hotel.",
+    "th": "เราเลี้ยวขวาแล้วก็เจอโรงแรม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-073",
+  "word": "intersection",
+  "ipa": "/ˌɪntɚˈsɛkʃən/",
+  "pos": "noun",
+  "th": "สี่แยก, ทางแยก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Turn right at the next intersection.",
+    "th": "เลี้ยวขวาที่สี่แยกข้างหน้า"
+   },
+   {
+    "en": "The cafe is near a busy intersection.",
+    "th": "ร้านกาแฟอยู่ใกล้สี่แยกที่รถพลุกพล่าน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-074",
+  "word": "belongings",
+  "ipa": "/bɪˈlɔŋɪŋz/",
+  "pos": "noun",
+  "th": "ข้าวของ, สัมภาระส่วนตัว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Please take all your belongings with you.",
+    "th": "กรุณานำสัมภาระของท่านไปให้ครบ"
+   },
+   {
+    "en": "I put my belongings in the hotel safe.",
+    "th": "ฉันเก็บข้าวของไว้ในตู้เซฟของโรงแรม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-075",
+  "word": "valuables",
+  "ipa": "/ˈvæljəbəlz/",
+  "pos": "noun",
+  "th": "ของมีค่า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Don't leave valuables in the car.",
+    "th": "อย่าทิ้งของมีค่าไว้ในรถ"
+   },
+   {
+    "en": "Keep your valuables in a safe place.",
+    "th": "เก็บของมีค่าไว้ในที่ปลอดภัย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-076",
+  "word": "tunnel",
+  "ipa": "/ˈtʌnəl/",
+  "pos": "noun",
+  "th": "อุโมงค์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The train goes through a long tunnel.",
+    "th": "รถไฟวิ่งผ่านอุโมงค์ยาว"
+   },
+   {
+    "en": "It was dark inside the tunnel.",
+    "th": "ในอุโมงค์มืดมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-077",
+  "word": "toll",
+  "ipa": "/toʊl/",
+  "pos": "noun",
+  "th": "ค่าผ่านทาง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We paid a toll to use the highway.",
+    "th": "เราจ่ายค่าผ่านทางเพื่อใช้ทางด่วน"
+   },
+   {
+    "en": "How much is the toll for this bridge?",
+    "th": "ค่าผ่านทางสะพานนี้เท่าไร"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-078",
+  "word": "directions",
+  "ipa": "/dəˈrɛkʃənz/",
+  "pos": "noun",
+  "th": "เส้นทาง, คำบอกทาง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can you give me directions to the station?",
+    "th": "ช่วยบอกทางไปสถานีให้หน่อยได้ไหม"
+   },
+   {
+    "en": "I asked a police officer for directions.",
+    "th": "ฉันถามทางจากตำรวจ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-079",
+  "word": "tire",
+  "ipa": "/taɪɚ/",
+  "pos": "noun",
+  "th": "ยางรถ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Check the tires before a long drive.",
+    "th": "ตรวจยางรถก่อนขับทางไกล"
+   },
+   {
+    "en": "The rental car had old tires.",
+    "th": "รถเช่ามียางเก่า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-080",
+  "word": "flat tire",
+  "ipa": "/flæt taɪɚ/",
+  "pos": "noun",
+  "th": "ยางแบน, ยางรั่ว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We had a flat tire on the way.",
+    "th": "ยางรถเราแบนระหว่างทาง"
+   },
+   {
+    "en": "A man helped us change the flat tire.",
+    "th": "ผู้ชายคนหนึ่งช่วยเราเปลี่ยนยางที่แบน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-081",
+  "word": "break down",
+  "ipa": "/breɪk daʊn/",
+  "pos": "phrase",
+  "th": "(รถ) เสีย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our car broke down in the countryside.",
+    "th": "รถเราเสียกลางชนบท"
+   },
+   {
+    "en": "What should I do if the car breaks down?",
+    "th": "ถ้ารถเสียฉันควรทำยังไง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-082",
+  "word": "accident",
+  "ipa": "/ˈæksɪdənt/",
+  "pos": "noun",
+  "th": "อุบัติเหตุ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There was a car accident near the bridge.",
+    "th": "มีอุบัติเหตุรถชนใกล้สะพาน"
+   },
+   {
+    "en": "Drive slowly so you don't have an accident.",
+    "th": "ขับช้า ๆ จะได้ไม่เกิดอุบัติเหตุ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-083",
+  "word": "pickpocket",
+  "ipa": "/ˈpɪkˌpɑkɪt/",
+  "pos": "noun",
+  "th": "นักล้วงกระเป๋า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Watch out for pickpockets in the market.",
+    "th": "ระวังนักล้วงกระเป๋าในตลาดนะ"
+   },
+   {
+    "en": "A pickpocket took my phone on the subway.",
+    "th": "นักล้วงกระเป๋าขโมยโทรศัพท์ฉันบนรถไฟใต้ดิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-084",
+  "word": "thief",
+  "ipa": "/θif/",
+  "pos": "noun",
+  "th": "ขโมย, หัวขโมย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "A thief took my bag at the beach.",
+    "th": "ขโมยเอากระเป๋าฉันไปที่ชายหาด"
+   },
+   {
+    "en": "The police caught the thief at the station.",
+    "th": "ตำรวจจับขโมยได้ที่สถานี"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-085",
+  "word": "sunburn",
+  "ipa": "/ˈsʌnˌbɝn/",
+  "pos": "noun",
+  "th": "ผิวไหม้แดด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I got a bad sunburn on my first day.",
+    "th": "วันแรกฉันโดนแดดเผาผิวไหม้หนักเลย"
+   },
+   {
+    "en": "Use sunscreen to avoid sunburn.",
+    "th": "ทาครีมกันแดดจะได้ไม่ไหม้แดด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-086",
+  "word": "mosquito",
+  "ipa": "/məˈskitoʊ/",
+  "pos": "noun",
+  "th": "ยุง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There were a lot of mosquitoes at the campsite.",
+    "th": "ที่ลานกางเต็นท์มียุงเยอะมาก"
+   },
+   {
+    "en": "I got many mosquito bites in the jungle.",
+    "th": "ฉันโดนยุงกัดหลายจุดในป่า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-087",
+  "word": "dish",
+  "ipa": "/dɪʃ/",
+  "pos": "noun",
+  "th": "อาหาร (จาน), จาน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Pad thai is a famous Thai dish.",
+    "th": "ผัดไทยเป็นอาหารไทยที่มีชื่อเสียง"
+   },
+   {
+    "en": "What is the most popular dish here?",
+    "th": "ที่นี่อาหารจานไหนขายดีที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-088",
+  "word": "main course",
+  "ipa": "/meɪn kɔrs/",
+  "pos": "noun",
+  "th": "อาหารจานหลัก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "For the main course, I'll have the chicken.",
+    "th": "จานหลักฉันขอเป็นไก่"
+   },
+   {
+    "en": "The main course was big, so I skipped dessert.",
+    "th": "จานหลักเยอะมาก ฉันเลยไม่สั่งของหวาน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-089",
+  "word": "first aid kit",
+  "ipa": "/ˌfɝst ˈeɪd kɪt/",
+  "pos": "noun",
+  "th": "ชุดปฐมพยาบาล",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Always pack a small first aid kit.",
+    "th": "ควรพกชุดปฐมพยาบาลเล็ก ๆ ไปด้วยเสมอ"
+   },
+   {
+    "en": "The first aid kit is in the car.",
+    "th": "ชุดปฐมพยาบาลอยู่ในรถ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-090",
+  "word": "appetizer",
+  "ipa": "/ˈæpəˌtaɪzɚ/",
+  "pos": "noun",
+  "th": "อาหารเรียกน้ำย่อย, ออเดิร์ฟ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Let's share an appetizer before dinner.",
+    "th": "สั่งออเดิร์ฟมาแบ่งกันกินก่อนมื้อเย็นเถอะ"
+   },
+   {
+    "en": "The spring rolls are a good appetizer.",
+    "th": "ปอเปี๊ยะเป็นอาหารเรียกน้ำย่อยที่ดี"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-091",
+  "word": "carsick",
+  "ipa": "/ˈkɑrˌsɪk/",
+  "pos": "adjective",
+  "th": "เมารถ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I get carsick on mountain roads.",
+    "th": "ฉันเมารถเวลาขับบนถนนภูเขา"
+   },
+   {
+    "en": "My son was carsick during the long drive.",
+    "th": "ลูกชายฉันเมารถตอนขับทางไกล"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-092",
+  "word": "snorkeling",
+  "ipa": "/ˈsnɔrkəlɪŋ/",
+  "pos": "noun",
+  "th": "การดำน้ำตื้น",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We went snorkeling and saw many colorful fish.",
+    "th": "เราไปดำน้ำตื้นและเห็นปลาสีสวยหลายตัว"
+   },
+   {
+    "en": "The best snorkeling is near the small island.",
+    "th": "จุดดำน้ำตื้นที่ดีที่สุดอยู่ใกล้เกาะเล็ก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-093",
+  "word": "tasty",
+  "ipa": "/ˈteɪsti/",
+  "pos": "adjective",
+  "th": "อร่อย, รสชาติดี",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "These noodles are cheap and tasty.",
+    "th": "ก๋วยเตี๋ยวนี้ถูกและอร่อย"
+   },
+   {
+    "en": "The hotel breakfast was very tasty.",
+    "th": "อาหารเช้าของโรงแรมอร่อยมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-094",
+  "word": "diving",
+  "ipa": "/ˈdaɪvɪŋ/",
+  "pos": "noun",
+  "th": "การดำน้ำ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Diving is very popular on this island.",
+    "th": "การดำน้ำเป็นที่นิยมมากบนเกาะนี้"
+   },
+   {
+    "en": "I want to take a diving course in Thailand.",
+    "th": "ฉันอยากเรียนดำน้ำที่ประเทศไทย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-095",
+  "word": "takeout",
+  "ipa": "/ˈteɪkˌaʊt/",
+  "pos": "noun",
+  "th": "อาหารกลับบ้าน, อาหารใส่กล่อง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We got takeout and ate in our room.",
+    "th": "เราซื้ออาหารกลับมากินในห้อง"
+   },
+   {
+    "en": "Is this restaurant open for takeout?",
+    "th": "ร้านนี้มีอาหารสั่งกลับบ้านไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-096",
+  "word": "service charge",
+  "ipa": "/ˈsɝvɪs tʃɑrdʒ/",
+  "pos": "noun",
+  "th": "ค่าบริการ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There is a ten percent service charge.",
+    "th": "มีค่าบริการสิบเปอร์เซ็นต์"
+   },
+   {
+    "en": "Is the service charge included in the bill?",
+    "th": "ค่าบริการรวมในบิลแล้วหรือยัง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-097",
+  "word": "seafood",
+  "ipa": "/ˈsiˌfud/",
+  "pos": "noun",
+  "th": "อาหารทะเล",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "This town is famous for fresh seafood.",
+    "th": "เมืองนี้ขึ้นชื่อเรื่องอาหารทะเลสด"
+   },
+   {
+    "en": "I'm allergic to seafood, so no shrimp, please.",
+    "th": "ฉันแพ้อาหารทะเล ไม่ใส่กุ้งนะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-098",
+  "word": "street food",
+  "ipa": "/strit fud/",
+  "pos": "noun",
+  "th": "อาหารริมทาง, สตรีทฟู้ด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Bangkok is famous for its street food.",
+    "th": "กรุงเทพฯ ขึ้นชื่อเรื่องอาหารริมทาง"
+   },
+   {
+    "en": "We tried a lot of street food at the night market.",
+    "th": "เราลองอาหารริมทางหลายอย่างที่ตลาดกลางคืน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-099",
+  "word": "traditional",
+  "ipa": "/trəˈdɪʃənəl/",
+  "pos": "adjective",
+  "th": "ดั้งเดิม, แบบดั้งเดิม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We ate a traditional meal in the village.",
+    "th": "เรากินอาหารแบบดั้งเดิมในหมู่บ้าน"
+   },
+   {
+    "en": "The dancers wore traditional clothes.",
+    "th": "นักเต้นสวมชุดแบบดั้งเดิม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-100",
+  "word": "recommend",
+  "ipa": "/ˌrɛkəˈmɛnd/",
+  "pos": "verb",
+  "th": "แนะนำ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Can you recommend a good restaurant near here?",
+    "th": "ช่วยแนะนำร้านอาหารดี ๆ แถวนี้ได้ไหม"
+   },
+   {
+    "en": "The waiter recommended the grilled fish.",
+    "th": "พนักงานเสิร์ฟแนะนำปลาย่าง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-101",
+  "word": "taste",
+  "ipa": "/teɪst/",
+  "pos": "verb",
+  "th": "ชิม, มีรสชาติ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "This curry tastes a little sweet.",
+    "th": "แกงนี้รสชาติหวานนิดหน่อย"
+   },
+   {
+    "en": "Would you like to taste the local wine?",
+    "th": "อยากชิมไวน์ท้องถิ่นไหม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-102",
+  "word": "sour",
+  "ipa": "/ˈsaʊɚ/",
+  "pos": "adjective",
+  "th": "เปรี้ยว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Tom yum soup is spicy and sour.",
+    "th": "ต้มยำมีรสเผ็ดและเปรี้ยว"
+   },
+   {
+    "en": "This fruit is too sour for me.",
+    "th": "ผลไม้นี้เปรี้ยวเกินไปสำหรับฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-103",
+  "word": "salty",
+  "ipa": "/ˈsɔlti/",
+  "pos": "adjective",
+  "th": "เค็ม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The soup was too salty for me.",
+    "th": "ซุปเค็มเกินไปสำหรับฉัน"
+   },
+   {
+    "en": "I like salty snacks on long trips.",
+    "th": "ฉันชอบขนมรสเค็มเวลาเดินทางไกล"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-104",
+  "word": "buffet",
+  "ipa": "/bəˈfeɪ/",
+  "pos": "noun",
+  "th": "บุฟเฟต์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The hotel has a breakfast buffet every morning.",
+    "th": "โรงแรมมีบุฟเฟต์อาหารเช้าทุกเช้า"
+   },
+   {
+    "en": "We ate too much at the seafood buffet.",
+    "th": "เรากินเยอะเกินไปที่บุฟเฟต์อาหารทะเล"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-105",
+  "word": "peaceful",
+  "ipa": "/ˈpisfəl/",
+  "pos": "adjective",
+  "th": "สงบ, เงียบสงบ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The village is quiet and peaceful.",
+    "th": "หมู่บ้านนี้เงียบและสงบ"
+   },
+   {
+    "en": "We spent a peaceful morning by the lake.",
+    "th": "เราใช้เวลาช่วงเช้าอย่างสงบริมทะเลสาบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-106",
+  "word": "historic",
+  "ipa": "/hɪˈstɔrɪk/",
+  "pos": "adjective",
+  "th": "เก่าแก่, ทางประวัติศาสตร์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Ayutthaya is a historic city.",
+    "th": "อยุธยาเป็นเมืองประวัติศาสตร์"
+   },
+   {
+    "en": "We walked around the historic center.",
+    "th": "เราเดินเที่ยวรอบย่านเมืองเก่าทางประวัติศาสตร์"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-107",
+  "word": "ancient",
+  "ipa": "/ˈeɪnʃənt/",
+  "pos": "adjective",
+  "th": "โบราณ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We visited an ancient temple in the hills.",
+    "th": "เราไปเที่ยววัดโบราณบนเนินเขา"
+   },
+   {
+    "en": "The city has many ancient buildings.",
+    "th": "เมืองนี้มีอาคารโบราณมากมาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-108",
+  "word": "modern",
+  "ipa": "/ˈmɑdɚn/",
+  "pos": "adjective",
+  "th": "ทันสมัย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The new airport is big and modern.",
+    "th": "สนามบินใหม่ใหญ่และทันสมัย"
+   },
+   {
+    "en": "Our hotel room was modern and clean.",
+    "th": "ห้องพักโรงแรมของเราทันสมัยและสะอาด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-109",
+  "word": "surfing",
+  "ipa": "/ˈsɝfɪŋ/",
+  "pos": "noun",
+  "th": "การโต้คลื่น, การเล่นเซิร์ฟ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "This beach is great for surfing.",
+    "th": "ชายหาดนี้เหมาะกับการเล่นเซิร์ฟมาก"
+   },
+   {
+    "en": "We had a surfing lesson in the morning.",
+    "th": "เราเรียนโต้คลื่นตอนเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-110",
+  "word": "popular",
+  "ipa": "/ˈpɑpjəlɚ/",
+  "pos": "adjective",
+  "th": "เป็นที่นิยม, ยอดนิยม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Chiang Mai is popular with tourists.",
+    "th": "เชียงใหม่เป็นที่นิยมในหมู่นักท่องเที่ยว"
+   },
+   {
+    "en": "This cafe is very popular, so book early.",
+    "th": "ร้านนี้คนนิยมมาก จองแต่เนิ่น ๆ นะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-111",
+  "word": "lovely",
+  "ipa": "/ˈlʌvli/",
+  "pos": "adjective",
+  "th": "น่ารัก, สวยงาม, ดีมาก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We had a lovely time in Japan.",
+    "th": "เราเที่ยวญี่ปุ่นกันอย่างมีความสุขมาก"
+   },
+   {
+    "en": "The hotel has a lovely garden.",
+    "th": "โรงแรมมีสวนที่สวยงาม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-112",
+  "word": "amazing",
+  "ipa": "/əˈmeɪzɪŋ/",
+  "pos": "adjective",
+  "th": "น่าทึ่ง, สุดยอด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The view from the mountain was amazing.",
+    "th": "วิวจากบนภูเขาสวยสุดยอด"
+   },
+   {
+    "en": "We had an amazing trip to Vietnam.",
+    "th": "เราไปเที่ยวเวียดนามมาแบบสุดยอดมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-113",
+  "word": "wonderful",
+  "ipa": "/ˈwʌndɚfəl/",
+  "pos": "adjective",
+  "th": "ยอดเยี่ยม, วิเศษ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Thank you for a wonderful holiday.",
+    "th": "ขอบคุณสำหรับวันหยุดที่ยอดเยี่ยม"
+   },
+   {
+    "en": "The food on the island was wonderful.",
+    "th": "อาหารบนเกาะอร่อยมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-114",
+  "word": "old town",
+  "ipa": "/oʊld taʊn/",
+  "pos": "noun",
+  "th": "เมืองเก่า, ย่านเมืองเก่า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our hotel is in the old town.",
+    "th": "โรงแรมของเราอยู่ในย่านเมืองเก่า"
+   },
+   {
+    "en": "We walked around the old town all day.",
+    "th": "เราเดินเที่ยวเมืองเก่าทั้งวัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-115",
+  "word": "kayak",
+  "ipa": "/ˈkaɪæk/",
+  "pos": "noun",
+  "th": "เรือคายัค",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We rented a kayak to explore the bay.",
+    "th": "เราเช่าเรือคายัคพายเที่ยวรอบอ่าว"
+   },
+   {
+    "en": "Two people can sit in this kayak.",
+    "th": "เรือคายัคลำนี้นั่งได้สองคน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-116",
+  "word": "countryside",
+  "ipa": "/ˈkʌntriˌsaɪd/",
+  "pos": "noun",
+  "th": "ชนบท",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We rented bikes and rode through the countryside.",
+    "th": "เราเช่าจักรยานปั่นไปตามชนบท"
+   },
+   {
+    "en": "I love the fresh air in the countryside.",
+    "th": "ฉันชอบอากาศบริสุทธิ์ในชนบท"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-117",
+  "word": "night market",
+  "ipa": "/naɪt ˈmɑrkɪt/",
+  "pos": "noun",
+  "th": "ตลาดกลางคืน, ตลาดนัดกลางคืน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We ate dinner at the night market.",
+    "th": "เรากินมื้อเย็นที่ตลาดกลางคืน"
+   },
+   {
+    "en": "The night market is open every Friday.",
+    "th": "ตลาดกลางคืนเปิดทุกวันศุกร์"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-118",
+  "word": "food court",
+  "ipa": "/fud kɔrt/",
+  "pos": "noun",
+  "th": "ศูนย์อาหาร, ฟู้ดคอร์ต",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The food court is on the top floor.",
+    "th": "ศูนย์อาหารอยู่ชั้นบนสุด"
+   },
+   {
+    "en": "We had a quick lunch at the food court.",
+    "th": "เรากินมื้อเที่ยงเร็ว ๆ ที่ศูนย์อาหาร"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-119",
+  "word": "vendor",
+  "ipa": "/ˈvɛndɚ/",
+  "pos": "noun",
+  "th": "พ่อค้าแม่ค้า, คนขายของ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The street vendor sold us some fresh mango.",
+    "th": "แม่ค้าริมทางขายมะม่วงสดให้เรา"
+   },
+   {
+    "en": "Many vendors speak a little English.",
+    "th": "พ่อค้าแม่ค้าหลายคนพูดภาษาอังกฤษได้นิดหน่อย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-120",
+  "word": "coast",
+  "ipa": "/koʊst/",
+  "pos": "noun",
+  "th": "ชายฝั่ง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We drove along the coast to the next town.",
+    "th": "เราขับรถเลียบชายฝั่งไปเมืองถัดไป"
+   },
+   {
+    "en": "There are many beaches on the east coast.",
+    "th": "ชายฝั่งตะวันออกมีชายหาดหลายแห่ง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-121",
+  "word": "stall",
+  "ipa": "/stɔl/",
+  "pos": "noun",
+  "th": "แผงลอย, ร้านแผง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I bought a hat from a small stall.",
+    "th": "ฉันซื้อหมวกจากแผงเล็ก ๆ"
+   },
+   {
+    "en": "The noodle stall opens late at night.",
+    "th": "ร้านก๋วยเตี๋ยวแผงลอยเปิดตอนดึก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-122",
+  "word": "castle",
+  "ipa": "/ˈkæsəl/",
+  "pos": "noun",
+  "th": "ปราสาท",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We visited an old castle in Scotland.",
+    "th": "เราไปเที่ยวปราสาทเก่าในสกอตแลนด์"
+   },
+   {
+    "en": "The castle is open to visitors every day.",
+    "th": "ปราสาทเปิดให้นักท่องเที่ยวเข้าชมทุกวัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-123",
+  "word": "palace",
+  "ipa": "/ˈpæləs/",
+  "pos": "noun",
+  "th": "พระราชวัง, วัง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The Grand Palace is very beautiful.",
+    "th": "พระบรมมหาราชวังสวยงามมาก"
+   },
+   {
+    "en": "You must wear long pants in the palace.",
+    "th": "ต้องใส่กางเกงขายาวเข้าในวัง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-124",
+  "word": "price tag",
+  "ipa": "/praɪs tæɡ/",
+  "pos": "noun",
+  "th": "ป้ายราคา",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "This shirt doesn't have a price tag.",
+    "th": "เสื้อตัวนี้ไม่มีป้ายราคา"
+   },
+   {
+    "en": "Look at the price tag before you buy.",
+    "th": "ดูป้ายราคาก่อนซื้อนะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-125",
+  "word": "gallery",
+  "ipa": "/ˈɡæləri/",
+  "pos": "noun",
+  "th": "หอศิลป์, แกลเลอรี",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The art gallery is free on Sundays.",
+    "th": "หอศิลป์เข้าฟรีทุกวันอาทิตย์"
+   },
+   {
+    "en": "We saw some local paintings at the gallery.",
+    "th": "เราได้ดูภาพวาดของศิลปินท้องถิ่นที่แกลเลอรี"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-126",
+  "word": "square",
+  "ipa": "/skwɛr/",
+  "pos": "noun",
+  "th": "จัตุรัส, ลานกว้าง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There is a big market in the main square.",
+    "th": "มีตลาดใหญ่ที่จัตุรัสกลางเมือง"
+   },
+   {
+    "en": "Let's meet in the square near the church.",
+    "th": "เจอกันที่ลานกว้างใกล้โบสถ์นะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-127",
+  "word": "adapter",
+  "ipa": "/əˈdæptɚ/",
+  "pos": "noun",
+  "th": "ปลั๊กแปลง, อะแดปเตอร์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "You need an adapter for the plugs here.",
+    "th": "คุณต้องใช้ปลั๊กแปลงกับปลั๊กไฟที่นี่"
+   },
+   {
+    "en": "I forgot my adapter, so I bought a new one.",
+    "th": "ฉันลืมปลั๊กแปลงเลยซื้ออันใหม่"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-128",
+  "word": "statue",
+  "ipa": "/ˈstætʃu/",
+  "pos": "noun",
+  "th": "รูปปั้น",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There is a big statue in the park.",
+    "th": "มีรูปปั้นขนาดใหญ่ในสวนสาธารณะ"
+   },
+   {
+    "en": "Tourists take photos in front of the statue.",
+    "th": "นักท่องเที่ยวถ่ายรูปหน้ารูปปั้น"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-129",
+  "word": "tower",
+  "ipa": "/ˈtaʊɚ/",
+  "pos": "noun",
+  "th": "หอคอย, ตึกสูง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "You can see the whole city from the tower.",
+    "th": "จากบนหอคอยมองเห็นทั้งเมือง"
+   },
+   {
+    "en": "We went up the tower by elevator.",
+    "th": "เราขึ้นหอคอยด้วยลิฟต์"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-130",
+  "word": "waterfall",
+  "ipa": "/ˈwɔtɚˌfɔl/",
+  "pos": "noun",
+  "th": "น้ำตก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We swam under a waterfall in the forest.",
+    "th": "เราว่ายน้ำใต้น้ำตกในป่า"
+   },
+   {
+    "en": "The waterfall is a short walk from here.",
+    "th": "น้ำตกอยู่ห่างจากที่นี่เดินไปไม่ไกล"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-131",
+  "word": "forest",
+  "ipa": "/ˈfɔrɪst/",
+  "pos": "noun",
+  "th": "ป่า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We walked through the forest for three hours.",
+    "th": "เราเดินผ่านป่าสามชั่วโมง"
+   },
+   {
+    "en": "Don't go into the forest alone.",
+    "th": "อย่าเข้าป่าคนเดียว"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-132",
+  "word": "desert",
+  "ipa": "/ˈdɛzɚt/",
+  "pos": "noun",
+  "th": "ทะเลทราย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We rode camels in the desert.",
+    "th": "เราขี่อูฐในทะเลทราย"
+   },
+   {
+    "en": "It is very hot in the desert during the day.",
+    "th": "ทะเลทรายร้อนมากในตอนกลางวัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-133",
+  "word": "sunset",
+  "ipa": "/ˈsʌnˌsɛt/",
+  "pos": "noun",
+  "th": "พระอาทิตย์ตก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We watched the sunset from the beach.",
+    "th": "เราดูพระอาทิตย์ตกจากชายหาด"
+   },
+   {
+    "en": "The best time to visit is at sunset.",
+    "th": "เวลาที่ดีที่สุดในการไปเที่ยวคือตอนพระอาทิตย์ตก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-134",
+  "word": "crowd",
+  "ipa": "/kraʊd/",
+  "pos": "noun",
+  "th": "ฝูงชน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There was a big crowd at the festival.",
+    "th": "มีคนเยอะมากที่งานเทศกาล"
+   },
+   {
+    "en": "Go early to avoid the crowds.",
+    "th": "ไปแต่เช้าจะได้ไม่เจอคนเยอะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-135",
+  "word": "SIM card",
+  "ipa": "/ˈsɪm kɑrd/",
+  "pos": "noun",
+  "th": "ซิมการ์ด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I bought a local SIM card at the airport.",
+    "th": "ฉันซื้อซิมการ์ดท้องถิ่นที่สนามบิน"
+   },
+   {
+    "en": "A tourist SIM card is cheap here.",
+    "th": "ซิมการ์ดนักท่องเที่ยวที่นี่ราคาถูก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-136",
+  "word": "information desk",
+  "ipa": "/ˌɪnfɚˈmeɪʃən dɛsk/",
+  "pos": "noun",
+  "th": "เคาน์เตอร์ประชาสัมพันธ์, จุดบริการข้อมูล",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Ask at the information desk for a city map.",
+    "th": "ขอแผนที่เมืองได้ที่เคาน์เตอร์ประชาสัมพันธ์"
+   },
+   {
+    "en": "The information desk is near gate five.",
+    "th": "จุดบริการข้อมูลอยู่ใกล้ประตูห้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-137",
+  "word": "camping",
+  "ipa": "/ˈkæmpɪŋ/",
+  "pos": "noun",
+  "th": "การตั้งแคมป์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We went camping in the national park.",
+    "th": "เราไปตั้งแคมป์ในอุทยานแห่งชาติ"
+   },
+   {
+    "en": "Camping is cheaper than staying in a hotel.",
+    "th": "การตั้งแคมป์ถูกกว่าพักโรงแรม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-138",
+  "word": "guidebook",
+  "ipa": "/ˈɡaɪdˌbʊk/",
+  "pos": "noun",
+  "th": "หนังสือนำเที่ยว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I read the guidebook on the plane.",
+    "th": "ฉันอ่านหนังสือนำเที่ยวบนเครื่องบิน"
+   },
+   {
+    "en": "The guidebook says this restaurant is very good.",
+    "th": "หนังสือนำเที่ยวบอกว่าร้านนี้ดีมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-139",
+  "word": "brochure",
+  "ipa": "/broʊˈʃʊr/",
+  "pos": "noun",
+  "th": "โบรชัวร์, แผ่นพับ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I took a brochure about boat tours.",
+    "th": "ฉันหยิบโบรชัวร์เรื่องทัวร์ล่องเรือมา"
+   },
+   {
+    "en": "The hotel has brochures for local trips.",
+    "th": "โรงแรมมีแผ่นพับเรื่องทริปเที่ยวในท้องถิ่น"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-140",
+  "word": "postcard",
+  "ipa": "/ˈpoʊstˌkɑrd/",
+  "pos": "noun",
+  "th": "โปสการ์ด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I sent a postcard to my grandmother.",
+    "th": "ฉันส่งโปสการ์ดถึงคุณยาย"
+   },
+   {
+    "en": "You can buy postcards at the gift shop.",
+    "th": "คุณซื้อโปสการ์ดได้ที่ร้านขายของที่ระลึก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-141",
+  "word": "travel agent",
+  "ipa": "/ˈtrævəl ˈeɪdʒənt/",
+  "pos": "noun",
+  "th": "ตัวแทนท่องเที่ยว, บริษัททัวร์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The travel agent found us a cheap flight.",
+    "th": "ตัวแทนท่องเที่ยวหาเที่ยวบินราคาถูกให้เรา"
+   },
+   {
+    "en": "My mother always books trips through a travel agent.",
+    "th": "แม่ของฉันจองทริปผ่านบริษัททัวร์เสมอ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-142",
+  "word": "entrance",
+  "ipa": "/ˈɛntrəns/",
+  "pos": "noun",
+  "th": "ทางเข้า, การเข้าชม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The entrance to the museum is on the left.",
+    "th": "ทางเข้าพิพิธภัณฑ์อยู่ทางซ้าย"
+   },
+   {
+    "en": "Entrance is free for children.",
+    "th": "เด็กเข้าชมฟรี"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-143",
+  "word": "exit",
+  "ipa": "/ˈɛɡzɪt/",
+  "pos": "noun",
+  "th": "ทางออก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Where is the exit to the street?",
+    "th": "ทางออกไปถนนอยู่ตรงไหน"
+   },
+   {
+    "en": "Take exit four from the subway station.",
+    "th": "ออกทางออกที่สี่ของสถานีรถไฟใต้ดิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-144",
+  "word": "opening hours",
+  "ipa": "/ˈoʊpənɪŋ ˈaʊɚz/",
+  "pos": "noun",
+  "th": "เวลาทำการ, เวลาเปิด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "What are the opening hours of the museum?",
+    "th": "พิพิธภัณฑ์เปิดกี่โมงถึงกี่โมง"
+   },
+   {
+    "en": "Check the opening hours before you go.",
+    "th": "เช็กเวลาเปิดก่อนไปนะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-145",
+  "word": "attraction",
+  "ipa": "/əˈtrækʃən/",
+  "pos": "noun",
+  "th": "สถานที่ท่องเที่ยว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The zoo is a popular attraction for families.",
+    "th": "สวนสัตว์เป็นสถานที่ท่องเที่ยวยอดนิยมของครอบครัว"
+   },
+   {
+    "en": "We visited all the main attractions in two days.",
+    "th": "เราเที่ยวสถานที่สำคัญครบในสองวัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-146",
+  "word": "visitor",
+  "ipa": "/ˈvɪzɪtɚ/",
+  "pos": "noun",
+  "th": "ผู้มาเยือน, นักท่องเที่ยว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The temple gets many visitors every day.",
+    "th": "วัดนี้มีผู้มาเยือนจำนวนมากทุกวัน"
+   },
+   {
+    "en": "Visitors must not touch the paintings.",
+    "th": "ผู้เข้าชมห้ามจับภาพวาด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-147",
+  "word": "adventure",
+  "ipa": "/ədˈvɛntʃɚ/",
+  "pos": "noun",
+  "th": "การผจญภัย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Our trip to the jungle was a real adventure.",
+    "th": "ทริปไปป่าของเราเป็นการผจญภัยจริง ๆ"
+   },
+   {
+    "en": "My brother loves travel and adventure.",
+    "th": "พี่ชายฉันรักการเดินทางและการผจญภัย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-148",
+  "word": "sunbathe",
+  "ipa": "/ˈsʌnˌbeɪð/",
+  "pos": "verb",
+  "th": "อาบแดด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We sunbathed on the beach all afternoon.",
+    "th": "เราอาบแดดที่ชายหาดทั้งบ่าย"
+   },
+   {
+    "en": "Many tourists like to sunbathe by the pool.",
+    "th": "นักท่องเที่ยวหลายคนชอบอาบแดดริมสระ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-149",
+  "word": "sunscreen",
+  "ipa": "/ˈsʌnˌskrin/",
+  "pos": "noun",
+  "th": "ครีมกันแดด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Put on some sunscreen before you go out.",
+    "th": "ทาครีมกันแดดก่อนออกไปข้างนอก"
+   },
+   {
+    "en": "I forgot my sunscreen and got sunburned.",
+    "th": "ฉันลืมครีมกันแดดเลยโดนแดดเผา"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-150",
+  "word": "swimsuit",
+  "ipa": "/ˈswɪmˌsut/",
+  "pos": "noun",
+  "th": "ชุดว่ายน้ำ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Don't forget to pack your swimsuit.",
+    "th": "อย่าลืมเก็บชุดว่ายน้ำใส่กระเป๋านะ"
+   },
+   {
+    "en": "I bought a new swimsuit for the trip.",
+    "th": "ฉันซื้อชุดว่ายน้ำใหม่ไว้สำหรับทริปนี้"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-151",
+  "word": "viewpoint",
+  "ipa": "/ˈvjuˌpɔɪnt/",
+  "pos": "noun",
+  "th": "จุดชมวิว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We drove to the viewpoint to see the sunrise.",
+    "th": "เราขับรถไปจุดชมวิวเพื่อดูพระอาทิตย์ขึ้น"
+   },
+   {
+    "en": "There are many people at the viewpoint today.",
+    "th": "วันนี้มีคนเยอะที่จุดชมวิว"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-152",
+  "word": "hiking",
+  "ipa": "/ˈhaɪkɪŋ/",
+  "pos": "noun",
+  "th": "การเดินป่า, การเดินเขา",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We went hiking in the mountains last weekend.",
+    "th": "สุดสัปดาห์ที่แล้วเราไปเดินเขา"
+   },
+   {
+    "en": "Wear good shoes for hiking.",
+    "th": "ใส่รองเท้าดี ๆ ไปเดินป่านะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-153",
+  "word": "take a photo",
+  "ipa": "/teɪk ə ˈfoʊtoʊ/",
+  "pos": "phrase",
+  "th": "ถ่ายรูป",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Could you take a photo of us, please?",
+    "th": "ช่วยถ่ายรูปให้พวกเราหน่อยได้ไหม"
+   },
+   {
+    "en": "You can't take photos inside the palace.",
+    "th": "ห้ามถ่ายรูปข้างในพระราชวัง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-154",
+  "word": "day trip",
+  "ipa": "/deɪ trɪp/",
+  "pos": "noun",
+  "th": "ทริปไปเช้าเย็นกลับ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We took a day trip to the floating market.",
+    "th": "เราไปเที่ยวตลาดน้ำแบบเช้าไปเย็นกลับ"
+   },
+   {
+    "en": "The island is good for a day trip.",
+    "th": "เกาะนี้เหมาะกับการไปเช้าเย็นกลับ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-155",
+  "word": "resort",
+  "ipa": "/rɪˈzɔrt/",
+  "pos": "noun",
+  "th": "รีสอร์ต",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We stayed at a beach resort in Krabi.",
+    "th": "เราพักที่รีสอร์ตริมหาดในกระบี่"
+   },
+   {
+    "en": "The resort has three pools and a spa.",
+    "th": "รีสอร์ตนี้มีสระว่ายน้ำสามสระและสปา"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-156",
+  "word": "national park",
+  "ipa": "/ˈnæʃənəl pɑrk/",
+  "pos": "noun",
+  "th": "อุทยานแห่งชาติ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We saw elephants in the national park.",
+    "th": "เราเห็นช้างในอุทยานแห่งชาติ"
+   },
+   {
+    "en": "You have to pay to enter the national park.",
+    "th": "ต้องจ่ายเงินเพื่อเข้าอุทยานแห่งชาติ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-157",
+  "word": "aquarium",
+  "ipa": "/əˈkwɛriəm/",
+  "pos": "noun",
+  "th": "พิพิธภัณฑ์สัตว์น้ำ, อควาเรียม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The kids loved the sharks at the aquarium.",
+    "th": "เด็ก ๆ ชอบฉลามที่อควาเรียมมาก"
+   },
+   {
+    "en": "We went to the aquarium on a rainy day.",
+    "th": "เราไปพิพิธภัณฑ์สัตว์น้ำในวันที่ฝนตก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-158",
+  "word": "theme park",
+  "ipa": "/θim pɑrk/",
+  "pos": "noun",
+  "th": "สวนสนุก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We spent all day at the theme park.",
+    "th": "เราอยู่ที่สวนสนุกทั้งวัน"
+   },
+   {
+    "en": "The theme park is busy during school holidays.",
+    "th": "สวนสนุกคนเยอะช่วงปิดเทอม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-159",
+  "word": "ATM",
+  "ipa": "/ˌeɪ ti ˈɛm/",
+  "pos": "noun",
+  "th": "ตู้เอทีเอ็ม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Is there an ATM near the hotel?",
+    "th": "ใกล้โรงแรมมีตู้เอทีเอ็มไหม"
+   },
+   {
+    "en": "I took some cash out of the ATM.",
+    "th": "ฉันกดเงินสดจากตู้เอทีเอ็ม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-160",
+  "word": "festival",
+  "ipa": "/ˈfɛstəvəl/",
+  "pos": "noun",
+  "th": "เทศกาล",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We went to a music festival in Spain.",
+    "th": "เราไปเทศกาลดนตรีที่สเปน"
+   },
+   {
+    "en": "Songkran is a famous festival in Thailand.",
+    "th": "สงกรานต์เป็นเทศกาลที่มีชื่อเสียงของไทย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-161",
+  "word": "parade",
+  "ipa": "/pəˈreɪd/",
+  "pos": "noun",
+  "th": "ขบวนพาเหรด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We watched the parade from our hotel window.",
+    "th": "เราดูขบวนพาเหรดจากหน้าต่างโรงแรม"
+   },
+   {
+    "en": "The parade goes through the main street.",
+    "th": "ขบวนพาเหรดเคลื่อนผ่านถนนสายหลัก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-162",
+  "word": "cashier",
+  "ipa": "/kæˈʃɪr/",
+  "pos": "noun",
+  "th": "แคชเชียร์, พนักงานเก็บเงิน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Please pay at the cashier near the door.",
+    "th": "กรุณาชำระเงินที่แคชเชียร์ใกล้ประตู"
+   },
+   {
+    "en": "The cashier gave me a bag for my gifts.",
+    "th": "แคชเชียร์ให้ถุงใส่ของขวัญแก่ฉัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-163",
+  "word": "fireworks",
+  "ipa": "/ˈfaɪɚˌwɝks/",
+  "pos": "noun",
+  "th": "ดอกไม้ไฟ, พลุ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We watched the fireworks on New Year's Eve.",
+    "th": "เราดูพลุในคืนวันสิ้นปี"
+   },
+   {
+    "en": "There are fireworks over the river tonight.",
+    "th": "คืนนี้มีพลุเหนือแม่น้ำ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-164",
+  "word": "cave",
+  "ipa": "/keɪv/",
+  "pos": "noun",
+  "th": "ถ้ำ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We walked into a big cave with a guide.",
+    "th": "เราเดินเข้าไปในถ้ำใหญ่กับไกด์"
+   },
+   {
+    "en": "It is dark and cool inside the cave.",
+    "th": "ข้างในถ้ำมืดและเย็น"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-165",
+  "word": "gift",
+  "ipa": "/ɡɪft/",
+  "pos": "noun",
+  "th": "ของขวัญ, ของฝาก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I bought gifts for my family at the market.",
+    "th": "ฉันซื้อของฝากให้ครอบครัวที่ตลาด"
+   },
+   {
+    "en": "The gift shop is next to the exit.",
+    "th": "ร้านขายของที่ระลึกอยู่ข้างทางออก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-166",
+  "word": "handmade",
+  "ipa": "/ˌhændˈmeɪd/",
+  "pos": "adjective",
+  "th": "ทำด้วยมือ, งานแฮนด์เมด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I bought a handmade bag in the village.",
+    "th": "ฉันซื้อกระเป๋าแฮนด์เมดในหมู่บ้าน"
+   },
+   {
+    "en": "Handmade things are more expensive but very nice.",
+    "th": "ของทำมือแพงกว่าแต่สวยมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-167",
+  "word": "tax",
+  "ipa": "/tæks/",
+  "pos": "noun",
+  "th": "ภาษี",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Is tax included in this price?",
+    "th": "ราคานี้รวมภาษีแล้วหรือยัง"
+   },
+   {
+    "en": "Tourists can get the tax back at the airport.",
+    "th": "นักท่องเที่ยวขอคืนภาษีได้ที่สนามบิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-168",
+  "word": "sale",
+  "ipa": "/seɪl/",
+  "pos": "noun",
+  "th": "การลดราคา, การขาย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Everything in the shop is on sale today.",
+    "th": "วันนี้ของทุกอย่างในร้านลดราคา"
+   },
+   {
+    "en": "I bought these shoes in a sale.",
+    "th": "ฉันซื้อรองเท้าคู่นี้ตอนลดราคา"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-169",
+  "word": "lose",
+  "ipa": "/luz/",
+  "pos": "verb",
+  "th": "ทำหาย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I lost my phone on the train.",
+    "th": "ฉันทำโทรศัพท์หายบนรถไฟ"
+   },
+   {
+    "en": "Don't lose your boarding pass.",
+    "th": "อย่าทำบัตรขึ้นเครื่องหายนะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-170",
+  "word": "steal",
+  "ipa": "/stil/",
+  "pos": "verb",
+  "th": "ขโมย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Someone stole my bag at the station.",
+    "th": "มีคนขโมยกระเป๋าฉันที่สถานี"
+   },
+   {
+    "en": "Be careful, people steal wallets in crowded places.",
+    "th": "ระวังนะ มีคนขโมยกระเป๋าสตางค์ในที่คนเยอะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-171",
+  "word": "valley",
+  "ipa": "/ˈvæli/",
+  "pos": "noun",
+  "th": "หุบเขา",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There is a small village in the valley.",
+    "th": "มีหมู่บ้านเล็ก ๆ อยู่ในหุบเขา"
+   },
+   {
+    "en": "We looked down at the green valley.",
+    "th": "เรามองลงไปที่หุบเขาสีเขียว"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-172",
+  "word": "emergency",
+  "ipa": "/ɪˈmɝdʒənsi/",
+  "pos": "noun",
+  "th": "เหตุฉุกเฉิน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Call this number in an emergency.",
+    "th": "โทรเบอร์นี้เมื่อมีเหตุฉุกเฉิน"
+   },
+   {
+    "en": "The plane landed early because of an emergency.",
+    "th": "เครื่องบินลงจอดก่อนกำหนดเพราะเหตุฉุกเฉิน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-173",
+  "word": "broken",
+  "ipa": "/ˈbroʊkən/",
+  "pos": "adjective",
+  "th": "เสีย, แตก, หัก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The lock on my suitcase is broken.",
+    "th": "กุญแจกระเป๋าเดินทางของฉันเสีย"
+   },
+   {
+    "en": "The TV in our room was broken.",
+    "th": "ทีวีในห้องเราเสีย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-174",
+  "word": "wallet",
+  "ipa": "/ˈwɑlɪt/",
+  "pos": "noun",
+  "th": "กระเป๋าสตางค์",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "I can't find my wallet anywhere.",
+    "th": "ฉันหากระเป๋าสตางค์ไม่เจอเลย"
+   },
+   {
+    "en": "Keep your wallet in your front pocket.",
+    "th": "เก็บกระเป๋าสตางค์ไว้ในกระเป๋ากางเกงด้านหน้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-175",
+  "word": "complain",
+  "ipa": "/kəmˈpleɪn/",
+  "pos": "verb",
+  "th": "บ่น, ร้องเรียน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We complained about the noise in our room.",
+    "th": "เราร้องเรียนเรื่องเสียงดังในห้อง"
+   },
+   {
+    "en": "My dad complained that the soup was cold.",
+    "th": "พ่อของฉันบ่นว่าซุปเย็นชืด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-176",
+  "word": "stuck",
+  "ipa": "/stʌk/",
+  "pos": "adjective",
+  "th": "ติดอยู่, ติดค้าง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We were stuck in traffic for two hours.",
+    "th": "เรารถติดอยู่สองชั่วโมง"
+   },
+   {
+    "en": "I got stuck in the elevator at the hotel.",
+    "th": "ฉันติดอยู่ในลิฟต์ที่โรงแรม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-177",
+  "word": "missing",
+  "ipa": "/ˈmɪsɪŋ/",
+  "pos": "adjective",
+  "th": "หายไป",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "One of my bags is missing.",
+    "th": "กระเป๋าของฉันหายไปหนึ่งใบ"
+   },
+   {
+    "en": "I called the airline about my missing suitcase.",
+    "th": "ฉันโทรหาสายการบินเรื่องกระเป๋าเดินทางที่หาย"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-178",
+  "word": "jungle",
+  "ipa": "/ˈdʒʌŋɡəl/",
+  "pos": "noun",
+  "th": "ป่าดงดิบ, ป่าทึบ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We went on a jungle walk with a local guide.",
+    "th": "เราเดินป่ากับไกด์ท้องถิ่น"
+   },
+   {
+    "en": "It is hot and wet in the jungle.",
+    "th": "ในป่าทึบร้อนและชื้น"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-179",
+  "word": "mistake",
+  "ipa": "/mɪˈsteɪk/",
+  "pos": "noun",
+  "th": "ความผิดพลาด",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "There is a mistake on my hotel bill.",
+    "th": "บิลโรงแรมของฉันมีข้อผิดพลาด"
+   },
+   {
+    "en": "I made a mistake with the date of my flight.",
+    "th": "ฉันจำวันเที่ยวบินผิด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-180",
+  "word": "ambulance",
+  "ipa": "/ˈæmbjələns/",
+  "pos": "noun",
+  "th": "รถพยาบาล",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Please call an ambulance right now!",
+    "th": "ช่วยเรียกรถพยาบาลด่วนเลย"
+   },
+   {
+    "en": "The ambulance took him to the hospital.",
+    "th": "รถพยาบาลพาเขาไปโรงพยาบาล"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-181",
+  "word": "forecast",
+  "ipa": "/ˈfɔrˌkæst/",
+  "pos": "noun",
+  "th": "พยากรณ์อากาศ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The forecast says it will rain tomorrow.",
+    "th": "พยากรณ์อากาศบอกว่าพรุ่งนี้ฝนจะตก"
+   },
+   {
+    "en": "Check the weather forecast before your trip.",
+    "th": "เช็กพยากรณ์อากาศก่อนออกเดินทาง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-182",
+  "word": "cliff",
+  "ipa": "/klɪf/",
+  "pos": "noun",
+  "th": "หน้าผา",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The hotel is on top of a cliff.",
+    "th": "โรงแรมตั้งอยู่บนหน้าผา"
+   },
+   {
+    "en": "Don't stand too close to the cliff.",
+    "th": "อย่ายืนใกล้หน้าผาเกินไป"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-183",
+  "word": "bay",
+  "ipa": "/beɪ/",
+  "pos": "noun",
+  "th": "อ่าว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We swam in a quiet bay near the hotel.",
+    "th": "เราว่ายน้ำในอ่าวเงียบ ๆ ใกล้โรงแรม"
+   },
+   {
+    "en": "Many boats stop in the bay at night.",
+    "th": "เรือหลายลำจอดในอ่าวตอนกลางคืน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-184",
+  "word": "sand",
+  "ipa": "/sænd/",
+  "pos": "noun",
+  "th": "ทราย",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The sand on this beach is white and soft.",
+    "th": "ทรายที่ชายหาดนี้ขาวและนุ่ม"
+   },
+   {
+    "en": "The kids played in the sand all morning.",
+    "th": "เด็ก ๆ เล่นทรายทั้งเช้า"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-185",
+  "word": "wave",
+  "ipa": "/weɪv/",
+  "pos": "noun",
+  "th": "คลื่น",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The waves are too big for swimming today.",
+    "th": "วันนี้คลื่นใหญ่เกินไปที่จะว่ายน้ำ"
+   },
+   {
+    "en": "We sat and watched the waves.",
+    "th": "เรานั่งดูคลื่นกัน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-186",
+  "word": "foggy",
+  "ipa": "/ˈfɑɡi/",
+  "pos": "adjective",
+  "th": "มีหมอก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "It was foggy on the mountain this morning.",
+    "th": "เช้านี้บนภูเขามีหมอก"
+   },
+   {
+    "en": "Our flight was late because it was foggy.",
+    "th": "เที่ยวบินของเราล่าช้าเพราะมีหมอก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-187",
+  "word": "storm",
+  "ipa": "/stɔrm/",
+  "pos": "noun",
+  "th": "พายุ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The ferry didn't go because of the storm.",
+    "th": "เรือข้ามฟากไม่ออกเพราะพายุ"
+   },
+   {
+    "en": "There was a big storm last night.",
+    "th": "เมื่อคืนมีพายุใหญ่"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-188",
+  "word": "temperature",
+  "ipa": "/ˈtɛmpɚətʃɚ/",
+  "pos": "noun",
+  "th": "อุณหภูมิ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The temperature today is thirty-five degrees.",
+    "th": "วันนี้อุณหภูมิสามสิบห้าองศา"
+   },
+   {
+    "en": "The temperature drops at night in the desert.",
+    "th": "ในทะเลทรายอุณหภูมิลดลงตอนกลางคืน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-189",
+  "word": "degree",
+  "ipa": "/dɪˈɡri/",
+  "pos": "noun",
+  "th": "องศา",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "It's only five degrees outside today.",
+    "th": "วันนี้ข้างนอกอุณหภูมิแค่ห้าองศา"
+   },
+   {
+    "en": "The water in the pool is about twenty-eight degrees.",
+    "th": "น้ำในสระประมาณยี่สิบแปดองศา"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-190",
+  "word": "season",
+  "ipa": "/ˈsizən/",
+  "pos": "noun",
+  "th": "ฤดู, ฤดูกาล",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Hotels are expensive in the high season.",
+    "th": "โรงแรมแพงในช่วงไฮซีซั่น"
+   },
+   {
+    "en": "What is the best season to visit Japan?",
+    "th": "ฤดูไหนเหมาะกับการไปเที่ยวญี่ปุ่นที่สุด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-191",
+  "word": "humid",
+  "ipa": "/ˈhjumɪd/",
+  "pos": "adjective",
+  "th": "ชื้น, อบอ้าว",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Bangkok is hot and humid in April.",
+    "th": "กรุงเทพฯ ร้อนและอบอ้าวในเดือนเมษายน"
+   },
+   {
+    "en": "The air was very humid in the jungle.",
+    "th": "อากาศในป่าชื้นมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-192",
+  "word": "freezing",
+  "ipa": "/ˈfrizɪŋ/",
+  "pos": "adjective",
+  "th": "หนาวจัด, หนาวเหน็บ",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "It was freezing on top of the mountain.",
+    "th": "บนยอดเขาหนาวจัด"
+   },
+   {
+    "en": "Bring a warm coat because it's freezing there.",
+    "th": "เอาเสื้อโค้ตไปด้วยเพราะที่นั่นหนาวมาก"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-193",
+  "word": "lightning",
+  "ipa": "/ˈlaɪtnɪŋ/",
+  "pos": "noun",
+  "th": "ฟ้าแลบ, ฟ้าผ่า",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We saw lightning over the sea last night.",
+    "th": "เมื่อคืนเราเห็นฟ้าแลบเหนือทะเล"
+   },
+   {
+    "en": "Get out of the pool when there is lightning.",
+    "th": "ขึ้นจากสระเมื่อมีฟ้าแลบ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-194",
+  "word": "raincoat",
+  "ipa": "/ˈreɪnˌkoʊt/",
+  "pos": "noun",
+  "th": "เสื้อกันฝน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We bought raincoats at the waterfall.",
+    "th": "เราซื้อเสื้อกันฝนที่น้ำตก"
+   },
+   {
+    "en": "Pack a raincoat for the trip to the north.",
+    "th": "เอาเสื้อกันฝนไปด้วยสำหรับทริปภาคเหนือ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-195",
+  "word": "rainy season",
+  "ipa": "/ˈreɪni ˈsizən/",
+  "pos": "noun",
+  "th": "ฤดูฝน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Hotels are cheaper in the rainy season.",
+    "th": "โรงแรมถูกลงในฤดูฝน"
+   },
+   {
+    "en": "The rainy season here starts in June.",
+    "th": "ฤดูฝนที่นี่เริ่มเดือนมิถุนายน"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-196",
+  "word": "dry",
+  "ipa": "/draɪ/",
+  "pos": "adjective",
+  "th": "แห้ง, แล้ง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The dry season is the best time to visit.",
+    "th": "ฤดูแล้งเป็นช่วงที่ดีที่สุดในการไปเที่ยว"
+   },
+   {
+    "en": "Keep your passport in a dry place.",
+    "th": "เก็บพาสปอร์ตไว้ในที่แห้ง"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-197",
+  "word": "wet",
+  "ipa": "/wɛt/",
+  "pos": "adjective",
+  "th": "เปียก",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "My shoes got wet in the rain.",
+    "th": "รองเท้าฉันเปียกฝน"
+   },
+   {
+    "en": "The road is wet, so drive slowly.",
+    "th": "ถนนเปียก ขับช้า ๆ นะ"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-198",
+  "word": "shade",
+  "ipa": "/ʃeɪd/",
+  "pos": "noun",
+  "th": "ร่มเงา, ที่ร่ม",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "Let's sit in the shade under that tree.",
+    "th": "ไปนั่งในร่มใต้ต้นไม้นั้นกันเถอะ"
+   },
+   {
+    "en": "It's too hot, so we stayed in the shade.",
+    "th": "ร้อนเกินไป เราเลยอยู่ในที่ร่ม"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-199",
+  "word": "thunder",
+  "ipa": "/ˈθʌndɚ/",
+  "pos": "noun",
+  "th": "ฟ้าร้อง",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "The thunder woke me up last night.",
+    "th": "เสียงฟ้าร้องปลุกฉันเมื่อคืน"
+   },
+   {
+    "en": "We heard thunder, so we left the beach.",
+    "th": "เราได้ยินเสียงฟ้าร้องเลยออกจากชายหาด"
+   }
+  ]
+ },
+ {
+  "id": "a2-travel-200",
+  "word": "heat",
+  "ipa": "/hit/",
+  "pos": "noun",
+  "th": "ความร้อน, อากาศร้อน",
+  "level": "A2",
+  "cat": "travel",
+  "ex": [
+   {
+    "en": "We stayed inside because of the heat.",
+    "th": "เราอยู่ในร่มเพราะอากาศร้อน"
+   },
+   {
+    "en": "The heat in the desert was terrible.",
+    "th": "ความร้อนในทะเลทรายแย่มาก"
+   }
+  ]
+ }
+]

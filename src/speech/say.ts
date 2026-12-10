@@ -18,3 +18,16 @@ export async function say(text: string, speed = 1) {
   const voice = list.find((v) => v.name === s.voice) ?? list.find((v) => v.default) ?? null
   await speak(text, { voice, rate: s.rate * speed })
 }
+
+// Two-voice playback for dialogues: speaker 0 uses the chosen voice, speaker 1 another
+// English voice when the device has one, otherwise the same voice at a higher pitch.
+export async function sayLine(text: string, speaker: number, speed = 1) {
+  if (!ttsSupported()) return
+  const s = await getSettings()
+  const list = await englishVoiceList()
+  const main = list.find((v) => v.name === s.voice) ?? list.find((v) => v.default) ?? list[0] ?? null
+  if (speaker === 0) return speak(text, { voice: main, rate: s.rate * speed })
+  const other = list.find((v) => v !== main && v.lang.slice(0, 2) === 'en' && v.name !== main?.name)
+  if (other) return speak(text, { voice: other, rate: s.rate * speed })
+  return speak(text, { voice: main, rate: s.rate * speed, pitch: 1.35 })
+}
