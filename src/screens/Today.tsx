@@ -1,9 +1,10 @@
 import type { Open } from '../App'
 import { LEVEL_TH } from '../data/content'
 import { db, getSettings, saveSettings, useLive } from '../data/db'
-import { buildPlan, statusOf, streak } from '../data/study'
+import { addExtraNew, buildPlan, statusOf, streak } from '../data/study'
 
 const BACKUP_EVERY_DAYS = 7
+const EXTRA_NEW = 5
 
 export default function Today({ open }: { open: Open }) {
   const data = useLive(async () => {
@@ -128,7 +129,19 @@ export default function Today({ open }: { open: Open }) {
             เริ่ม: {next.title}
           </button>
         ) : (
-          <p className="good center-text">เสร็จแผนวันนี้แล้ว เก่งมาก 🎉</p>
+          <div className="finished">
+            <p className="good center-text">เสร็จแผนวันนี้แล้ว เก่งมาก 🎉</p>
+            {plan.spare.length > 0 && (
+              <button
+                onClick={async () => {
+                  await addExtraNew(EXTRA_NEW)
+                  open({ kind: 'session', mode: 'new' })
+                }}
+              >
+                เรียนคำใหม่เพิ่มอีก {Math.min(EXTRA_NEW, plan.spare.length)} คำ
+              </button>
+            )}
+          </div>
         )}
       </div>
     </div>

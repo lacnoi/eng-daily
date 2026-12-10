@@ -128,7 +128,10 @@ export async function buildPlan(): Promise<Plan> {
   const k = scale(s)
   const reviewCap = Math.round(s.maxReviews * k)
   // A big backlog means fewer new words, so the work does not pile up.
-  const newTarget = dueAll.length > 50 ? Math.min(5, Math.round(s.newPerDay * k)) : Math.round(s.newPerDay * k)
+  const baseNew = dueAll.length > 50 ? Math.min(5, Math.round(s.newPerDay * k)) : Math.round(s.newPerDay * k)
+  // Extra new words asked for today with "learn more", on top of the plan.
+  const extraNew = (await db.days.get(today()))?.extraNew ?? 0
+  const newTarget = baseNew + extraNew
 
   const due = dueAll.slice(0, Math.max(0, reviewCap - reviewsDone)).map((card) => ({ word: byId.get(card.wordId)!, card }))
   const queue = newWordQueue(words, known, s)
@@ -154,8 +157,16 @@ export function newWordQueue(words: Word[], known: Set<string>, s: Settings): Wo
 export async function recordProgress() {
   const p = await buildPlan()
   const done = p.reviewsDone + p.learnedToday
-  const row: DayRow = { date: today(), done, planned: done + p.due.length + p.fresh.length }
+  const prev = await db.days.get(today())
+  const row: DayRow = { ...prev, date: today(), done, planned: done + p.due.length + p.fresh.length }
   await db.days.put(row)
+}
+
+// Adds more new words to today, beyond the daily plan.
+export async function addExtraNew(count: number) {
+  const date = today()
+  const prev = (await db.days.get(date)) ?? { date, planned: 0, done: 0 }
+  await db.days.put({ ...prev, extraNew: (prev.extraNew ?? 0) + count })
 }
 
 // A day counts towards the streak when at least 60% of its plan was done.

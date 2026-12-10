@@ -21,7 +21,7 @@ export type ReviewRow = { id?: number; wordId: string; rating: number; time: num
 export type LevelTestRow = { id?: number; kind: 'placement'; level: Level; score: number; total: number; createdAt: number }
 
 // Each day's planned and finished items, for the streak.
-export type DayRow = { date: string; planned: number; done: number }
+export type DayRow = { date: string; planned: number; done: number; extraNew?: number }
 
 export type Settings = {
   id: 'main'
