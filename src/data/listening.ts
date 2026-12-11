@@ -50,11 +50,12 @@ function similarSentences(target: string, pool: string[], count: number): string
   return shuffle(scored.slice(0, 10)).slice(0, count).map((x) => x.s)
 }
 
-export type Candidate = { id: string; wordId: string; en: string; th: string; order: number }
+export type Candidate = { id: string; wordId: string; word: string; en: string; th: string; order: number }
 
 // Sentences from the words being learned, the ones done least often in the given
 // practice modes first (never-done ones before anything repeated), one per word where possible.
-export async function pickSentences(n: number, modes: string[]): Promise<Candidate[]> {
+// maxWords leaves out long sentences (for saying a sentence from memory).
+export async function pickSentences(n: number, modes: string[], maxWords = Infinity): Promise<Candidate[]> {
   const s = await getSettings()
   const words = await allWords()
   const cards = await db.cards.toArray()
@@ -75,9 +76,9 @@ export async function pickSentences(n: number, modes: string[]): Promise<Candida
   const candidates: Candidate[] = []
   for (const w of [...shuffle(recent), ...fallback]) {
     for (const ex of sentencesOf(w)) {
-      if (ex.th && !seen.has(ex.en)) {
+      if (ex.th && !seen.has(ex.en) && ex.en.split(/\s+/).length <= maxWords) {
         seen.add(ex.en)
-        candidates.push({ id: ex.id, wordId: w.id, en: ex.en, th: ex.th, order: candidates.length })
+        candidates.push({ id: ex.id, wordId: w.id, word: w.word, en: ex.en, th: ex.th, order: candidates.length })
       }
     }
   }

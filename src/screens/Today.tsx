@@ -69,7 +69,7 @@ export default function Today({ open }: { open: Open }) {
       title: 'ฝึกพูดตาม',
       detail: data.spoken >= SPEAK_PER_SET ? `พูดแล้ว ${data.spoken} ประโยค` : `${SPEAK_PER_SET} ประโยค ฟังแล้วพูดตาม`,
       done: data.spoken >= SPEAK_PER_SET,
-      start: () => open({ kind: 'speak' }),
+      start: () => open({ kind: 'speak', task: 'repeat' }),
     },
   ]
   const next = steps.find((s) => !s.done)
@@ -140,7 +140,7 @@ export default function Today({ open }: { open: Open }) {
             </li>
           ))}
           <li className="step later">
-            <span className="step-title">อ่าน แต่งประโยค</span>
+            <span className="step-title">อ่าน เติมคำ เรียงประโยค</span>
             <span className="small">จะเพิ่มเข้าแผนในเวอร์ชันถัดไป</span>
           </li>
         </ol>

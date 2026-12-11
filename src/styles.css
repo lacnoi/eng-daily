@@ -646,3 +646,10 @@ button.big-bottom {
     transform: scale(1.08);
   }
 }
+
+.speak-th {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 0;
+  text-align: center;
+}
