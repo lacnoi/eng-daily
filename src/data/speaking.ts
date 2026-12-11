@@ -20,7 +20,7 @@ export async function buildSpeakSet(task: SpeakTask, n = SPEAK_PER_SET): Promise
   return picked.map(({ id, en, th, word }) => ({ id, en, th, word }))
 }
 
-export async function spokenToday(): Promise<number> {
+export async function spokenToday(task: SpeakTask = 'repeat'): Promise<number> {
   const rows = await db.attempts.where('createdAt').aboveOrEqual(startOfToday()).toArray()
-  return rows.filter((r) => r.mode === SPEAK_MODE).length
+  return rows.filter((r) => r.mode === modeOfTask(task)).length
 }

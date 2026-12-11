@@ -10,13 +10,14 @@ const EXTRA_NEW = 5
 
 export default function Today({ open }: { open: Open }) {
   const data = useLive(async () => {
-    const [plan, settings, cards, days, listened, spoken] = await Promise.all([
+    const [plan, settings, cards, days, listened, spoken, built] = await Promise.all([
       buildPlan(),
       getSettings(),
       db.cards.toArray(),
       db.days.toArray(),
       listenedToday(),
-      spokenToday(),
+      spokenToday('repeat'),
+      spokenToday('translate'),
     ])
     return {
       plan,
@@ -27,6 +28,7 @@ export default function Today({ open }: { open: Open }) {
       streak: streak(days),
       listened,
       spoken,
+      built,
       now: Date.now(),
     }
   })
@@ -70,6 +72,13 @@ export default function Today({ open }: { open: Open }) {
       detail: data.spoken >= SPEAK_PER_SET ? `พูดแล้ว ${data.spoken} ประโยค` : `${SPEAK_PER_SET} ประโยค ฟังแล้วพูดตาม`,
       done: data.spoken >= SPEAK_PER_SET,
       start: () => open({ kind: 'speak', task: 'repeat' }),
+    },
+    {
+      key: 'translate',
+      title: 'แต่งประโยคด้วยการพูด',
+      detail: data.built >= SPEAK_PER_SET ? `แต่งแล้ว ${data.built} ประโยค` : `${SPEAK_PER_SET} ประโยค ดูภาษาไทยแล้วพูดเป็นอังกฤษ`,
+      done: data.built >= SPEAK_PER_SET,
+      start: () => open({ kind: 'speak', task: 'translate' }),
     },
   ]
   const next = steps.find((s) => !s.done)
