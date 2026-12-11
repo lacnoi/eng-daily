@@ -39,8 +39,16 @@ export type ListenHandlers = {
   onEnd: () => void
 }
 
-// Starts one utterance of listening; returns a function that stops it.
-export function listen(handlers: ListenHandlers, lang = 'en-US'): () => void {
+export type ListenOptions = {
+  lang?: string
+  // Keep listening through pauses and stop after this much silence once something was heard.
+  // Without it, Chrome stops at the first short pause, which cuts off someone thinking mid-sentence.
+  silenceMs?: number
+}
+
+// Starts listening; returns a function that stops it.
+export function listen(handlers: ListenHandlers, opts: ListenOptions = {}): () => void {
+  const { lang = 'en-US', silenceMs } = opts
   const Ctor = getCtor()
   if (!Ctor) {
     handlers.onError('not-supported')
@@ -50,8 +58,14 @@ export function listen(handlers: ListenHandlers, lang = 'en-US'): () => void {
   const rec = new Ctor()
   rec.lang = lang
   rec.interimResults = true
-  rec.continuous = false
+  rec.continuous = silenceMs !== undefined
   rec.maxAlternatives = 1
+
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const stop = () => {
+    clearTimeout(timer)
+    rec.stop()
+  }
 
   rec.onresult = (e) => {
     let text = ''
@@ -59,16 +73,26 @@ export function listen(handlers: ListenHandlers, lang = 'en-US'): () => void {
     let final = true
     for (let i = 0; i < e.results.length; i++) {
       const r = e.results[i]
-      text += r[0].transcript
+      const t = r[0].transcript.trim()
+      // Some Android versions repeat earlier words in each new result; keep the longer one.
+      if (text && t.toLowerCase().startsWith(text.toLowerCase())) text = t
+      else text = `${text} ${t}`.trim()
       confidence = r[0].confidence
       if (!r.isFinal) final = false
     }
-    handlers.onHeard({ text: text.trim(), confidence, final })
+    handlers.onHeard({ text, confidence, final })
+    if (silenceMs !== undefined) {
+      clearTimeout(timer)
+      timer = setTimeout(stop, silenceMs)
+    }
   }
   rec.onerror = (e) => handlers.onError(e.error)
-  rec.onend = () => handlers.onEnd()
+  rec.onend = () => {
+    clearTimeout(timer)
+    handlers.onEnd()
+  }
   rec.start()
-  return () => rec.stop()
+  return stop
 }
 
 export const sttErrorText: Record<string, string> = {

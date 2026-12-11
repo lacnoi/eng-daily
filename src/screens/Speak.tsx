@@ -1,6 +1,8 @@
 // Speaking practice, checked by speech recognition word by word.
 // repeat: the app says a sentence and the learner says it back.
 // translate: the learner sees a Thai sentence and says it in English from memory.
+// They may try again before looking at the answer; tries after the answer is shown
+// are repeat practice and do not count towards the score.
 import { useEffect, useRef, useState } from 'react'
 import { db } from '../data/db'
 import { buildSpeakSet, modeOfTask, SPEAK_PASS, type SpeakItem, type SpeakTask } from '../data/speaking'
@@ -12,8 +14,12 @@ import { TopBar } from './Placement'
 
 const SPEEDS = [0.75, 1]
 const HIDE_KEY = 'engdaily.speak.hide'
+// Stop listening after this much silence, so a pause to think does not cut the sentence off.
+const SILENCE_MS = 2500
 
 type Try = { heard: string; score: number }
+
+const best = (tries: Try[]) => (tries.length ? Math.max(...tries.map((t) => t.score)) : 0)
 
 export default function Speak({ task, onClose }: { task: SpeakTask; onClose: () => void }) {
   const translate = task === 'translate'
@@ -24,9 +30,11 @@ export default function Speak({ task, onClose }: { task: SpeakTask; onClose: () 
   const [live, setLive] = useState('')
   const [listening, setListening] = useState(false)
   const [error, setError] = useState('')
-  const [tries, setTries] = useState<Try[]>([])
+  // answers: tries before the English is shown (these are scored); repeats: tries after.
+  const [answers, setAnswers] = useState<Try[]>([])
+  const [repeats, setRepeats] = useState<Try[]>([])
+  const [revealed, setRevealed] = useState(false)
   const [hint, setHint] = useState(false)
-  const [gaveUp, setGaveUp] = useState(false)
   const [selfOk, setSelfOk] = useState(false)
   const [scores, setScores] = useState<number[]>([])
   const stopRef = useRef<(() => void) | null>(null)
@@ -59,52 +67,55 @@ export default function Speak({ task, onClose }: { task: SpeakTask; onClose: () 
     setLive('')
     heardRef.current = ''
     setListening(true)
-    stopRef.current = listen({
-      onHeard: (h) => {
-        heardRef.current = h.text
-        setLive(h.text)
+    const isRepeat = translate && revealed
+    stopRef.current = listen(
+      {
+        onHeard: (h) => {
+          heardRef.current = h.text
+          setLive(h.text)
+        },
+        onError: (code) => {
+          if (code !== 'aborted') setError(sttErrorText[code] ?? `ฟังไม่สำเร็จ (${code})`)
+        },
+        onEnd: () => {
+          setListening(false)
+          stopRef.current = null
+          const heard = heardRef.current
+          if (!heard) return
+          const t = { heard, score: compareWords(item.en, heard).score }
+          if (isRepeat) setRepeats((r) => [...r, t])
+          else {
+            setAnswers((a) => [...a, t])
+            // A good answer shows the English right away; otherwise they may try again first.
+            if (translate && t.score >= SPEAK_PASS) setRevealed(true)
+          }
+        },
       },
-      onError: (code) => {
-        if (code !== 'aborted') setError(sttErrorText[code] ?? `ฟังไม่สำเร็จ (${code})`)
-      },
-      onEnd: () => {
-        setListening(false)
-        stopRef.current = null
-        const heard = heardRef.current
-        if (heard) setTries((t) => [...t, { heard, score: compareWords(item.en, heard).score }])
-      },
-    })
+      { silenceMs: SILENCE_MS },
+    )
   }
 
   async function next() {
     if (!item) return
     stopRef.current?.()
-    // Translate counts the first answer (later tries are repeating the shown answer);
-    // repeat-after counts the best try.
-    const score = !tries.length
-      ? gaveUp
-        ? 0
-        : null
-      : translate
-        ? selfOk
-          ? 100
-          : tries[0].score
-        : Math.max(...tries.map((t) => t.score))
-    if (score !== null) {
+    const done = answers.length > 0 || (translate && revealed)
+    if (done) {
+      const score = translate && selfOk ? 100 : best(answers)
       setScores((s) => [...s, score])
       await db.attempts.add({
         mode: modeOfTask(task),
         itemId: item.id,
         score,
-        answer: tries[0]?.heard ?? '',
+        answer: answers[answers.length - 1]?.heard ?? '',
         createdAt: Date.now(),
       })
     }
-    setTries([])
+    setAnswers([])
+    setRepeats([])
+    setRevealed(false)
     setLive('')
     setError('')
     setHint(false)
-    setGaveUp(false)
     setSelfOk(false)
     setI((n) => n + 1)
   }
@@ -138,12 +149,15 @@ export default function Speak({ task, onClose }: { task: SpeakTask; onClose: () 
     )
   }
 
-  const first = tries[0]
-  const last = tries[tries.length - 1]
-  const check = last ? compareWords(item.en, last.heard) : null
-  const answered = tries.length > 0 || gaveUp
-  const showEnglish = translate ? answered : !hide || tries.length > 0
-  const passed = translate ? selfOk || (first?.score ?? 0) >= SPEAK_PASS : (last?.score ?? 0) >= SPEAK_PASS
+  const lastAnswer = answers[answers.length - 1]
+  const lastRepeat = repeats[repeats.length - 1]
+  // The coloured sentence always belongs to the try described right under it.
+  const shown = lastRepeat ?? lastAnswer
+  const check = shown ? compareWords(item.en, shown.heard) : null
+  const showEnglish = translate ? revealed : !hide || answers.length > 0
+  const answerScore = best(answers)
+  const passed = translate ? selfOk || answerScore >= SPEAK_PASS : (lastAnswer?.score ?? 0) >= SPEAK_PASS
+  const canMoveOn = answers.length > 0 || (translate && revealed)
 
   return (
     <div className="page">
@@ -161,7 +175,7 @@ export default function Speak({ task, onClose }: { task: SpeakTask; onClose: () 
 
       <section className="card center">
         {translate && <p className="speak-th">{item.th}</p>}
-        {translate && !answered && (
+        {translate && !revealed && (
           <button className="chip" onClick={() => setHint(true)} disabled={hint}>
             {hint ? `คำที่ใช้: ${item.word}` : '💡 ใบ้คำ'}
           </button>
@@ -182,7 +196,7 @@ export default function Speak({ task, onClose }: { task: SpeakTask; onClose: () 
           !translate && <p className="small">ฟังให้ดี แล้วพูดตามโดยไม่ดูประโยค</p>
         )}
         {!translate && showEnglish && <p className="small">{item.th}</p>}
-        {(!translate || answered) && (
+        {(!translate || revealed) && (
           <div className="speak-play">
             <button onClick={() => say(item.en, speed)}>🔊 {translate ? 'ฟังเฉลย' : 'ฟังอีกครั้ง'}</button>
             {SPEEDS.map((s) => (
@@ -203,40 +217,57 @@ export default function Speak({ task, onClose }: { task: SpeakTask; onClose: () 
       </button>
       <p className="center-text small">
         {listening
-          ? 'กำลังฟัง… พูดได้เลย'
+          ? 'กำลังฟัง… พูดจบแล้วรอสักครู่ หรือกดไมค์อีกครั้งเพื่อจบ'
           : translate
-            ? answered
+            ? revealed
               ? 'กดไมค์เพื่อพูดตามเฉลย'
-              : 'กดไมค์ แล้วพูดประโยคนี้เป็นภาษาอังกฤษ'
-            : tries.length
+              : answers.length
+                ? 'กดไมค์เพื่อพูดใหม่'
+                : 'กดไมค์ แล้วพูดประโยคนี้เป็นภาษาอังกฤษ'
+            : answers.length
               ? 'กดไมค์เพื่อพูดอีกครั้ง'
               : 'กดไมค์ แล้วพูดตาม'}
       </p>
       {listening && live && <p className="center-text">{live}</p>}
       {error && !listening && <p className="bad center-text">{error}</p>}
 
-      {translate && !answered && !listening && (
-        <button className="ghost" onClick={() => setGaveUp(true)}>
-          นึกไม่ออก ดูเฉลย
+      {translate && !revealed && !listening && (
+        <button className="ghost" onClick={() => setRevealed(true)}>
+          {answers.length ? 'ดูเฉลย' : 'นึกไม่ออก ดูเฉลย'}
         </button>
       )}
 
-      {last && !listening && (
+      {lastAnswer && !listening && (
         <section className="card">
           {translate ? (
             <>
-              <p className={passed ? 'good' : ''}>
-                {selfOk
-                  ? 'นับว่าผ่าน'
-                  : first.score === 100
-                    ? 'ตรงกับเฉลยทุกคำ เยี่ยมมาก'
-                    : first.score >= SPEAK_PASS
-                      ? `ใกล้เคียงเฉลยมาก ${first.score}%`
-                      : `ตรงกับเฉลย ${first.score}% คำที่ขีดเส้นแดงคือคำที่ต่างจากเฉลย`}
+              {!revealed ? (
+                <p>ยังไม่ตรงกับเฉลย ({lastAnswer.score}%) ลองพูดใหม่ หรือกดดูเฉลย</p>
+              ) : (
+                <p className={passed ? 'good' : ''}>
+                  {selfOk
+                    ? 'นับว่าผ่าน'
+                    : answerScore === 100
+                      ? 'ตรงกับเฉลยทุกคำ เยี่ยมมาก'
+                      : passed
+                        ? `ใกล้เคียงเฉลยมาก ${answerScore}%`
+                        : `คำตอบของคุณตรงกับเฉลย ${answerScore}%`}
+                </p>
+              )}
+              <p className="small">
+                คำตอบของคุณ: {lastAnswer.heard} ({lastAnswer.score}%)
               </p>
-              <p className="small">คุณพูดว่า: {first.heard}</p>
-              {tries.length > 1 && <p className="small">พูดตามเฉลยล่าสุด: {last.heard}</p>}
-              {!passed && (
+              {lastRepeat && (
+                <p className="small">
+                  พูดตามเฉลย: {lastRepeat.heard} ({lastRepeat.score}%)
+                </p>
+              )}
+              {revealed && (
+                <p className="small">
+                  {lastRepeat ? 'สีบนประโยคคือผลของการพูดตามเฉลยครั้งล่าสุด' : 'คำที่ขีดเส้นแดงคือคำที่ไม่ตรงกับเฉลย'}
+                </p>
+              )}
+              {revealed && !passed && (
                 <>
                   <p className="small">ประโยคภาษาอังกฤษพูดได้หลายแบบ ถ้าความหมายเหมือนเฉลย นับว่าผ่านได้</p>
                   <button onClick={() => setSelfOk(true)}>ความหมายเหมือนกัน นับว่าผ่าน</button>
@@ -246,16 +277,16 @@ export default function Speak({ task, onClose }: { task: SpeakTask; onClose: () 
           ) : (
             <>
               <p className={passed ? 'good' : ''}>
-                {last.score === 100
+                {lastAnswer.score === 100
                   ? 'ชัดทุกคำ เยี่ยมมาก'
                   : passed
-                    ? `ดีมาก ถูก ${last.score}%`
-                    : `ได้ ${last.score}% คำที่ขีดเส้นแดง เครื่องยังฟังไม่ออก ลองฟังแล้วพูดอีกครั้ง`}
+                    ? `ดีมาก ถูก ${lastAnswer.score}%`
+                    : `ได้ ${lastAnswer.score}% คำที่ขีดเส้นแดง เครื่องยังฟังไม่ออก ลองฟังแล้วพูดอีกครั้ง`}
               </p>
-              <p className="small">เครื่องได้ยินว่า: {last.heard}</p>
-              {tries.length > 1 && (
+              <p className="small">เครื่องได้ยินว่า: {lastAnswer.heard}</p>
+              {answers.length > 1 && (
                 <p className="small">
-                  พูดไปแล้ว {tries.length} ครั้ง ดีที่สุด {Math.max(...tries.map((t) => t.score))}%
+                  พูดไปแล้ว {answers.length} ครั้ง ดีที่สุด {answerScore}%
                 </p>
               )}
             </>
@@ -263,8 +294,16 @@ export default function Speak({ task, onClose }: { task: SpeakTask; onClose: () 
         </section>
       )}
 
-      <button className={answered ? 'primary big-bottom' : 'ghost big-bottom'} disabled={listening} onClick={next}>
-        {answered ? 'ประโยคต่อไป' : 'ข้ามประโยคนี้'}
+      {translate && revealed && !lastAnswer && lastRepeat && !listening && (
+        <section className="card">
+          <p className="small">
+            พูดตามเฉลย: {lastRepeat.heard} ({lastRepeat.score}%)
+          </p>
+        </section>
+      )}
+
+      <button className={canMoveOn ? 'primary big-bottom' : 'ghost big-bottom'} disabled={listening} onClick={next}>
+        {canMoveOn ? 'ประโยคต่อไป' : 'ข้ามประโยคนี้'}
       </button>
     </div>
   )
