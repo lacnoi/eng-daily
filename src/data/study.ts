@@ -1,7 +1,7 @@
 // Spaced review (FSRS) and the daily plan: what is due, which new words come next, the streak.
 import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card as FsrsCard, type Grade } from 'ts-fsrs'
-import { BUILTIN_WORDS, CATEGORIES, type Word } from './content'
-import { db, getSettings, startOfToday, today, type CardRow, type DayRow, type Settings } from './db'
+import { AVAILABLE_LEVELS, BUILTIN_WORDS, CATEGORIES, type Level, type Word } from './content'
+import { db, getSettings, saveSettings, startOfToday, today, type CardRow, type DayRow, type Settings } from './db'
 
 export { Rating, State }
 export type { Grade }
@@ -179,15 +179,34 @@ export async function buildPlan(): Promise<Plan> {
   return { due, fresh, spare, reviewsDone, learnedToday, dueTotal: dueAll.length, newTarget }
 }
 
-// Words never studied: the user's own words first, then the current level, taking the categories in turn.
+// Words never studied: the user's own words first, then the current level, taking the categories
+// in turn. Once a level runs out, the next levels follow, so there are always new words to learn.
 export function newWordQueue(words: Word[], known: Set<string>, s: Settings): Word[] {
   const unseen = words.filter((w) => !known.has(w.id) && s.categories.includes(w.cat))
   const custom = unseen.filter((w) => w.custom)
-  const level = unseen.filter((w) => !w.custom && w.level === s.level)
-  const lanes = CATEGORIES.map((c) => level.filter((w) => w.cat === c))
+  const from = Math.max(0, AVAILABLE_LEVELS.indexOf(s.level ?? 'A1'))
   const mixed: Word[] = []
-  for (let i = 0; mixed.length < level.length; i++) for (const lane of lanes) if (lane[i]) mixed.push(lane[i])
+  for (const lvl of AVAILABLE_LEVELS.slice(from)) {
+    const level = unseen.filter((w) => !w.custom && w.level === lvl)
+    const lanes = CATEGORIES.map((c) => level.filter((w) => w.cat === c))
+    const start = mixed.length
+    for (let i = 0; mixed.length - start < level.length; i++) for (const lane of lanes) if (lane[i]) mixed.push(lane[i])
+  }
   return [...custom, ...mixed]
+}
+
+// When every word of the current level (in the chosen categories) has been started, move the
+// level up by itself, so listening, speaking and dialogues follow too. Returns the new level.
+export async function advanceLevelIfDone(): Promise<Level | null> {
+  const s = await getSettings()
+  if (!s.level) return null
+  const known = new Set((await db.cards.toArray()).map((c) => c.wordId))
+  const left = (lvl: Level) => BUILTIN_WORDS.some((w) => w.level === lvl && !known.has(w.id) && s.categories.includes(w.cat))
+  if (left(s.level)) return null
+  const next = AVAILABLE_LEVELS.slice(AVAILABLE_LEVELS.indexOf(s.level) + 1).find(left)
+  if (!next) return null
+  await saveSettings({ level: next })
+  return next
 }
 
 // Keeps today's row up to date: what was done and how much the plan held in total.

@@ -1,4 +1,5 @@
 import type { Open } from '../App'
+import { addExtraNew } from '../data/study'
 import { MEETINGS } from '../data/dialogues'
 
 // Modes from the design doc, in the phase each one arrives.
@@ -19,6 +20,15 @@ export default function Practice({ open }: { open: Open }) {
         <p className="small">ทบทวนคำที่ถึงรอบ แล้วต่อด้วยคำใหม่ที่เหลือของวันนี้</p>
         <button className="primary" onClick={() => open({ kind: 'session', mode: 'all' })}>
           เริ่มท่องบัตรคำ
+        </button>
+        <p className="small">ท่องครบแล้วอยากได้คำใหม่อีก กดได้เรื่อย ๆ เมื่อคำระดับนี้หมด จะต่อด้วยระดับถัดไปเอง</p>
+        <button
+          onClick={async () => {
+            await addExtraNew(5)
+            open({ kind: 'session', mode: 'new' })
+          }}
+        >
+          เรียนคำใหม่เพิ่มอีก 5 คำ
         </button>
       </section>
       <section className="card">

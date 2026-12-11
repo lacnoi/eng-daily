@@ -1,7 +1,8 @@
+import { useEffect, useState } from 'react'
 import type { Open } from '../App'
 import { LEVEL_TH } from '../data/content'
 import { db, getSettings, saveSettings, useLive } from '../data/db'
-import { addExtraNew, buildPlan, statusOf, streak } from '../data/study'
+import { addExtraNew, advanceLevelIfDone, buildPlan, statusOf, streak } from '../data/study'
 import { LISTEN_PER_SET, listenedToday } from '../data/listening'
 import { SPEAK_PER_SET, spokenToday } from '../data/speaking'
 
@@ -9,6 +10,11 @@ const BACKUP_EVERY_DAYS = 7
 const EXTRA_NEW = 5
 
 export default function Today({ open }: { open: Open }) {
+  // Moves up a level by itself once every word of the current level has been started.
+  const [levelUp, setLevelUp] = useState<string | null>(null)
+  useEffect(() => {
+    advanceLevelIfDone().then((l) => l && setLevelUp(l))
+  }, [])
   const data = useLive(async () => {
     const [plan, settings, cards, days, listened, spoken, built] = await Promise.all([
       buildPlan(),
@@ -49,7 +55,7 @@ export default function Today({ open }: { open: Open }) {
       key: 'new',
       title: 'เรียนคำใหม่',
       detail: newLeft
-        ? `${newLeft} คำ ระดับ ${settings.level}`
+        ? `${newLeft} คำ ระดับ ${plan.fresh[0].level}`
         : plan.learnedToday
           ? `เรียนแล้ว ${plan.learnedToday} คำ`
           : 'คำระดับนี้ครบแล้ว',
@@ -114,6 +120,12 @@ export default function Today({ open }: { open: Open }) {
           <span>{LEVEL_TH[settings.level!]}</span>
         </div>
       </div>
+
+      {levelUp && (
+        <div className="notice">
+          เรียนคำระดับก่อนหน้าครบแล้ว แอปเลื่อนขึ้นเป็นระดับ {levelUp} ให้เอง คำเดิมยังกลับมาทบทวนตามรอบ
+        </div>
+      )}
 
       {backupDue && (
         <div className="notice">
