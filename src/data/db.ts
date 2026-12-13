@@ -48,7 +48,7 @@ export const DEFAULT_SETTINGS: Settings = {
   id: 'main',
   level: null,
   dailyMinutes: 30,
-  newPerDay: 15,
+  newPerDay: 5,
   maxReviews: 150,
   voice: '',
   rate: 0.9,
@@ -88,6 +88,17 @@ db.version(2)
   )
 // Version 3 added practice attempts (listening).
 db.version(3).stores({ ...STORES, attempts: '++id, mode, createdAt' })
+// Version 4: new words per day went from 15 to 5 (more on request with "learn more").
+db.version(4)
+  .stores({ ...STORES, attempts: '++id, mode, createdAt' })
+  .upgrade((tx) =>
+    tx
+      .table('settings')
+      .toCollection()
+      .modify((s: Settings) => {
+        s.newPerDay = 5
+      }),
+  )
 
 export async function getSettings(): Promise<Settings> {
   return { ...DEFAULT_SETTINGS, ...(await db.settings.get('main')) }
