@@ -10,6 +10,8 @@ const scheduler = fsrs(generatorParameters({ enable_fuzz: true, enable_short_ter
 
 // A word counts as known after a correct meaning answer on this many different days in a row.
 export const CORRECT_DAYS_TO_KNOW = 5
+// Words already known after 5 right days still come back, this many a day.
+export const MASTERED_PER_DAY = 10
 
 export type WordStatus = 'new' | 'learning' | 'known'
 
@@ -147,7 +149,6 @@ export async function buildPlan(): Promise<Plan> {
   const cards = await db.cards.toArray()
   const known = new Set(cards.map((c) => c.wordId))
   const start = startOfToday()
-  const endOfDay = start + 86400000
   const now = Date.now()
 
   const todayLog = await db.reviewLog.where('time').aboveOrEqual(start).toArray()
@@ -156,21 +157,35 @@ export async function buildPlan(): Promise<Plan> {
   // Answers on words first met today are part of learning them, not reviews.
   const reviewsDone = new Set(todayLog.filter((r) => !addedToday.has(r.wordId)).map((r) => r.wordId)).size
 
-  // Review cards due any time today; cards still in short learning steps only once their minutes are up.
-  const dueAll = cards
-    .filter((c) => !c.suspended && !c.mastered && byId.has(c.wordId))
-    .filter((c) => (c.state === State.Review ? c.due < endOfDay : c.due <= now))
+  // Reviews, as the user asked for them:
+  // - words still being learned (not yet right on 5 days) come every day until answered right
+  //   that day; after a wrong answer they come back a minute later;
+  // - words marked "already known" do not come;
+  // - words known after 5 right days: a few each day, the ones not seen for longest first.
+  const td = today()
+  // Everything except paused words and words marked "already known" (which are known without being mastered).
+  const active = cards.filter((c) => !c.suspended && byId.has(c.wordId) && (c.mastered || statusOf(c) !== 'known'))
+  const learningDue = active
+    .filter((c) => !c.mastered)
+    .filter((c) => c.due <= now || (c.lastCorrectDay !== td && c.lastWrongDay !== td))
     .sort((a, b) => a.due - b.due)
+  // Known words reviewed today that were already known before today (6th right day or more).
+  const masteredDone = cards.filter((c) => c.mastered && c.lastCorrectDay === td && (c.correctDays ?? 0) > CORRECT_DAYS_TO_KNOW).length
+  const masteredDue = active
+    .filter((c) => c.mastered && c.lastCorrectDay !== td)
+    .sort((a, b) => (a.last_review ?? 0) - (b.last_review ?? 0))
+    .slice(0, Math.max(0, MASTERED_PER_DAY - masteredDone))
+  const dueAll = [...learningDue, ...masteredDue]
 
   const k = scale(s)
   const reviewCap = Math.round(s.maxReviews * k)
   // A big backlog means fewer new words, so the work does not pile up.
-  const baseNew = dueAll.length > 50 ? Math.min(5, Math.round(s.newPerDay * k)) : Math.round(s.newPerDay * k)
+  const baseNew = learningDue.length > 50 ? Math.min(5, Math.round(s.newPerDay * k)) : Math.round(s.newPerDay * k)
   // Extra new words asked for today with "learn more", on top of the plan.
   const extraNew = (await db.days.get(today()))?.extraNew ?? 0
   const newTarget = baseNew + extraNew
 
-  const due = dueAll.slice(0, Math.max(0, reviewCap - reviewsDone)).map((card) => ({ word: byId.get(card.wordId)!, card }))
+  const due = dueAll.slice(0, reviewCap).map((card) => ({ word: byId.get(card.wordId)!, card }))
   const queue = newWordQueue(words, known, s)
   const freshCount = Math.max(0, newTarget - learnedToday)
   const fresh = queue.slice(0, freshCount)
