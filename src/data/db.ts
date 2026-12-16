@@ -42,6 +42,8 @@ export type Settings = {
   rate: number
   categories: Category[]
   lastBackup: number
+  // New words put off with "later": they come after every other new word.
+  later: string[]
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -54,6 +56,7 @@ export const DEFAULT_SETTINGS: Settings = {
   rate: 0.9,
   categories: ['work', 'travel', 'daily', 'general'],
   lastBackup: 0,
+  later: [],
 }
 
 export const db = new Dexie('engdaily') as Dexie & {

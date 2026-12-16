@@ -1,31 +1,39 @@
-// Word bank: every word with its status, search and filters, adding your own words, pausing a word.
+// Word bank: every word with its status, search and filters, adding your own words, pausing a word,
+// and marking words as known (one by one or several at once) so they never come up as new words.
 import { useMemo, useState } from 'react'
 import { CATEGORIES, CATEGORY_TH, LEVELS, POS_TH, type Category, type Word } from '../data/content'
-import { db, useLive, type CardRow } from '../data/db'
-import { allWords, intervalLabel, statusOf, type WordStatus } from '../data/study'
+import { db, getSettings, useLive, type CardRow } from '../data/db'
+import { allWords, bringBackWord, intervalLabel, setKnown, statusOf, type WordStatus } from '../data/study'
 import { SpeakButton } from './Session'
 
 const STATUS_TH: Record<WordStatus, string> = { new: 'ยังไม่เรียน', learning: 'กำลังเรียน', known: 'จำได้' }
+type Filter = WordStatus | 'later' | 'all'
 const SHOW_MAX = 150
 
 export default function WordBank() {
   const data = useLive(async () => {
-    const [words, cards] = await Promise.all([allWords(), db.cards.toArray()])
-    return { words, cards: new Map(cards.map((c) => [c.wordId, c])), now: Date.now() }
+    const [words, cards, settings] = await Promise.all([allWords(), db.cards.toArray(), getSettings()])
+    return { words, cards: new Map(cards.map((c) => [c.wordId, c])), later: new Set(settings.later), now: Date.now() }
   })
   const [q, setQ] = useState('')
-  const [status, setStatus] = useState<WordStatus | 'all'>('all')
+  const [status, setStatus] = useState<Filter>('all')
   const [cat, setCat] = useState<Category | 'all'>('all')
   const [level, setLevel] = useState<string>('all')
   const [selected, setSelected] = useState<string | null>(null)
   const [adding, setAdding] = useState(false)
+  // Select mode: tap words to tick them, then mark them all as known.
+  const [picking, setPicking] = useState(false)
+  const [ticked, setTicked] = useState<Set<string>>(new Set())
 
   const list = useMemo(() => {
     if (!data) return []
     const needle = q.trim().toLowerCase()
     return data.words.filter(
       (w) =>
-        (status === 'all' || statusOf(data.cards.get(w.id)) === status) &&
+        (status === 'all' ||
+          (status === 'later'
+            ? data.later.has(w.id) && !data.cards.has(w.id)
+            : statusOf(data.cards.get(w.id)) === status)) &&
         (cat === 'all' || w.cat === cat) &&
         (level === 'all' || (level === 'mine' ? w.custom : w.level === level)) &&
         (!needle || w.word.toLowerCase().includes(needle) || w.th.includes(needle)),
@@ -36,7 +44,40 @@ export default function WordBank() {
   const word = selected ? data.words.find((w) => w.id === selected) : undefined
 
   if (adding) return <AddWord onDone={() => setAdding(false)} />
-  if (word) return <WordDetail word={word} card={data.cards.get(word.id)} now={data.now} onBack={() => setSelected(null)} />
+  if (word)
+    return (
+      <WordDetail
+        word={word}
+        card={data.cards.get(word.id)}
+        later={data.later.has(word.id)}
+        now={data.now}
+        onBack={() => setSelected(null)}
+      />
+    )
+
+  function tick(id: string) {
+    setTicked((t) => {
+      const n = new Set(t)
+      if (n.has(id)) n.delete(id)
+      else n.add(id)
+      return n
+    })
+  }
+
+  async function markTicked() {
+    if (!data) return
+    for (const id of ticked) {
+      const w = data.words.find((x) => x.id === id)
+      if (w) await setKnown(w, data.cards.get(id), true)
+    }
+    setTicked(new Set())
+    setPicking(false)
+  }
+
+  function stopPicking() {
+    setTicked(new Set())
+    setPicking(false)
+  }
 
   return (
     <div className="page">
@@ -48,13 +89,14 @@ export default function WordBank() {
       </header>
       <input className="search" placeholder="ค้นหาคำอังกฤษหรือไทย" value={q} onChange={(e) => setQ(e.target.value)} />
       <div className="filters">
-        <select value={status} onChange={(e) => setStatus(e.target.value as WordStatus | 'all')}>
+        <select value={status} onChange={(e) => setStatus(e.target.value as Filter)}>
           <option value="all">ทุกสถานะ</option>
           {(Object.keys(STATUS_TH) as WordStatus[]).map((s) => (
             <option key={s} value={s}>
               {STATUS_TH[s]}
             </option>
           ))}
+          <option value="later">ไว้ทีหลัง</option>
         </select>
         <select value={cat} onChange={(e) => setCat(e.target.value as Category | 'all')}>
           <option value="all">ทุกหมวด</option>
@@ -74,29 +116,63 @@ export default function WordBank() {
           <option value="mine">คำที่เพิ่มเอง</option>
         </select>
       </div>
-      <p className="small">{list.length} คำ</p>
+      <div className="bank-bar">
+        <p className="small">{list.length} คำ</p>
+        {!picking && (
+          <button className="chip" onClick={() => setPicking(true)}>
+            ✓ เลือกคำที่จำได้แล้ว
+          </button>
+        )}
+      </div>
+      {picking && <p className="small">แตะคำที่จำได้แล้ว แล้วกดปุ่มด้านล่าง คำเหล่านี้จะไม่มาเป็นคำใหม่อีก</p>}
       <ul className="word-list">
         {list.slice(0, SHOW_MAX).map((w) => {
-          const st = statusOf(data.cards.get(w.id))
+          const card = data.cards.get(w.id)
+          const st = statusOf(card)
+          const label = card?.suspended ? 'พักไว้' : !card && data.later.has(w.id) ? 'ไว้ทีหลัง' : STATUS_TH[st]
+          const on = ticked.has(w.id)
           return (
             <li key={w.id}>
-              <button onClick={() => setSelected(w.id)}>
+              <button className={on ? 'ticked' : ''} onClick={() => (picking ? tick(w.id) : setSelected(w.id))}>
                 <span>
+                  {picking && <span className="tickbox">{on ? '☑' : '☐'} </span>}
                   <b>{w.word}</b>
                   <span className="small"> {w.th}</span>
                 </span>
-                <span className={`badge ${st}`}>{data.cards.get(w.id)?.suspended ? 'พักไว้' : STATUS_TH[st]}</span>
+                <span className={`badge ${st}`}>{label}</span>
               </button>
             </li>
           )
         })}
       </ul>
+      {picking && (
+        <div className="pick-bar">
+          <button className="ghost" onClick={stopPicking}>
+            ยกเลิก
+          </button>
+          <button className="primary" disabled={ticked.size === 0} onClick={markTicked}>
+            จำได้แล้ว {ticked.size} คำ
+          </button>
+        </div>
+      )}
       {list.length > SHOW_MAX && <p className="small center-text">แสดง {SHOW_MAX} คำแรก ค้นหาเพื่อดูคำอื่น</p>}
     </div>
   )
 }
 
-function WordDetail({ word, card, now, onBack }: { word: Word; card?: CardRow; now: number; onBack: () => void }) {
+function WordDetail({
+  word,
+  card,
+  later,
+  now,
+  onBack,
+}: {
+  word: Word
+  card?: CardRow
+  later: boolean
+  now: number
+  onBack: () => void
+}) {
   const st = statusOf(card)
   async function toggleSuspend() {
     if (card) await db.cards.update(word.id, { suspended: !card.suspended })
@@ -144,7 +220,16 @@ function WordDetail({ word, card, now, onBack }: { word: Word; card?: CardRow; n
             ทบทวนแล้ว {card.reps} ครั้ง · ลืม {card.lapses} ครั้ง
           </p>
         )}
+        {!card && later && <p className="small">เก็บไว้ทีหลัง: จะมาเป็นคำใหม่หลังคำอื่นทั้งหมด</p>}
         <div className="row">
+          {st === 'known' ? (
+            <button onClick={() => setKnown(word, card, false)}>ยังจำไม่ได้ เอากลับมาเรียน</button>
+          ) : (
+            <button className="primary" onClick={() => setKnown(word, card, true)}>
+              จำได้แล้ว
+            </button>
+          )}
+          {!card && later && <button onClick={() => bringBackWord(word.id)}>เอากลับมาเป็นคำใหม่ตามปกติ</button>}
           {card && <button onClick={toggleSuspend}>{card.suspended ? 'เลิกพักคำนี้' : 'พักคำนี้ไว้'}</button>}
           {word.custom && (
             <button className="danger" onClick={remove}>

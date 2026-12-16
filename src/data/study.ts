@@ -182,7 +182,8 @@ export async function buildPlan(): Promise<Plan> {
 // Words never studied: the user's own words first, then the current level, taking the categories
 // in turn. Once a level runs out, the next levels follow, so there are always new words to learn.
 export function newWordQueue(words: Word[], known: Set<string>, s: Settings): Word[] {
-  const unseen = words.filter((w) => !known.has(w.id) && s.categories.includes(w.cat))
+  const later = new Set(s.later)
+  const unseen = words.filter((w) => !known.has(w.id) && !later.has(w.id) && s.categories.includes(w.cat))
   const custom = unseen.filter((w) => w.custom)
   const from = Math.max(0, AVAILABLE_LEVELS.indexOf(s.level ?? 'A1'))
   const mixed: Word[] = []
@@ -192,7 +193,35 @@ export function newWordQueue(words: Word[], known: Set<string>, s: Settings): Wo
     const start = mixed.length
     for (let i = 0; mixed.length - start < level.length; i++) for (const lane of lanes) if (lane[i]) mixed.push(lane[i])
   }
-  return [...custom, ...mixed]
+  // Words put off with "later", oldest first, after everything else.
+  const byId = new Map(words.map((w) => [w.id, w]))
+  const putOff = s.later.map((id) => byId.get(id)).filter((w): w is Word => !!w && !known.has(w.id))
+  return [...custom, ...mixed, ...putOff]
+}
+
+// Puts a new word off: it comes back only after every other new word.
+export async function putOffWord(id: string) {
+  const s = await getSettings()
+  await saveSettings({ later: [...s.later.filter((x) => x !== id), id] })
+}
+
+export async function bringBackWord(id: string) {
+  const s = await getSettings()
+  await saveSettings({ later: s.later.filter((x) => x !== id) })
+}
+
+// Word bank: "I know this" for any word, and undo.
+export async function setKnown(word: Word, card: CardRow | undefined, known: boolean) {
+  if (known) {
+    if (!card) await markAlreadyKnown(word)
+    else await db.cards.update(word.id, { mastered: true, suspended: false })
+    await bringBackWord(word.id)
+  } else if (card) {
+    // Marked known without ever being studied: back to a new word. Otherwise back to learning.
+    if (card.alreadyKnown && card.reps <= 1) await db.cards.delete(word.id)
+    else await db.cards.update(word.id, { mastered: false, alreadyKnown: false, correctDays: 0, due: Date.now() })
+    await recordProgress()
+  }
 }
 
 // When every word of the current level (in the chosen categories) has been started, move the
